@@ -68,8 +68,11 @@ function buildView() {
   for (const id of ids) for (const req of requires[id]) requiredBy[req].push(id);
 }
 
-// Layered layout: a node sits one row below its deepest prerequisite, and rows
-// are ordered to keep each node near the average position of its neighbours.
+// Layered layout. A node sits one row below its deepest prerequisite. An edge
+// that spans several rows gets an invisible waypoint in each row it crosses,
+// so that it is given room between the nodes instead of passing behind them.
+// Rows are then ordered to reduce crossings, and nodes and waypoints are placed
+// as close as possible to the ones they are linked to.
 function layout() {
   const depth = {};
   const depthOf = (id) => {
@@ -79,33 +82,117 @@ function layout() {
     }
     return depth[id];
   };
-  const rows = [];
-  for (const id of ids) (rows[depthOf(id)] ??= []).push(id);
 
-  const slot = {};
-  const place = () => rows.forEach((row) => row.forEach((id, i) => { slot[id] = (i + 0.5) / row.length; }));
-  const mean = (list, fallback) => list.length ? list.reduce((s, n) => s + slot[n], 0) / list.length : fallback;
-  place();
-  for (let sweep = 0; sweep < 6; sweep++) {
-    const down = sweep % 2 === 0;
-    const order = down ? rows.slice(1) : rows.slice(0, -1).reverse();
-    for (const row of order) {
-      const key = Object.fromEntries(row.map((id) => [id, mean(down ? requires[id] : requiredBy[id], slot[id])]));
-      row.sort((a, b) => key[a] - key[b]);
-      place();
+  // Items are nodes (with an id and a width) and waypoints (no id, no width).
+  const rows = [], item = {}, routes = {};
+  for (const id of ids) {
+    item[id] = { id, w: NODE_W, up: [], down: [] };
+    (rows[depthOf(id)] ??= []).push(item[id]);
+  }
+  for (const id of ids) {
+    for (const req of requires[id]) {
+      const via = [];
+      let prev = item[req];
+      for (let d = depth[req] + 1; d < depth[id]; d++) {
+        const waypoint = { w: 0, up: [prev], down: [] };
+        prev.down.push(waypoint);
+        rows[d].push(waypoint);
+        via.push(waypoint);
+        prev = waypoint;
+      }
+      prev.down.push(item[id]);
+      item[id].up.push(prev);
+      routes[req + " " + id] = via;
     }
   }
 
-  const widest = Math.max(...rows.map((row) => row.length));
-  const width = widest * NODE_W + (widest - 1) * GAP_X;
+  // Order each row by the average rank of its neighbours in the row above,
+  // then below, and keep the ordering with the fewest crossings.
+  const rank = () => rows.forEach((row) => row.forEach((it, i) => { it.rank = i; }));
+  const crossings = () => {
+    let count = 0;
+    for (const row of rows) {
+      const links = row.flatMap((it) => it.up.map((above) => [above.rank, it.rank]));
+      for (let i = 0; i < links.length; i++) {
+        for (let j = i + 1; j < links.length; j++) {
+          if ((links[i][0] - links[j][0]) * (links[i][1] - links[j][1]) < 0) count++;
+        }
+      }
+    }
+    return count;
+  };
+  const average = (values) => values.reduce((sum, v) => sum + v, 0) / values.length;
+  rank();
+  let best = rows.map((row) => [...row]), fewest = crossings();
+  for (let sweep = 0; sweep < 24 && fewest > 0; sweep++) {
+    const down = sweep % 2 === 0;
+    for (const row of down ? rows.slice(1) : rows.slice(0, -1).reverse()) {
+      const key = new Map(row.map((it) => {
+        const linked = down ? it.up : it.down;
+        return [it, linked.length ? average(linked.map((other) => other.rank)) : it.rank];
+      }));
+      row.sort((a, b) => key.get(a) - key.get(b));
+      row.forEach((it, i) => { it.rank = i; });
+    }
+    const count = crossings();
+    if (count < fewest) { fewest = count; best = rows.map((row) => [...row]); }
+  }
+  best.forEach((row, r) => { rows[r] = row; });
+
+  // Horizontal positions (x is the centre of an item). `fit` moves the items
+  // of a row as close as possible to where they want to be, without changing
+  // their order or letting them overlap.
+  const apart = (a, b) => (a.w + b.w) / 2 + GAP_X;
+  const fit = (row, wanted) => {
+    const blocks = [];
+    let offset = 0;
+    row.forEach((it, i) => {
+      if (i) offset += apart(row[i - 1], it);
+      it.offset = offset;
+      const { x, weight } = wanted(it);
+      blocks.push({ sum: (x - offset) * weight, weight, count: 1 });
+      while (blocks.length > 1 && blocks.at(-2).sum / blocks.at(-2).weight > blocks.at(-1).sum / blocks.at(-1).weight) {
+        const last = blocks.pop(), block = blocks.at(-1);
+        block.sum += last.sum;
+        block.weight += last.weight;
+        block.count += last.count;
+      }
+    });
+    let i = 0;
+    for (const block of blocks) {
+      for (let k = 0; k < block.count; k++, i++) row[i].x = block.sum / block.weight + row[i].offset;
+    }
+  };
+  // Waypoints pull harder than nodes, which keeps long edges straight.
+  const towards = (linkedOf) => (it) => {
+    const linked = linkedOf(it);
+    if (!linked.length) return { x: it.x, weight: 0.01 };
+    return { x: average(linked.map((other) => other.x)), weight: it.w ? 1 : 4 };
+  };
+  for (const row of rows) fit(row, () => ({ x: 0, weight: 1 }));
+  for (let round = 0; round < 8; round++) {
+    for (const row of rows.slice(1)) fit(row, towards((it) => it.up));
+    for (const row of rows.slice(0, -1).reverse()) fit(row, towards((it) => it.down));
+  }
+  for (let round = 0; round < 8; round++) {
+    for (const row of rows) fit(row, towards((it) => [...it.up, ...it.down]));
+  }
+
+  const all = rows.flat();
+  const left = Math.min(...all.map((it) => it.x - it.w / 2));
   const pos = {};
   rows.forEach((row, r) => {
-    const rowWidth = row.length * NODE_W + (row.length - 1) * GAP_X;
-    row.forEach((id, i) => {
-      pos[id] = { x: (width - rowWidth) / 2 + i * (NODE_W + GAP_X), y: r * (NODE_H + GAP_Y) };
-    });
+    for (const it of row) {
+      it.x -= left;
+      it.y = r * (NODE_H + GAP_Y);
+      if (it.id) pos[it.id] = { x: it.x - NODE_W / 2, y: it.y };
+    }
   });
-  return { pos, width, height: rows.length * NODE_H + (rows.length - 1) * GAP_Y };
+  return {
+    pos, routes,
+    width: Math.max(...all.map((it) => it.x + it.w / 2)),
+    height: rows.length * NODE_H + (rows.length - 1) * GAP_Y,
+  };
 }
 
 const canvas = document.getElementById("canvas");
@@ -124,18 +211,28 @@ function draw() {
   svg.replaceChildren();
   nodeEls = {};
   edgeEls = [];
-  const { pos, width, height } = layout();
+  const { pos, routes, width, height } = layout();
   canvas.style.width = width + "px";
   canvas.style.height = height + "px";
   svg.setAttribute("width", width);
   svg.setAttribute("height", height);
   for (const id of ids) {
     for (const req of requires[id]) {
-      const x1 = pos[req].x + NODE_W / 2, y1 = pos[req].y + NODE_H;
-      const x2 = pos[id].x + NODE_W / 2, y2 = pos[id].y;
-      const bend = (y2 - y1) / 2;
+      // From the bottom of the prerequisite, straight down through each
+      // waypoint's row, to the top of the node.
+      const stops = [[pos[req].x + NODE_W / 2, pos[req].y + NODE_H]];
+      for (const waypoint of routes[req + " " + id]) {
+        stops.push([waypoint.x, waypoint.y], [waypoint.x, waypoint.y + NODE_H]);
+      }
+      stops.push([pos[id].x + NODE_W / 2, pos[id].y]);
+      let d = `M${stops[0]}`;
+      for (let k = 1; k < stops.length; k++) {
+        const [x1, y1] = stops[k - 1], [x2, y2] = stops[k];
+        const bend = (y2 - y1) / 2;
+        d += k % 2 ? ` C${x1},${y1 + bend} ${x2},${y2 - bend} ${x2},${y2}` : ` L${x2},${y2}`;
+      }
       const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
-      path.setAttribute("d", `M${x1},${y1} C${x1},${y1 + bend} ${x2},${y2 - bend} ${x2},${y2}`);
+      path.setAttribute("d", d);
       path.setAttribute("class", "edge");
       svg.append(path);
       edgeEls.push({ path, from: req, to: id });
