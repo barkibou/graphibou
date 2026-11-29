@@ -1,0 +1,34 @@
+label:
+  en: The sign −
+  fr: Le signe −
+aliases:
+  en:
+    - Minus sign
+  fr:
+    - Signe moins
+topics:
+  - subtraction
+description:
+  en: >
+    Writing a subtraction with signs. The sign − is read "minus". The number
+    one starts from is written before −, the number taken away is written
+    after it, and the difference is written after the sign =.
+  fr: >
+    Écrire une soustraction avec des signes. Le signe − se lit « moins ». Le
+    nombre de départ s'écrit avant le signe −, le nombre que l'on enlève
+    s'écrit après, et la différence s'écrit après le signe =.
+examples:
+  en:
+    - The sentence "eight minus three equals five" is written 8 − 3 = 5.
+    - Reading 6 − 2 = 4 aloud as "six minus two equals four".
+  fr:
+    - La phrase « huit moins trois égale cinq » s'écrit 8 − 3 = 5.
+    - Lire 6 − 2 = 4 à voix haute en disant « six moins deux égale quatre ».
+notes:
+  en:
+    - Requires addition-notation because the sign = is introduced there (along with digits transitively).
+  fr:
+    - Requiert addition-notation car le signe = y est introduit (ainsi que digits par transitivité).
+requires:
+  - subtraction
+  - addition-notation
