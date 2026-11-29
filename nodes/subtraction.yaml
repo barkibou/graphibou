@@ -1,0 +1,37 @@
+label:
+  en: The meaning of subtraction
+  fr: Le sens de la soustraction
+aliases:
+  en:
+    - Subtraction
+    - Difference
+    - Taking away
+    - Minus
+  fr:
+    - Soustraction
+    - Différence
+    - Enlever
+    - Retirer
+    - Moins
+description:
+  en: >
+    Subtracting is taking some objects away from a collection and finding how
+    many are left. The result is called the difference of the two numbers.
+    The words "eight minus three" name the difference between eight and
+    three, whatever the objects are. At first, the difference is found by
+    removing the objects and counting those that are left.
+  fr: >
+    Soustraire, c'est enlever des objets à une collection et chercher combien
+    il en reste. Le résultat s'appelle la différence des deux nombres. Les
+    mots « huit moins trois » désignent la différence entre huit et trois,
+    quels que soient les objets. Au début, on trouve la différence en
+    enlevant les objets et en dénombrant ceux qui restent.
+examples:
+  en:
+    - A bowl holds eight apples and three are eaten. Counting the apples that are left gives five, so eight minus three is five.
+    - Five is three and two, so five minus three is two.
+  fr:
+    - Une corbeille contient huit pommes et trois sont mangées. En dénombrant les pommes qui restent on en trouve cinq, donc huit moins trois font cinq.
+    - Cinq, c'est trois et deux, donc cinq moins trois font deux.
+requires:
+  - decomposing-small-numbers

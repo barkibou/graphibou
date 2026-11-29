@@ -1,0 +1,36 @@
+label:
+  en: The meaning of addition
+  fr: Le sens de l'addition
+aliases:
+  en:
+    - Addition
+    - Sum
+    - Adding
+    - Plus
+  fr:
+    - Addition
+    - Somme
+    - Ajouter
+    - Plus
+description:
+  en: >
+    Adding is putting two collections together and finding how many objects
+    there are altogether. The result is called the sum of the two numbers.
+    The words "five plus three" name the sum of five and three, whatever the
+    objects are. At first, the sum is found by counting the joined
+    collection.
+  fr: >
+    Additionner, c'est réunir deux collections et chercher combien il y a
+    d'objets en tout. Le résultat s'appelle la somme des deux nombres. Les
+    mots « cinq plus trois » désignent la somme de cinq et de trois, quels
+    que soient les objets. Au début, on trouve la somme en dénombrant la
+    collection réunie.
+examples:
+  en:
+    - A bowl holds five apples and three more are put in. Counting all the apples gives eight, so five plus three is eight.
+    - Three and two make five, so three plus two is five.
+  fr:
+    - Une corbeille contient cinq pommes et on en ajoute trois. En dénombrant toutes les pommes on en trouve huit, donc cinq plus trois font huit.
+    - Trois et deux font cinq, donc trois plus deux font cinq.
+requires:
+  - decomposing-small-numbers

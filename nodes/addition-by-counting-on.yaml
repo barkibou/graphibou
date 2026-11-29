@@ -9,24 +9,22 @@ aliases:
     - Compter sur ses doigts
 description:
   en: >
-    The sum of two numbers is the number of objects obtained by putting
-    together a collection of each. To find the sum when the second number is
-    small, start from the first number and move to the next number once for
-    each unit of the second, keeping track on the fingers. The number reached
-    is the sum.
+    A way to find a sum without counting everything again, when the second
+    number is small. Start from the first number and move to the next number
+    once for each unit of the second, keeping track on the fingers. The
+    number reached is the sum.
   fr: >
-    La somme de deux nombres est le nombre d'objets que l'on obtient en
-    réunissant une collection de chacun. Pour trouver la somme quand le
-    second nombre est petit, on part du premier nombre et on passe au nombre
-    suivant une fois pour chaque unité du second, en s'aidant de ses doigts.
-    Le nombre atteint est la somme.
+    Une façon de trouver une somme sans tout recompter, quand le second
+    nombre est petit. On part du premier nombre et on passe au nombre suivant
+    une fois pour chaque unité du second, en s'aidant de ses doigts. Le
+    nombre atteint est la somme.
 examples:
   en:
-    - To add three to five, say "six, seven, eight" while raising one finger per word, and stop when three fingers are up. Five plus three is eight.
-    - A bowl holds five apples and three more are put in. It now holds eight apples.
+    - To find five plus three, say "six, seven, eight" while raising one finger per word, and stop when three fingers are up. Five plus three is eight.
+    - A bowl holds five apples and three more are put in. Counting on from five, "six, seven, eight", gives eight apples without counting the first five again.
   fr:
-    - Pour ajouter trois à cinq, dire « six, sept, huit » en levant un doigt par mot, et s'arrêter quand trois doigts sont levés. Cinq plus trois font huit.
-    - Une corbeille contient cinq pommes et on en ajoute trois. Elle contient maintenant huit pommes.
+    - Pour trouver cinq plus trois, dire « six, sept, huit » en levant un doigt par mot, et s'arrêter quand trois doigts sont levés. Cinq plus trois font huit.
+    - Une corbeille contient cinq pommes et on en ajoute trois. En surcomptant à partir de cinq, « six, sept, huit », on trouve huit pommes sans recompter les cinq premières.
 requires:
+  - addition
   - successor
-  - decomposing-small-numbers

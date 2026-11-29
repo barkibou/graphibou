@@ -26,4 +26,4 @@ examples:
     - Lire 2 + 4 = 6 à voix haute en disant « deux plus quatre égale six ».
 requires:
   - digits
-  - addition-by-counting-on
+  - addition
