@@ -309,23 +309,32 @@ function render() {
   );
 }
 
-function select(id) {
+// Selecting a node records it in the address (#node-id), so that a selection
+// can be shared as a link and the back button returns to the previous one.
+function select(id, record = true) {
   selected = id;
+  if (record && decodeURIComponent(location.hash.slice(1)) !== (id ?? "")) {
+    history.pushState(null, "", id ? "#" + id : location.pathname + location.search);
+  }
   render();
   if (id) nodeEls[id].scrollIntoView({ block: "nearest", inline: "nearest" });
 }
 
+function selectFromAddress() {
+  const id = decodeURIComponent(location.hash.slice(1));
+  select(ids.includes(id) ? id : null, false);
+}
+
 document.querySelectorAll(".lang button").forEach((b) => b.addEventListener("click", () => {
   lang = b.dataset.lang;
-  if (selected && !(lang in NODES[selected].label)) selected = null;
   buildView();
   draw();
-  render();
+  select(selected && ids.includes(selected) ? selected : null);
 }));
 document.getElementById("scroll").addEventListener("click", () => select(null));
 document.addEventListener("keydown", (event) => { if (event.key === "Escape") select(null); });
+window.addEventListener("popstate", selectFromAddress);
 
 buildView();
 draw();
-render();
-if (ids.includes(location.hash.slice(1))) select(location.hash.slice(1));
+selectFromAddress();
