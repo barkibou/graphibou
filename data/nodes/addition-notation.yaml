@@ -8,6 +8,8 @@ aliases:
   fr:
     - Signe plus
     - Signe égal
+topics:
+  - addition
 description:
   en: >
     Writing an addition with signs. The sign + is read "plus" and the sign =

@@ -7,6 +7,8 @@ aliases:
   fr:
     - Surcomptage
     - Compter sur ses doigts
+topics:
+  - addition
 description:
   en: >
     A way to find a sum without counting everything again, when the second

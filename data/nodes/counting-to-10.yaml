@@ -1,6 +1,8 @@
 label:
   en: Counting to ten
   fr: Compter jusqu'à dix
+topics:
+  - counting
 description:
   en: >
     Saying the number words one, two, three, four, five, six, seven, eight,

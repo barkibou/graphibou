@@ -1,7 +1,7 @@
 """Build a self-contained HTML page to browse the graph (build/index.html)."""
 import json
 
-from hibou_graph.loader import ROOT, load_nodes
+from hibou_graph.loader import ROOT, load_nodes, load_topics
 
 VIEWER_DIR = ROOT / "viewer"
 OUTPUT = ROOT / "build" / "index.html"
@@ -20,8 +20,9 @@ def fill(text: str, placeholder: str, content: str) -> str:
 
 def main() -> int:
     nodes = load_nodes()
+    graph = {"nodes": nodes, "topics": load_topics()}
     # "</" is escaped so node text can never close the surrounding <script> tag.
-    data = json.dumps(nodes, ensure_ascii=False).replace("</", "<\\/")
+    data = json.dumps(graph, ensure_ascii=False).replace("</", "<\\/")
     script = fill((VIEWER_DIR / "viewer.js").read_text(encoding="utf-8"), DATA, data)
     page = (VIEWER_DIR / "template.html").read_text(encoding="utf-8")
     page = fill(page, STYLE, (VIEWER_DIR / "style.css").read_text(encoding="utf-8"))

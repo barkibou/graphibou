@@ -6,6 +6,9 @@ aliases:
     - How many
   fr:
     - Compter des objets
+topics:
+  - counting
+  - quantities
 description:
   en: >
     Finding how many objects are in a collection by matching the number

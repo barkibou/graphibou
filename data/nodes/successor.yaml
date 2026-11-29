@@ -6,6 +6,8 @@ aliases:
     - Successor
   fr:
     - Successeur
+topics:
+  - order
 description:
   en: >
     Every number has a next number, the one said right after it when

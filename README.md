@@ -52,6 +52,8 @@ aliases:            # optional: other names people search for
     - Another name
   fr:
     - Un autre nom
+topics:             # optional: groups the node belongs to, from data/topics.yaml
+  - addition
 description:
   en: >
     The introduction: what the concept is, in the words a learner first
@@ -77,6 +79,14 @@ languages. Use `requires: []` for a node with no prerequisite.
 A French colon (with a space before it) inside a list item breaks the YAML
 unless the whole item is quoted. The validator reports it.
 
+### Topics
+
+A node can be tagged with one or more topics, which group nodes for browsing
+and for choosing what to learn. Topics never create a dependency. The allowed
+topics and their labels are listed in `data/topics.yaml`; check that list
+before adding a new one. A topic that no node uses is reported as an
+error.
+
 ### Nodes that exist in one language only
 
 A few nodes only make sense in one language, such as counting up to
@@ -91,8 +101,8 @@ The tools are a small Python package, `hibou_graph`, run with
 [uv](https://docs.astral.sh/uv/), which installs what is needed on the first
 run.
 
-Check the graph (fields, languages, unknown references, cycles, redundant
-edges):
+Check the graph (fields, languages, topics, unknown references, cycles,
+redundant edges):
 
 ```
 uv run hibou-graph validate
@@ -116,6 +126,7 @@ uv run mypy
 
 ```
 data/nodes/      one YAML file per node
+data/topics.yaml the list of topics
 hibou_graph/     the Python tools
 viewer/          the HTML, CSS and JavaScript of the viewer
 ```

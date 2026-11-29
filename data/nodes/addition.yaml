@@ -12,6 +12,8 @@ aliases:
     - Somme
     - Ajouter
     - Plus
+topics:
+  - addition
 description:
   en: >
     Adding is putting two collections together and finding how many objects

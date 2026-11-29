@@ -1,17 +1,17 @@
-const NODES = "__GRAPH_DATA__";
+const { nodes: NODES, topics: TOPICS } = "__GRAPH_DATA__";
 
 const TEXT = {
   en: {
     legendBefore: "Needed first", legendAfter: "Builds on it",
     hint: "Select a concept to see what it requires and what builds on it.",
-    aliases: "Also called", examples: "Examples", notes: "Editorial notes",
+    aliases: "Also called", topics: "Topics", examples: "Examples", notes: "Editorial notes",
     requires: "Requires directly", requiredBy: "Directly required by",
     allBefore: "Everything needed first", none: "Nothing",
   },
   fr: {
     legendBefore: "À connaître avant", legendAfter: "S'appuie dessus",
     hint: "Sélectionnez une notion pour voir ce qu'elle requiert et ce qui s'appuie dessus.",
-    aliases: "Aussi appelé", examples: "Exemples", notes: "Notes éditoriales",
+    aliases: "Aussi appelé", topics: "Thèmes", examples: "Exemples", notes: "Notes éditoriales",
     requires: "Requiert directement", requiredBy: "Directement requis par",
     allBefore: "Tout ce qu'il faut connaître avant", none: "Rien",
   },
@@ -189,8 +189,11 @@ function render() {
     el("h2", { textContent: node.label[lang] }),
     el("div", { className: "id", textContent: selected }),
   );
+  const sep = lang === "fr" ? " : " : ": ";
   const aliases = node.aliases?.[lang];
-  if (aliases?.length) panel.append(el("p", { className: "aliases", textContent: `${t.aliases}${lang === "fr" ? " : " : ": "}${aliases.join(", ")}` }));
+  if (aliases?.length) panel.append(el("p", { className: "aliases", textContent: t.aliases + sep + aliases.join(", ") }));
+  const topics = (node.topics ?? []).map((topic) => TOPICS[topic]?.[lang] ?? topic);
+  if (topics.length) panel.append(el("p", { className: "aliases", textContent: t.topics + sep + topics.join(", ") }));
   panel.append(
     el("p", { textContent: node.description[lang], style: "margin-top: 12px" }),
     el("h3", { textContent: t.examples }),

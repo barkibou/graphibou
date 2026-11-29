@@ -13,6 +13,8 @@ aliases:
     - Enlever
     - Retirer
     - Moins
+topics:
+  - subtraction
 description:
   en: >
     Subtracting is taking some objects away from a collection and finding how

@@ -8,6 +8,8 @@ aliases:
   fr:
     - Le rang
     - Premier, deuxième, troisième
+topics:
+  - order
 description:
   en: >
     Using numbers to say where an object is placed in an ordered line: first,

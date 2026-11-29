@@ -7,6 +7,8 @@ aliases:
     - Parts and whole
   fr:
     - Décompositions des nombres
+topics:
+  - quantities
 description:
   en: >
     A collection can be split into two smaller collections, and putting the

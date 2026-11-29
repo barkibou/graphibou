@@ -1,6 +1,8 @@
 label:
   en: Counting to twenty
   fr: Compter jusqu'à vingt
+topics:
+  - counting
 description:
   en: >
     Carrying on the count after ten with the number words eleven, twelve,

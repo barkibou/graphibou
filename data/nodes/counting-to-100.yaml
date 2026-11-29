@@ -1,6 +1,8 @@
 label:
   en: Counting to one hundred
   fr: Compter jusqu'à cent
+topics:
+  - counting
 description:
   en: >
     Carrying on the count after twenty. The tens have their own words,

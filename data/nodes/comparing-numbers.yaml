@@ -8,6 +8,8 @@ aliases:
   fr:
     - Plus grand, plus petit
     - Ranger dans l'ordre
+topics:
+  - order
 description:
   en: >
     Telling which of two numbers is larger and which is smaller, and putting

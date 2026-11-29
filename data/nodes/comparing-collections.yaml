@@ -6,6 +6,8 @@ aliases:
     - More, fewer, as many
   fr:
     - Plus que, moins que, autant que
+topics:
+  - quantities
 description:
   en: >
     Telling whether one collection has more objects than another, fewer, or

@@ -1,6 +1,8 @@
 label:
   en: Writing numbers up to 99
   fr: Écrire les nombres jusqu'à 99
+topics:
+  - writing-numbers
 description:
   en: >
     The numbers from ten to ninety-nine are written with two digits side by

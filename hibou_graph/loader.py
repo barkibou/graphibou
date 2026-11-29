@@ -7,6 +7,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 NODES_DIR = DATA_DIR / "nodes"
+TOPICS_FILE = DATA_DIR / "topics.yaml"
 
 LANGUAGES = ("en", "fr")
 
@@ -20,3 +21,8 @@ def load_nodes() -> dict[str, Any]:
     """Node id -> content of its file, unchecked. Run the validator to check it."""
     return {path.stem: read_yaml(path) for path in sorted(NODES_DIR.glob("*.yaml"))}
 
+
+def load_topics() -> dict[str, Any]:
+    """Topic id -> its labels by language, unchecked."""
+    topics = read_yaml(TOPICS_FILE)
+    return topics if isinstance(topics, dict) else {}

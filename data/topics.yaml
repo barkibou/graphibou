@@ -1,0 +1,21 @@
+# The topics a node can be tagged with (the `topics` field of a node).
+# Topics group nodes for browsing and for choosing targets. They never create
+# a dependency. Check this list before adding a new topic.
+quantities:
+  en: Collections and quantities
+  fr: Collections et quantités
+counting:
+  en: Counting
+  fr: Compter
+order:
+  en: Order of numbers
+  fr: Ordre des nombres
+writing-numbers:
+  en: Writing numbers
+  fr: Écrire les nombres
+addition:
+  en: Addition
+  fr: L'addition
+subtraction:
+  en: Subtraction
+  fr: La soustraction

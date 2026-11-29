@@ -1,6 +1,8 @@
 label:
   en: Zero
   fr: Zéro
+topics:
+  - quantities
 description:
   en: >
     Zero is the number of objects in a collection that has none. When all the

@@ -8,6 +8,8 @@ aliases:
   fr:
     - Un pour chacun
     - Associer un à un
+topics:
+  - quantities
 description:
   en: >
     Pairing the objects of two collections so that each object of the first

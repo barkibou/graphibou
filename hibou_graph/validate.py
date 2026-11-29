@@ -1,13 +1,15 @@
-"""Validate the graph: the node files and the edges."""
+"""Validate the graph: the node files, the topics and the edges."""
 import re
 from typing import Any
 
 import yaml
 
-from hibou_graph.loader import LANGUAGES, NODES_DIR, read_yaml
+from hibou_graph.loader import LANGUAGES, NODES_DIR, TOPICS_FILE, read_yaml
 
 FIELDS = ("label", "description", "examples", "requires")
-OPTIONAL_FIELDS = ("aliases", "notes")
+# Optional fields written by language, and the other optional fields.
+OPTIONAL_TEXT_FIELDS = ("aliases", "notes")
+OPTIONAL_FIELDS = OPTIONAL_TEXT_FIELDS + ("topics",)
 
 # Every node must be written in all LANGUAGES, except the ones listed here,
 # which only make sense in some languages. In the other languages such a node
@@ -28,7 +30,7 @@ def is_text(value: object) -> bool:
     return isinstance(value, str) and bool(value.strip())
 
 
-def check_fields(data: dict[str, Any], languages: tuple[str, ...]) -> list[str]:
+def check_fields(data: dict[str, Any], languages: tuple[str, ...], topics: set[str]) -> list[str]:
     """Check the fields of one node, which must be written in `languages`."""
     problems = [f"missing field '{f}'" for f in FIELDS if f not in data]
     for field in ("label", "description", "examples"):
@@ -52,7 +54,7 @@ def check_fields(data: dict[str, Any], languages: tuple[str, ...]) -> list[str]:
             elif not is_text(entry):
                 problems.append(f"'{field}.{lang}' is missing or empty")
     # Optional fields may cover any subset of the languages.
-    for field in OPTIONAL_FIELDS:
+    for field in OPTIONAL_TEXT_FIELDS:
         value = data.get(field)
         if value is None:
             continue
@@ -64,15 +66,50 @@ def check_fields(data: dict[str, Any], languages: tuple[str, ...]) -> list[str]:
                 problems.append(f"'{field}' has unknown language '{lang}'")
             elif not isinstance(entry, list) or not entry or not all(is_text(e) for e in entry):
                 problems.append(f"'{field}.{lang}' must be a non-empty list of texts")
+    tagged = data.get("topics")
+    if tagged is not None:
+        if not isinstance(tagged, list) or not tagged or not all(isinstance(t, str) for t in tagged):
+            problems.append("'topics' must be a non-empty list of topic ids")
+        else:
+            if len(set(tagged)) != len(tagged):
+                problems.append("'topics' lists a topic twice")
+            for topic in tagged:
+                if topic not in topics:
+                    problems.append(f"unknown topic '{topic}', not in {TOPICS_FILE.name}")
     requires = data.get("requires")
     if isinstance(requires, list) and len(set(map(str, requires))) != len(requires):
         problems.append("'requires' lists a node twice")
     return problems
 
 
-def load_graph() -> tuple[Graph, list[str]]:
-    """Read every node file. Return the graph and the problems found in the files."""
+def load_topics() -> tuple[set[str], list[str]]:
+    """Read the topics file. Return the topic ids and the problems found in it."""
+    name = TOPICS_FILE.name
+    try:
+        data = read_yaml(TOPICS_FILE)
+    except FileNotFoundError:
+        return set(), [f"{name}: file not found"]
+    except yaml.YAMLError as exc:
+        return set(), [f"{name}: invalid YAML ({exc})"]
+    if not isinstance(data, dict):
+        return set(), [f"{name}: must map each topic id to its labels"]
+    errors: list[str] = []
+    for topic, labels in data.items():
+        if not isinstance(topic, str) or not ID_PATTERN.match(topic):
+            errors.append(f"{name}: topic id '{topic}' must be lowercase words joined by hyphens")
+        if not isinstance(labels, dict) or set(labels) != set(LANGUAGES) or not all(is_text(v) for v in labels.values()):
+            errors.append(f"{name}: topic '{topic}' needs one label per language ({', '.join(LANGUAGES)})")
+    return {str(topic) for topic in data}, errors
+
+
+def load_graph(topics: set[str]) -> tuple[Graph, set[str], list[str]]:
+    """Read every node file.
+
+    Return the graph, the topics used by at least one node, and the problems
+    found in the files.
+    """
     graph: Graph = {}
+    used_topics: set[str] = set()
     errors: list[str] = []
     for path in sorted(NODES_DIR.glob("*")):
         node_id = path.stem
@@ -92,7 +129,10 @@ def load_graph() -> tuple[Graph, list[str]]:
         for field in sorted(set(data) - set(FIELDS) - set(OPTIONAL_FIELDS)):
             errors.append(f"{path.name}: unknown field '{field}'")
         languages = LANGUAGE_SPECIFIC.get(node_id, LANGUAGES)
-        errors.extend(f"{path.name}: {p}" for p in check_fields(data, languages))
+        errors.extend(f"{path.name}: {p}" for p in check_fields(data, languages, topics))
+        tagged = data.get("topics")
+        if isinstance(tagged, list):
+            used_topics.update(t for t in tagged if isinstance(t, str))
         requires = data.get("requires")
         if isinstance(requires, list) and all(isinstance(r, str) for r in requires):
             graph[node_id] = requires
@@ -103,7 +143,7 @@ def load_graph() -> tuple[Graph, list[str]]:
             errors.append(f"LANGUAGE_SPECIFIC lists '{node_id}', which has no node file")
         if not languages or set(languages) - set(LANGUAGES) or set(languages) == set(LANGUAGES):
             errors.append(f"LANGUAGE_SPECIFIC['{node_id}'] must be a strict, non-empty subset of {LANGUAGES}")
-    return graph, errors
+    return graph, used_topics, errors
 
 
 def find_cycle(graph: Graph) -> list[str] | None:
@@ -172,14 +212,19 @@ def check_graph(graph: Graph) -> list[str]:
 
 
 def main() -> int:
-    graph, file_errors = load_graph()
+    topics, topic_errors = load_topics()
+    graph, used_topics, file_errors = load_graph(topics)
+    unused_errors = [
+        f"{TOPICS_FILE.name}: topic '{topic}' is not used by any node"
+        for topic in sorted(topics - used_topics)
+    ]
     graph_errors = check_graph(graph)
-    errors = file_errors + graph_errors
+    errors = topic_errors + unused_errors + file_errors + graph_errors
     if errors:
         print("\n".join(errors))
         print(f"\n{len(errors)} problem(s) found")
         return 1
     edges = sum(len(requires) for requires in graph.values())
-    print(f"OK: {len(graph)} nodes, {edges} edges")
+    print(f"OK: {len(graph)} nodes, {edges} edges, {len(topics)} topics")
     return 0
 

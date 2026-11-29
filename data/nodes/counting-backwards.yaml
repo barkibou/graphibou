@@ -6,6 +6,9 @@ aliases:
     - Counting down
   fr:
     - Décompter
+topics:
+  - counting
+  - order
 description:
   en: >
     Saying the number words in reverse order, stepping each time to the

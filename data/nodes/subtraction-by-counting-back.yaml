@@ -6,6 +6,8 @@ aliases:
     - Counting back
   fr:
     - Décompter sur ses doigts
+topics:
+  - subtraction
 description:
   en: >
     A way to find a difference without removing and counting objects, when

@@ -8,6 +8,8 @@ aliases:
   fr:
     - Prédécesseur
     - Le nombre d'avant
+topics:
+  - order
 description:
   en: >
     Every number after one has a previous number, the one said right before
