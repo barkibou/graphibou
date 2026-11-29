@@ -1,6 +1,7 @@
 label:
   en: Writing numbers up to 99
   fr: Écrire les nombres jusqu'à 99
+kind: notation
 topics:
   - writing-numbers
 description:

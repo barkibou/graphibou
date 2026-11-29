@@ -9,7 +9,10 @@ from graphibou.loader import LANGUAGES, NODES_DIR, TOPICS_FILE, read_yaml
 FIELDS = ("label", "description", "examples", "requires")
 # Optional fields written by language, and the other optional fields.
 OPTIONAL_TEXT_FIELDS = ("aliases", "notes")
-OPTIONAL_FIELDS = OPTIONAL_TEXT_FIELDS + ("topics",)
+OPTIONAL_FIELDS = OPTIONAL_TEXT_FIELDS + ("kind", "topics")
+# What a node is, when it is not the idea itself: a way of writing an idea
+# introduced by another node, or one way of carrying it out among others.
+KINDS = ("notation", "strategy")
 
 # Every node must be written in all LANGUAGES, except the ones listed here,
 # which only make sense in some languages. In the other languages such a node
@@ -66,6 +69,8 @@ def check_fields(data: dict[str, Any], languages: tuple[str, ...], topics: set[s
                 problems.append(f"'{field}' has unknown language '{lang}'")
             elif not isinstance(entry, list) or not entry or not all(is_text(e) for e in entry):
                 problems.append(f"'{field}.{lang}' must be a non-empty list of texts")
+    if "kind" in data and data["kind"] not in KINDS:
+        problems.append(f"'kind' must be one of {', '.join(KINDS)}, or left out")
     tagged = data.get("topics")
     if tagged is not None:
         if not isinstance(tagged, list) or not tagged or not all(isinstance(t, str) for t in tagged):

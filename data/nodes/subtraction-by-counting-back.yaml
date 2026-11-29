@@ -6,6 +6,7 @@ aliases:
     - Counting back
   fr:
     - Décompter sur ses doigts
+kind: strategy
 topics:
   - subtraction
 description:

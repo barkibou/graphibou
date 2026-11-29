@@ -8,6 +8,7 @@ aliases:
   fr:
     - Signe plus
     - Signe égal
+kind: notation
 topics:
   - addition
 description:

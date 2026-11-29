@@ -52,6 +52,7 @@ aliases:            # optional: other names people search for
     - Another name
   fr:
     - Un autre nom
+kind: notation      # optional: notation or strategy, see below
 topics:             # optional: groups the node belongs to, from data/topics.yaml
   - addition
 description:
@@ -87,6 +88,18 @@ topics and their labels are listed in `data/topics.yaml`; check that list
 before adding a new one. A topic that no node uses is reported as an
 error.
 
+### Kinds
+
+Most nodes introduce an idea, and have no `kind`. Two kinds mark nodes that
+build on an idea introduced by another node:
+
+- `notation`: a way of writing it, such as the sign + for addition.
+- `strategy`: one way of carrying it out among others, such as adding by
+  counting on.
+
+A kind says what sort of node this is, where a topic says what it is about.
+Like topics, kinds never create a dependency.
+
 ### Nodes that exist in one language only
 
 A few nodes only make sense in one language, such as counting up to
@@ -101,7 +114,7 @@ The tools are a small Python package, `graphibou`, run with
 [uv](https://docs.astral.sh/uv/), which installs what is needed on the first
 run.
 
-Check the graph (fields, languages, topics, unknown references, cycles,
+Check the graph (fields, languages, kinds, topics, unknown references, cycles,
 redundant edges):
 
 ```

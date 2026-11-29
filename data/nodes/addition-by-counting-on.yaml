@@ -7,6 +7,7 @@ aliases:
   fr:
     - Surcomptage
     - Compter sur ses doigts
+kind: strategy
 topics:
   - addition
 description:
