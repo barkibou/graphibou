@@ -1,0 +1,39 @@
+label:
+  en: Zero in the counting sequence
+  fr: Zéro dans la suite des nombres
+aliases:
+  en:
+    - Zero comes before one
+    - Counting down to zero
+  fr:
+    - Zéro vient avant un
+    - Compter à rebours jusqu'à zéro
+topics:
+  - order
+  - counting
+description:
+  en: >
+    Zero has a place in the order of the numbers, just before one. Taking the
+    only object away from a collection of one leaves zero, so zero is the
+    number before one and one is the number after zero. Counting backwards
+    can therefore go on past one and end on zero. Zero has no previous
+    number, since nothing can be taken away from an empty collection.
+  fr: >
+    Zéro a une place dans l'ordre des nombres, juste avant un. Quand on
+    enlève son unique objet à une collection d'un objet, il en reste zéro,
+    donc zéro est le nombre qui précède un et un est le nombre qui suit zéro.
+    On peut ainsi continuer à compter à rebours après un et finir sur zéro.
+    Zéro n'a pas de nombre précédent, puisqu'on ne peut rien enlever à une
+    collection vide.
+examples:
+  en:
+    - Counting down before a race starts, "three, two, one, zero".
+    - A bowl holds one apple. Taking it out leaves zero apples, so the number before one is zero.
+    - Counting up starting from zero, "zero, one, two, three".
+  fr:
+    - Compter à rebours avant le départ d'une course, « trois, deux, un, zéro ».
+    - Une corbeille contient une pomme. En l'enlevant, il reste zéro pomme, donc le nombre qui précède un est zéro.
+    - Compter à partir de zéro, « zéro, un, deux, trois ».
+requires:
+  - zero
+  - counting-backwards

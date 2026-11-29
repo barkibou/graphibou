@@ -12,17 +12,16 @@ topics:
 description:
   en: >
     Saying the number words in reverse order, stepping each time to the
-    previous number, all the way down to one and zero.
+    previous number, all the way down to one.
   fr: >
     Dire les mots-nombres dans l'ordre inverse, en passant chaque fois au
-    nombre précédent, jusqu'à un puis zéro.
+    nombre précédent, jusqu'à un.
 examples:
   en:
-    - Reciting "five, four, three, two, one, zero" when counting down from five.
-    - Counting down from ten to zero before a race starts, "ten, nine, eight, …, two, one, zero".
+    - Reciting "five, four, three, two, one" when counting down from five.
+    - Counting down from ten, "ten, nine, eight, …, three, two, one".
   fr:
-    - Réciter « cinq, quatre, trois, deux, un, zéro » en comptant à rebours à partir de cinq.
-    - Compter à rebours de dix à zéro avant le départ d'une course, « dix, neuf, huit, …, deux, un, zéro ».
+    - Réciter « cinq, quatre, trois, deux, un » en comptant à rebours à partir de cinq.
+    - Compter à rebours à partir de dix, « dix, neuf, huit, …, trois, deux, un ».
 requires:
   - predecessor
-  - zero
