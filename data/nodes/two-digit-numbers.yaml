@@ -6,26 +6,26 @@ topics:
 description:
   en: >
     The numbers from ten to ninety-nine are written with two digits side by
-    side. The left digit says how many groups of ten there are, and the right
-    digit says how many single objects are left over.
+    side. The left digit says how many tens there are, and the right digit
+    says how many ones are left over.
   fr: >
     Les nombres de dix à quatre-vingt-dix-neuf s'écrivent avec deux chiffres
-    côte à côte. Le chiffre de gauche indique combien il y a de groupes de
-    dix, et le chiffre de droite combien il reste d'objets isolés.
+    côte à côte. Le chiffre de gauche indique le nombre de dizaines, et le
+    chiffre de droite le nombre d'unités restantes.
 examples:
   en:
-    - Thirty-four pencils make 3 bundles of ten with 4 pencils left over, so thirty-four is written 34.
-    - Seventy-four pencils make 7 bundles of ten with 4 pencils left over, so seventy-four is written 74.
-    - Ten is written 10, which means 1 group of ten and 0 left over.
+    - Thirty-four is 3 tens and 4 ones, so it is written 34.
+    - Seventy-four is 7 tens and 4 ones, so it is written 74.
+    - Ten is 1 ten and 0 ones, so it is written 10.
   fr:
-    - Trente-quatre crayons forment 3 paquets de dix et il reste 4 crayons, donc trente-quatre s'écrit 34.
-    - Soixante-quatorze crayons forment 7 paquets de dix et il reste 4 crayons, donc soixante-quatorze s'écrit 74.
-    - Dix s'écrit 10, c'est-à-dire 1 groupe de dix et 0 objet isolé.
+    - Trente-quatre, c'est 3 dizaines et 4 unités, donc on écrit 34.
+    - Soixante-quatorze, c'est 7 dizaines et 4 unités, donc on écrit 74.
+    - Dix, c'est 1 dizaine et 0 unité, donc on écrit 10.
 notes:
   en:
-    - Covers all two-digit numbers (10 to 99) at once, so it sits after counting-to-100. In French classrooms two-digit notation is often introduced earlier (up to 69) and used to explain 70–99, but keeping a single node avoids splitting place value by language.
+    - Covers all two-digit numbers (10 to 99) at once, so it sits after grouping-in-tens, which itself sits after counting-to-100. In French classrooms two-digit notation is often introduced earlier (up to 69) and used to explain 70–99, but keeping a single node avoids splitting place value by language.
   fr:
-    - Couvre tous les nombres à deux chiffres (de 10 à 99) d'un seul coup, et se place donc après counting-to-100. En classe on introduit souvent l'écriture à deux chiffres plus tôt (jusqu'à 69) pour éclairer 70 à 99, mais un nœud unique évite de découper la numération de position selon la langue.
+    - Couvre tous les nombres à deux chiffres (de 10 à 99) d'un seul coup, et se place donc après grouping-in-tens, lui-même placé après counting-to-100. En classe on introduit souvent l'écriture à deux chiffres plus tôt (jusqu'à 69) pour éclairer 70 à 99, mais un nœud unique évite de découper la numération de position selon la langue.
 requires:
   - digits
-  - counting-to-100
+  - grouping-in-tens
