@@ -1,4 +1,4 @@
-# Hibou graph
+# Graphibou
 
 A map of elementary mathematical concepts, connected by "requires" edges: what
 a student needs to know before a concept can be introduced to them.
@@ -91,13 +91,13 @@ error.
 
 A few nodes only make sense in one language, such as counting up to
 soixante-neuf before the irregular French numbers. Write them in that language
-only and declare them in `LANGUAGE_SPECIFIC` in `hibou_graph/validate.py`, with
+only and declare them in `LANGUAGE_SPECIFIC` in `graphibou/validate.py`, with
 a comment giving the reason. In the other language the node is skipped, and
 whatever required it requires its prerequisites instead.
 
 ## Tools
 
-The tools are a small Python package, `hibou_graph`, run with
+The tools are a small Python package, `graphibou`, run with
 [uv](https://docs.astral.sh/uv/), which installs what is needed on the first
 run.
 
@@ -105,14 +105,14 @@ Check the graph (fields, languages, topics, unknown references, cycles,
 redundant edges):
 
 ```
-uv run hibou-graph validate
+uv run graphibou validate
 ```
 
 Build the viewer, a single HTML page showing the graph and the dependency
 chain of any node:
 
 ```
-uv run hibou-graph viewer
+uv run graphibou viewer
 open build/index.html
 ```
 
@@ -127,6 +127,6 @@ uv run mypy
 ```
 data/nodes/      one YAML file per node
 data/topics.yaml the list of topics
-hibou_graph/     the Python tools
+graphibou/       the Python tools
 viewer/          the HTML, CSS and JavaScript of the viewer
 ```

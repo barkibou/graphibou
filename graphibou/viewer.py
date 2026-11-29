@@ -1,7 +1,7 @@
 """Build a self-contained HTML page to browse the graph (build/index.html)."""
 import json
 
-from hibou_graph.loader import ROOT, load_nodes, load_topics
+from graphibou.loader import ROOT, load_nodes, load_topics
 
 VIEWER_DIR = ROOT / "viewer"
 OUTPUT = ROOT / "build" / "index.html"

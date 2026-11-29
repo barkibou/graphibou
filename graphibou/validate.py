@@ -4,7 +4,7 @@ from typing import Any
 
 import yaml
 
-from hibou_graph.loader import LANGUAGES, NODES_DIR, TOPICS_FILE, read_yaml
+from graphibou.loader import LANGUAGES, NODES_DIR, TOPICS_FILE, read_yaml
 
 FIELDS = ("label", "description", "examples", "requires")
 # Optional fields written by language, and the other optional fields.
