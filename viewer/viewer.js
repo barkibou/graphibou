@@ -8,6 +8,7 @@ const TEXT = {
     requires: "Requires directly", requiredBy: "Directly required by",
     allBefore: "Everything needed first", none: "Nothing",
     kinds: { notation: "Notation", strategy: "Strategy" },
+    search: "Search a concept", noMatch: "No concept found",
   },
   fr: {
     legendBefore: "À connaître avant", legendAfter: "S'appuie dessus",
@@ -16,6 +17,7 @@ const TEXT = {
     requires: "Requiert directement", requiredBy: "Directement requis par",
     allBefore: "Tout ce qu'il faut connaître avant", none: "Rien",
     kinds: { notation: "Notation", strategy: "Stratégie" },
+    search: "Chercher une notion", noMatch: "Aucune notion trouvée",
   },
 };
 
@@ -262,6 +264,8 @@ function render() {
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-t]").forEach((n) => { n.textContent = t[n.dataset.t]; });
   document.querySelectorAll(".lang button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.lang === lang));
+  searchInput.placeholder = t.search;
+  searchInput.setAttribute("aria-label", t.search);
 
   const before = selected ? ancestors(selected) : new Set();
   const after = selected ? descendants(selected) : new Set();
@@ -324,6 +328,81 @@ function selectFromAddress() {
   const id = decodeURIComponent(location.hash.slice(1));
   select(ids.includes(id) ? id : null, false);
 }
+
+// Search by label, alias or id in the current language, ignoring case and accents.
+const searchInput = document.getElementById("search");
+const results = document.getElementById("results");
+let matches = [], active = 0;
+
+const plain = (text) => text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
+function findMatches(query) {
+  const wanted = plain(query.trim());
+  if (!wanted) return [];
+  const found = [];
+  for (const id of ids) {
+    const label = NODES[id].label[lang];
+    const aliases = NODES[id].aliases?.[lang] ?? [];
+    // Lower is better: start of the label, inside the label, an alias, the id.
+    const at = plain(label).indexOf(wanted);
+    const alias = aliases.find((name) => plain(name).includes(wanted));
+    const score = at === 0 ? 0 : at > 0 ? 1 : alias ? 2 : id.includes(wanted) ? 3 : null;
+    if (score !== null) found.push({ id, label, alias: score === 2 ? alias : null, score });
+  }
+  return found.sort((a, b) => a.score - b.score || a.label.localeCompare(b.label, lang)).slice(0, 8);
+}
+
+function showMatches() {
+  const open = searchInput.value.trim() !== "";
+  results.hidden = !open;
+  searchInput.setAttribute("aria-expanded", open);
+  results.replaceChildren();
+  if (!open) return;
+  if (!matches.length) {
+    results.append(el("li", { className: "empty", textContent: TEXT[lang].noMatch }));
+    return;
+  }
+  matches.forEach((match, i) => {
+    const item = el("li", { textContent: match.label }, match.alias ? [el("small", { textContent: match.alias })] : []);
+    item.setAttribute("role", "option");
+    item.setAttribute("aria-selected", i === active);
+    // mousedown, not click: it comes before the field loses focus.
+    item.addEventListener("mousedown", (event) => { event.preventDefault(); choose(match.id); });
+    results.append(item);
+  });
+}
+
+function closeSearch() {
+  searchInput.value = "";
+  matches = [];
+  showMatches();
+}
+
+function choose(id) {
+  closeSearch();
+  searchInput.blur();
+  select(id);
+  nodeEls[id].scrollIntoView({ block: "center", inline: "center" });
+}
+
+searchInput.addEventListener("input", () => {
+  matches = findMatches(searchInput.value);
+  active = 0;
+  showMatches();
+});
+searchInput.addEventListener("keydown", (event) => {
+  if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+    event.preventDefault();
+    if (matches.length) active = (active + (event.key === "ArrowDown" ? 1 : matches.length - 1)) % matches.length;
+    showMatches();
+  } else if (event.key === "Enter" && matches.length) {
+    choose(matches[active].id);
+  } else if (event.key === "Escape") {
+    event.stopPropagation(); // do not clear the selection as well
+    closeSearch();
+  }
+});
+searchInput.addEventListener("blur", closeSearch);
 
 document.querySelectorAll(".lang button").forEach((b) => b.addEventListener("click", () => {
   lang = b.dataset.lang;

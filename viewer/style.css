@@ -40,6 +40,22 @@ header h1 { font-size: 16px; margin: 0; }
   background: transparent; color: var(--muted);
 }
 .lang button[aria-pressed="true"] { background: var(--selected); color: var(--selected-text); }
+.search { position: relative; }
+.search input {
+  font: inherit; font-size: 13px; width: 240px; padding: 4px 10px;
+  color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 6px;
+}
+.search input:focus-visible { outline: 2px solid var(--before); outline-offset: 1px; }
+#results {
+  position: absolute; z-index: 2; top: calc(100% + 4px); left: 0; width: 320px;
+  margin: 0; padding: 4px; list-style: none;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
+  box-shadow: 0 6px 20px rgb(0 0 0 / 0.15);
+}
+#results li { padding: 5px 8px; border-radius: 5px; font-size: 14px; cursor: pointer; }
+#results li[aria-selected="true"] { background: var(--before-bg); }
+#results li small { display: block; color: var(--muted); font-size: 12px; }
+#results .empty { margin: 0; cursor: default; }
 main { flex: 1; display: flex; min-height: 0; }
 #scroll { flex: 1; overflow: auto; padding: 32px; }
 #canvas { position: relative; margin: 0 auto; }
