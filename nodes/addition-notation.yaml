@@ -1,0 +1,29 @@
+label:
+  en: The signs + and =
+  fr: Les signes + et =
+aliases:
+  en:
+    - Plus sign
+    - Equals sign
+  fr:
+    - Signe plus
+    - Signe égal
+description:
+  en: >
+    Writing an addition with signs. The sign + is read "plus" and the sign =
+    is read "equals". The two numbers being added are written on either side
+    of +, and the sum is written after =.
+  fr: >
+    Écrire une addition avec des signes. Le signe + se lit « plus » et le
+    signe = se lit « égale ». Les deux nombres que l'on ajoute s'écrivent de
+    part et d'autre du signe +, et la somme s'écrit après le signe =.
+examples:
+  en:
+    - The sentence "five plus three equals eight" is written 5 + 3 = 8.
+    - Reading 2 + 4 = 6 aloud as "two plus four equals six".
+  fr:
+    - La phrase « cinq plus trois égale huit » s'écrit 5 + 3 = 8.
+    - Lire 2 + 4 = 6 à voix haute en disant « deux plus quatre égale six ».
+requires:
+  - digits
+  - addition-by-counting-on

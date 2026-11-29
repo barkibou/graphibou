@@ -1,0 +1,33 @@
+label:
+  en: Subtracting small numbers by taking away
+  fr: Soustraire de petits nombres en enlevant
+aliases:
+  en:
+    - Taking away
+    - Counting back
+  fr:
+    - Retirer
+    - Enlever
+    - Décompter sur ses doigts
+description:
+  en: >
+    Subtracting a small number from another by starting from the first number
+    and stepping to the previous number once for each unit taken away, keeping
+    track on the fingers. The number reached is the difference. It is the
+    number of objects left after taking the second number of objects away from
+    the first collection.
+  fr: >
+    Soustraire un petit nombre d'un autre en partant du premier nombre et en
+    passant au nombre précédent une fois pour chaque unité retirée, en
+    s'aidant de ses doigts. Le nombre atteint est la différence. C'est le
+    nombre d'objets qui restent quand on enlève le second nombre d'objets à la
+    première collection.
+examples:
+  en:
+    - To take three away from eight, say "seven, six, five" while raising one finger per word, and stop when three fingers are up. Eight minus three is five.
+    - A bowl holds eight apples and three are eaten. Five apples are left.
+  fr:
+    - Pour enlever trois à huit, dire « sept, six, cinq » en levant un doigt par mot, et s'arrêter quand trois doigts sont levés. Huit moins trois font cinq.
+    - Une corbeille contient huit pommes et trois sont mangées. Il reste cinq pommes.
+requires:
+  - counting-backwards

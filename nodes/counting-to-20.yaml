@@ -1,0 +1,20 @@
+label:
+  en: Counting to twenty
+  fr: Compter jusqu'à vingt
+description:
+  en: >
+    Carrying on the count after ten with the number words eleven, twelve,
+    thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen,
+    twenty.
+  fr: >
+    Continuer à compter après dix avec les mots-nombres onze, douze, treize,
+    quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt.
+examples:
+  en:
+    - Reciting "one, two, three, …, twenty" without skipping or swapping a word.
+    - Counting a collection of thirteen pencils.
+  fr:
+    - Réciter « un, deux, trois, …, vingt » sans oublier ni échanger de mot.
+    - Dénombrer une collection de treize crayons.
+requires:
+  - counting-objects

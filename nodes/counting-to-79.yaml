@@ -1,0 +1,19 @@
+label:
+  fr: Compter jusqu'à soixante-dix-neuf
+description:
+  fr: >
+    Continuer à compter après soixante-neuf. Il n'y a pas de nouveau mot de
+    dizaine. Après soixante, on ne s'arrête pas à neuf mais on reprend les
+    mots de dix à dix-neuf, ce qui donne soixante-dix, soixante et onze,
+    soixante-douze, …, soixante-dix-neuf.
+examples:
+  fr:
+    - Après soixante-neuf vient soixante-dix, puis soixante et onze.
+    - Réciter « soixante-seize, soixante-dix-sept, soixante-dix-huit, soixante-dix-neuf ».
+notes:
+  en:
+    - French only. In the French of France seventy has no word of its own and is said "sixty-ten". In Belgium and Switzerland seventy is "septante" and the pattern stays regular.
+  fr:
+    - Nœud propre au français de France, où soixante-dix n'a pas de mot propre. En Belgique et en Suisse on dit « septante » et la suite reste régulière.
+requires:
+  - counting-to-69

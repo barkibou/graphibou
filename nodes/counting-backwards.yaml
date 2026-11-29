@@ -1,0 +1,25 @@
+label:
+  en: Counting backwards
+  fr: Compter à rebours
+aliases:
+  en:
+    - Counting down
+  fr:
+    - Décompter
+description:
+  en: >
+    Saying the number words in reverse order, stepping each time to the
+    previous number, all the way down to one and zero.
+  fr: >
+    Dire les mots-nombres dans l'ordre inverse, en passant chaque fois au
+    nombre précédent, jusqu'à un puis zéro.
+examples:
+  en:
+    - Reciting "five, four, three, two, one, zero" when counting down from five.
+    - Counting down from ten to zero before a race starts, "ten, nine, eight, …, two, one, zero".
+  fr:
+    - Réciter « cinq, quatre, trois, deux, un, zéro » en comptant à rebours à partir de cinq.
+    - Compter à rebours de dix à zéro avant le départ d'une course, « dix, neuf, huit, …, deux, un, zéro ».
+requires:
+  - predecessor
+  - zero

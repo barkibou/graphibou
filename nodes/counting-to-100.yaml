@@ -1,0 +1,31 @@
+label:
+  en: Counting to one hundred
+  fr: Compter jusqu'à cent
+description:
+  en: >
+    Carrying on the count after twenty. The tens have their own words,
+    twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety. After each
+    of them the words one to nine are said again, as in twenty-one,
+    twenty-two, …, twenty-nine, and then comes the next ten. After
+    ninety-nine comes one hundred.
+  fr: >
+    Continuer à compter après soixante-dix-neuf. La dizaine suivante se dit
+    quatre-vingts. Après quatre-vingts, on reprend les mots de un à dix-neuf
+    comme après soixante, ce qui donne quatre-vingt-un, quatre-vingt-deux, …,
+    quatre-vingt-neuf, quatre-vingt-dix, quatre-vingt-onze, …,
+    quatre-vingt-dix-neuf. Après quatre-vingt-dix-neuf vient cent.
+examples:
+  en:
+    - After twenty-nine comes thirty.
+    - Reciting "eighty-eight, eighty-nine, ninety, ninety-one".
+  fr:
+    - Après soixante-dix-neuf vient quatre-vingts, puis quatre-vingt-un.
+    - Réciter « quatre-vingt-huit, quatre-vingt-neuf, quatre-vingt-dix, quatre-vingt-onze ».
+notes:
+  en:
+    - The two languages describe different steps. In English this node covers everything after twenty, because the French-only nodes counting-to-69 and counting-to-79 are skipped. In French it covers only eighty to one hundred.
+    - The French description follows the usage of France, where eighty is "four twenties" and ninety is "four-twenty-ten". Belgium keeps "quatre-vingts" but says "nonante" for ninety. Switzerland says "nonante" too, and parts of it say "huitante" for eighty.
+  fr:
+    - La description suit l'usage de la France. La Belgique garde « quatre-vingts » mais dit « nonante ». La Suisse dit aussi « nonante », et une partie de la Suisse dit « huitante » pour quatre-vingts.
+requires:
+  - counting-to-79

@@ -1,0 +1,27 @@
+label:
+  en: One-to-one matching
+  fr: Correspondance terme à terme
+aliases:
+  en:
+    - Pairing objects
+    - One-to-one correspondence
+  fr:
+    - Un pour chacun
+    - Associer un à un
+description:
+  en: >
+    Pairing the objects of two collections so that each object of the first
+    goes with exactly one object of the second, and seeing whether any
+    objects are left unpaired.
+  fr: >
+    Associer les objets de deux collections de sorte que chaque objet de la
+    première aille avec exactement un objet de la seconde, et voir s'il reste
+    des objets seuls.
+examples:
+  en:
+    - Putting one spoon in each bowl.
+    - Giving one hat to each doll, and finding that one doll has no hat.
+  fr:
+    - Mettre une cuillère dans chaque bol.
+    - Donner un chapeau à chaque poupée, et constater qu'une poupée n'a pas de chapeau.
+requires: []

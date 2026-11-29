@@ -1,0 +1,31 @@
+label:
+  en: Equal sharing
+  fr: Partager équitablement
+aliases:
+  en:
+    - Fair shares
+    - Sharing equally
+  fr:
+    - Partage équitable
+    - Faire des parts égales
+description:
+  en: >
+    Dividing a collection among several people so that everyone gets as many
+    objects as everyone else, by handing out one object to each person in turn
+    until there are not enough left for another full round. Sometimes no
+    objects are left over, and sometimes a few remain.
+  fr: >
+    Partager une collection entre plusieurs personnes pour que chacun ait
+    autant d'objets que les autres, en distribuant un objet à chacun à tour de
+    rôle jusqu'à ce qu'il n'en reste plus assez pour faire un tour complet.
+    Parfois il ne reste aucun objet, et parfois il en reste quelques-uns.
+examples:
+  en:
+    - Dealing six cards one by one to two players gives three cards to each, with none left over.
+    - Sharing seven strawberries equally among three children gives two strawberries to each, with one strawberry left over.
+  fr:
+    - Distribuer six cartes une par une à deux joueurs donne trois cartes à chacun, sans qu'il en reste.
+    - Partager sept fraises équitablement entre trois enfants donne deux fraises à chacun, et il reste une fraise.
+requires:
+  - comparing-collections
+  - counting-objects

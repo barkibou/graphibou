@@ -1,0 +1,32 @@
+label:
+  en: Comparing collections
+  fr: Comparer des collections
+aliases:
+  en:
+    - More, fewer, as many
+  fr:
+    - Plus que, moins que, autant que
+description:
+  en: >
+    Telling whether one collection has more objects than another, fewer, or
+    as many, without counting. When the difference is large it can be seen
+    directly. Otherwise the objects are paired one to one. The collection
+    with objects left over has more, and if nothing is left over the two
+    collections have as many objects as each other.
+  fr: >
+    Dire si une collection contient plus d'objets qu'une autre, moins, ou
+    autant, sans compter. Quand la différence est grande, elle se voit
+    directement. Sinon, on associe les objets un à un. La collection où il
+    reste des objets en contient plus, et s'il ne reste rien les deux
+    collections contiennent autant d'objets l'une que l'autre.
+examples:
+  en:
+    - A big pile of blocks has more blocks than a pair of blocks placed next to it.
+    - Each doll gets a hat and one hat is left over, so there are more hats than dolls.
+    - Each bowl gets a spoon and nothing is left over, so there are as many spoons as bowls.
+  fr:
+    - Un gros tas de cubes contient plus de cubes qu'une paire de cubes posée à côté.
+    - Chaque poupée reçoit un chapeau et il reste un chapeau, donc il y a plus de chapeaux que de poupées.
+    - Chaque bol reçoit une cuillère et il ne reste rien, donc il y a autant de cuillères que de bols.
+requires:
+  - one-to-one-matching

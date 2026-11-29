@@ -1,0 +1,21 @@
+label:
+  en: Zero
+  fr: Zéro
+description:
+  en: >
+    Zero is the number of objects in a collection that has none. When all the
+    objects are taken away from a collection, zero objects are left.
+  fr: >
+    Zéro est le nombre d'objets d'une collection qui n'en contient aucun.
+    Quand on enlève tous les objets d'une collection, il en reste zéro.
+examples:
+  en:
+    - A bowl holds one apple. After it is eaten, there are zero apples in the bowl.
+    - An empty box contains zero pencils.
+    - A closed fist, with no fingers raised, shows zero.
+  fr:
+    - Une corbeille contient une pomme. Une fois la pomme mangée, il y a zéro pomme dans la corbeille.
+    - Une boîte vide contient zéro crayon.
+    - Un poing fermé, sans aucun doigt levé, montre zéro.
+requires:
+  - counting-objects

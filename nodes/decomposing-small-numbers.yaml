@@ -1,0 +1,30 @@
+label:
+  en: Composing and decomposing small numbers
+  fr: Composer et décomposer les petits nombres
+aliases:
+  en:
+    - Number bonds
+    - Parts and whole
+  fr:
+    - Décompositions des nombres
+description:
+  en: >
+    A collection can be split into two smaller collections, and putting the
+    two parts back together gives the whole collection again. So a number up
+    to ten can be seen as made of two smaller numbers, often in several ways.
+  fr: >
+    Une collection peut être partagée en deux collections plus petites, et en
+    réunissant les deux parties on retrouve la collection entière. Un nombre
+    jusqu'à dix peut donc être vu comme formé de deux nombres plus petits,
+    souvent de plusieurs façons.
+examples:
+  en:
+    - Five blocks are split into three blocks and two blocks. Put back together, they are five blocks again.
+    - Five is three and two, and five is also four and one.
+    - Showing five with one whole hand, or with three fingers on one hand and two on the other.
+  fr:
+    - Cinq cubes sont partagés en trois cubes et deux cubes. Une fois réunis, ils sont de nouveau cinq.
+    - Cinq, c'est trois et deux, et c'est aussi quatre et un.
+    - Montrer cinq avec une main entière, ou avec trois doigts d'une main et deux de l'autre.
+requires:
+  - counting-objects

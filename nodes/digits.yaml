@@ -1,0 +1,24 @@
+label:
+  en: The digits 0 to 9
+  fr: Les chiffres de 0 à 9
+aliases:
+  en:
+    - Numerals
+description:
+  en: >
+    The ten written signs 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, which stand for the
+    numbers zero, one, two, three, four, five, six, seven, eight, nine.
+  fr: >
+    Les dix signes écrits 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, qui représentent les
+    nombres zéro, un, deux, trois, quatre, cinq, six, sept, huit, neuf.
+examples:
+  en:
+    - Reading the sign 7 aloud as "seven".
+    - Writing the sign 4 next to a drawing of four apples.
+    - Writing the sign 0 next to an empty bowl.
+  fr:
+    - Lire le signe 7 à voix haute en disant « sept ».
+    - Écrire le signe 4 à côté d'un dessin de quatre pommes.
+    - Écrire le signe 0 à côté d'une corbeille vide.
+requires:
+  - zero

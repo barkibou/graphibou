@@ -1,0 +1,19 @@
+label:
+  fr: Compter jusqu'à soixante-neuf
+description:
+  fr: >
+    Continuer à compter après vingt. Les dizaines ont leur propre mot, vingt,
+    trente, quarante, cinquante, soixante. Après chacune, on reprend les mots
+    de un à neuf, comme dans vingt et un, vingt-deux, …, vingt-neuf, puis
+    vient la dizaine suivante.
+examples:
+  fr:
+    - Après vingt-neuf vient trente.
+    - Réciter « quarante-six, quarante-sept, quarante-huit, quarante-neuf, cinquante, cinquante et un ».
+notes:
+  en:
+    - French only. The regular pattern of French tens ends at sixty-nine, so French students stop here before the irregular numbers (see counting-to-79 and counting-to-100). English has no such step, and in the English graph counting-to-100 follows counting-to-20 directly.
+  fr:
+    - Nœud propre au français. La suite régulière des dizaines s'arrête à soixante-neuf en français de France (voir counting-to-79 et counting-to-100).
+requires:
+  - counting-to-20

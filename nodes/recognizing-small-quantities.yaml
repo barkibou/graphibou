@@ -1,0 +1,31 @@
+label:
+  en: Recognizing small quantities
+  fr: Reconnaître de petites quantités
+aliases:
+  en:
+    - Subitizing
+  fr:
+    - Subitisation
+    - Reconnaissance globale
+description:
+  en: >
+    Seeing at a glance, without counting, that a collection has one, two or
+    three objects, and saying so with the words one, two, three.
+  fr: >
+    Voir d'un coup d'œil, sans compter, qu'une collection contient un, deux
+    ou trois objets, et le dire avec les mots un, deux, trois.
+examples:
+  en:
+    - Seeing two birds on a branch and saying "two birds" straight away.
+    - Showing three fingers when asked for three.
+    - Recognizing the three dots on the face of a die.
+  fr:
+    - Voir deux oiseaux sur une branche et dire tout de suite « deux oiseaux ».
+    - Montrer trois doigts quand on demande trois.
+    - Reconnaître les trois points sur la face d'un dé.
+notes:
+  en:
+    - The words one, two, three are met here as names of quantities, independently of the counting sequence learned in counting-to-10.
+  fr:
+    - Les mots un, deux, trois sont rencontrés ici comme noms de quantités, indépendamment de la comptine numérique apprise dans counting-to-10.
+requires: []

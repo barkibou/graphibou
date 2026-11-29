@@ -1,0 +1,26 @@
+label:
+  en: The next number
+  fr: Le nombre suivant
+aliases:
+  en:
+    - Successor
+  fr:
+    - Successeur
+description:
+  en: >
+    Every number has a next number, the one said right after it when
+    counting. It is the number of objects obtained by adding one more object
+    to a collection.
+  fr: >
+    Chaque nombre a un nombre suivant, celui que l'on dit juste après lui
+    quand on compte. C'est le nombre d'objets que l'on obtient en ajoutant un
+    objet de plus à une collection.
+examples:
+  en:
+    - The number after six is seven.
+    - A bowl holds six apples. Putting in one more apple gives seven apples.
+  fr:
+    - Le nombre qui suit six est sept.
+    - Une corbeille contient six pommes. En ajoutant une pomme de plus, elle en contient sept.
+requires:
+  - counting-objects
