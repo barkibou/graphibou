@@ -1,0 +1,22 @@
+"""Where the graph data lives and how to read it."""
+from pathlib import Path
+from typing import Any
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA_DIR = ROOT / "data"
+NODES_DIR = DATA_DIR / "nodes"
+
+LANGUAGES = ("en", "fr")
+
+
+def read_yaml(path: Path) -> Any:
+    """Parse one YAML file. Raises yaml.YAMLError if it is malformed."""
+    return yaml.safe_load(path.read_text(encoding="utf-8"))
+
+
+def load_nodes() -> dict[str, Any]:
+    """Node id -> content of its file, unchecked. Run the validator to check it."""
+    return {path.stem: read_yaml(path) for path in sorted(NODES_DIR.glob("*.yaml"))}
+

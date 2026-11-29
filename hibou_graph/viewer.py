@@ -1,35 +1,15 @@
-# /// script
-# requires-python = ">=3.10"
-# dependencies = ["pyyaml"]
-# ///
-"""Build a self-contained HTML page to browse the concept graph.
-
-Run with:  uv run scripts/build_viewer.py
-Then open: build/index.html
-"""
+"""Build a self-contained HTML page to browse the graph (build/index.html)."""
 import json
-import sys
-from pathlib import Path
-from typing import Any
 
-import yaml
+from hibou_graph.loader import ROOT, load_nodes
 
-ROOT = Path(__file__).resolve().parent.parent
-NODES_DIR = ROOT / "nodes"
 VIEWER_DIR = ROOT / "viewer"
 OUTPUT = ROOT / "build" / "index.html"
 
-# Placeholder in the template or script -> what replaces it.
+# Placeholders in the template and the script.
 STYLE = "/* __STYLE__ */"
 SCRIPT = "/* __SCRIPT__ */"
 DATA = '"__GRAPH_DATA__"'
-
-
-def load_nodes() -> dict[str, Any]:
-    return {
-        path.stem: yaml.safe_load(path.read_text(encoding="utf-8"))
-        for path in sorted(NODES_DIR.glob("*.yaml"))
-    }
 
 
 def fill(text: str, placeholder: str, content: str) -> str:
@@ -50,7 +30,3 @@ def main() -> int:
     OUTPUT.write_text(page, encoding="utf-8")
     print(f"Wrote {OUTPUT.relative_to(ROOT)} ({len(nodes)} nodes)")
     return 0
-
-
-if __name__ == "__main__":
-    sys.exit(main())

@@ -39,7 +39,7 @@ Rules that follow from it:
 
 ## Adding a node
 
-Create `nodes/<id>.yaml`. The file name is the node's id: lowercase English
+Create `data/nodes/<id>.yaml`. The file name is the node's id: lowercase English
 words joined by hyphens, and it should never change once other nodes refer to
 it.
 
@@ -81,26 +81,41 @@ unless the whole item is quoted. The validator reports it.
 
 A few nodes only make sense in one language, such as counting up to
 soixante-neuf before the irregular French numbers. Write them in that language
-only and declare them in `LANGUAGE_SPECIFIC` in `scripts/validate.py`, with a
-comment giving the reason. In the other language the node is skipped, and
+only and declare them in `LANGUAGE_SPECIFIC` in `hibou_graph/validate.py`, with
+a comment giving the reason. In the other language the node is skipped, and
 whatever required it requires its prerequisites instead.
 
 ## Tools
 
-Both scripts run with [uv](https://docs.astral.sh/uv/), which installs their
-dependencies on the fly.
+The tools are a small Python package, `hibou_graph`, run with
+[uv](https://docs.astral.sh/uv/), which installs what is needed on the first
+run.
 
 Check the graph (fields, languages, unknown references, cycles, redundant
 edges):
 
 ```
-uv run scripts/validate.py
+uv run hibou-graph validate
 ```
 
 Build the viewer, a single HTML page showing the graph and the dependency
 chain of any node:
 
 ```
-uv run scripts/build_viewer.py
+uv run hibou-graph viewer
 open build/index.html
+```
+
+Type-check the code:
+
+```
+uv run mypy
+```
+
+## Layout
+
+```
+data/nodes/      one YAML file per node
+hibou_graph/     the Python tools
+viewer/          the HTML, CSS and JavaScript of the viewer
 ```

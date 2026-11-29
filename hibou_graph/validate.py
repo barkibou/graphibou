@@ -1,20 +1,11 @@
-# /// script
-# requires-python = ">=3.10"
-# dependencies = ["pyyaml"]
-# ///
-"""Validate the concept graph in nodes/.
-
-Run with:  uv run scripts/validate.py
-"""
+"""Validate the graph: the node files and the edges."""
 import re
-import sys
-from pathlib import Path
 from typing import Any
 
 import yaml
 
-NODES_DIR = Path(__file__).resolve().parent.parent / "nodes"
-LANGUAGES = ("en", "fr")
+from hibou_graph.loader import LANGUAGES, NODES_DIR, read_yaml
+
 FIELDS = ("label", "description", "examples", "requires")
 OPTIONAL_FIELDS = ("aliases", "notes")
 
@@ -79,7 +70,7 @@ def check_fields(data: dict[str, Any], languages: tuple[str, ...]) -> list[str]:
     return problems
 
 
-def load() -> tuple[Graph, list[str]]:
+def load_graph() -> tuple[Graph, list[str]]:
     """Read every node file. Return the graph and the problems found in the files."""
     graph: Graph = {}
     errors: list[str] = []
@@ -91,7 +82,7 @@ def load() -> tuple[Graph, list[str]]:
         if not ID_PATTERN.match(node_id):
             errors.append(f"{path.name}: file name must be lowercase words joined by hyphens")
         try:
-            data = yaml.safe_load(path.read_text(encoding="utf-8"))
+            data = read_yaml(path)
         except yaml.YAMLError as exc:
             errors.append(f"{path.name}: invalid YAML ({exc})")
             continue
@@ -181,7 +172,7 @@ def check_graph(graph: Graph) -> list[str]:
 
 
 def main() -> int:
-    graph, file_errors = load()
+    graph, file_errors = load_graph()
     graph_errors = check_graph(graph)
     errors = file_errors + graph_errors
     if errors:
@@ -192,6 +183,3 @@ def main() -> int:
     print(f"OK: {len(graph)} nodes, {edges} edges")
     return 0
 
-
-if __name__ == "__main__":
-    sys.exit(main())
