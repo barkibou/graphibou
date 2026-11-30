@@ -11,6 +11,8 @@ The goal is to help students, with or without the help of an LLM, to:
 
 The graph is written in English and French.
 
+Browse it at <https://barkibou.github.io/graphibou/>.
+
 ## What "requires" means
 
 Each node carries a short introduction: its `description` and its `examples`.
@@ -134,6 +136,9 @@ Type-check the code:
 ```
 uv run mypy
 ```
+
+On GitHub, every pull request and every push to `main` is validated, and every
+push to `main` also publishes the viewer (`.github/workflows/pages.yml`).
 
 ## Layout
 

@@ -1,0 +1,46 @@
+# Validates the graph on every pull request and every push to main. On pushes
+# to main, also publishes the viewer with GitHub Pages.
+name: Validate and publish
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# A newer push to main replaces a publication that is still running.
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+      # setup-uv publishes no moving major tag, so the version is exact.
+      - uses: astral-sh/setup-uv@v10.4.0
+      - name: Validate the graph
+        run: uv run --locked graphibou validate
+      - name: Build the viewer
+        run: uv run --locked graphibou viewer
+      - name: Keep the viewer for publication
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: build
+
+  publish:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
