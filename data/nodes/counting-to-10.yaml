@@ -13,8 +13,6 @@ description:
 examples:
   en:
     - Reciting "one, two, three, …, ten" without skipping or swapping a word.
-    - Carrying on from a word in the middle, "…, six, seven, eight", without restarting from one.
   fr:
     - Réciter « un, deux, trois, …, dix » sans oublier ni échanger de mot.
-    - Continuer à partir d'un mot du milieu, « …, six, sept, huit », sans repartir de un.
 requires: []

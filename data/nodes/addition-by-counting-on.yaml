@@ -31,3 +31,4 @@ examples:
 requires:
   - addition
   - successor
+  - counting-on-from-a-number

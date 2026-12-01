@@ -1,0 +1,32 @@
+label:
+  en: Counting on from any number
+  fr: Compter à partir d'un nombre quelconque
+aliases:
+  en:
+    - Counting on
+  fr:
+    - Surcompter
+    - Compter à partir de
+topics:
+  - counting
+description:
+  en: >
+    Starting the count at a number word other than one and carrying on from
+    there, without first reciting the words that come before it.
+  fr: >
+    Commencer à compter à un mot-nombre autre que un et continuer à partir de
+    là, sans réciter d'abord les mots qui le précèdent.
+examples:
+  en:
+    - Starting from six, saying "six, seven, eight, nine, ten".
+    - Hearing "four" and carrying on with "five, six, seven".
+  fr:
+    - En partant de six, dire « six, sept, huit, neuf, dix ».
+    - Entendre « quatre » et continuer avec « cinq, six, sept ».
+notes:
+  en:
+    - Separate from counting-to-10 because reciting from one comes first. For a long time the sequence can only be said as a whole, starting from one.
+  fr:
+    - Séparé de counting-to-10 parce que la récitation à partir de un vient d'abord. Pendant longtemps, la suite ne peut être dite qu'en entier, en partant de un.
+requires:
+  - counting-to-10
