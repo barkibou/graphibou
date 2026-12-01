@@ -1,0 +1,41 @@
+label:
+  en: An equality can be read both ways
+  fr: Une égalité se lit dans les deux sens
+aliases:
+  en:
+    - Symmetry of equality
+    - Equals does not mean "the answer is"
+  fr:
+    - Symétrie de l'égalité
+topics:
+  - addition
+description:
+  en: >
+    The sign = says that what is written on its two sides is the same number,
+    whichever side an addition is written on. So an equality can be written
+    and read in either direction, and there can be an addition on both sides.
+  fr: >
+    Le signe = dit que ce qui est écrit de ses deux côtés est le même nombre,
+    quel que soit le côté où une addition est écrite. Une égalité peut donc
+    s'écrire et se lire dans les deux sens, et il peut y avoir une addition
+    des deux côtés.
+examples:
+  en:
+    - The equalities 5 + 3 = 8 and 8 = 5 + 3 say the same thing, that five plus three and eight are the same number.
+    - The equality 5 + 3 = 6 + 2 is true, because both sides are eight.
+    - In 3 + 4 = □ + 2, the missing number is 5, because 3 + 4 is seven and 5 + 2 is seven too. It is not 7.
+  fr:
+    - Les égalités 5 + 3 = 8 et 8 = 5 + 3 disent la même chose, que cinq plus trois et huit sont le même nombre.
+    - L'égalité 5 + 3 = 6 + 2 est vraie, parce que les deux côtés valent huit.
+    - Dans 3 + 4 = □ + 2, le nombre qui manque est 5, parce que 3 + 4 vaut sept et que 5 + 2 vaut sept aussi. Ce n'est pas 7.
+notes:
+  en:
+    - Separate from equals-sign because it needs an operation to be visible. With bare numbers, swapping the sides of 4 = 4 changes nothing.
+    - Uses addition only. One operation is enough to show it, and the same holds for every other operation.
+    - A learner who reads = as "the answer comes next" rejects 8 = 5 + 3 and answers 7 in the last example.
+  fr:
+    - Séparé de equals-sign parce qu'il faut une opération pour le voir. Avec des nombres seuls, échanger les côtés de 4 = 4 ne change rien.
+    - N'utilise que l'addition. Une opération suffit à le montrer, et il en va de même pour toutes les autres.
+    - Un élève qui lit = comme « le résultat vient ensuite » refuse 8 = 5 + 3 et répond 7 dans le dernier exemple.
+requires:
+  - addition-notation

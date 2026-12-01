@@ -1,0 +1,37 @@
+label:
+  en: The sign =
+  fr: Le signe =
+aliases:
+  en:
+    - Equals sign
+  fr:
+    - Signe égal
+kind: notation
+topics:
+  - order
+description:
+  en: >
+    The sign = is written between two numbers to say that they are the same
+    number. It is read "equals". The two sides play the same role, so it does
+    not matter which one is written first.
+  fr: >
+    Le signe = s'écrit entre deux nombres pour dire qu'ils sont le même
+    nombre. Il se lit « égale ». Les deux côtés jouent le même rôle, et peu
+    importe donc lequel est écrit en premier.
+examples:
+  en:
+    - There are four spoons and four bowls. The number of spoons is the same as the number of bowls, so we write 4 = 4.
+    - There are five dolls and three hats. Five and three are not the same number, so we do not write 5 = 3.
+    - Reading 6 = 6 aloud as "six equals six".
+  fr:
+    - Il y a quatre cuillères et quatre bols. Le nombre de cuillères est le même que le nombre de bols, donc on écrit 4 = 4.
+    - Il y a cinq poupées et trois chapeaux. Cinq et trois ne sont pas le même nombre, donc on n'écrit pas 5 = 3.
+    - Lire 6 = 6 à voix haute en disant « six égale six ».
+notes:
+  en:
+    - Introduced on its own, before any operation, so that no operation owns the sign and it is not learned as "the result comes next". What it means once operations appear on either side is in reading-equalities-both-ways.
+  fr:
+    - Introduit seul, avant toute opération, pour qu'aucune opération ne s'approprie le signe et qu'il ne soit pas appris comme « le résultat vient ensuite ». Ce qu'il signifie quand des opérations apparaissent d'un côté ou de l'autre se trouve dans reading-equalities-both-ways.
+requires:
+  - digits
+  - comparing-numbers

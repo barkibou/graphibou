@@ -15,22 +15,28 @@ description:
     Telling which of two numbers is larger and which is smaller, and putting
     several numbers in order. A number is larger than another when it is said
     later while counting, because a collection of that many objects has more
-    objects. Ordering numbers from smallest to largest puts them in the order
+    objects. Two numbers are the same when collections of that many objects
+    have as many objects as each other. Ordering numbers from smallest to
+    largest puts them in the order
     they appear when counting.
   fr: >
     Dire lequel de deux nombres est le plus grand et lequel est le plus petit,
     et ranger plusieurs nombres dans l'ordre. Un nombre est plus grand qu'un
     autre quand on le dit plus tard en comptant, parce qu'une collection qui a
-    ce nombre d'objets en contient plus. Ranger des nombres du plus petit au
+    ce nombre d'objets en contient plus. Deux nombres sont les mêmes quand
+    des collections de ce nombre d'objets ont autant d'objets l'une que
+    l'autre. Ranger des nombres du plus petit au
     plus grand consiste à les mettre dans l'ordre où on les dit en comptant.
 examples:
   en:
     - Seven is larger than four, because seven is said after four when counting.
     - A bowl with six apples has more apples than a bowl with three apples.
+    - Four spoons and four bowls are as many as each other, so the number of spoons and the number of bowls are the same number.
     - Putting five, two and eight in order from smallest to largest gives two, five, eight.
   fr:
     - Sept est plus grand que quatre, parce qu'on dit sept après quatre en comptant.
     - Une corbeille de six pommes contient plus de pommes qu'une corbeille de trois pommes.
+    - Quatre cuillères et quatre bols, c'est autant de cuillères que de bols, donc le nombre de cuillères et le nombre de bols sont le même nombre.
     - Ranger cinq, deux et huit du plus petit au plus grand donne deux, cinq, huit.
 requires:
   - comparing-collections
