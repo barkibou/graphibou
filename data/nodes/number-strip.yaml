@@ -1,0 +1,38 @@
+label:
+  en: The number strip
+  fr: La bande numérique
+aliases:
+  en:
+    - Number track
+  fr:
+    - File numérique
+topics:
+  - writing-numbers
+  - order
+description:
+  en: >
+    A row of boxes in which the digits 1 to 9 are written in counting order,
+    one per box. Moving one box to the right goes to the next number, and
+    moving one box to the left goes to the previous number.
+  fr: >
+    Une rangée de cases dans lesquelles les chiffres de 1 à 9 sont écrits
+    dans l'ordre où l'on compte, un par case. Avancer d'une case vers la
+    droite donne le nombre suivant, et reculer d'une case vers la gauche donne
+    le nombre précédent.
+examples:
+  en:
+    - Starting at 5 on the strip, moving one box to the right reaches 6 (the next number) and moving one box to the left reaches 4 (the previous number).
+    - Counting the boxes from 1 while saying "one, two, …, seven" lands on the box showing 7.
+  fr:
+    - En partant de 5 sur la bande, avancer d'une case vers la droite mène à 6 (le nombre suivant) et reculer d'une case vers la gauche mène à 4 (le nombre précédent).
+    - En comptant les cases depuis 1 en disant « un, deux, …, sept », on arrive sur la case qui porte 7.
+notes:
+  en:
+    - Stops at 9 so that it does not depend on two-digit-numbers. Classroom strips usually go on to 10, 20 or 30.
+    - In classrooms the strip is also used earlier, before all digits are memorized, to look up how a number is written by counting the boxes from 1.
+  fr:
+    - S'arrête à 9 pour ne pas dépendre de two-digit-numbers. En classe, les bandes vont le plus souvent jusqu'à 10, 20 ou 30.
+    - En classe, la bande sert aussi plus tôt, avant que tous les chiffres soient mémorisés, à retrouver comment s'écrit un nombre en comptant les cases depuis 1.
+requires:
+  - digits
+  - predecessor
