@@ -14,9 +14,9 @@ description:
 examples:
   en:
     - Reciting "one, two, three, …, twenty" without skipping or swapping a word.
-    - Counting a collection of thirteen pencils.
+    - Carrying on from ten, "ten, eleven, twelve, thirteen, fourteen".
   fr:
     - Réciter « un, deux, trois, …, vingt » sans oublier ni échanger de mot.
-    - Dénombrer une collection de treize crayons.
+    - Continuer à partir de dix, « dix, onze, douze, treize, quatorze ».
 requires:
-  - counting-objects
+  - counting-to-10

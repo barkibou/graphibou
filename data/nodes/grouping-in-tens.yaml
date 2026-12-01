@@ -36,4 +36,5 @@ notes:
     - Ce nœud n'utilise aucun chiffre écrit, pour séparer l'idée de dizaines et d'unités de l'écriture qui s'appuie dessus (two-digit-numbers).
     - À partir de soixante-dix, les mots-nombres français cachent les dizaines (soixante-quatorze, c'est sept dizaines et non six), ce qui rend ce nœud d'autant plus utile.
 requires:
+  - counting-objects
   - counting-to-100
