@@ -3,20 +3,24 @@ const { nodes: NODES, topics: TOPICS } = "__GRAPH_DATA__";
 const TEXT = {
   en: {
     legendBefore: "Needed first", legendAfter: "Builds on it",
+    legendMilestone: "Milestone", legendLeap: "Conceptual leap", legendCulture: "Culture",
     hint: "Select a concept to see what it requires and what builds on it.",
-    aliases: "Also called", kind: "Kind", topics: "Topics", examples: "Examples", notes: "Editorial notes",
+    aliases: "Also called", kind: "Kind", flags: "Flags", topics: "Topics", examples: "Examples", notes: "Editorial notes",
     requires: "Requires directly", requiredBy: "Directly required by",
     allBefore: "Everything needed first", none: "Nothing",
     kinds: { notation: "Notation", strategy: "Strategy" },
+    flagNames: { milestone: "Milestone", leap: "Conceptual leap", culture: "Culture" },
     search: "Search a concept", noMatch: "No concept found",
   },
   fr: {
     legendBefore: "À connaître avant", legendAfter: "S'appuie dessus",
+    legendMilestone: "Étape clé", legendLeap: "Saut conceptuel", legendCulture: "Culture",
     hint: "Sélectionnez une notion pour voir ce qu'elle requiert et ce qui s'appuie dessus.",
-    aliases: "Aussi appelé", kind: "Nature", topics: "Thèmes", examples: "Exemples", notes: "Notes éditoriales",
+    aliases: "Aussi appelé", kind: "Nature", flags: "Repères", topics: "Thèmes", examples: "Exemples", notes: "Notes éditoriales",
     requires: "Requiert directement", requiredBy: "Directement requis par",
     allBefore: "Tout ce qu'il faut connaître avant", none: "Rien",
     kinds: { notation: "Notation", strategy: "Stratégie" },
+    flagNames: { milestone: "Étape clé", leap: "Saut conceptuel", culture: "Culture" },
     search: "Chercher une notion", noMatch: "Aucune notion trouvée",
   },
 };
@@ -272,7 +276,8 @@ function render() {
   const state = (id) => id === selected ? "selected" : before.has(id) ? "before" : after.has(id) ? "after" : selected ? "dim" : "";
   for (const id of ids) {
     nodeEls[id].textContent = NODES[id].label[lang];
-    nodeEls[id].className = "node " + state(id);
+    const flags = (NODES[id].flags ?? []).map((flag) => " flag-" + flag).join("");
+    nodeEls[id].className = "node " + state(id) + flags;
   }
   for (const { path, from, to } of edgeEls) {
     const onBefore = (to === selected || before.has(to)) && before.has(from);
@@ -296,6 +301,8 @@ function render() {
   const aliases = node.aliases?.[lang];
   if (aliases?.length) panel.append(el("p", { className: "aliases", textContent: t.aliases + sep + aliases.join(", ") }));
   if (node.kind) panel.append(el("p", { className: "aliases", textContent: t.kind + sep + (t.kinds[node.kind] ?? node.kind) }));
+  const flags = (node.flags ?? []).map((flag) => t.flagNames[flag] ?? flag);
+  if (flags.length) panel.append(el("p", { className: "aliases", textContent: t.flags + sep + flags.join(", ") }));
   const topics = (node.topics ?? []).map((topic) => TOPICS[topic]?.[lang] ?? topic);
   if (topics.length) panel.append(el("p", { className: "aliases", textContent: t.topics + sep + topics.join(", ") }));
   panel.append(

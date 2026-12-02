@@ -89,6 +89,8 @@ aliases:            # optional: other names people search for
 kind: notation      # optional: notation or strategy, see below
 topics:             # optional: groups the node belongs to, from data/topics.yaml
   - addition
+flags:              # optional: milestone, leap or culture, see below
+  - milestone
 description:
   en: >
     The introduction: what the concept is, in the words a learner first
@@ -135,6 +137,24 @@ build on an idea introduced by another node:
 A kind says what sort of node this is, where a topic says what it is about.
 Like topics, kinds never create a dependency.
 
+### Flags
+
+Flags help someone find their way through the graph. A node can carry several.
+
+- `milestone`: a goal a learner or a teacher would name in itself, such as
+  counting to a hundred, as opposed to a step on the way.
+- `leap`: a conceptual leap where the learner must move up a level of
+  abstraction and treat something as a different sort of thing, such as ten
+  ones becoming one ten, a digit's position carrying value, or = becoming a
+  relation rather than "the result comes next". A note must say what changes.
+- `culture`: a node that is more about culture than understanding, such as
+  Roman numerals, and that can be gone around. A node that is not flagged as
+  culture cannot require one that is.
+
+Flags do not depend on any school programme: what is expected at the end of a
+given year is a different question. Like topics and kinds, they never create a
+dependency.
+
 ### Nodes that exist in one language only
 
 A few nodes only make sense in one language, such as counting up to
@@ -149,7 +169,7 @@ The tools are a small Python package, `graphibou`, run with
 [uv](https://docs.astral.sh/uv/), which installs what is needed on the first
 run.
 
-Check the graph (fields, languages, kinds, topics, unknown references, cycles,
+Check the graph (fields, languages, kinds, topics, flags, unknown references, cycles,
 redundant edges):
 
 ```

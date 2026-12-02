@@ -9,10 +9,14 @@ from graphibou.loader import LANGUAGES, NODES_DIR, TOPICS_FILE, read_yaml
 FIELDS = ("label", "description", "examples", "requires")
 # Optional fields written by language, and the other optional fields.
 OPTIONAL_TEXT_FIELDS = ("aliases", "notes")
-OPTIONAL_FIELDS = OPTIONAL_TEXT_FIELDS + ("kind", "topics")
+OPTIONAL_FIELDS = OPTIONAL_TEXT_FIELDS + ("kind", "topics", "flags")
 # What a node is, when it is not the idea itself: a way of writing an idea
 # introduced by another node, or one way of carrying it out among others.
 KINDS = ("notation", "strategy")
+# Help for finding one's way through the graph: a goal someone would name, a
+# conceptual leap that shifts how the learner thinks, or a node that is more
+# about culture than understanding and can be gone around.
+FLAGS = ("milestone", "leap", "culture")
 
 # Every node must be written in all LANGUAGES, except the ones listed here,
 # which only make sense in some languages. In the other languages such a node
@@ -71,6 +75,15 @@ def check_fields(data: dict[str, Any], languages: tuple[str, ...], topics: set[s
                 problems.append(f"'{field}.{lang}' must be a non-empty list of texts")
     if "kind" in data and data["kind"] not in KINDS:
         problems.append(f"'kind' must be one of {', '.join(KINDS)}, or left out")
+    flags = data.get("flags")
+    if flags is not None:
+        if not isinstance(flags, list) or not flags or not all(f in FLAGS for f in flags):
+            problems.append(f"'flags' must be a non-empty list taken from {', '.join(FLAGS)}")
+        else:
+            if len(set(flags)) != len(flags):
+                problems.append("'flags' lists a flag twice")
+            if "leap" in flags and not data.get("notes"):
+                problems.append("a conceptual leap needs a note saying what changes")
     tagged = data.get("topics")
     if tagged is not None:
         if not isinstance(tagged, list) or not tagged or not all(isinstance(t, str) for t in tagged):
@@ -107,14 +120,15 @@ def load_topics() -> tuple[set[str], list[str]]:
     return {str(topic) for topic in data}, errors
 
 
-def load_graph(topics: set[str]) -> tuple[Graph, set[str], list[str]]:
+def load_graph(topics: set[str]) -> tuple[Graph, set[str], set[str], list[str]]:
     """Read every node file.
 
-    Return the graph, the topics used by at least one node, and the problems
-    found in the files.
+    Return the graph, the topics used by at least one node, the nodes flagged
+    as culture, and the problems found in the files.
     """
     graph: Graph = {}
     used_topics: set[str] = set()
+    culture: set[str] = set()
     errors: list[str] = []
     for path in sorted(NODES_DIR.glob("*")):
         node_id = path.stem
@@ -138,6 +152,9 @@ def load_graph(topics: set[str]) -> tuple[Graph, set[str], list[str]]:
         tagged = data.get("topics")
         if isinstance(tagged, list):
             used_topics.update(t for t in tagged if isinstance(t, str))
+        flags = data.get("flags")
+        if isinstance(flags, list) and "culture" in flags:
+            culture.add(node_id)
         requires = data.get("requires")
         if isinstance(requires, list) and all(isinstance(r, str) for r in requires):
             graph[node_id] = requires
@@ -148,7 +165,7 @@ def load_graph(topics: set[str]) -> tuple[Graph, set[str], list[str]]:
             errors.append(f"LANGUAGE_SPECIFIC lists '{node_id}', which has no node file")
         if not languages or set(languages) - set(LANGUAGES) or set(languages) == set(LANGUAGES):
             errors.append(f"LANGUAGE_SPECIFIC['{node_id}'] must be a strict, non-empty subset of {LANGUAGES}")
-    return graph, used_topics, errors
+    return graph, used_topics, culture, errors
 
 
 def find_cycle(graph: Graph) -> list[str] | None:
@@ -216,14 +233,25 @@ def check_graph(graph: Graph) -> list[str]:
     return errors
 
 
+def check_culture(graph: Graph, culture: set[str]) -> list[str]:
+    """Return the nodes that require a culture node without being one themselves."""
+    return [
+        f"{node_id}: requires '{req}', which is flagged as culture, without being flagged as culture itself"
+        for node_id, requires in graph.items()
+        if node_id not in culture
+        for req in requires
+        if req in culture
+    ]
+
+
 def main() -> int:
     topics, topic_errors = load_topics()
-    graph, used_topics, file_errors = load_graph(topics)
+    graph, used_topics, culture, file_errors = load_graph(topics)
     unused_errors = [
         f"{TOPICS_FILE.name}: topic '{topic}' is not used by any node"
         for topic in sorted(topics - used_topics)
     ]
-    graph_errors = check_graph(graph)
+    graph_errors = check_graph(graph) + check_culture(graph, culture)
     errors = topic_errors + unused_errors + file_errors + graph_errors
     if errors:
         print("\n".join(errors))

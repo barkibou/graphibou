@@ -28,12 +28,19 @@ header {
 }
 header h1 { font-size: 16px; margin: 0; }
 .legend { display: flex; gap: 14px; color: var(--muted); font-size: 13px; margin-left: auto; }
+.legend span { display: flex; align-items: center; }
 .legend span::before {
   content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 3px;
   margin-right: 6px; border: 2px solid;
 }
 .legend .l-before::before { border-color: var(--before); background: var(--before-bg); }
 .legend .l-after::before { border-color: var(--after); background: var(--after-bg); }
+.legend .l-milestone::before { border-width: 3px; border-color: var(--text); }
+.legend .l-leap::before {
+  content: "↑"; width: 14px; height: 14px; border: 0; border-radius: 50%;
+  background: var(--text); color: var(--surface); font-size: 11px; font-weight: 700; line-height: 14px; text-align: center;
+}
+.legend .l-culture::before { border-style: dashed; }
 .lang { display: flex; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
 .lang button {
   font: inherit; font-size: 13px; padding: 4px 10px; border: 0; cursor: pointer;
@@ -76,6 +83,14 @@ main { flex: 1; display: flex; min-height: 0; }
 .node.after { border-color: var(--after); background: var(--after-bg); }
 .node.selected { background: var(--selected); color: var(--selected-text); border-color: var(--selected); }
 .node.dim { opacity: 0.35; }
+/* Flags are shown by shape, since colour already says before, after and selected. */
+.node.flag-milestone { border-width: 3px; font-weight: 600; }
+.node.flag-culture { border-style: dashed; }
+.node.flag-leap::after {
+  content: "↑"; position: absolute; top: -8px; right: -8px; width: 18px; height: 18px; border-radius: 50%;
+  background: var(--text); color: var(--surface); font-size: 12px; font-weight: 700; line-height: 18px;
+}
+.node.selected.flag-leap::after { outline: 2px solid var(--surface); }
 aside {
   width: 360px; flex: none; overflow: auto; padding: 20px;
   border-left: 1px solid var(--border); background: var(--surface);
