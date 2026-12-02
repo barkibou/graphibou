@@ -1,0 +1,31 @@
+label:
+  en: Doubles
+  fr: Les doubles
+aliases:
+  en:
+    - Double of a number
+  fr:
+    - Double d'un nombre
+topics:
+  - addition
+description:
+  en: >
+    The double of a number is the sum of that number and itself. The doubles
+    of the numbers up to ten are met so often that they are soon known by
+    heart: two, four, six, eight, ten, twelve, fourteen, sixteen, eighteen,
+    twenty.
+  fr: >
+    Le double d'un nombre est la somme de ce nombre et de lui-même. Les
+    doubles des nombres jusqu'à dix se rencontrent si souvent qu'ils sont
+    vite connus par cœur : deux, quatre, six, huit, dix, douze, quatorze,
+    seize, dix-huit, vingt.
+examples:
+  en:
+    - Two hands each show four fingers, which makes eight fingers. The double of four is eight.
+    - A box holds two rows of six eggs. Six plus six is twelve, so the double of six is twelve.
+  fr:
+    - Deux mains montrent chacune quatre doigts, ce qui fait huit doigts. Le double de quatre est huit.
+    - Une boîte contient deux rangées de six œufs. Six plus six font douze, donc le double de six est douze.
+requires:
+  - addition
+  - counting-to-20

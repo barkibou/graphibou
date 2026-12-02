@@ -1,0 +1,38 @@
+label:
+  en: The pairs that make ten
+  fr: Les compléments à dix
+aliases:
+  en:
+    - Number bonds to ten
+    - Complements to ten
+    - Friends of ten
+  fr:
+    - Les amis de dix
+    - Décompositions de dix
+topics:
+  - quantities
+description:
+  en: >
+    Ten can be split into two parts in a few ways: one and nine, two and
+    eight, three and seven, four and six, five and five. Knowing these pairs
+    by heart means that for any number below ten, the number that goes with
+    it to make ten comes at once.
+  fr: >
+    Dix peut se partager en deux parties de quelques façons : un et neuf,
+    deux et huit, trois et sept, quatre et six, cinq et cinq. Connaître ces
+    paires par cœur, c'est trouver tout de suite, pour un nombre plus petit
+    que dix, celui qui va avec lui pour faire dix.
+examples:
+  en:
+    - Seven fingers are up, so three are down. Seven and three make ten.
+    - Asked what goes with four to make ten, answering six without counting.
+  fr:
+    - Sept doigts sont levés, donc trois sont baissés. Sept et trois font dix.
+    - À la question « qu'est-ce qui va avec quatre pour faire dix ? », répondre six sans compter.
+notes:
+  en:
+    - Stated as ways of splitting ten, so that it only needs decomposing-small-numbers and not addition.
+  fr:
+    - Formulé comme des façons de partager dix, pour ne dépendre que de decomposing-small-numbers et pas de l'addition.
+requires:
+  - decomposing-small-numbers

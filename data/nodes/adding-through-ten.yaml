@@ -1,0 +1,32 @@
+label:
+  en: Adding by going through ten
+  fr: Additionner en passant par dix
+aliases:
+  en:
+    - Making a ten
+    - Bridging through ten
+  fr:
+    - Passage par la dizaine
+kind: strategy
+topics:
+  - addition
+description:
+  en: >
+    A way to find a sum that goes past ten. Give the first number what it
+    needs to make ten, taking it from the second number, then add what is
+    left of the second number to ten.
+  fr: >
+    Une façon de trouver une somme qui dépasse dix. On donne au premier
+    nombre ce qui lui manque pour faire dix, en le prenant au second, puis on
+    ajoute à dix ce qui reste du second nombre.
+examples:
+  en:
+    - To find eight plus five, eight needs two to make ten. Five is two and three. Eight and two make ten, and ten and three make thirteen, so eight plus five is thirteen.
+    - To find nine plus six, nine needs one to make ten. Six is one and five. Ten and five make fifteen, so nine plus six is fifteen.
+  fr:
+    - Pour trouver huit plus cinq, il manque deux à huit pour faire dix. Cinq, c'est deux et trois. Huit et deux font dix, et dix et trois font treize, donc huit plus cinq font treize.
+    - Pour trouver neuf plus six, il manque un à neuf pour faire dix. Six, c'est un et cinq. Dix et cinq font quinze, donc neuf plus six font quinze.
+requires:
+  - addition
+  - number-bonds-to-ten
+  - teens-as-ten-and-some

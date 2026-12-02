@@ -1,0 +1,43 @@
+label:
+  en: Knowing the sums up to ten by heart
+  fr: Connaître par cœur les sommes jusqu'à dix
+aliases:
+  en:
+    - Addition facts within ten
+  fr:
+    - Répertoire additif jusqu'à dix
+    - Tables d'addition
+topics:
+  - addition
+description:
+  en: >
+    Once a sum has been found many times by counting, it is remembered.
+    Knowing the sums up to ten by heart means giving the sum of two numbers
+    at once, without counting, whenever that sum is ten or less. Since the
+    order does not matter, each pair of numbers is learned only once. The
+    pairs that make ten are among them.
+  fr: >
+    À force de trouver une somme en comptant, on finit par la retenir.
+    Connaître par cœur les sommes jusqu'à dix, c'est donner tout de suite la
+    somme de deux nombres, sans compter, chaque fois que cette somme ne
+    dépasse pas dix. Comme l'ordre ne compte pas, chaque paire de nombres ne
+    s'apprend qu'une fois. Les compléments à dix en font partie.
+examples:
+  en:
+    - Asked five plus three, answering eight straight away.
+    - Knowing that two plus six is eight gives six plus two as well.
+    - Four plus six is ten, one of the pairs that make ten.
+  fr:
+    - À la question « cinq plus trois ? », répondre huit tout de suite.
+    - Savoir que deux plus six font huit donne aussi six plus deux.
+    - Quatre plus six font dix, c'est l'un des compléments à dix.
+notes:
+  en:
+    - Stated in words. Writing these sums with signs needs addition-notation as well.
+    - Sums with zero are left out, so that this node does not depend on zero.
+  fr:
+    - Formulé avec des mots. Écrire ces sommes avec des signes demande en plus addition-notation.
+    - Les sommes avec zéro sont laissées de côté, pour que ce nœud ne dépende pas de zero.
+requires:
+  - commutativity-of-addition
+  - number-bonds-to-ten

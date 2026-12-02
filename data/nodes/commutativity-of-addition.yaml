@@ -1,0 +1,40 @@
+label:
+  en: Adding in either order
+  fr: Additionner dans un ordre ou dans l'autre
+aliases:
+  en:
+    - Commutativity of addition
+    - Turnaround facts
+  fr:
+    - Commutativité de l'addition
+topics:
+  - addition
+flags:
+  - leap
+description:
+  en: >
+    The sum of two numbers does not depend on which of them comes first.
+    Putting three objects with five gives the same collection as putting five
+    objects with three, so three plus five and five plus three are the same
+    number.
+  fr: >
+    La somme de deux nombres ne dépend pas de celui qui vient en premier.
+    Réunir trois objets avec cinq donne la même collection que réunir cinq
+    objets avec trois, donc trois plus cinq et cinq plus trois sont le même
+    nombre.
+examples:
+  en:
+    - A bowl holds two apples and seven more are put in, which makes nine. Another bowl holds seven apples and two more are put in, which also makes nine.
+    - A string holds four red beads followed by six blue ones. Starting from the red end it shows four plus six, and starting from the blue end it shows six plus four. Both times there are the same ten beads.
+  fr:
+    - Une corbeille contient deux pommes et on en ajoute sept, ce qui fait neuf. Une autre contient sept pommes et on en ajoute deux, ce qui fait neuf aussi.
+    - Un fil porte quatre perles rouges suivies de six perles bleues. En partant du bout rouge on voit quatre plus six, et en partant du bout bleu on voit six plus quatre. Ce sont chaque fois les dix mêmes perles.
+notes:
+  en:
+    - Addition stops being an action in time, where one number is there first and the other is added to it, and becomes the joining of two parts that play the same role. A learner who has not made this shift treats two plus seven and seven plus two as two different problems.
+    - This is what allows counting on from the larger number, two plus seven being found faster as seven plus two. That use is not among the examples, so that the idea does not depend on a strategy.
+  fr:
+    - L'addition cesse d'être une action dans le temps, où un nombre est là d'abord et l'autre vient s'y ajouter, pour devenir la réunion de deux parties qui jouent le même rôle. Un élève qui n'a pas franchi ce pas traite deux plus sept et sept plus deux comme deux problèmes différents.
+    - C'est ce qui permet de surcompter à partir du plus grand nombre, deux plus sept se trouvant plus vite comme sept plus deux. Cet usage ne figure pas dans les exemples, pour que l'idée ne dépende pas d'une stratégie.
+requires:
+  - addition

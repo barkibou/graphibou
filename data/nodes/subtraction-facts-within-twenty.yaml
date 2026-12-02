@@ -1,0 +1,31 @@
+label:
+  en: Knowing the differences up to twenty by heart
+  fr: Connaître par cœur les différences jusqu'à vingt
+aliases:
+  en:
+    - Subtraction facts within twenty
+  fr:
+    - Répertoire soustractif jusqu'à vingt
+topics:
+  - subtraction
+description:
+  en: >
+    Giving at once the differences that come from the sums up to twenty. When
+    two numbers up to ten have been added, taking one of them away from the
+    sum gives back the other. Since eight plus five is thirteen, thirteen
+    minus five is eight and thirteen minus eight is five.
+  fr: >
+    Donner tout de suite les différences qui viennent des sommes jusqu'à
+    vingt. Quand on a additionné deux nombres jusqu'à dix, enlever l'un des
+    deux à la somme redonne l'autre. Comme huit plus cinq font treize, treize
+    moins cinq font huit et treize moins huit font cinq.
+examples:
+  en:
+    - Asked fifteen minus seven, answering eight straight away, because seven plus eight is fifteen.
+    - Sixteen minus eight is eight, since the double of eight is sixteen.
+  fr:
+    - À la question « quinze moins sept ? », répondre huit tout de suite, parce que sept plus huit font quinze.
+    - Seize moins huit font huit, puisque le double de huit est seize.
+requires:
+  - subtraction-facts-within-ten
+  - addition-facts-within-twenty

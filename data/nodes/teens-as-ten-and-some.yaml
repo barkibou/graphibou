@@ -1,0 +1,36 @@
+label:
+  en: Eleven to nineteen as ten and some more
+  fr: De onze à dix-neuf, c'est dix et encore quelques-uns
+aliases:
+  en:
+    - Teen numbers
+  fr:
+    - Dix et encore
+topics:
+  - quantities
+description:
+  en: >
+    A collection of eleven to nineteen objects can be seen as ten objects and
+    a few more. Thirteen is ten and three, and seventeen is ten and seven.
+    Going the other way, ten and three more make thirteen.
+  fr: >
+    Une collection de onze à dix-neuf objets peut être vue comme dix objets
+    et encore quelques-uns. Treize, c'est dix et trois, et dix-sept, c'est
+    dix et sept. Dans l'autre sens, dix et encore trois font treize.
+examples:
+  en:
+    - There are thirteen pencils. Ten are put in a pot, and three are left on the table.
+    - Two hands show ten fingers and a friend shows four more. That makes fourteen fingers.
+  fr:
+    - Il y a treize crayons. On en met dix dans un pot, et il en reste trois sur la table.
+    - Deux mains montrent dix doigts et un camarade en montre encore quatre. Cela fait quatorze doigts.
+notes:
+  en:
+    - A first step towards grouping-in-tens, kept separate because it only needs counting to twenty, and adding-through-ten relies on it.
+    - The English words from thirteen to nineteen let the smaller part be heard. In French only dix-sept, dix-huit and dix-neuf do, and onze to seize hide it.
+  fr:
+    - Un premier pas vers grouping-in-tens, séparé parce qu'il suffit de savoir compter jusqu'à vingt, et parce que adding-through-ten s'appuie dessus.
+    - En français seuls dix-sept, dix-huit et dix-neuf laissent entendre le dix, alors que onze à seize le cachent. En anglais la petite partie s'entend de thirteen à nineteen.
+requires:
+  - counting-objects
+  - counting-to-20

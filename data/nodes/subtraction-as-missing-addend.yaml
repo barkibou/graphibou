@@ -1,0 +1,42 @@
+label:
+  en: Subtraction as the missing part of an addition
+  fr: La soustraction comme partie manquante d'une addition
+aliases:
+  en:
+    - Missing addend
+    - Subtraction undoes addition
+    - Fact families
+  fr:
+    - Addition à trou
+    - Complément
+topics:
+  - subtraction
+  - addition
+flags:
+  - leap
+description:
+  en: >
+    Eight minus five is what is left when five is taken from eight. It is
+    also the number that must be added to five to make eight. So every
+    addition gives two subtractions. Since five plus three is eight, eight
+    minus five is three and eight minus three is five.
+  fr: >
+    Huit moins cinq, c'est ce qui reste quand on enlève cinq à huit. C'est
+    aussi le nombre qu'il faut ajouter à cinq pour faire huit. Chaque
+    addition donne donc deux soustractions. Comme cinq plus trois font huit,
+    huit moins cinq font trois et huit moins trois font cinq.
+examples:
+  en:
+    - A bowl holds eight apples, five red ones and some green ones. Taking the red ones away leaves the green ones, and the green ones are what must be added to the five red ones to make eight. Either way there are three.
+    - Knowing that four plus six is ten, finding ten minus four without taking anything away. It is six.
+  fr:
+    - Une corbeille contient huit pommes, cinq rouges et des vertes. En enlevant les rouges il reste les vertes, et les vertes sont ce qu'il faut ajouter aux cinq rouges pour faire huit. Dans les deux cas il y en a trois.
+    - Savoir que quatre plus six font dix, et trouver dix moins quatre sans rien enlever. Cela fait six.
+notes:
+  en:
+    - Subtraction stops being only an action, taking away, and becomes a relation between three numbers, a whole and its two parts. A learner who has not made this shift counts again for every subtraction, even when the matching addition is known.
+  fr:
+    - La soustraction cesse d'être seulement une action, enlever, pour devenir une relation entre trois nombres, un tout et ses deux parties. Un élève qui n'a pas franchi ce pas recompte à chaque soustraction, même quand il connaît l'addition correspondante.
+requires:
+  - addition
+  - subtraction

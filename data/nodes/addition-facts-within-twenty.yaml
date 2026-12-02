@@ -1,0 +1,43 @@
+label:
+  en: Knowing the sums up to twenty by heart
+  fr: Connaître par cœur les sommes jusqu'à vingt
+aliases:
+  en:
+    - Addition facts within twenty
+    - Addition table
+  fr:
+    - Répertoire additif jusqu'à vingt
+    - Table d'addition
+topics:
+  - addition
+flags:
+  - milestone
+description:
+  en: >
+    Giving at once the sum of any two numbers up to ten, such as eight plus
+    five or nine plus nine. Some of these sums are remembered directly, like
+    the doubles. The others are first rebuilt quickly from sums that are
+    already known, until they are remembered too.
+  fr: >
+    Donner tout de suite la somme de deux nombres jusqu'à dix, comme huit
+    plus cinq ou neuf plus neuf. Certaines de ces sommes sont retenues
+    directement, comme les doubles. Les autres sont d'abord retrouvées
+    rapidement à partir de sommes déjà connues, jusqu'à être retenues elles
+    aussi.
+examples:
+  en:
+    - Asked seven plus six, answering thirteen straight away.
+    - Nine plus nine is eighteen, the double of nine.
+    - Not remembering seven plus eight, and finding it quickly from seven plus seven. That is fourteen, and one more makes fifteen.
+  fr:
+    - À la question « sept plus six ? », répondre treize tout de suite.
+    - Neuf plus neuf font dix-huit, c'est le double de neuf.
+    - Ne plus se souvenir de sept plus huit, et le retrouver vite à partir de sept plus sept. Cela fait quatorze, et encore un font quinze.
+notes:
+  en:
+    - Does not require adding-through-ten. A strategy is one way among others, and these sums can also be rebuilt from the doubles or by counting on, so no single strategy sits on the path to this node.
+  fr:
+    - Ne requiert pas adding-through-ten. Une stratégie est une façon de faire parmi d'autres, et ces sommes se retrouvent aussi à partir des doubles ou en surcomptant. Aucune stratégie particulière n'est donc un passage obligé vers ce nœud.
+requires:
+  - addition-facts-within-ten
+  - doubles

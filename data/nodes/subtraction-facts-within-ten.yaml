@@ -1,0 +1,31 @@
+label:
+  en: Knowing the differences up to ten by heart
+  fr: Connaître par cœur les différences jusqu'à dix
+aliases:
+  en:
+    - Subtraction facts within ten
+  fr:
+    - Répertoire soustractif jusqu'à dix
+topics:
+  - subtraction
+description:
+  en: >
+    Giving at once the difference of two numbers up to ten, without counting
+    or taking anything away. Each difference comes from a sum that is already
+    known. Since six plus two is eight, eight minus two is six and eight
+    minus six is two.
+  fr: >
+    Donner tout de suite la différence de deux nombres jusqu'à dix, sans
+    compter ni rien enlever. Chaque différence vient d'une somme déjà connue.
+    Comme six plus deux font huit, huit moins deux font six et huit moins six
+    font deux.
+examples:
+  en:
+    - Asked nine minus four, answering five straight away, because four plus five is nine.
+    - Ten minus seven is three, since seven and three make ten.
+  fr:
+    - À la question « neuf moins quatre ? », répondre cinq tout de suite, parce que quatre plus cinq font neuf.
+    - Dix moins sept font trois, puisque sept et trois font dix.
+requires:
+  - subtraction-as-missing-addend
+  - addition-facts-within-ten
