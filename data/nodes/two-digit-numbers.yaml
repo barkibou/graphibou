@@ -4,6 +4,9 @@ label:
 kind: notation
 topics:
   - writing-numbers
+flags:
+  - milestone
+  - leap
 description:
   en: >
     The numbers from ten to ninety-nine are written with two digits side by
@@ -24,8 +27,10 @@ examples:
     - Dix, c'est 1 dizaine et 0 unité, donc on écrit 10.
 notes:
   en:
+    - 'A digit no longer stands only for itself: its position decides whether it counts tens or ones. Until that shift is made, 34 is read as "a three and a four", or thirty-four is written 304.'
     - Covers all two-digit numbers (10 to 99) at once, so it sits after grouping-in-tens, which itself sits after counting-to-100. In French classrooms two-digit notation is often introduced earlier (up to 69) and used to explain 70–99, but keeping a single node avoids splitting place value by language.
   fr:
+    - "Un chiffre ne vaut plus seulement par lui-même : c'est sa position qui dit s'il compte des dizaines ou des unités. Tant que ce pas n'est pas franchi, 34 est lu comme « un trois et un quatre », ou trente-quatre est écrit 304."
     - Couvre tous les nombres à deux chiffres (de 10 à 99) d'un seul coup, et se place donc après grouping-in-tens, lui-même placé après counting-to-100. En classe on introduit souvent l'écriture à deux chiffres plus tôt (jusqu'à 69) pour éclairer 70 à 99, mais un nœud unique évite de découper la numération de position selon la langue.
 requires:
   - digits

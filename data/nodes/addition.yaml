@@ -14,6 +14,8 @@ aliases:
     - Plus
 topics:
   - addition
+flags:
+  - milestone
 description:
   en: >
     Adding is putting two collections together and finding how many objects

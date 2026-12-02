@@ -9,6 +9,9 @@ aliases:
 topics:
   - counting
   - quantities
+flags:
+  - milestone
+  - leap
 description:
   en: >
     Finding how many objects are in a collection by matching the number
@@ -31,6 +34,11 @@ examples:
     - Pointer les pommes d'une corbeille en disant « un, deux, trois, quatre », puis répondre « il y a quatre pommes ».
     - Recompter les mêmes pommes en commençant par une autre, et arriver encore à quatre.
     - En dénombrant trois pommes on s'arrête sur « trois », le nombre que l'on voit d'un coup d'œil.
+notes:
+  en:
+    - The last word said stops being a label on the last object pointed at and becomes the size of the whole collection.
+  fr:
+    - Le dernier mot prononcé cesse d'être une étiquette sur le dernier objet pointé pour devenir la taille de toute la collection.
 requires:
   - counting-to-10
   - one-to-one-matching

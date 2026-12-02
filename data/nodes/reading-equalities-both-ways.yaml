@@ -9,6 +9,8 @@ aliases:
     - Symétrie de l'égalité
 topics:
   - addition
+flags:
+  - leap
 description:
   en: >
     The sign = says that what is written on its two sides is the same number,
@@ -30,12 +32,12 @@ examples:
     - Dans 3 + 4 = □ + 2, le nombre qui manque est 5, parce que 3 + 4 vaut sept et que 5 + 2 vaut sept aussi. Ce n'est pas 7.
 notes:
   en:
+    - The sign = stops being a signal to compute and becomes a relation between two sides. A learner who still reads it as "the answer comes next" rejects 8 = 5 + 3 and answers 7 in the last example.
     - Separate from equals-sign because it needs an operation to be visible. With bare numbers, swapping the sides of 4 = 4 changes nothing.
     - Uses addition only. One operation is enough to show it, and the same holds for every other operation.
-    - A learner who reads = as "the answer comes next" rejects 8 = 5 + 3 and answers 7 in the last example.
   fr:
+    - Le signe = cesse d'être un signal qui annonce un calcul pour devenir une relation entre deux côtés. Un élève qui le lit encore comme « le résultat vient ensuite » refuse 8 = 5 + 3 et répond 7 dans le dernier exemple.
     - Séparé de equals-sign parce qu'il faut une opération pour le voir. Avec des nombres seuls, échanger les côtés de 4 = 4 ne change rien.
     - N'utilise que l'addition. Une opération suffit à le montrer, et il en va de même pour toutes les autres.
-    - Un élève qui lit = comme « le résultat vient ensuite » refuse 8 = 5 + 3 et répond 7 dans le dernier exemple.
 requires:
   - addition-notation

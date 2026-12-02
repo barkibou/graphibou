@@ -8,6 +8,8 @@ aliases:
     - Dizaines et unités
 topics:
   - quantities
+flags:
+  - leap
 description:
   en: >
     A large collection is easier to handle once its objects are put into
@@ -30,9 +32,11 @@ examples:
     - Vingt crayons forment deux paquets de dix, et il ne reste aucun crayon.
 notes:
   en:
+    - A group of ten objects becomes a single new unit (a ten) that can itself be counted.
     - Kept free of written digits, so the idea of tens and ones is separate from the notation that relies on it (two-digit-numbers).
     - In French the number words hide the tens from seventy on (soixante-quatorze is seven tens, not six), so this node matters even more there.
   fr:
+    - Un groupe de dix objets devient une nouvelle unité (une dizaine) qui se compte à son tour.
     - Ce nœud n'utilise aucun chiffre écrit, pour séparer l'idée de dizaines et d'unités de l'écriture qui s'appuie dessus (two-digit-numbers).
     - À partir de soixante-dix, les mots-nombres français cachent les dizaines (soixante-quatorze, c'est sept dizaines et non six), ce qui rend ce nœud d'autant plus utile.
 requires:

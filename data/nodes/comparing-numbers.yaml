@@ -10,6 +10,8 @@ aliases:
     - Ranger dans l'ordre
 topics:
   - order
+flags:
+  - milestone
 description:
   en: >
     Telling which of two numbers is larger and which is smaller, and putting

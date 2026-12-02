@@ -3,6 +3,8 @@ label:
   fr: Zéro
 topics:
   - quantities
+flags:
+  - leap
 description:
   en: >
     Zero is the number of objects in a collection that has none. When all the
@@ -19,5 +21,10 @@ examples:
     - Une corbeille contient une pomme. Une fois la pomme mangée, il y a zéro pomme dans la corbeille.
     - Une boîte vide contient zéro crayon.
     - Un poing fermé, sans aucun doigt levé, montre zéro.
+notes:
+  en:
+    - "Nothing becomes a number: an empty collection still has a count, even though there is nothing to point at."
+  fr:
+    - "Rien devient un nombre : une collection vide a quand même un nombre d'objets, même s'il n'y a rien à pointer."
 requires:
   - counting-objects
