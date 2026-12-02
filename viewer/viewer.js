@@ -275,9 +275,9 @@ function render() {
   const after = selected ? descendants(selected) : new Set();
   const state = (id) => id === selected ? "selected" : before.has(id) ? "before" : after.has(id) ? "after" : selected ? "dim" : "";
   for (const id of ids) {
-    nodeEls[id].textContent = NODES[id].label[lang];
-    const flags = (NODES[id].flags ?? []).map((flag) => " flag-" + flag).join("");
-    nodeEls[id].className = "node " + state(id) + flags;
+    const badges = (NODES[id].flags ?? []).map((flag) => el("span", { className: "badge flag-" + flag, title: t.flagNames[flag] ?? flag }));
+    nodeEls[id].replaceChildren(NODES[id].label[lang], el("span", { className: "badges" }, badges));
+    nodeEls[id].className = "node " + state(id);
   }
   for (const { path, from, to } of edgeEls) {
     const onBefore = (to === selected || before.has(to)) && before.has(from);

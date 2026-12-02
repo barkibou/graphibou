@@ -35,12 +35,14 @@ header h1 { font-size: 16px; margin: 0; }
 }
 .legend .l-before::before { border-color: var(--before); background: var(--before-bg); }
 .legend .l-after::before { border-color: var(--after); background: var(--after-bg); }
-.legend .l-milestone::before { border-width: 3px; border-color: var(--text); }
-.legend .l-leap::before {
-  content: "↑"; width: 14px; height: 14px; border: 0; border-radius: 50%;
-  background: var(--text); color: var(--surface); font-size: 11px; font-weight: 700; line-height: 14px; text-align: center;
+/* The icon of each flag, drawn as an outline in the colour of the text around it. */
+.flag-milestone, .l-milestone { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 21.5V3.5'/%3E%3Cpath d='M6 4.5h12l-3 4.25 3 4.25H6'/%3E%3C/svg%3E"); }
+.flag-leap, .l-leap { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9.2 15v-.6c0-1-.5-1.8-1.2-2.5a5.8 5.8 0 1 1 8 0c-.7.7-1.2 1.5-1.2 2.5v.6z'/%3E%3Cpath d='M9.6 18.3h4.8'/%3E%3Cpath d='M10.7 21.3h2.6'/%3E%3C/svg%3E"); }
+.flag-culture, .l-culture { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 7.5v12.5'/%3E%3Cpath d='M3 5h5.5A3.5 3.5 0 0 1 12 8.500A3.500 3.500 0 0 1 15.500 5H21v13h-6a3 3 0 0 0-3 2 3 3 0 0 0-3-2H3z'/%3E%3C/svg%3E"); }
+.legend :is(.l-milestone, .l-leap, .l-culture)::before, .badge::before {
+  content: ""; width: 14px; height: 14px; border: 0; border-radius: 0; background: currentColor;
+  -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat;
 }
-.legend .l-culture::before { border-style: dashed; }
 .lang { display: flex; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
 .lang button {
   font: inherit; font-size: 13px; padding: 4px 10px; border: 0; cursor: pointer;
@@ -83,14 +85,13 @@ main { flex: 1; display: flex; min-height: 0; }
 .node.after { border-color: var(--after); background: var(--after-bg); }
 .node.selected { background: var(--selected); color: var(--selected-text); border-color: var(--selected); }
 .node.dim { opacity: 0.35; }
-/* Flags are shown by shape, since colour already says before, after and selected. */
-.node.flag-milestone { border-width: 3px; font-weight: 600; }
-.node.flag-culture { border-style: dashed; }
-.node.flag-leap::after {
-  content: "↑"; position: absolute; top: -8px; right: -8px; width: 18px; height: 18px; border-radius: 50%;
-  background: var(--text); color: var(--surface); font-size: 12px; font-weight: 700; line-height: 18px;
+/* Flags are small badges on the corner of a node. They carry no colour, since
+   colour already says before, after and selected. */
+.badges { position: absolute; top: -11px; right: -9px; display: flex; gap: 3px; }
+.badge {
+  display: grid; place-items: center; width: 23px; height: 23px; border-radius: 50%;
+  color: var(--muted); background: var(--surface); border: 1.5px solid var(--border);
 }
-.node.selected.flag-leap::after { outline: 2px solid var(--surface); }
 aside {
   width: 360px; flex: none; overflow: auto; padding: 20px;
   border-left: 1px solid var(--border); background: var(--surface);
