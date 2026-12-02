@@ -1,0 +1,28 @@
+label:
+  en: Ordering objects by length
+  fr: Ranger des objets selon leur longueur
+aliases:
+  en:
+    - Shortest to longest
+  fr:
+    - Du plus court au plus long
+topics:
+  - measurement
+description:
+  en: >
+    Arranging three or more objects from the shortest to the longest. The
+    lengths are compared two at a time, and in the finished row each object
+    is longer than the one it follows.
+  fr: >
+    Ranger trois objets ou plus du plus court au plus long. On compare les
+    longueurs deux à deux, et dans la rangée terminée chaque objet est plus
+    long que celui qu'il suit.
+examples:
+  en:
+    - Three pencils are put in order. The blue one is the shortest, the red one is longer than the blue one, and the green one is the longest.
+    - A new straw is added to a row of straws already in order. It goes just where it is longer than one of its neighbours and shorter than the other.
+  fr:
+    - Trois crayons sont rangés. Le bleu est le plus court, le rouge est plus long que le bleu, et le vert est le plus long.
+    - On ajoute une nouvelle paille à une rangée de pailles déjà rangées. Elle se place juste là où elle est plus longue que l'une de ses voisines et plus courte que l'autre.
+requires:
+  - comparing-lengths

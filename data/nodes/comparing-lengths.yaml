@@ -1,0 +1,30 @@
+label:
+  en: Comparing two lengths
+  fr: Comparer deux longueurs
+aliases:
+  en:
+    - Longer, shorter
+  fr:
+    - Plus long, plus court
+topics:
+  - measurement
+description:
+  en: >
+    Telling which of two objects is longer and which is shorter, or that they
+    have the same length. The two objects are laid along each other with one
+    end of each at the same place. The one that goes further is the longer.
+  fr: >
+    Dire lequel de deux objets est le plus long et lequel est le plus court,
+    ou qu'ils ont la même longueur. On pose les deux objets l'un le long de
+    l'autre, avec une extrémité de chacun au même endroit. Celui qui va le
+    plus loin est le plus long.
+examples:
+  en:
+    - Two ribbons are laid along each other, starting from the same edge of the table. The red ribbon goes further, so it is longer than the blue ribbon, and the blue ribbon is shorter.
+    - Two pencils stand on the table. The one that reaches higher is the longer.
+    - Two straws laid along each other end at the same places. They have the same length.
+  fr:
+    - Deux rubans sont posés l'un le long de l'autre, en partant du même bord de la table. Le ruban rouge va plus loin, il est donc plus long que le ruban bleu, et le ruban bleu est plus court.
+    - Deux crayons sont posés debout sur la table. Celui qui monte le plus haut est le plus long.
+    - Deux pailles posées l'une le long de l'autre s'arrêtent aux mêmes endroits. Elles ont la même longueur.
+requires: []
