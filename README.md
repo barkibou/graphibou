@@ -38,12 +38,44 @@ Rules that follow from it:
   dependency.
 - **List only direct prerequisites.** If A requires B and B requires C, A does
   not list C.
+- **Everyday words create an edge only when they carry the idea.** "The next
+  number is the one said right after it" relies on *after*, so it requires
+  `before-and-after`. "Pointing at the apples, then answering" does not.
+
+## Cutting nodes
+
+Each node holds one idea. These rules say where one node ends and the next
+begins.
+
+- **Split two ideas that are learned at different times.** Counting a
+  collection that is already there and taking five objects out of a box are
+  two nodes (`counting-objects`, `making-a-collection`), because the first is
+  mastered well before the second.
+- **Separate an idea from the ways of writing it and of carrying it out.**
+  `addition` is what adding means, `addition-notation` is the sign +, and
+  `addition-by-counting-on` is one way of finding a sum. Where an idea can be
+  held without writing, its node uses no written signs: `grouping-in-tens`
+  speaks of bundles of ten, and `two-digit-numbers` writes them.
+- **A boundary case must not set the prerequisites of a whole node.** Counting
+  backwards stops at one, so `counting-backwards` does not require `zero`.
+  Going on to zero is its own node, `zero-in-counting-sequence`.
+- **An example must not bring in a prerequisite the idea does not need.**
+  If "the third bead starting from the left" is the only reason a node
+  requires `left-and-right`, change the example.
+- **No umbrella nodes.** There is no node for "addition in general" that
+  gathers the others. Grouping is done by topics.
+- **A thin node is fine, an artificial edge is not.** `equals-sign` says
+  little on its own, but without it writing subtractions would require
+  writing additions, only to get the sign =.
+- **Say why in the notes.** When a node is cut in a way that is not obvious,
+  a note gives the reason.
 
 ## Adding a node
 
 Create `data/nodes/<id>.yaml`. The file name is the node's id: lowercase English
 words joined by hyphens, and it should never change once other nodes refer to
-it.
+it. The plain id names the idea itself (`addition`), and longer ids name what
+is built on it (`addition-notation`, `addition-by-counting-on`).
 
 ```yaml
 label:
@@ -88,7 +120,8 @@ A node can be tagged with one or more topics, which group nodes for browsing
 and for choosing what to learn. Topics never create a dependency. The allowed
 topics and their labels are listed in `data/topics.yaml`; check that list
 before adding a new one. A topic that no node uses is reported as an
-error.
+error. Tag a node for what its own text is about, not for what it leads to:
+`zero` is about quantities, even though it is later used in writing numbers.
 
 ### Kinds
 
