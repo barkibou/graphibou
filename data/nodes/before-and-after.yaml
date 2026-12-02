@@ -1,0 +1,22 @@
+label:
+  en: Before and after
+  fr: Avant et après
+topics:
+  - space-and-time
+description:
+  en: >
+    Saying in which order things happen or are said, with the words before,
+    after, first and last. What comes before happens earlier, and what comes
+    after happens later.
+  fr: >
+    Dire dans quel ordre les choses se passent ou se disent, avec les mots
+    avant, après, en premier et en dernier. Ce qui vient avant se passe plus
+    tôt, et ce qui vient après se passe plus tard.
+examples:
+  en:
+    - When getting dressed, the socks go on before the shoes, and the shoes go on after the socks.
+    - In the list "red, blue, green", red is said first, blue is said after red and before green, and green is said last.
+  fr:
+    - En s'habillant, on met les chaussettes avant les chaussures, et les chaussures après les chaussettes.
+    - Dans la liste « rouge, bleu, vert », rouge est dit en premier, bleu est dit après rouge et avant vert, et vert est dit en dernier.
+requires: []

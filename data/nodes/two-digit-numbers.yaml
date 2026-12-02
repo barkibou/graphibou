@@ -30,3 +30,4 @@ notes:
 requires:
   - digits
   - grouping-in-tens
+  - left-and-right

@@ -1,0 +1,22 @@
+label:
+  en: Words for position
+  fr: Les mots de position
+topics:
+  - space-and-time
+description:
+  en: >
+    Saying where an object is compared with another one, with the words on,
+    under, in front of, behind, next to and between.
+  fr: >
+    Dire où se trouve un objet par rapport à un autre, avec les mots sur,
+    sous, devant, derrière, à côté de et entre.
+examples:
+  en:
+    - The cup is on the table and the cat is under the table.
+    - In the line at the door, Léa is in front of Tom, and Tom is behind Léa.
+    - The spoon is between the bowl and the glass. It is next to the bowl and next to the glass.
+  fr:
+    - La tasse est sur la table et le chat est sous la table.
+    - Dans le rang devant la porte, Léa est devant Tom, et Tom est derrière Léa.
+    - La cuillère est entre le bol et le verre. Elle est à côté du bol et à côté du verre.
+requires: []

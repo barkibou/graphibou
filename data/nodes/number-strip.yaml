@@ -36,3 +36,4 @@ notes:
 requires:
   - digits
   - predecessor
+  - left-and-right

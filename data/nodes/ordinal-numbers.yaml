@@ -23,11 +23,12 @@ description:
 examples:
   en:
     - In a line of five children waiting at a door, the child right at the door is the first, the next one is the second, and the one at the back is the fifth and last.
-    - Pointing to the third bead on a string starting from the left.
+    - Pointing to the third bead on a string, starting from the knotted end.
     - The fourth block in a row is a single block, whereas four blocks is a collection of four.
   fr:
     - Dans une file de cinq enfants devant une porte, l'enfant juste devant la porte est le premier, le suivant est le deuxième, et celui du fond est le cinquième et dernier.
-    - Montrer la troisième perle sur un fil en partant de la gauche.
+    - Montrer la troisième perle sur un fil, en partant du bout noué.
     - Le quatrième cube d'une rangée est un seul cube, alors que quatre cubes forment une collection de quatre.
 requires:
   - counting-objects
+  - before-and-after

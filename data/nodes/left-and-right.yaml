@@ -1,0 +1,31 @@
+label:
+  en: Left and right
+  fr: La gauche et la droite
+topics:
+  - space-and-time
+description:
+  en: >
+    Telling one's left hand from one's right hand, and using the words left
+    and right to say on which side of something an object is. On a page or in
+    a row of objects, left and right are those of the person looking at it.
+  fr: >
+    Distinguer sa main gauche de sa main droite, et utiliser les mots gauche
+    et droite pour dire de quel côté de quelque chose se trouve un objet. Sur
+    une page ou dans une rangée d'objets, la gauche et la droite sont celles
+    de la personne qui regarde.
+examples:
+  en:
+    - Raising the right hand when asked, then the left hand.
+    - On the page, the sun is drawn on the left and the tree on the right.
+    - In a row of three blocks, the red block is to the left of the blue block and the green block is to the right of it.
+  fr:
+    - Lever la main droite quand on le demande, puis la main gauche.
+    - Sur la page, le soleil est dessiné à gauche et l'arbre à droite.
+    - Dans une rangée de trois cubes, le cube rouge est à gauche du cube bleu et le cube vert est à sa droite.
+notes:
+  en:
+    - Separate from position-words because it is acquired much later. In front of and behind are settled years before left and right.
+  fr:
+    - Séparé de position-words parce qu'il s'acquiert bien plus tard. Devant et derrière sont maîtrisés des années avant la gauche et la droite.
+requires:
+  - position-words
