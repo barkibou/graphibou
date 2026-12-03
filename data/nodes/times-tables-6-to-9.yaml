@@ -1,0 +1,45 @@
+label:
+  en: Knowing the times tables up to nine by heart
+  fr: Connaître par cœur les tables jusqu'à neuf
+aliases:
+  en:
+    - Times tables
+    - Multiplication tables
+    - Six, seven, eight and nine times tables
+  fr:
+    - Tables de multiplication
+    - Tables de six, sept, huit et neuf
+topics:
+  - multiplication
+flags:
+  - milestone
+description:
+  en: >
+    Giving at once the products of six, seven, eight and nine with the
+    numbers from two to ten, in either order, which completes the times
+    tables. Most of these products are already known from the earlier
+    tables. Only ten are new, from six times six to nine times nine.
+  fr: >
+    Donner tout de suite les produits de six, sept, huit et neuf par les
+    nombres de deux à dix, dans un ordre ou dans l'autre, ce qui complète
+    les tables de multiplication. La plupart de ces produits sont déjà
+    connus par les tables précédentes. Seuls dix sont nouveaux, de six fois
+    six à neuf fois neuf.
+examples:
+  en:
+    - Asked seven times eight, answering fifty-six straight away.
+    - Six times four is already known. It is four times six, from the table of four.
+    - Eight times eight is sixty-four, and nine times nine is eighty-one.
+  fr:
+    - À la question « sept fois huit ? », répondre cinquante-six tout de suite.
+    - Six fois quatre est déjà connu. C'est quatre fois six, dans la table de quatre.
+    - Huit fois huit font soixante-quatre, et neuf fois neuf font quatre-vingt-un.
+notes:
+  en:
+    - Carries the milestone for the whole of the times tables, since it is the node that completes them.
+    - The ten new products are six times six, seven, eight and nine, seven times seven, eight and nine, eight times eight and nine, and nine times nine.
+  fr:
+    - Porte l'étape clé pour l'ensemble des tables de multiplication, puisque c'est le nœud qui les complète.
+    - Les dix nouveaux produits sont six fois six, sept, huit et neuf, sept fois sept, huit et neuf, huit fois huit et neuf, et neuf fois neuf.
+requires:
+  - times-tables-3-4

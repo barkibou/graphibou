@@ -1,0 +1,38 @@
+label:
+  en: Equal groups
+  fr: Des groupes égaux
+aliases:
+  en:
+    - Groups of the same size
+  fr:
+    - Groupes de même taille
+    - Paquets identiques
+topics:
+  - quantities
+description:
+  en: >
+    Groups are equal when each of them holds as many objects as the others.
+    Such a collection is described with two numbers, the number of groups
+    and the number of objects in each group, as in "three groups of four".
+  fr: >
+    Des groupes sont égaux quand chacun contient autant d'objets que les
+    autres. Une telle collection se décrit avec deux nombres, le nombre de
+    groupes et le nombre d'objets dans chaque groupe, comme dans « trois
+    groupes de quatre ».
+examples:
+  en:
+    - Three plates each hold four biscuits. These are three groups of four.
+    - Five children each raise two hands. The hands make five groups of two.
+    - Plates holding two, three and five biscuits are not equal groups.
+  fr:
+    - Trois assiettes contiennent chacune quatre biscuits. Ce sont trois groupes de quatre.
+    - Cinq enfants lèvent chacun deux mains. Les mains forment cinq groupes de deux.
+    - Des assiettes contenant deux, trois et cinq biscuits ne sont pas des groupes égaux.
+notes:
+  en:
+    - Stops before asking how many objects there are altogether, which is multiplication. This node only sets up the situation and its two numbers.
+  fr:
+    - S'arrête avant de demander combien il y a d'objets en tout, ce qui est la multiplication. Ce nœud installe seulement la situation et ses deux nombres.
+requires:
+  - comparing-collections
+  - counting-objects

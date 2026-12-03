@@ -1,0 +1,53 @@
+label:
+  en: The meaning of multiplication
+  fr: Le sens de la multiplication
+aliases:
+  en:
+    - Multiplication
+    - Product
+    - Multiplying
+    - Times
+  fr:
+    - Multiplication
+    - Produit
+    - Multiplier
+    - Fois
+topics:
+  - multiplication
+flags:
+  - milestone
+  - leap
+description:
+  en: >
+    Multiplying is finding how many objects there are altogether in several
+    equal groups. The words "three times four" name the number of objects in
+    three groups of four, whatever the objects are. The result is called the
+    product of the two numbers. At first, the product is found by adding the
+    same number again and again, here four plus four plus four.
+  fr: >
+    Multiplier, c'est chercher combien il y a d'objets en tout dans
+    plusieurs groupes égaux. Les mots « trois fois quatre » désignent le
+    nombre d'objets de trois groupes de quatre, quels que soient les objets.
+    Le résultat s'appelle le produit des deux nombres. Au début, on trouve
+    le produit en additionnant plusieurs fois le même nombre, ici quatre
+    plus quatre plus quatre.
+examples:
+  en:
+    - Three plates each hold four biscuits. Four plus four is eight, and eight plus four is twelve, so three times four is twelve.
+    - Five children each raise two hands. Two plus two plus two plus two plus two is ten, so five times two is ten.
+  fr:
+    - Trois assiettes contiennent chacune quatre biscuits. Quatre plus quatre font huit, et huit plus quatre font douze, donc trois fois quatre font douze.
+    - Cinq enfants lèvent chacun deux mains. Deux plus deux plus deux plus deux plus deux font dix, donc cinq fois deux font dix.
+notes:
+  en:
+    - The two numbers stop playing the same role. In an addition both numbers count objects. In three times four, the four counts objects and the three counts groups, so a number now counts things that are themselves collections.
+    - Introduced as repeated addition only, the way it is first met. Other meanings, such as "three times as many" or the area of a rectangle, are separate nodes.
+    - Uses no written signs. The sign × is multiplication-notation.
+  fr:
+    - Les deux nombres cessent de jouer le même rôle. Dans une addition, les deux nombres comptent des objets. Dans trois fois quatre, le quatre compte des objets et le trois compte des groupes. Un nombre compte donc désormais des choses qui sont elles-mêmes des collections.
+    - Introduite seulement comme une addition répétée, telle qu'on la rencontre d'abord. Les autres sens, comme « trois fois plus » ou l'aire d'un rectangle, sont des nœuds séparés.
+    - N'utilise aucun signe écrit. Le signe × se trouve dans multiplication-notation.
+requires:
+  - equal-groups
+  - adding-several-numbers
+  - counting-to-20

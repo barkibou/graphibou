@@ -1,0 +1,42 @@
+label:
+  en: The sign ×
+  fr: Le signe ×
+aliases:
+  en:
+    - Multiplication sign
+    - Times sign
+  fr:
+    - Signe multiplié
+    - Signe fois
+kind: notation
+topics:
+  - multiplication
+description:
+  en: >
+    Writing a multiplication with signs. The sign × is read "times", and the
+    two numbers being multiplied are written on either side of it. So 2 × 3
+    is a way of writing the product two times three. Since that product is
+    six, 2 × 3 and 6 are the same number, which is written 2 × 3 = 6.
+  fr: >
+    Écrire une multiplication avec des signes. Le signe × se lit « fois »,
+    et les deux nombres que l'on multiplie s'écrivent de part et d'autre.
+    Ainsi 2 × 3 est une façon d'écrire le produit deux fois trois. Comme ce
+    produit est six, 2 × 3 et 6 sont le même nombre, ce que l'on écrit
+    2 × 3 = 6.
+examples:
+  en:
+    - The sentence "two times three equals six" is written 2 × 3 = 6.
+    - Reading 4 × 2 = 8 aloud as "four times two equals eight".
+  fr:
+    - La phrase « deux fois trois égale six » s'écrit 2 × 3 = 6.
+    - Lire 4 × 2 = 8 à voix haute en disant « quatre fois deux égale huit ».
+notes:
+  en:
+    - The examples keep to products below ten, so that this node does not require two-digit-numbers.
+    - In French the sign is also read "multiplié par", and some textbooks take 2 × 3 read that way as two taken three times, where "2 fois 3" is two groups of three. Both readings name the same number, by commutativity-of-multiplication.
+  fr:
+    - Les exemples s'en tiennent aux produits inférieurs à dix, pour que ce nœud ne requière pas two-digit-numbers.
+    - Le signe se lit aussi « multiplié par », et certains manuels comprennent alors 2 × 3 comme deux pris trois fois, alors que « 2 fois 3 » désigne deux groupes de trois. Les deux lectures désignent le même nombre, d'après commutativity-of-multiplication.
+requires:
+  - equals-sign
+  - multiplication

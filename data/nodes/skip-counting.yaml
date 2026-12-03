@@ -1,0 +1,41 @@
+label:
+  en: Counting in twos, fives and tens
+  fr: Compter de deux en deux, de cinq en cinq, de dix en dix
+aliases:
+  en:
+    - Skip counting
+  fr:
+    - Compter par bonds
+topics:
+  - counting
+description:
+  en: >
+    Saying only some of the numbers of the count, by jumping the same
+    number of steps each time. Counting in twos goes two, four, six, eight,
+    ten, twelve and so on. Counting in fives goes five, ten, fifteen,
+    twenty, twenty-five and so on. Counting in tens goes ten, twenty,
+    thirty, up to one hundred.
+  fr: >
+    Ne dire que certains nombres de la suite, en sautant chaque fois le même
+    nombre de pas. Compter de deux en deux donne deux, quatre, six, huit,
+    dix, douze et ainsi de suite. Compter de cinq en cinq donne cinq, dix,
+    quinze, vingt, vingt-cinq et ainsi de suite. Compter de dix en dix donne
+    dix, vingt, trente, jusqu'à cent.
+examples:
+  en:
+    - Counting in twos up to twenty, "two, four, six, eight, ten, twelve, fourteen, sixteen, eighteen, twenty".
+    - Counting in fives, after thirty-five comes forty, and then forty-five.
+    - Reciting "ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred".
+  fr:
+    - Compter de deux en deux jusqu'à vingt, « deux, quatre, six, huit, dix, douze, quatorze, seize, dix-huit, vingt ».
+    - En comptant de cinq en cinq, après trente-cinq vient quarante, puis quarante-cinq.
+    - Réciter « dix, vingt, trente, quarante, cinquante, soixante, soixante-dix, quatre-vingts, quatre-vingt-dix, cent ».
+notes:
+  en:
+    - A way of reciting, with no operation in it and no collection to count, so it requires only the count itself. Using it to count objects by pairs or by hands is left out of the examples.
+    - It becomes a way of finding products in the first times tables.
+  fr:
+    - C'est une façon de réciter, sans aucune opération ni collection à dénombrer, qui ne requiert donc que la suite des nombres. S'en servir pour dénombrer des objets par paires ou par mains ne figure pas dans les exemples.
+    - Elle devient une façon de trouver des produits dans les premières tables de multiplication.
+requires:
+  - counting-to-100

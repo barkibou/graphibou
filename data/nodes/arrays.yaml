@@ -1,0 +1,40 @@
+label:
+  en: Rows and columns
+  fr: Lignes et colonnes
+aliases:
+  en:
+    - Arrays
+    - Rectangular arrangement
+  fr:
+    - Disposition rectangulaire
+    - Quadrillage
+topics:
+  - quantities
+description:
+  en: >
+    Objects can be set out in a rectangle, in lines that run across, called
+    rows, and lines that run up and down, called columns. Every row holds
+    as many objects as the other rows, and every column as many as the
+    other columns. The same objects can then be seen as equal groups in two
+    ways, row by row or column by column.
+  fr: >
+    Des objets peuvent être disposés en rectangle, en rangées horizontales
+    appelées lignes et en rangées verticales appelées colonnes. Chaque
+    ligne contient autant d'objets que les autres lignes, et chaque colonne
+    autant que les autres colonnes. Les mêmes objets se voient alors comme
+    des groupes égaux de deux façons, ligne par ligne ou colonne par
+    colonne.
+examples:
+  en:
+    - A box of eggs has two rows of six eggs. Looked at the other way, it has six columns of two eggs.
+    - A chocolate bar has three rows of four squares, which are also four columns of three squares.
+  fr:
+    - Une boîte d'œufs contient deux lignes de six œufs. Vue dans l'autre sens, elle contient six colonnes de deux œufs.
+    - Une tablette de chocolat a trois lignes de quatre carrés, qui sont aussi quatre colonnes de trois carrés.
+notes:
+  en:
+    - Kept free of multiplication. It is the picture that commutativity-of-multiplication relies on, and later the area of a rectangle.
+  fr:
+    - Ce nœud ne parle pas de multiplication. C'est l'image sur laquelle s'appuie commutativity-of-multiplication, et plus tard l'aire du rectangle.
+requires:
+  - equal-groups

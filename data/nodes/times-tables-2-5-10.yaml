@@ -1,0 +1,53 @@
+label:
+  en: Knowing the two, five and ten times tables by heart
+  fr: Connaître par cœur les tables de deux, cinq et dix
+aliases:
+  en:
+    - Two times table
+    - Five times table
+    - Ten times table
+  fr:
+    - Table de deux
+    - Table de cinq
+    - Table de dix
+topics:
+  - multiplication
+description:
+  en: >
+    The times table of a number lists its products with the numbers from
+    two to ten. Knowing a table by heart is giving any of these products at
+    once, in either order. The tables of two, five and ten come first
+    because their products are already familiar: those of two are the
+    doubles, those of five and ten are the numbers said when counting in
+    fives and in tens, and so many times ten is that many tens.
+  fr: >
+    La table de multiplication d'un nombre donne ses produits par les
+    nombres de deux à dix. Connaître une table par cœur, c'est donner tout
+    de suite n'importe lequel de ces produits, dans un ordre ou dans
+    l'autre. Les tables de deux, cinq et dix viennent en premier parce que
+    leurs produits sont déjà familiers : ceux de deux sont les doubles, ceux
+    de cinq et de dix sont les nombres que l'on dit en comptant de cinq en
+    cinq et de dix en dix, et tant de fois dix, c'est autant de dizaines.
+examples:
+  en:
+    - Asked two times seven, answering fourteen straight away. It is the double of seven.
+    - Counting in fives and saying four numbers, "five, ten, fifteen, twenty", ends on four times five, which is twenty.
+    - Six times ten is six tens, which is sixty. Ten times six is sixty too.
+  fr:
+    - À la question « deux fois sept ? », répondre quatorze tout de suite. C'est le double de sept.
+    - Compter de cinq en cinq en disant quatre nombres, « cinq, dix, quinze, vingt », s'arrête sur quatre fois cinq, qui font vingt.
+    - Six fois dix, ce sont six dizaines, soit soixante. Dix fois six font soixante aussi.
+notes:
+  en:
+    - Stated in words, with no sign ×, so that knowing the tables does not depend on a notation.
+    - The products by one and by zero are left out. They are multiplying-by-one-and-zero.
+    - The tables are cut into three nodes by when they are learned, not one node per table.
+  fr:
+    - Énoncé en mots, sans le signe ×, pour que la connaissance des tables ne dépende pas d'une écriture.
+    - Les produits par un et par zéro sont laissés de côté. Ils se trouvent dans multiplying-by-one-and-zero.
+    - Les tables sont découpées en trois nœuds selon le moment où on les apprend, et non en un nœud par table.
+requires:
+  - commutativity-of-multiplication
+  - skip-counting
+  - doubles
+  - grouping-in-tens

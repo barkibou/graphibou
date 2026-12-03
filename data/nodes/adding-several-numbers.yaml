@@ -1,0 +1,34 @@
+label:
+  en: Adding several numbers
+  fr: Additionner plusieurs nombres
+aliases:
+  en:
+    - Adding three numbers
+  fr:
+    - Additionner trois nombres
+topics:
+  - addition
+description:
+  en: >
+    Three collections or more can be put together too. Their sum is found
+    step by step, by adding the first two numbers and then adding the next
+    one to the result, until every number has been added.
+  fr: >
+    On peut aussi réunir trois collections ou davantage. Leur somme se
+    trouve pas à pas, en additionnant les deux premiers nombres puis en
+    ajoutant le suivant au résultat, jusqu'à ce que tous les nombres aient
+    été ajoutés.
+examples:
+  en:
+    - Three bowls hold two, three and four apples. Two plus three is five, and five plus four is nine, so there are nine apples altogether.
+    - Two plus two plus two. Two plus two is four, and four plus two is six.
+  fr:
+    - Trois corbeilles contiennent deux, trois et quatre pommes. Deux plus trois font cinq, et cinq plus quatre font neuf, donc il y a neuf pommes en tout.
+    - Deux plus deux plus deux. Deux plus deux font quatre, et quatre plus deux font six.
+notes:
+  en:
+    - Says nothing about choosing which numbers to add first. Adding in a convenient order, such as pairing two numbers that make ten, is a strategy for a later node.
+  fr:
+    - Ne dit rien du choix des nombres à additionner en premier. Additionner dans un ordre commode, par exemple en rapprochant deux nombres qui font dix, est une stratégie pour un nœud ultérieur.
+requires:
+  - addition

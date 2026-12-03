@@ -1,0 +1,40 @@
+label:
+  en: Multiplying in either order
+  fr: Multiplier dans un ordre ou dans l'autre
+aliases:
+  en:
+    - Commutativity of multiplication
+    - Turnaround facts
+  fr:
+    - Commutativité de la multiplication
+topics:
+  - multiplication
+flags:
+  - leap
+description:
+  en: >
+    The product of two numbers does not depend on which of them comes
+    first. Objects set out in three rows of four are also four columns of
+    three, so three times four and four times three are the same number.
+  fr: >
+    Le produit de deux nombres ne dépend pas de celui qui vient en premier.
+    Des objets disposés en trois lignes de quatre forment aussi quatre
+    colonnes de trois, donc trois fois quatre et quatre fois trois sont le
+    même nombre.
+examples:
+  en:
+    - A chocolate bar has three rows of four squares, so it has three times four squares. Turned a quarter of a turn, it shows four rows of three, which is four times three. Both times there are the same twelve squares.
+    - Two bags of five marbles and five bags of two marbles hold as many marbles, ten in each case.
+  fr:
+    - Une tablette de chocolat a trois lignes de quatre carrés, donc trois fois quatre carrés. Tournée d'un quart de tour, elle montre quatre lignes de trois, soit quatre fois trois. Ce sont chaque fois les douze mêmes carrés.
+    - Deux sacs de cinq billes et cinq sacs de deux billes contiennent autant de billes, dix dans chaque cas.
+notes:
+  en:
+    - The number of groups and the size of a group become interchangeable. Two bags of five and five bags of two are different situations, and nothing in repeated addition says that five plus five and two plus two plus two plus two plus two should agree. The product stops being tied to one way of grouping.
+    - This halves the number of products to learn in the times tables.
+  fr:
+    - Le nombre de groupes et la taille d'un groupe deviennent interchangeables. Deux sacs de cinq et cinq sacs de deux sont des situations différentes, et rien dans l'addition répétée ne dit que cinq plus cinq et deux plus deux plus deux plus deux plus deux doivent donner le même nombre. Le produit cesse d'être attaché à une façon de grouper.
+    - Cela divise par deux le nombre de produits à apprendre dans les tables de multiplication.
+requires:
+  - multiplication
+  - arrays

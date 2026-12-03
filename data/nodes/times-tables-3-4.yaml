@@ -1,0 +1,39 @@
+label:
+  en: Knowing the three and four times tables by heart
+  fr: Connaître par cœur les tables de trois et quatre
+aliases:
+  en:
+    - Three times table
+    - Four times table
+  fr:
+    - Table de trois
+    - Table de quatre
+topics:
+  - multiplication
+description:
+  en: >
+    Giving at once the products of three and of four with the numbers from
+    two to ten, in either order. Several of them are already known from the
+    tables of two, five and ten. The others are first rebuilt by adding,
+    until they are remembered.
+  fr: >
+    Donner tout de suite les produits de trois et de quatre par les nombres
+    de deux à dix, dans un ordre ou dans l'autre. Plusieurs sont déjà connus
+    par les tables de deux, cinq et dix. Les autres sont d'abord retrouvés en
+    additionnant, jusqu'à être retenus.
+examples:
+  en:
+    - Asked four times seven, answering twenty-eight straight away.
+    - Three times five is already known. It is five times three, from the table of five.
+    - Not remembering three times four, and finding it by adding. Four plus four is eight, and four more makes twelve.
+  fr:
+    - À la question « quatre fois sept ? », répondre vingt-huit tout de suite.
+    - Trois fois cinq est déjà connu. C'est cinq fois trois, dans la table de cinq.
+    - Ne plus se souvenir de trois fois quatre, et le retrouver en additionnant. Quatre plus quatre font huit, et encore quatre font douze.
+notes:
+  en:
+    - The larger products are also rebuilt from a neighbour, three times seven being two times seven and seven more. That takes additions beyond twenty, which the examples avoid so as not to put a calculation method on the path to the tables.
+  fr:
+    - Les plus grands produits se retrouvent aussi à partir d'un voisin, trois fois sept étant deux fois sept et encore sept. Cela demande des additions au-delà de vingt, que les exemples évitent pour ne pas placer une méthode de calcul sur le chemin des tables.
+requires:
+  - times-tables-2-5-10
