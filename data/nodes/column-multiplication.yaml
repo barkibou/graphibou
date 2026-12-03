@@ -38,14 +38,14 @@ examples:
 notes:
   en:
     - Only covers multiplications where every product of digits is below ten. The other case is column-multiplication-with-carrying.
-    - The product is written 3 × 23, three times twenty-three, so that the method does not require commutativity-of-multiplication. French schools usually write it 23 × 3.
-    - Does not require knowing the times tables by heart, although in practice the method is slow without them.
+    - The product is written 3 × 23, three times twenty-three, matching the order used in multiplication-notation. French schools usually write it 23 × 3.
+    - Products of digits stay below ten here; the remaining tables are required in column-multiplication-with-carrying.
     - Requires multiplying-by-one-and-zero because the digits 1 and 0 turn up in the numbers being multiplied, as in the second example. Here they are not a boundary case that the examples could avoid.
     - Multiplying by a two-digit number needs numbers beyond one thousand and comes later.
   fr:
     - Ne couvre que les multiplications où chaque produit de chiffres est inférieur à dix. L'autre cas se trouve dans column-multiplication-with-carrying.
-    - Le produit s'écrit 3 × 23, trois fois vingt-trois, pour que la méthode ne requière pas commutativity-of-multiplication. À l'école en France on l'écrit le plus souvent 23 × 3.
-    - Ne requiert pas de connaître les tables par cœur, même si en pratique la méthode est lente sans elles.
+    - Le produit s'écrit 3 × 23, trois fois vingt-trois, dans le même ordre que dans multiplication-notation. À l'école en France on l'écrit le plus souvent 23 × 3.
+    - Les produits de chiffres restent en dessous de dix ici ; les autres tables sont requises dans column-multiplication-with-carrying.
     - Requiert multiplying-by-one-and-zero parce que les chiffres 1 et 0 apparaissent dans les nombres que l'on multiplie, comme dans le deuxième exemple. Ce n'est pas ici un cas limite que les exemples pourraient éviter.
     - Multiplier par un nombre à deux chiffres demande des nombres au-delà de mille et vient plus tard.
 requires:
@@ -53,3 +53,4 @@ requires:
   - multiplication-notation
   - multiplying-hundreds-tens-and-ones-separately
   - multiplying-by-one-and-zero
+  - times-tables-3-4

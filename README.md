@@ -34,6 +34,9 @@ Rules that follow from it:
   intuitive notion of a limit, not the other way round.
 - **Examples count.** If an example uses fractions, the node requires
   fractions. Keep to the few examples needed to make the concept workable.
+- **A written method requires the facts its examples use as known.** When an
+  example states `7 + 8 = 15` or `3 × 3 = 9` and moves on without working it
+  out, the node requires the corresponding facts node.
 - **Notes do not count.** `notes` are editorial remarks and never create a
   dependency.
 - **List only direct prerequisites.** If A requires B and B requires C, A does

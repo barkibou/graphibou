@@ -58,7 +58,6 @@ notes:
     - Each step is a division with a remainder. The product and the subtraction are how that remainder is found.
     - Forgetting the 0 of the quotient, as in the fourth example, is the usual mistake.
     - A last remainder is in this node and not in one of its own, because it changes nothing in the method.
-    - Does not require knowing the times tables by heart, although in practice the method is slow without them.
     - Dividing by a two-digit number needs estimating each digit of the quotient and comes later.
   fr:
     - Les deux langues décrivent des dispositions différentes. À l'école en France le quotient s'écrit sous le diviseur, à droite du nombre divisé. Dans les écoles anglophones il s'écrit au-dessus du nombre divisé. Les étapes sont les mêmes.
@@ -66,7 +65,6 @@ notes:
     - Chaque étape est une division avec reste. Le produit et la soustraction servent à trouver ce reste.
     - Oublier le 0 du quotient, comme dans le quatrième exemple, est l'erreur habituelle.
     - Un dernier reste figure dans ce nœud et non dans un nœud à part, parce qu'il ne change rien à la méthode.
-    - Ne requiert pas de connaître les tables par cœur, même si en pratique la méthode est lente sans elles.
     - Diviser par un nombre à deux chiffres demande d'estimer chaque chiffre du quotient et vient plus tard.
 requires:
   - dividing-hundreds-tens-and-ones-in-turn
@@ -74,3 +72,4 @@ requires:
   - division-notation
   - multiplication-notation
   - column-subtraction
+  - division-facts

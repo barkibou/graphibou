@@ -44,3 +44,4 @@ notes:
 requires:
   - column-subtraction
   - constant-difference
+  - subtraction-facts-within-twenty

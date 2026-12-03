@@ -37,12 +37,11 @@ notes:
   en:
     - Only covers additions where the ones add up to less than ten. The other case is column-addition-with-carrying.
     - Starts with the ones although the order does not matter here, because carrying needs that order.
-    - Does not require knowing the sums by heart. The method can be read and carried out by a learner who still counts to add two digits.
   fr:
     - Ne couvre que les additions où les unités font moins de dix. L'autre cas se trouve dans column-addition-with-carrying.
     - On commence par les unités bien que l'ordre soit ici sans importance, parce que la retenue demande cet ordre.
-    - Ne requiert pas de connaître les sommes par cœur. La méthode peut être lue et appliquée par un élève qui compte encore pour additionner deux chiffres.
 requires:
   - two-digit-numbers
   - addition-notation
   - adding-tens-and-ones-separately
+  - addition-facts-within-ten

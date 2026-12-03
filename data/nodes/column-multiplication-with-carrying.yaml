@@ -29,11 +29,11 @@ examples:
   en:
     - To find 4 × 24, write 4 under the 4 of 24. For the ones, 4 × 4 = 16, which is one ten and six ones. Write 6 under the line and a small 1 above the 2. For the tens, 4 × 2 = 8, and the carry makes 9. So 4 × 24 = 96.
     - To find 5 × 147, the ones give 5 × 7 = 35, so 5 is written and 3 is carried. For the tens, 5 × 4 = 20, and the carry makes 23, so 3 is written and 2 is carried. For the hundreds, 5 × 1 = 5, and the carry makes 7. So 5 × 147 = 735.
-    - To find 3 × 62, the ones give 3 × 2 = 6. For the tens, 3 × 6 = 18, which is one hundred and eight tens. The number 62 has no hundreds, so the new hundred is written directly under the line, to the left of the 8. So 3 × 62 = 186.
+    - To find 7 × 68, the ones give 7 × 8 = 56, so 6 is written and 5 is carried. For the tens, 7 × 6 = 42, and the carry makes 47, which is four hundreds and seven tens. The number 68 has no hundreds, so the new hundreds are written directly under the line, to the left of the 7. So 7 × 68 = 476.
   fr:
     - Pour trouver 4 × 24, écrire 4 sous le 4 de 24. Pour les unités, 4 × 4 = 16, soit une dizaine et six unités. On écrit 6 sous le trait et un petit 1 au-dessus du 2. Pour les dizaines, 4 × 2 = 8, et la retenue fait 9. Donc 4 × 24 = 96.
     - Pour trouver 5 × 147, les unités donnent 5 × 7 = 35, donc on écrit 5 et on retient 3. Pour les dizaines, 5 × 4 = 20, et la retenue fait 23, donc on écrit 3 et on retient 2. Pour les centaines, 5 × 1 = 5, et la retenue fait 7. Donc 5 × 147 = 735.
-    - Pour trouver 3 × 62, les unités donnent 3 × 2 = 6. Pour les dizaines, 3 × 6 = 18, soit une centaine et huit dizaines. Le nombre 62 n'a pas de centaines, donc la nouvelle centaine s'écrit directement sous le trait, à gauche du 8. Donc 3 × 62 = 186.
+    - Pour trouver 7 × 68, les unités donnent 7 × 8 = 56, donc on écrit 6 et on retient 5. Pour les dizaines, 7 × 6 = 42, et la retenue fait 47, soit quatre centaines et sept dizaines. Le nombre 68 n'a pas de centaines, donc les nouvelles centaines s'écrivent directement sous le trait, à gauche du 7. Donc 7 × 68 = 476.
 notes:
   en:
     - Unlike in addition, the carry can be any digit up to eight, not only 1.
@@ -46,3 +46,4 @@ notes:
 requires:
   - column-multiplication
   - exchanging-tens-and-hundreds
+  - times-tables-6-to-9
