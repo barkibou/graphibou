@@ -1,0 +1,56 @@
+label:
+  en: Simplifying a fraction
+  fr: Simplifier une fraction
+aliases:
+  en:
+    - Reducing a fraction
+    - Simplest form
+    - Lowest terms
+  fr:
+    - Réduire une fraction
+    - Fraction irréductible
+topics:
+  - fractions
+  - multiples-and-divisors
+flags:
+  - milestone
+description:
+  en: >
+    Dividing the numerator and the denominator of a fraction by a common
+    divisor gives an equal fraction written with smaller numbers. It undoes
+    the cutting of each part into smaller parts: the parts are put back
+    together in groups of the same size. When the two numbers have no
+    common divisor left but 1, the fraction is in its simplest form.
+    Dividing by the greatest common divisor gets there in one step.
+  fr: >
+    Diviser le numérateur et le dénominateur d'une fraction par un diviseur
+    commun donne une fraction égale écrite avec des nombres plus petits.
+    Cela défait le découpage de chaque part en parts plus petites : on
+    regroupe les parts par paquets de même taille. Quand les deux nombres
+    n'ont plus d'autre diviseur commun que 1, la fraction est irréductible.
+    Diviser par le plus grand diviseur commun y mène en une seule étape.
+examples:
+  en:
+    - In 6/8, both 6 and 8 can be divided by 2, which gives 3 and 4. So 6/8 = 3/4, and six eighths put together two by two make three quarters.
+    - In 12/18, dividing both numbers by 2 gives 6/9, and dividing both again by 3 gives 2/3. Dividing straight away by 6, their greatest common divisor, gives 2/3 in one step.
+    - 10/15 = 2/3, dividing both numbers by 5.
+    - 4/9 cannot be simplified, because 4 and 9 have no common divisor but 1.
+  fr:
+    - Dans 6/8, on peut diviser 6 et 8 par 2, ce qui donne 3 et 4. Donc 6/8 = 3/4, et six huitièmes regroupés deux par deux font trois quarts.
+    - Dans 12/18, diviser les deux nombres par 2 donne 6/9, et les diviser encore par 3 donne 2/3. Diviser tout de suite par 6, leur plus grand diviseur commun, donne 2/3 en une seule étape.
+    - 10/15 = 2/3, en divisant les deux nombres par 5.
+    - 4/9 ne peut pas être simplifiée, parce que 4 et 9 n'ont pas d'autre diviseur commun que 1.
+notes:
+  en:
+    - The reverse of equal-fractions-in-writing, which only multiplies.
+    - The quotients are given as known, which is why this node requires division-facts.
+    - Simplifying does not make the fraction smaller. Only its numbers are smaller, and the amount is the same.
+  fr:
+    - C'est l'inverse de equal-fractions-in-writing, qui ne fait que multiplier.
+    - Les quotients sont donnés comme connus, c'est pourquoi ce nœud requiert division-facts.
+    - Simplifier ne rend pas la fraction plus petite. Seuls ses nombres sont plus petits, et la quantité est la même.
+requires:
+  - equal-fractions-in-writing
+  - common-divisors
+  - division-facts
+  - two-digit-numbers

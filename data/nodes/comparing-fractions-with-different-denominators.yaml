@@ -1,0 +1,39 @@
+label:
+  en: Comparing fractions with different denominators
+  fr: Comparer des fractions de dénominateurs différents
+aliases:
+  en:
+    - Comparing any two fractions
+  fr:
+    - Comparer deux fractions quelconques
+topics:
+  - fractions
+  - order
+description:
+  en: >
+    Two fractions with different denominators cannot be compared by their
+    numbers as they stand, since their parts are not of the same size. They
+    are first given the same denominator. The one with the larger numerator
+    is then the larger.
+  fr: >
+    Deux fractions de dénominateurs différents ne peuvent pas se comparer
+    telles quelles par leurs nombres, puisque leurs parts n'ont pas la même
+    taille. On les met d'abord au même dénominateur. Celle qui a le plus
+    grand numérateur est alors la plus grande.
+examples:
+  en:
+    - To compare 2/3 and 3/4, write them as 8/12 and 9/12. Nine twelfths is more than eight twelfths, so 3/4 is larger than 2/3.
+    - To compare 3/4 and 5/8, write 3/4 as 6/8. Six eighths is more than five eighths, so 3/4 is larger than 5/8, although 5 and 8 are the larger numbers.
+    - 5/6 is larger than 3/4, since they are 10/12 and 9/12.
+  fr:
+    - Pour comparer 2/3 et 3/4, les écrire 8/12 et 9/12. Neuf douzièmes, c'est plus que huit douzièmes, donc 3/4 est plus grand que 2/3.
+    - Pour comparer 3/4 et 5/8, écrire 3/4 sous la forme 6/8. Six huitièmes, c'est plus que cinq huitièmes, donc 3/4 est plus grand que 5/8, bien que 5 et 8 soient les plus grands nombres.
+    - 5/6 est plus grand que 3/4, puisque ce sont 10/12 et 9/12.
+notes:
+  en:
+    - Other ways are often quicker, such as comparing both fractions with one half or with one, or using the size of the parts, as in comparing-unit-fractions, when the numerators are the same. This node gives the way that always works.
+  fr:
+    - D'autres moyens sont souvent plus rapides, comme comparer les deux fractions à un demi ou à un, ou s'appuyer sur la taille des parts, comme dans comparing-unit-fractions, quand les numérateurs sont les mêmes. Ce nœud donne le moyen qui marche toujours.
+requires:
+  - common-denominator
+  - comparing-fractions-with-the-same-denominator

@@ -1,0 +1,45 @@
+label:
+  en: Multiplying a fraction by a whole number
+  fr: Multiplier une fraction par un nombre entier
+aliases:
+  en:
+    - A whole number times a fraction
+  fr:
+    - Un entier fois une fraction
+topics:
+  - fractions
+  - multiplication
+description:
+  en: >
+    Three times two fifths is two fifths taken three times, which is two
+    fifths plus two fifths plus two fifths. The parts are counted like
+    objects: three times two parts are six parts, and they are still
+    fifths. So only the number of parts is multiplied, and the size of the
+    parts does not change.
+  fr: >
+    Trois fois deux cinquièmes, c'est deux cinquièmes pris trois fois,
+    soit deux cinquièmes plus deux cinquièmes plus deux cinquièmes. Les
+    parts se comptent comme des objets : trois fois deux parts font six
+    parts, et ce sont toujours des cinquièmes. On ne multiplie donc que le
+    nombre de parts, et la taille des parts ne change pas.
+examples:
+  en:
+    - Three children each eat two fifths of a cake. Together they eat six fifths, which is one whole cake and one fifth more. Three times two fifths is six fifths.
+    - Two times three eighths is six eighths.
+    - Four times one quarter is four quarters, which is one whole.
+  fr:
+    - Trois enfants mangent chacun deux cinquièmes de gâteau. Ensemble ils mangent six cinquièmes, soit un gâteau entier et encore un cinquième. Trois fois deux cinquièmes font six cinquièmes.
+    - Deux fois trois huitièmes font six huitièmes.
+    - Quatre fois un quart font quatre quarts, soit une unité.
+notes:
+  en:
+    - Once fractions are written, the usual mistake is to multiply the denominator too, which gives an equal fraction and not three times as much.
+    - Kept free of written signs. In writing it is 3 × 2/5 = 6/5.
+    - Multiplying two fractions together is a different idea and comes later.
+  fr:
+    - Une fois les fractions écrites, l'erreur habituelle est de multiplier aussi le dénominateur, ce qui donne une fraction égale et non trois fois plus.
+    - N'utilise aucun signe écrit. Par écrit cela donne 3 × 2/5 = 6/5.
+    - Multiplier deux fractions entre elles est une autre idée et vient plus tard.
+requires:
+  - adding-fractions-with-the-same-denominator
+  - multiplication

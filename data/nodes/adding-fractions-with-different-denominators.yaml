@@ -1,0 +1,48 @@
+label:
+  en: Adding fractions with different denominators
+  fr: Additionner des fractions de dénominateurs différents
+aliases:
+  en:
+    - Adding unlike fractions
+    - Adding any two fractions
+  fr:
+    - Additionner deux fractions quelconques
+topics:
+  - fractions
+  - addition
+flags:
+  - milestone
+description:
+  en: >
+    Fractions can only be added when their parts are of the same size. Two
+    fractions with different denominators are therefore first given the
+    same denominator. Their numerators are then added, and the denominator
+    is kept.
+  fr: >
+    On ne peut additionner des fractions que si leurs parts ont la même
+    taille. Deux fractions de dénominateurs différents sont donc d'abord
+    mises au même dénominateur. On additionne ensuite leurs numérateurs, et
+    on garde le dénominateur.
+examples:
+  en:
+    - To find 3/4 + 1/8, write 3/4 as 6/8. Six eighths plus one eighth is seven eighths, so 3/4 + 1/8 = 6/8 + 1/8 = 7/8.
+    - 2/3 + 1/6 = 4/6 + 1/6 = 5/6.
+    - To find 2/3 + 3/4, write the two fractions as 8/12 and 9/12. Since 8 + 9 = 17, 2/3 + 3/4 = 17/12, which is more than one whole.
+  fr:
+    - Pour trouver 3/4 + 1/8, écrire 3/4 sous la forme 6/8. Six huitièmes plus un huitième font sept huitièmes, donc 3/4 + 1/8 = 6/8 + 1/8 = 7/8.
+    - 2/3 + 1/6 = 4/6 + 1/6 = 5/6.
+    - Pour trouver 2/3 + 3/4, écrire les deux fractions 8/12 et 9/12. Comme 8 + 9 = 17, 2/3 + 3/4 = 17/12, ce qui dépasse une unité.
+notes:
+  en:
+    - Adding the numerators together and the denominators together is the usual mistake. It would make 1/2 + 1/2 equal to 2/4, which is one half again.
+    - The sums of the numerators are given as known, which is why this node requires addition-facts-within-twenty.
+    - The result is not simplified here. That is a separate step, in simplifying-fractions.
+  fr:
+    - Additionner les numérateurs entre eux et les dénominateurs entre eux est l'erreur habituelle. Elle donnerait 2/4 pour 1/2 + 1/2, c'est-à-dire encore un demi.
+    - Les sommes des numérateurs sont données comme connues, c'est pourquoi ce nœud requiert addition-facts-within-twenty.
+    - Le résultat n'est pas simplifié ici. C'est une étape à part, dans simplifying-fractions.
+requires:
+  - common-denominator
+  - adding-fractions-with-the-same-denominator
+  - addition-notation
+  - addition-facts-within-twenty

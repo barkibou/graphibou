@@ -1,0 +1,47 @@
+label:
+  en: Giving two fractions the same denominator
+  fr: Mettre deux fractions au même dénominateur
+aliases:
+  en:
+    - Common denominator
+    - Lowest common denominator
+  fr:
+    - Dénominateur commun
+    - Réduire au même dénominateur
+topics:
+  - fractions
+  - multiples-and-divisors
+description:
+  en: >
+    Two fractions whose parts differ in size can both be rewritten with
+    parts of the same size. The new denominator has to be a multiple of
+    both denominators, so it is one of their common multiples, and the
+    smallest one keeps the numbers small. Each fraction is then replaced by
+    the equal fraction that has this denominator.
+  fr: >
+    Deux fractions dont les parts n'ont pas la même taille peuvent toutes
+    les deux se réécrire avec des parts de même taille. Le nouveau
+    dénominateur doit être un multiple des deux dénominateurs, c'est donc
+    l'un de leurs multiples communs, et le plus petit garde des nombres
+    petits. On remplace alors chaque fraction par la fraction égale qui a
+    ce dénominateur.
+examples:
+  en:
+    - For 2/3 and 3/4, the smallest common multiple of 3 and 4 is 12. Since 4 × 3 = 12, 2/3 = 8/12, and since 3 × 4 = 12, 3/4 = 9/12.
+    - For 3/4 and 5/8, 8 is already a multiple of 4. Only 3/4 changes, into 6/8.
+    - For 5/6 and 3/4, the denominator 12 is enough, and 5/6 = 10/12 and 3/4 = 9/12. The product 24 would work too, with larger numbers.
+  fr:
+    - Pour 2/3 et 3/4, le plus petit multiple commun à 3 et 4 est 12. Comme 4 × 3 = 12, 2/3 = 8/12, et comme 3 × 4 = 12, 3/4 = 9/12.
+    - Pour 3/4 et 5/8, 8 est déjà un multiple de 4. Seule 3/4 change, et devient 6/8.
+    - Pour 5/6 et 3/4, le dénominateur 12 suffit, et 5/6 = 10/12 et 3/4 = 9/12. Le produit 24 conviendrait aussi, avec des nombres plus grands.
+notes:
+  en:
+    - A step of its own, used alike for comparing, adding and subtracting fractions whose denominators differ.
+    - The examples avoid multiplying by one, so this node does not require multiplying-by-one-and-zero.
+  fr:
+    - C'est une étape à part entière, qui sert de la même façon pour comparer, additionner et soustraire des fractions de dénominateurs différents.
+    - Les exemples évitent de multiplier par un, donc ce nœud ne requiert pas multiplying-by-one-and-zero.
+requires:
+  - equal-fractions-in-writing
+  - common-multiples
+  - two-digit-numbers
