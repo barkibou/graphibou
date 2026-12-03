@@ -1,0 +1,38 @@
+label:
+  en: Multiplying hundreds, tens and ones separately
+  fr: Multiplier séparément les centaines, les dizaines et les unités
+aliases:
+  en:
+    - Multiplying by place value
+  fr:
+    - Multiplier par centaines, dizaines et unités
+topics:
+  - multiplication
+description:
+  en: >
+    To take several times a number made of hundreds, tens and ones, the
+    hundreds, the tens and the ones are each taken that many times. Three
+    times a number with two tens and three ones is a number with six tens
+    and nine ones.
+  fr: >
+    Pour prendre plusieurs fois un nombre fait de centaines, de dizaines et
+    d'unités, on prend autant de fois ses centaines, ses dizaines et ses
+    unités. Trois fois un nombre de deux dizaines et trois unités, c'est un
+    nombre de six dizaines et neuf unités.
+examples:
+  en:
+    - Three children each have twenty-three pencils, in two bundles of ten and three loose pencils. Together they have six bundles and nine loose pencils, so three times twenty-three is sixty-nine.
+    - Two times three hundred and forty-two. Two times three hundreds are six hundreds, two times four tens are eight tens, and two times two ones are four ones. The product is six hundred and eighty-four.
+  fr:
+    - Trois enfants ont chacun vingt-trois crayons, en deux paquets de dix et trois crayons seuls. Ensemble ils ont six paquets et neuf crayons seuls, donc trois fois vingt-trois font soixante-neuf.
+    - Deux fois trois cent quarante-deux. Deux fois trois centaines font six centaines, deux fois quatre dizaines font huit dizaines, et deux fois deux unités font quatre unités. Le produit est six cent quatre-vingt-quatre.
+notes:
+  en:
+    - The ones, the tens and the hundreds each stay below ten in every example. Otherwise a trade is needed, with exchanging-tens-and-hundreds.
+    - Uses no written digits. This is the idea that column-multiplication writes down.
+  fr:
+    - Dans tous les exemples les unités, les dizaines et les centaines restent chacune en dessous de dix. Sinon il faut un échange, avec exchanging-tens-and-hundreds.
+    - N'utilise aucun chiffre écrit. C'est l'idée que column-multiplication met par écrit.
+requires:
+  - distributivity
+  - multiplying-tens

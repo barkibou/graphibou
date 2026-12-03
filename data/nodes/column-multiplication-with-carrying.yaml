@@ -1,0 +1,48 @@
+label:
+  en: Written multiplication with carrying
+  fr: La multiplication posée avec retenue
+aliases:
+  en:
+    - Carrying in multiplication
+  fr:
+    - Retenue dans une multiplication
+kind: strategy
+topics:
+  - multiplication
+flags:
+  - milestone
+description:
+  en: >
+    In a written multiplication, the product of the ones is sometimes ten
+    or more. Its tens are then traded. The ones that are left are written
+    under the line, and the number of tens is written small above the tens
+    digit. It is called the carry, and it is added to the product of the
+    tens. The same is done from the tens to the hundreds.
+  fr: >
+    Dans une multiplication posée, il arrive que le produit des unités
+    fasse dix ou plus. On échange alors ses dizaines. On écrit sous le
+    trait les unités qui restent, et on écrit en petit le nombre de
+    dizaines au-dessus du chiffre des dizaines. On l'appelle la retenue, et
+    on l'ajoute au produit des dizaines. On fait de même des dizaines vers
+    les centaines.
+examples:
+  en:
+    - To find 4 × 24, write 4 under the 4 of 24. For the ones, 4 × 4 = 16, which is one ten and six ones. Write 6 under the line and a small 1 above the 2. For the tens, 4 × 2 = 8, and the carry makes 9. So 4 × 24 = 96.
+    - To find 5 × 147, the ones give 5 × 7 = 35, so 5 is written and 3 is carried. For the tens, 5 × 4 = 20, and the carry makes 23, so 3 is written and 2 is carried. For the hundreds, 5 × 1 = 5, and the carry makes 7. So 5 × 147 = 735.
+    - To find 3 × 62, the ones give 3 × 2 = 6. For the tens, 3 × 6 = 18, which is one hundred and eight tens. The number 62 has no hundreds, so the new hundred is written directly under the line, to the left of the 8. So 3 × 62 = 186.
+  fr:
+    - Pour trouver 4 × 24, écrire 4 sous le 4 de 24. Pour les unités, 4 × 4 = 16, soit une dizaine et six unités. On écrit 6 sous le trait et un petit 1 au-dessus du 2. Pour les dizaines, 4 × 2 = 8, et la retenue fait 9. Donc 4 × 24 = 96.
+    - Pour trouver 5 × 147, les unités donnent 5 × 7 = 35, donc on écrit 5 et on retient 3. Pour les dizaines, 5 × 4 = 20, et la retenue fait 23, donc on écrit 3 et on retient 2. Pour les centaines, 5 × 1 = 5, et la retenue fait 7. Donc 5 × 147 = 735.
+    - Pour trouver 3 × 62, les unités donnent 3 × 2 = 6. Pour les dizaines, 3 × 6 = 18, soit une centaine et huit dizaines. Le nombre 62 n'a pas de centaines, donc la nouvelle centaine s'écrit directement sous le trait, à gauche du 8. Donc 3 × 62 = 186.
+notes:
+  en:
+    - Unlike in addition, the carry can be any digit up to eight, not only 1.
+    - The carry is added after multiplying, never multiplied. Multiplying it too is the usual mistake.
+    - Products stay below one thousand.
+  fr:
+    - Contrairement à l'addition, la retenue peut être n'importe quel chiffre jusqu'à huit, et pas seulement 1.
+    - La retenue s'ajoute après la multiplication, elle ne se multiplie jamais. La multiplier aussi est l'erreur habituelle.
+    - Les produits restent en dessous de mille.
+requires:
+  - column-multiplication
+  - exchanging-tens-and-hundreds

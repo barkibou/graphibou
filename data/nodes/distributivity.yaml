@@ -1,0 +1,48 @@
+label:
+  en: Multiplying a number in parts
+  fr: Multiplier un nombre en le décomposant
+aliases:
+  en:
+    - Distributive property
+    - Distributivity
+    - Splitting a product
+  fr:
+    - Distributivité
+    - Décomposer un produit
+topics:
+  - multiplication
+description:
+  en: >
+    When a number is split into two parts, a product with that number can
+    be found by multiplying each part and adding the two results. Four rows
+    of seven objects can be cut into four rows of five and four rows of
+    two, so four times seven is four times five and four times two put
+    together.
+  fr: >
+    Quand un nombre est décomposé en deux parties, un produit avec ce
+    nombre se trouve en multipliant chaque partie et en réunissant les deux
+    résultats. Quatre lignes de sept objets peuvent être coupées en quatre
+    lignes de cinq et quatre lignes de deux, donc quatre fois sept, c'est
+    quatre fois cinq et quatre fois deux réunis.
+examples:
+  en:
+    - A chocolate bar has four rows of seven squares. Cut down its length, it gives a piece with four rows of five squares and a piece with four rows of two. That is twenty squares and eight squares, so four times seven is twenty-eight.
+    - Two times thirteen. Thirteen is ten and three. Two times ten is twenty and two times three is six, so two times thirteen is twenty-six.
+    - Six plates each hold four biscuits. Five of the plates hold twenty biscuits and the last plate holds four, so six times four is twenty-four.
+  fr:
+    - Une tablette de chocolat a quatre lignes de sept carrés. Coupée dans sa longueur, elle donne un morceau de quatre lignes de cinq carrés et un morceau de quatre lignes de deux. Cela fait vingt carrés et huit carrés, donc quatre fois sept font vingt-huit.
+    - Deux fois treize. Treize, c'est dix et trois. Deux fois dix font vingt et deux fois trois font six, donc deux fois treize font vingt-six.
+    - Six assiettes contiennent chacune quatre biscuits. Cinq des assiettes contiennent vingt biscuits et la dernière en contient quatre, donc six fois quatre font vingt-quatre.
+notes:
+  en:
+    - This is the idea behind every written multiplication, where a number is split into its hundreds, tens and ones.
+    - It is also how a forgotten product of the tables is rebuilt from a neighbour, eight times seven being eight times five and eight times two.
+    - Either number can be split. Splitting the second one, the size of a group, cuts every group in two. Splitting the first one, the number of groups, sets some of the groups aside, as in the third example. Neither needs commutativity-of-multiplication.
+  fr:
+    - C'est l'idée derrière toute multiplication posée, où un nombre est décomposé en centaines, dizaines et unités.
+    - C'est aussi la façon de retrouver un produit oublié des tables à partir d'un voisin, huit fois sept étant huit fois cinq et huit fois deux.
+    - L'un ou l'autre nombre peut être décomposé. Décomposer le second, la taille d'un groupe, coupe chaque groupe en deux. Décomposer le premier, le nombre de groupes, met une partie des groupes de côté, comme dans le troisième exemple. Aucun des deux ne demande commutativity-of-multiplication.
+requires:
+  - multiplication
+  - arrays
+  - grouping-in-tens

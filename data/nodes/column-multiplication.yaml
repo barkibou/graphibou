@@ -1,0 +1,55 @@
+label:
+  en: Written multiplication by a one-digit number
+  fr: La multiplication posée par un nombre à un chiffre
+aliases:
+  en:
+    - Column multiplication
+    - Short multiplication
+  fr:
+    - Multiplication en colonnes
+    - Poser une multiplication
+kind: strategy
+topics:
+  - multiplication
+description:
+  en: >
+    A way to take a two-digit or three-digit number a few times. The large
+    number is written first and the number of times under it, below the
+    ones, with the sign × in front and a line underneath. The ones are
+    multiplied first and the product is written under the line, below the
+    ones. Then the tens are multiplied, then the hundreds, each product
+    being written in its own column. The number under the line is the
+    product.
+  fr: >
+    Une façon de prendre quelques fois un nombre à deux ou trois chiffres.
+    On écrit d'abord le grand nombre, puis le nombre de fois en dessous,
+    sous les unités, avec le signe × devant et un trait en dessous. On
+    multiplie d'abord les unités et on écrit le produit sous le trait, sous
+    les unités. Puis on multiplie les dizaines, puis les centaines, chaque
+    produit s'écrivant dans sa colonne. Le nombre écrit sous le trait est
+    le produit.
+examples:
+  en:
+    - To find 3 × 23, write 3 under the 3 of 23. For the ones, 3 × 3 = 9, so 9 is written under the line on the right. For the tens, 3 × 2 = 6, so 6 is written to its left. The line now has 69 under it, and 3 × 23 = 69.
+    - To find 3 × 312, write 3 under the 2 of 312. For the ones, 3 × 2 = 6. For the tens, 3 × 1 = 3. For the hundreds, 3 × 3 = 9. So 3 × 312 = 936.
+  fr:
+    - Pour trouver 3 × 23, écrire 3 sous le 3 de 23. Pour les unités, 3 × 3 = 9, donc on écrit 9 sous le trait, à droite. Pour les dizaines, 3 × 2 = 6, donc on écrit 6 à sa gauche. Sous le trait on lit 69, et 3 × 23 = 69.
+    - Pour trouver 3 × 312, écrire 3 sous le 2 de 312. Pour les unités, 3 × 2 = 6. Pour les dizaines, 3 × 1 = 3. Pour les centaines, 3 × 3 = 9. Donc 3 × 312 = 936.
+notes:
+  en:
+    - Only covers multiplications where every product of digits is below ten. The other case is column-multiplication-with-carrying.
+    - The product is written 3 × 23, three times twenty-three, so that the method does not require commutativity-of-multiplication. French schools usually write it 23 × 3.
+    - Does not require knowing the times tables by heart, although in practice the method is slow without them.
+    - Requires multiplying-by-one-and-zero because the digits 1 and 0 turn up in the numbers being multiplied, as in the second example. Here they are not a boundary case that the examples could avoid.
+    - Multiplying by a two-digit number needs numbers beyond one thousand and comes later.
+  fr:
+    - Ne couvre que les multiplications où chaque produit de chiffres est inférieur à dix. L'autre cas se trouve dans column-multiplication-with-carrying.
+    - Le produit s'écrit 3 × 23, trois fois vingt-trois, pour que la méthode ne requière pas commutativity-of-multiplication. À l'école en France on l'écrit le plus souvent 23 × 3.
+    - Ne requiert pas de connaître les tables par cœur, même si en pratique la méthode est lente sans elles.
+    - Requiert multiplying-by-one-and-zero parce que les chiffres 1 et 0 apparaissent dans les nombres que l'on multiplie, comme dans le deuxième exemple. Ce n'est pas ici un cas limite que les exemples pourraient éviter.
+    - Multiplier par un nombre à deux chiffres demande des nombres au-delà de mille et vient plus tard.
+requires:
+  - three-digit-numbers
+  - multiplication-notation
+  - multiplying-hundreds-tens-and-ones-separately
+  - multiplying-by-one-and-zero

@@ -1,0 +1,43 @@
+label:
+  en: Multiplying tens and hundreds
+  fr: Multiplier des dizaines et des centaines
+aliases:
+  en:
+    - Multiplying multiples of ten
+  fr:
+    - Multiplier des dizaines entières
+topics:
+  - multiplication
+description:
+  en: >
+    Tens and hundreds can be taken several times in the same way as single
+    objects. Three times two tens are six tens, just as three times two is
+    six. Two tens are twenty and six tens are sixty, so three times twenty
+    is sixty. In the same way three times two hundreds are six hundreds, so
+    three times two hundred is six hundred.
+  fr: >
+    Les dizaines et les centaines se prennent plusieurs fois comme des
+    objets isolés. Trois fois deux dizaines font six dizaines, tout comme
+    trois fois deux font six. Deux dizaines, c'est vingt, et six dizaines,
+    c'est soixante, donc trois fois vingt font soixante. De même trois fois
+    deux centaines font six centaines, donc trois fois deux cents font six
+    cents.
+examples:
+  en:
+    - Three children each have two bundles of ten pencils. That makes six bundles, so three times twenty is sixty.
+    - Two times four tens are eight tens, so two times forty is eighty.
+    - Two times four hundreds are eight hundreds, so two times four hundred is eight hundred.
+  fr:
+    - Trois enfants ont chacun deux paquets de dix crayons. Cela fait six paquets, donc trois fois vingt font soixante.
+    - Deux fois quatre dizaines font huit dizaines, donc deux fois quarante font quatre-vingts.
+    - Deux fois quatre centaines font huit centaines, donc deux fois quatre cents font huit cents.
+notes:
+  en:
+    - The examples give fewer than ten tens and fewer than ten hundreds. When there are ten or more, a trade is needed, with exchanging-tens-and-hundreds.
+    - Multiplying by ten, by twenty or by a hundred is a different idea, needed for multiplying by a two-digit number, and comes later.
+  fr:
+    - Les exemples donnent moins de dix dizaines et moins de dix centaines. Quand il y en a dix ou plus, il faut un échange, avec exchanging-tens-and-hundreds.
+    - Multiplier par dix, par vingt ou par cent est une autre idée, nécessaire pour multiplier par un nombre à deux chiffres, et vient plus tard.
+requires:
+  - multiplication
+  - grouping-in-hundreds
