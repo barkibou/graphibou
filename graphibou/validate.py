@@ -1,6 +1,6 @@
 """Validate the graph: the node files, the topics and the edges."""
 import re
-from typing import Any
+from typing import Any, TypeGuard
 
 import yaml
 
@@ -29,13 +29,44 @@ LANGUAGE_SPECIFIC: dict[str, tuple[str, ...]] = {
     "counting-to-79": ("fr",),
 }
 ID_PATTERN = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+ASCII_MINUS = re.compile(r"\d\s-\s\d")
+ASCII_TIMES = re.compile(r"\d\s[xX]\s\d")
+
+# Written signs and digits in `description` or `examples` that imply a notation prerequisite.
+NOTATION_RULES: tuple[tuple[re.Pattern[str], str, str], ...] = (
+    (re.compile(r"\+"), "addition-notation", "'+'"),
+    (re.compile(r"−"), "subtraction-notation", "'−'"),
+    (re.compile(r"×"), "multiplication-notation", "'×'"),
+    (re.compile(r"÷"), "division-notation", "'÷'"),
+    (re.compile(r"="), "equals-sign", "'='"),
+    (re.compile(r"\b\d+/\d+\b"), "fraction-notation", "a written fraction"),
+    (re.compile(r"\b\d+[.,]\d+\b"), "decimal-notation", "a decimal number"),
+    (re.compile(r"\d"), "digits", "written digits"),
+    (re.compile(r"(?<![.,])\b\d{2}\b"), "two-digit-numbers", "a two-digit number"),
+    (re.compile(r"(?<![.,])\b\d{3}\b"), "three-digit-numbers", "a three-digit number"),
+    (re.compile(r"(?<![.,])\b\d{4}\b"), "four-digit-numbers", "a four-digit number"),
+    (re.compile(r"\b\d{1,3}\s\d{3}\b"), "writing-large-numbers", "a large number written with spaces"),
+)
 
 # Node id -> ids of the nodes it requires.
 Graph = dict[str, list[str]]
+Nodes = dict[str, dict[str, Any]]
 
 
-def is_text(value: object) -> bool:
+def is_text(value: object) -> TypeGuard[str]:
     return isinstance(value, str) and bool(value.strip())
+
+
+def intro_text(data: dict[str, Any], lang: str) -> str:
+    """Return the combined `description` and `examples` of a node in `lang`."""
+    texts: list[str] = []
+    desc = data.get("description")
+    if isinstance(desc, dict) and is_text(desc.get(lang)):
+        texts.append(desc[lang])
+    exs = data.get("examples")
+    if isinstance(exs, dict) and isinstance(exs.get(lang), list):
+        texts.extend(e for e in exs[lang] if is_text(e))
+    return " ".join(texts)
 
 
 def check_fields(data: dict[str, Any], languages: tuple[str, ...], topics: set[str]) -> list[str]:
@@ -74,6 +105,24 @@ def check_fields(data: dict[str, Any], languages: tuple[str, ...], topics: set[s
                 problems.append(f"'{field}' has unknown language '{lang}'")
             elif not isinstance(entry, list) or not entry or not all(is_text(e) for e in entry):
                 problems.append(f"'{field}.{lang}' must be a non-empty list of texts")
+    # Aliases should not duplicate the node's own label.
+    labels = data.get("label")
+    aliases = data.get("aliases")
+    if isinstance(labels, dict) and isinstance(aliases, dict):
+        for lang, entry in aliases.items():
+            label = labels.get(lang)
+            if is_text(label) and isinstance(entry, list):
+                low = label.strip().lower()
+                for alias in entry:
+                    if is_text(alias) and alias.strip().lower() == low:
+                        problems.append(f"'aliases.{lang}' duplicates the label '{label}'")
+    # Operator typography in description and examples.
+    for lang in languages:
+        combined = intro_text(data, lang)
+        if ASCII_MINUS.search(combined):
+            problems.append(f"'{lang}' uses ASCII '-' between digits; use '−'")
+        if ASCII_TIMES.search(combined):
+            problems.append(f"'{lang}' uses 'x' between digits; use '×'")
     if "kind" in data and data["kind"] not in KINDS:
         problems.append(f"'kind' must be one of {', '.join(KINDS)}, or left out")
     flags = data.get("flags")
@@ -121,15 +170,15 @@ def load_topics() -> tuple[set[str], list[str]]:
     return {str(topic) for topic in data}, errors
 
 
-def load_graph(topics: set[str]) -> tuple[Graph, set[str], set[str], list[str]]:
+def load_graph(topics: set[str]) -> tuple[Graph, Nodes, set[str], list[str]]:
     """Read every node file.
 
-    Return the graph, the topics used by at least one node, the nodes flagged
-    as culture, and the problems found in the files.
+    Return the graph, the parsed node dicts, the topics used by at least one
+    node, and the problems found in the files.
     """
     graph: Graph = {}
+    nodes: Nodes = {}
     used_topics: set[str] = set()
-    culture: set[str] = set()
     errors: list[str] = []
     for path in sorted(NODES_DIR.glob("*")):
         node_id = path.stem
@@ -146,6 +195,7 @@ def load_graph(topics: set[str]) -> tuple[Graph, set[str], set[str], list[str]]:
         if not isinstance(data, dict):
             errors.append(f"{path.name}: must be a mapping of fields")
             continue
+        nodes[node_id] = data
         for field in sorted(set(data) - set(FIELDS) - set(OPTIONAL_FIELDS)):
             errors.append(f"{path.name}: unknown field '{field}'")
         languages = LANGUAGE_SPECIFIC.get(node_id, LANGUAGES)
@@ -153,9 +203,6 @@ def load_graph(topics: set[str]) -> tuple[Graph, set[str], set[str], list[str]]:
         tagged = data.get("topics")
         if isinstance(tagged, list):
             used_topics.update(t for t in tagged if isinstance(t, str))
-        flags = data.get("flags")
-        if isinstance(flags, list) and "culture" in flags:
-            culture.add(node_id)
         requires = data.get("requires")
         if isinstance(requires, list) and all(isinstance(r, str) for r in requires):
             graph[node_id] = requires
@@ -166,7 +213,7 @@ def load_graph(topics: set[str]) -> tuple[Graph, set[str], set[str], list[str]]:
             errors.append(f"LANGUAGE_SPECIFIC lists '{node_id}', which has no node file")
         if not languages or set(languages) - set(LANGUAGES) or set(languages) == set(LANGUAGES):
             errors.append(f"LANGUAGE_SPECIFIC['{node_id}'] must be a strict, non-empty subset of {LANGUAGES}")
-    return graph, used_topics, culture, errors
+    return graph, nodes, used_topics, errors
 
 
 def find_cycle(graph: Graph) -> list[str] | None:
@@ -209,8 +256,11 @@ def ancestors_of(graph: Graph) -> dict[str, set[str]]:
     return ancestors
 
 
-def check_graph(graph: Graph) -> list[str]:
-    """Return the problems with the edges: unknown references, cycles, redundant edges."""
+def check_graph(graph: Graph) -> tuple[dict[str, set[str]] | None, list[str]]:
+    """Return ancestors (or None if broken/cyclic) and problems with the edges.
+
+    Checks unknown references, cycles, redundant edges, and isolated nodes.
+    """
     errors: list[str] = []
     for node_id, requires in graph.items():
         for req in requires:
@@ -219,11 +269,11 @@ def check_graph(graph: Graph) -> list[str]:
             elif req not in graph:
                 errors.append(f"{node_id}: requires unknown node '{req}'")
     if errors:
-        return errors
+        return None, errors
 
     cycle = find_cycle(graph)
     if cycle:
-        return ["cycle: " + " -> ".join(cycle)]
+        return None, ["cycle: " + " -> ".join(cycle)]
 
     ancestors = ancestors_of(graph)
     for node_id, requires in graph.items():
@@ -231,11 +281,16 @@ def check_graph(graph: Graph) -> list[str]:
             via = [other for other in requires if other != req and req in ancestors[other]]
             if via:
                 errors.append(f"{node_id}: '{req}' is redundant, already required through '{via[0]}'")
-    return errors
+    required_by = {req for requires in graph.values() for req in requires}
+    for node_id, requires in graph.items():
+        if not requires and node_id not in required_by:
+            errors.append(f"{node_id}: isolated node (requires nothing and is required by nothing)")
+    return ancestors, errors
 
 
-def check_culture(graph: Graph, culture: set[str]) -> list[str]:
+def check_culture(graph: Graph, nodes: Nodes) -> list[str]:
     """Return the nodes that require a culture node without being one themselves."""
+    culture = {n for n, d in nodes.items() if isinstance(d.get("flags"), list) and "culture" in d["flags"]}
     return [
         f"{node_id}: requires '{req}', which is flagged as culture, without being flagged as culture itself"
         for node_id, requires in graph.items()
@@ -245,15 +300,76 @@ def check_culture(graph: Graph, culture: set[str]) -> list[str]:
     ]
 
 
+def check_strategies(graph: Graph, nodes: Nodes) -> list[str]:
+    """Return the non-strategy nodes that require a strategy node."""
+    strategies = {n for n, d in nodes.items() if d.get("kind") == "strategy"}
+    return [
+        f"{node_id}: requires '{req}', which is a strategy, without being a strategy itself"
+        for node_id, requires in graph.items()
+        if node_id not in strategies
+        for req in requires
+        if req in strategies
+    ]
+
+
+def check_labels(nodes: Nodes) -> list[str]:
+    """Return duplicate labels across nodes in the same language."""
+    errors: list[str] = []
+    for lang in LANGUAGES:
+        seen: dict[str, str] = {}
+        for node_id, data in nodes.items():
+            labels = data.get("label")
+            if not isinstance(labels, dict) or not is_text(labels.get(lang)):
+                continue
+            key = labels[lang].strip().lower()
+            if key in seen:
+                errors.append(f"{node_id}: duplicate {lang} label '{labels[lang]}' (same as '{seen[key]}')")
+            else:
+                seen[key] = node_id
+    return errors
+
+
+def check_notation(graph: Graph, nodes: Nodes, ancestors: dict[str, set[str]]) -> list[str]:
+    """Check that written signs and digits in description/examples have their notation prerequisite."""
+    missing = [
+        f"NOTATION_RULES lists '{req_node}', which has no node file"
+        for _, req_node, _ in NOTATION_RULES
+        if req_node not in graph
+    ]
+    if missing:
+        return missing
+    errors: list[str] = []
+    for node_id in graph:
+        data = nodes.get(node_id)
+        if not data:
+            continue
+        combined = " ".join(intro_text(data, lang) for lang in LANGUAGES)
+        for pattern, req_node, what in NOTATION_RULES:
+            if node_id != req_node and req_node not in ancestors[node_id]:
+                if pattern.search(combined):
+                    errors.append(f"{node_id}: uses {what} without requiring '{req_node}'")
+    return errors
+
+
 def main() -> int:
     topics, topic_errors = load_topics()
-    graph, used_topics, culture, file_errors = load_graph(topics)
+    graph, nodes, used_topics, file_errors = load_graph(topics)
     unused_errors = [
         f"{TOPICS_FILE.name}: topic '{topic}' is not used by any node"
         for topic in sorted(topics - used_topics)
     ]
-    graph_errors = check_graph(graph) + check_culture(graph, culture)
-    errors = topic_errors + unused_errors + file_errors + graph_errors
+    ancestors, edge_errors = check_graph(graph)
+    notation_errors = check_notation(graph, nodes, ancestors) if ancestors is not None else []
+    errors = (
+        topic_errors
+        + unused_errors
+        + file_errors
+        + edge_errors
+        + check_culture(graph, nodes)
+        + check_strategies(graph, nodes)
+        + check_labels(nodes)
+        + notation_errors
+    )
     if errors:
         print("\n".join(errors))
         print(f"\n{len(errors)} problem(s) found")

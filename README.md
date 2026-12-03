@@ -135,7 +135,7 @@ build on an idea introduced by another node:
 
 - `notation`: a way of writing it, such as the sign + for addition.
 - `strategy`: one way of carrying it out among others, such as adding by
-  counting on.
+  counting on. A node that is not a strategy cannot require one.
 
 A kind says what sort of node this is, where a topic says what it is about.
 Like topics, kinds never create a dependency.
@@ -177,8 +177,9 @@ The tools are a small Python package, `graphibou`, run with
 [uv](https://docs.astral.sh/uv/), which installs what is needed on the first
 run.
 
-Check the graph (fields, languages, kinds, topics, flags, unknown references, cycles,
-redundant edges):
+Check the graph (fields, languages, kinds, topics, flags, duplicate labels,
+operator typography, unknown references, cycles, redundant edges, isolated
+nodes, strategy/culture rules, and written notation prerequisites):
 
 ```
 uv run graphibou validate
