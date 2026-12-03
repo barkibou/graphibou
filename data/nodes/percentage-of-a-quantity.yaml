@@ -39,10 +39,10 @@ examples:
     - Une école a 300 élèves et 4 % d'entre eux sont absents. Un pour cent de 300, c'est 3, donc 4 %, c'est quatre fois 3, soit 12 élèves.
 notes:
   en:
-    - The examples keep to numbers where the part is found in the head. In general the number is multiplied by the percentage written as a decimal number, 30% of 45 being 0.3 × 45. That is left to a later node.
+    - The examples keep to numbers where the part is found in the head. In general the number is multiplied by the percentage written as a decimal number, 30% of 45 being 0.3 × 45. That is in percentage-as-a-multiplier.
     - The common mistake is to take the percentage for an amount, and to answer 30 for 30% of 200.
   fr:
-    - Les exemples s'en tiennent à des nombres où la partie se trouve de tête. En général on multiplie le nombre par le pourcentage écrit en nombre décimal, 30 % de 45 étant 0,3 × 45. Cela est laissé à un nœud ultérieur.
+    - Les exemples s'en tiennent à des nombres où la partie se trouve de tête. En général on multiplie le nombre par le pourcentage écrit en nombre décimal, 30 % de 45 étant 0,3 × 45. Cela se trouve dans percentage-as-a-multiplier.
     - L'erreur courante est de prendre le pourcentage pour une quantité, et de répondre 30 pour 30 % de 200.
 requires:
   - percentages-as-fractions-and-decimals

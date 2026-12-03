@@ -40,12 +40,12 @@ notes:
   en:
     - The examples keep each line to additions and subtractions, or to multiplications and divisions, so that the only rule needed outside the brackets is calculating-from-left-to-right. Lines that mix the two kinds are in multiplication-before-addition.
     - A bracket can hold another bracket, and the innermost one is then worked out first. No example goes that far here.
-    - That 10 − (4 + 3) is also 10 − 4 − 3 is a property of subtraction, left to a later node.
+    - That 10 − (4 + 3) is also 10 − 4 − 3 is a property of subtraction, which is in subtracting-a-sum.
     - Called parentheses in American English, where brackets means the square ones.
   fr:
     - Les exemples s'en tiennent, sur chaque ligne, aux additions et soustractions ou aux multiplications et divisions, pour que la seule règle nécessaire hors des parenthèses soit calculating-from-left-to-right. Les lignes qui mêlent les deux sortes sont dans multiplication-before-addition.
     - Une parenthèse peut en contenir une autre, et la plus intérieure est alors effectuée en premier. Aucun exemple ne va jusque-là ici.
-    - Que 10 − (4 + 3) soit aussi 10 − 4 − 3 est une propriété de la soustraction, laissée à un nœud ultérieur.
+    - Que 10 − (4 + 3) soit aussi 10 − 4 − 3 est une propriété de la soustraction, qui se trouve dans subtracting-a-sum.
     - Appelées parentheses en anglais américain, où brackets désigne les crochets.
 requires:
   - calculating-from-left-to-right

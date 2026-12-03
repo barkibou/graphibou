@@ -4,6 +4,7 @@ label:
 aliases:
   en:
     - GCD by prime factorisation
+    - GCD by prime factorization
     - Greatest common factor from prime factors
   fr:
     - PGCD par décomposition en facteurs premiers
@@ -41,10 +42,10 @@ examples:
 notes:
   en:
     - A strategy, since listing the divisors, as in common-divisors, finds the same number. This way pays off with larger numbers.
-    - The smallest common multiple can be read from the same writings, by taking each prime factor as many times as it appears in the number that has it most. That is left to a later node.
+    - The smallest common multiple can be read from the same writings, by taking each prime factor as many times as it appears in the number that has it most. That is in common-multiples-from-prime-factors.
   fr:
     - C'est une stratégie, puisque la liste des diviseurs, comme dans common-divisors, donne le même nombre. Cette façon devient avantageuse avec des nombres plus grands.
-    - Le plus petit multiple commun se lit dans les mêmes écritures, en prenant chaque facteur premier autant de fois qu'il figure dans le nombre qui l'a le plus. Cela est laissé à un nœud ultérieur.
+    - Le plus petit multiple commun se lit dans les mêmes écritures, en prenant chaque facteur premier autant de fois qu'il figure dans le nombre qui l'a le plus. Cela se trouve dans common-multiples-from-prime-factors.
 requires:
   - prime-factors
   - common-divisors

@@ -1,0 +1,51 @@
+label:
+  en: Simplifying a fraction with prime factors
+  fr: Simplifier une fraction avec les facteurs premiers
+aliases:
+  en:
+    - Cancelling common factors
+    - Canceling common factors
+  fr:
+    - Simplifier par décomposition en facteurs premiers
+    - Rendre une fraction irréductible
+kind: strategy
+topics:
+  - fractions
+  - multiples-and-divisors
+description:
+  en: >
+    A way to bring a fraction to its simplest form in one go. The numerator
+    and the denominator are written as products of primes. Every prime
+    factor that appears in both is taken out of both, once for each time it
+    is shared. What is left of each product gives the simplest fraction.
+    When nothing is shared, the fraction cannot be simplified.
+  fr: >
+    Une façon d'amener une fraction à sa forme la plus simple en une seule
+    fois. On écrit le numérateur et le dénominateur comme des produits de
+    nombres premiers. Chaque facteur premier présent dans les deux est
+    retiré des deux, une fois pour chaque fois qu'il est partagé. Ce qui
+    reste de chaque produit donne la fraction la plus simple. Quand rien
+    n'est partagé, la fraction ne peut pas être simplifiée.
+examples:
+  en:
+    - To simplify 12/18, write 12 = 2 × 2 × 3 and 18 = 2 × 3 × 3. One 2 and one 3 are in both. Taken out, they leave 2 and 3, so 12/18 = 2/3.
+    - To simplify 15/20, write 15 = 3 × 5 and 20 = 2 × 2 × 5. The 5 is in both. Taken out, it leaves 3 and 2 × 2, so 15/20 = 3/4.
+    - To simplify 24/36, write 24 = 2 × 2 × 2 × 3 and 36 = 2 × 2 × 3 × 3. Two 2s and one 3 are in both. Taken out, they leave 2 and 3, so 24/36 = 2/3.
+    - 9 = 3 × 3 and 10 = 2 × 5 share no prime factor, so 9/10 is already in its simplest form.
+  fr:
+    - Pour simplifier 12/18, on écrit 12 = 2 × 2 × 3 et 18 = 2 × 3 × 3. Un 2 et un 3 sont dans les deux. Une fois retirés, il reste 2 et 3, donc 12/18 = 2/3.
+    - Pour simplifier 15/20, on écrit 15 = 3 × 5 et 20 = 2 × 2 × 5. Le 5 est dans les deux. Une fois retiré, il reste 3 et 2 × 2, donc 15/20 = 3/4.
+    - Pour simplifier 24/36, on écrit 24 = 2 × 2 × 2 × 3 et 36 = 2 × 2 × 3 × 3. Deux 2 et un 3 sont dans les deux. Une fois retirés, il reste 2 et 3, donc 24/36 = 2/3.
+    - 9 = 3 × 3 et 10 = 2 × 5 n'ont aucun facteur premier en commun, donc 9/10 est déjà sous sa forme la plus simple.
+notes:
+  en:
+    - A strategy, since dividing both numbers by a common divisor again and again, as in simplifying-fractions, reaches the same fraction.
+    - The factors taken out multiply to the greatest common divisor of the two numbers, which is why one step is enough.
+    - The two products are written on separate lines of text and not as one fraction, which would need brackets or a long fraction bar.
+  fr:
+    - C'est une stratégie, puisque diviser les deux nombres par un diviseur commun, encore et encore, comme dans simplifying-fractions, mène à la même fraction.
+    - Le produit des facteurs retirés est le plus grand diviseur commun aux deux nombres, et c'est pourquoi une seule étape suffit.
+    - Les deux produits sont écrits séparément dans le texte et non sous la forme d'une seule fraction, qui demanderait des parenthèses ou une longue barre de fraction.
+requires:
+  - prime-factors
+  - simplifying-fractions

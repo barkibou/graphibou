@@ -1,0 +1,52 @@
+label:
+  en: A constant of proportionality that is not a whole number
+  fr: Un coefficient de proportionnalité qui n'est pas entier
+aliases:
+  en:
+    - Fractional constant of proportionality
+    - Decimal constant of proportionality
+  fr:
+    - Coefficient de proportionnalité décimal
+    - Coefficient de proportionnalité fractionnaire
+topics:
+  - proportionality
+  - fractions
+  - decimals
+description:
+  en: >
+    The constant of proportionality is the quotient of two values that go
+    together, and this quotient is often not a whole number. It is then
+    written as a fraction or as a decimal number, and the values are
+    multiplied by it in the same way. A constant smaller than one gives
+    values smaller than those it multiplies.
+  fr: >
+    Le coefficient de proportionnalité est le quotient de deux valeurs qui
+    vont ensemble, et ce quotient n'est souvent pas un nombre entier. On
+    l'écrit alors sous forme de fraction ou de nombre décimal, et l'on
+    multiplie les valeurs par ce nombre de la même façon. Un coefficient
+    plus petit que un donne des valeurs plus petites que celles qu'il
+    multiplie.
+examples:
+  en:
+    - A recipe uses 3 spoons of flour for 2 spoons of sugar. The constant from sugar to flour is 3 ÷ 2 = 1.5, which is also 3/2.
+    - With 4 spoons of sugar, the flour is 1.5 × 4, once 4 and half of 4, which is 6 spoons. With 20 spoons of sugar it is 1.5 × 20 = 30 spoons.
+    - The other way, from flour to sugar, the constant is 2 ÷ 3, which is 2/3. With 6 spoons of flour, the sugar is two thirds of 6, which is 4 spoons.
+    - One step of a child is half as long as one step of a giant. The constant from the child's steps to the giant's is 0.5, so 10 steps of the child are as long as 0.5 × 10 = 5 steps of the giant.
+  fr:
+    - Une recette demande 3 cuillères de farine pour 2 cuillères de sucre. Le coefficient qui fait passer du sucre à la farine est 3 ÷ 2 = 1,5, qui est aussi 3/2.
+    - Avec 4 cuillères de sucre, la farine est 1,5 × 4, une fois 4 et la moitié de 4, soit 6 cuillères. Avec 20 cuillères de sucre, c'est 1,5 × 20 = 30 cuillères.
+    - Dans l'autre sens, de la farine au sucre, le coefficient est 2 ÷ 3, soit 2/3. Avec 6 cuillères de farine, le sucre est les deux tiers de 6, soit 4 cuillères.
+    - Un pas d'enfant est deux fois moins long qu'un pas de géant. Le coefficient qui fait passer des pas de l'enfant à ceux du géant est 0,5, donc 10 pas de l'enfant sont aussi longs que 0,5 × 10 = 5 pas du géant.
+notes:
+  en:
+    - The constant is written first here, as the number of times, following the order of the graph and of multiplying-by-a-decimal.
+    - The constant 2/3 has no exact decimal writing, which is why fractions are needed and decimals are not enough.
+    - The two constants of a situation, one for each direction, are reciprocals of one another.
+  fr:
+    - Le coefficient est ici écrit en premier, comme le nombre de fois, selon l'ordre du graphe et de multiplying-by-a-decimal.
+    - Le coefficient 2/3 n'a pas d'écriture décimale exacte, et c'est pourquoi les fractions sont nécessaires et les décimaux ne suffisent pas.
+    - Les deux coefficients d'une situation, un pour chaque sens, sont inverses l'un de l'autre.
+requires:
+  - constant-of-proportionality
+  - multiplying-by-a-decimal
+  - fractions-as-decimals-by-division

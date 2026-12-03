@@ -37,11 +37,11 @@ notes:
   en:
     - Free of signs. The sign % is in percent-sign.
     - A percentage is a fraction with a fixed denominator, which makes shares of different wholes easy to compare. That use is in finding-a-percentage.
-    - Percentages above a hundred, and rises and falls given in per cent, are left to later nodes.
+    - Percentages above a hundred appear in percentage-as-a-multiplier. Rises and falls given in per cent are left to later nodes.
   fr:
     - Sans signes. Le signe % se trouve dans percent-sign.
     - Un pourcentage est une fraction dont le dénominateur est fixé, ce qui rend faciles à comparer des parts de touts différents. Cet usage se trouve dans finding-a-percentage.
-    - Les pourcentages au-dessus de cent, et les hausses et les baisses données en pour cent, sont laissés à des nœuds ultérieurs.
+    - Les pourcentages au-dessus de cent apparaissent dans percentage-as-a-multiplier. Les hausses et les baisses données en pour cent sont laissées à des nœuds ultérieurs.
 requires:
   - proportional-quantities
   - tenths-and-hundredths

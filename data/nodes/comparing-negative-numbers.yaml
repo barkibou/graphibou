@@ -38,10 +38,10 @@ notes:
   en:
     - The trap is to compare the digits and to say that −5 is larger than −2 because 5 is larger than 2. Among negative numbers the order of the digits is turned round.
     - Not flagged as a leap. The change is the one of negative-numbers, a number being a position and no longer an amount, and this node follows it on the same line.
-    - Written in words, since the signs < and > have no node yet.
+    - Written in words, so that this node does not require inequality-signs.
   fr:
     - Le piège est de comparer les chiffres et de dire que −5 est plus grand que −2 parce que 5 est plus grand que 2. Parmi les nombres négatifs, l'ordre des chiffres est retourné.
     - Non marqué comme saut conceptuel. Le changement est celui de negative-numbers, un nombre étant une position et non plus une quantité, et ce nœud le suit sur la même ligne.
-    - Écrit en mots, puisque les signes < et > n'ont pas encore de nœud.
+    - Écrit en mots, pour que ce nœud ne requière pas inequality-signs.
 requires:
   - negative-number-notation

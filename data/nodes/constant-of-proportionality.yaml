@@ -39,11 +39,11 @@ examples:
 notes:
   en:
     - In a proportionality table it is the number that leads from the first row to the second, the same for every column.
-    - The examples keep to whole constants. The constant can be a fraction or a decimal number, as with the eggs for pancakes, where it is a third. That is left to a later node.
+    - The examples keep to whole constants. The constant can be a fraction or a decimal number, as with the eggs for pancakes, where it is a third. That is in non-whole-constant-of-proportionality.
     - The product is written with the constant in second place, against the usual order of the graph, because the sentence says "the number of cars multiplied by 4".
   fr:
     - Dans un tableau de proportionnalité, c'est le nombre qui fait passer de la première ligne à la seconde, le même pour toutes les colonnes.
-    - Les exemples s'en tiennent à des coefficients entiers. Le coefficient peut être une fraction ou un nombre décimal, comme pour les œufs des crêpes, où il vaut un tiers. Cela est laissé à un nœud ultérieur.
+    - Les exemples s'en tiennent à des coefficients entiers. Le coefficient peut être une fraction ou un nombre décimal, comme pour les œufs des crêpes, où il vaut un tiers. Cela se trouve dans non-whole-constant-of-proportionality.
     - Le produit est écrit avec le coefficient à la seconde place, contre l'ordre habituel du graphe, parce que la phrase dit « le nombre de voitures multiplié par 4 ».
 requires:
   - proportional-quantities

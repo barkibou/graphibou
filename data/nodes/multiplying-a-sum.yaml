@@ -42,11 +42,11 @@ notes:
   en:
     - The idea is in distributivity, which is free of signs. This node is the writing of it, which needs both brackets and the rule of multiplying first.
     - The common mistake is to multiply only the first number of the sum, and to write 4 × 5 + 2 for 4 × (5 + 2).
-    - Read from right to left, the same equality puts a shared number outside a bracket, 7 × 6 + 3 × 6 being (7 + 3) × 6. That use, and multiplying a difference, are left to later nodes.
+    - Read from right to left, the same equality puts a shared number outside a bracket, 7 × 6 + 3 × 6 being (7 + 3) × 6. That use is in factoring-out, and multiplying a difference is in multiplying-a-difference.
   fr:
     - L'idée se trouve dans distributivity, qui se passe des signes. Ce nœud en est l'écriture, qui demande à la fois les parenthèses et la règle de la multiplication en premier.
     - L'erreur courante est de ne multiplier que le premier nombre de la somme, et d'écrire 4 × 5 + 2 pour 4 × (5 + 2).
-    - Lue de droite à gauche, la même égalité met un nombre commun hors d'une parenthèse, 7 × 6 + 3 × 6 étant (7 + 3) × 6. Cet usage, et la multiplication d'une différence, sont laissés à des nœuds ultérieurs.
+    - Lue de droite à gauche, la même égalité met un nombre commun hors d'une parenthèse, 7 × 6 + 3 × 6 étant (7 + 3) × 6. Cet usage se trouve dans factoring-out, et la multiplication d'une différence dans multiplying-a-difference.
 requires:
   - multiplication-before-addition
   - distributivity

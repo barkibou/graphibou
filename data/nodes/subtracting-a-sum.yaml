@@ -1,0 +1,48 @@
+label:
+  en: Subtracting a sum
+  fr: Soustraire une somme
+aliases:
+  en:
+    - Removing brackets after a minus sign
+    - Subtracting in two steps
+  fr:
+    - Supprimer des parenthèses précédées du signe moins
+    - Soustraire en deux fois
+topics:
+  - expressions
+  - subtraction
+description:
+  en: >
+    Subtracting a sum gives the same result as subtracting each of its
+    numbers, one after the other. With signs, 10 − (4 + 3) and 10 − 4 − 3
+    are the same number. Read the other way, two subtractions in a row can
+    be replaced by one subtraction of the sum.
+  fr: >
+    Soustraire une somme donne le même résultat que soustraire chacun de
+    ses nombres, l'un après l'autre. Avec les signes, 10 − (4 + 3) et
+    10 − 4 − 3 sont le même nombre. Dans l'autre sens, deux soustractions
+    à la suite peuvent être remplacées par une seule soustraction de la
+    somme.
+examples:
+  en:
+    - Ten birds sit on a wire. Four fly away, then three more. Counting those that left all together or in two groups leaves the same number of birds, so 10 − (4 + 3) = 10 − 4 − 3.
+    - On the left, 4 + 3 = 7 and 10 − 7 = 3. On the right, 10 − 4 = 6 and 6 − 3 = 3.
+    - 15 − (5 + 2) = 15 − 5 − 2. Taking 5 away first gives 10, and then 10 − 2 = 8.
+    - To find 12 − 3 − 7, the two numbers taken away make 10, so it is 12 − (3 + 7), which is 12 − 10 = 2.
+  fr:
+    - Dix oiseaux sont posés sur un fil. Quatre s'envolent, puis trois autres. Compter ceux qui sont partis tous ensemble ou en deux groupes laisse le même nombre d'oiseaux, donc 10 − (4 + 3) = 10 − 4 − 3.
+    - À gauche, 4 + 3 = 7 et 10 − 7 = 3. À droite, 10 − 4 = 6 et 6 − 3 = 3.
+    - 15 − (5 + 2) = 15 − 5 − 2. Retirer 5 d'abord donne 10, puis 10 − 2 = 8.
+    - Pour trouver 12 − 3 − 7, les deux nombres retirés font 10, donc c'est 12 − (3 + 7), soit 12 − 10 = 2.
+notes:
+  en:
+    - The common mistake is to drop the brackets and keep the sign, writing 10 − 4 + 3, which is 9.
+    - Subtracting a difference is not covered. 10 − (4 − 3) is 10 − 4 + 3, since taking away 4 takes away 3 too many.
+    - It is the written form of what subtracting through ten does in the head, 15 − 7 being 15 − 5 − 2.
+  fr:
+    - L'erreur courante est de supprimer les parenthèses en gardant le signe, et d'écrire 10 − 4 + 3, qui vaut 9.
+    - La soustraction d'une différence n'est pas traitée. 10 − (4 − 3) vaut 10 − 4 + 3, puisque retirer 4, c'est retirer 3 de trop.
+    - C'est la forme écrite de ce que fait de tête la soustraction avec passage par la dizaine, 15 − 7 étant 15 − 5 − 2.
+requires:
+  - brackets
+  - reading-equalities-both-ways

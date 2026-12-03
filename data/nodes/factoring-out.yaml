@@ -1,0 +1,47 @@
+label:
+  en: Taking out a common factor
+  fr: Mettre en facteur
+aliases:
+  en:
+    - Factorising
+    - Factorizing
+    - Factoring out
+  fr:
+    - Factoriser
+    - Factorisation
+    - Facteur commun
+topics:
+  - expressions
+  - multiplication
+description:
+  en: >
+    When two products that are added have a number in common, the sum can
+    be written as one product. The common number is written once, and the
+    two other numbers are added inside brackets. It is the equality of
+    multiplying a sum, read from right to left.
+  fr: >
+    Quand deux produits que l'on additionne ont un nombre en commun, la
+    somme peut s'écrire comme un seul produit. Le nombre commun est écrit
+    une seule fois, et les deux autres nombres sont additionnés entre
+    parenthèses. C'est l'égalité de la multiplication d'une somme, lue de
+    droite à gauche.
+examples:
+  en:
+    - 7 × 6 + 3 × 6 = (7 + 3) × 6. That is 10 × 6, which is 60, found without working out 7 × 6.
+    - Seven boxes of six eggs and three boxes of six eggs are ten boxes of six eggs.
+    - 4 × 8 + 4 × 2 = 4 × (8 + 2). That is 4 × 10, which is 40.
+    - In 5 × 3 + 2 × 4 the two products have no number in common, so nothing can be taken out.
+  fr:
+    - 7 × 6 + 3 × 6 = (7 + 3) × 6. Cela fait 10 × 6, soit 60, trouvé sans calculer 7 × 6.
+    - Sept boîtes de six œufs et trois boîtes de six œufs font dix boîtes de six œufs.
+    - 4 × 8 + 4 × 2 = 4 × (8 + 2). Cela fait 4 × 10, soit 40.
+    - Dans 5 × 3 + 2 × 4 les deux produits n'ont aucun nombre en commun, donc rien ne peut être mis en facteur.
+notes:
+  en:
+    - Not a new property but a new direction. Going from a product to a sum only asks to follow a rule, while going from a sum to a product asks to see the common number first.
+    - It is the step that algebra uses most, which is why it has a node of its own.
+  fr:
+    - Ce n'est pas une nouvelle propriété mais un nouveau sens de lecture. Passer d'un produit à une somme demande seulement de suivre une règle, alors que passer d'une somme à un produit demande d'abord de voir le nombre commun.
+    - C'est l'étape dont l'algèbre se sert le plus, et c'est pourquoi elle a son propre nœud.
+requires:
+  - multiplying-a-sum

@@ -40,11 +40,11 @@ notes:
   en:
     - This is where "add a zero" learned as a rule gives a wrong answer, as the last example shows.
     - The usual shortcut is "moving the point". The digits are what moves, and the point stays between the ones and the tenths.
-    - Multiplying by a hundred and dividing by ten are left for later nodes.
+    - Multiplying by a hundred and dividing by ten are in multiplying-a-decimal-by-a-hundred and dividing-by-ten.
   fr:
     - C'est ici que « ajouter un zéro » appris comme une règle donne une réponse fausse, comme le montre le dernier exemple.
     - Le raccourci habituel est « déplacer la virgule ». Ce sont les chiffres qui se décalent, et la virgule reste entre les unités et les dixièmes.
-    - Multiplier par cent et diviser par dix sont laissés à des nœuds ultérieurs.
+    - Multiplier par cent et diviser par dix se trouvent dans multiplying-a-decimal-by-a-hundred et dividing-by-ten.
 requires:
   - decimal-notation
   - multiplying-by-ten-in-writing

@@ -1,0 +1,49 @@
+label:
+  en: The signs < and >
+  fr: Les signes < et >
+aliases:
+  en:
+    - Less than sign
+    - Greater than sign
+    - Inequality signs
+  fr:
+    - Signe inférieur
+    - Signe supérieur
+    - Signes d'inégalité
+kind: notation
+topics:
+  - order
+description:
+  en: >
+    The signs < and > are written between two numbers that are not the
+    same, to say which is the smaller. The sign < is read "is less than"
+    and the sign > is read "is greater than". The open side of the sign
+    always faces the larger number, and its point faces the smaller one.
+  fr: >
+    Les signes < et > s'écrivent entre deux nombres qui ne sont pas les
+    mêmes, pour dire lequel est le plus petit. Le signe < se lit « est plus
+    petit que » et le signe > se lit « est plus grand que ». Le côté ouvert
+    du signe est toujours tourné vers le plus grand nombre, et sa pointe
+    vers le plus petit.
+examples:
+  en:
+    - Three is less than five, which is written 3 < 5.
+    - The same fact read from the other side is "five is greater than three", written 5 > 3.
+    - There are five dolls and three hats. We do not write 5 = 3, we write 5 > 3.
+    - Reading 2 < 7 aloud as "two is less than seven".
+  fr:
+    - Trois est plus petit que cinq, ce qui s'écrit 3 < 5.
+    - Le même fait lu de l'autre côté est « cinq est plus grand que trois », qui s'écrit 5 > 3.
+    - Il y a cinq poupées et trois chapeaux. On n'écrit pas 5 = 3, on écrit 5 > 3.
+    - Lire 2 < 7 à voix haute en disant « deux est plus petit que sept ».
+notes:
+  en:
+    - The examples keep to single digits, so that this node does not require two-digit-numbers.
+    - French schools also read these signs "inférieur à" and "supérieur à".
+    - The nodes that compare numbers are written in words and do not require this one.
+  fr:
+    - Les exemples s'en tiennent aux nombres à un chiffre, pour que ce nœud ne requière pas two-digit-numbers.
+    - À l'école en France, ces signes se lisent aussi « inférieur à » et « supérieur à ».
+    - Les nœuds qui comparent des nombres sont écrits en mots et ne requièrent pas celui-ci.
+requires:
+  - equals-sign

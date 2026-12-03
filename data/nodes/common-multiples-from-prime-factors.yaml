@@ -1,0 +1,51 @@
+label:
+  en: Finding the smallest common multiple from prime factors
+  fr: Trouver le plus petit multiple commun avec les facteurs premiers
+aliases:
+  en:
+    - LCM by prime factorisation
+    - LCM by prime factorization
+    - Least common multiple from prime factors
+  fr:
+    - PPCM par décomposition en facteurs premiers
+kind: strategy
+topics:
+  - multiples-and-divisors
+  - multiplication
+description:
+  en: >
+    A way to find the smallest common multiple of two numbers without
+    listing their multiples. Both numbers are written as products of
+    primes. Each prime factor is then taken as many times as it appears in
+    the number that has it most, and these factors are multiplied together.
+    When the two numbers share no prime factor, their smallest common
+    multiple is their product.
+  fr: >
+    Une façon de trouver le plus petit multiple commun à deux nombres sans
+    écrire la liste de leurs multiples. On écrit les deux nombres comme des
+    produits de nombres premiers. On prend ensuite chaque facteur premier
+    autant de fois qu'il figure dans le nombre qui l'a le plus, et l'on
+    multiplie ces facteurs entre eux. Quand les deux nombres n'ont aucun
+    facteur premier en commun, leur plus petit multiple commun est leur
+    produit.
+examples:
+  en:
+    - 4 = 2 × 2 and 6 = 2 × 3. The factor 2 is taken twice, as in 4, and the factor 3 once, so the smallest common multiple is 2 × 2 × 3 = 12.
+    - 12 = 2 × 2 × 3 and 18 = 2 × 3 × 3. Two 2s and two 3s are needed, so the smallest common multiple is 2 × 2 × 3 × 3 = 36.
+    - 6 = 2 × 3 and 15 = 3 × 5. One 2, one 3 and one 5 are needed, so the smallest common multiple is 2 × 3 × 5 = 30.
+    - 4 = 2 × 2 and 9 = 3 × 3 share no prime factor, so their smallest common multiple is 4 × 9 = 36.
+  fr:
+    - 4 = 2 × 2 et 6 = 2 × 3. On prend deux fois le facteur 2, comme dans 4, et une fois le facteur 3, donc le plus petit multiple commun est 2 × 2 × 3 = 12.
+    - 12 = 2 × 2 × 3 et 18 = 2 × 3 × 3. Il faut deux fois 2 et deux fois 3, donc le plus petit multiple commun est 2 × 2 × 3 × 3 = 36.
+    - 6 = 2 × 3 et 15 = 3 × 5. Il faut une fois 2, une fois 3 et une fois 5, donc le plus petit multiple commun est 2 × 3 × 5 = 30.
+    - 4 = 2 × 2 et 9 = 3 × 3 n'ont aucun facteur premier en commun, donc leur plus petit multiple commun est 4 × 9 = 36.
+notes:
+  en:
+    - A strategy, since listing the multiples, as in common-multiples, finds the same number. This way pays off with larger numbers.
+    - The counterpart of common-divisors-from-prime-factors. There each shared factor is taken as few times as the two writings allow, here as many times as either writing asks.
+  fr:
+    - C'est une stratégie, puisque la liste des multiples, comme dans common-multiples, donne le même nombre. Cette façon devient avantageuse avec des nombres plus grands.
+    - Le pendant de common-divisors-from-prime-factors. Là, chaque facteur partagé est pris aussi peu de fois que les deux écritures le permettent, ici autant de fois que l'une ou l'autre le demande.
+requires:
+  - prime-factors
+  - common-multiples

@@ -35,9 +35,9 @@ examples:
 notes:
   en:
     - A whole number has one name. A fraction has as many names as one likes, and what was a name for a cutting becomes a number that several cuttings reach.
-    - Kept free of written signs and of multiplication. The written rule, multiplying both numbers of the fraction by the same number, is a later node.
+    - Kept free of written signs and of multiplication. The written rule, multiplying both numbers of the fraction by the same number, is in equal-fractions-in-writing.
   fr:
     - Un nombre entier n'a qu'un nom. Une fraction en a autant que l'on veut, et ce qui était le nom d'un découpage devient un nombre que plusieurs découpages atteignent.
-    - N'utilise ni signes écrits ni multiplication. La règle écrite, multiplier les deux nombres de la fraction par un même nombre, est un nœud ultérieur.
+    - N'utilise ni signes écrits ni multiplication. La règle écrite, multiplier les deux nombres de la fraction par un même nombre, se trouve dans equal-fractions-in-writing.
 requires:
   - fractions

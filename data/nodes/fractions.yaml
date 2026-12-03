@@ -45,11 +45,11 @@ examples:
 notes:
   en:
     - "A number stops counting only whole objects and now names a part of a single object. It takes two counts to say it: how many equal parts make the whole, and how many of those parts are taken."
-    - Introduced as parts of a single whole, before division. Seeing a fraction as a quotient or as a point on a number line comes in later nodes.
+    - Introduced as parts of a single whole, before division. Seeing a fraction as a quotient or as a point on a number line comes in fraction-as-a-quotient and fractions-on-a-number-line.
     - Uses no written signs. Writing fractions with a bar is fraction-notation.
   fr:
     - "Un nombre cesse de ne compter que des objets entiers pour désigner une partie d'un seul objet. Il faut deux nombres pour le dire : en combien de parts égales l'unité est partagée, et combien de ces parts on prend."
-    - Introduit comme parts d'une seule unité, avant la division. Voir une fraction comme un quotient ou comme un point sur une droite graduée vient dans des nœuds ultérieurs.
+    - Introduit comme parts d'une seule unité, avant la division. Voir une fraction comme un quotient ou comme un point sur une droite graduée vient dans fraction-as-a-quotient et fractions-on-a-number-line.
     - N'utilise aucun signe écrit. L'écriture avec une barre de fraction se trouve dans fraction-notation.
 requires:
   - counting-objects

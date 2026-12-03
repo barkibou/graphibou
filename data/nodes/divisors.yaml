@@ -42,11 +42,11 @@ examples:
 notes:
   en:
     - English-speaking schools mostly say factor where French schools say diviseur. Divisor is kept in the label because it says what the number does.
-    - Numbers like seven, with no divisors but one and themselves, are the prime numbers. They are left to a later node.
+    - Numbers like seven, with no divisors but one and themselves, are the prime numbers. They are in prime-numbers.
     - A number has a few divisors and endless multiples. Mixing the two words up is the usual mistake.
   fr:
     - Les écoles anglophones disent surtout factor là où l'école française dit diviseur.
-    - Les nombres comme sept, qui n'ont pas d'autres diviseurs que un et eux-mêmes, sont les nombres premiers. Ils sont laissés à un nœud ultérieur.
+    - Les nombres comme sept, qui n'ont pas d'autres diviseurs que un et eux-mêmes, sont les nombres premiers. Ils se trouvent dans prime-numbers.
     - Un nombre a quelques diviseurs et une infinité de multiples. Confondre les deux mots est l'erreur habituelle.
 requires:
   - multiples

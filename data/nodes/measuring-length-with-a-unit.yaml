@@ -34,9 +34,9 @@ examples:
     - La table mesure sept crayons et l'étagère mesure cinq crayons. Sept est plus grand que cinq, donc la table est plus longue que l'étagère.
 notes:
   en:
-    - Uses everyday objects as units. Centimetres and the ruler are a later node.
+    - Uses everyday objects as units. Centimetres and the ruler are in standard-units-of-length and measuring-with-a-ruler.
   fr:
-    - Utilise des objets du quotidien comme unités. Les centimètres et la règle graduée font l'objet d'un nœud ultérieur.
+    - Utilise des objets du quotidien comme unités. Les centimètres et la règle graduée se trouvent dans standard-units-of-length et measuring-with-a-ruler.
 requires:
   - comparing-lengths
   - comparing-numbers
