@@ -1,0 +1,48 @@
+label:
+  en: Dividing negative numbers
+  fr: Diviser des nombres négatifs
+aliases:
+  en:
+    - Dividing integers
+    - Sign of a quotient
+  fr:
+    - Quotient de deux nombres relatifs
+    - Signe d'un quotient
+topics:
+  - negative-numbers
+  - division
+description:
+  en: >
+    Dividing is looking for the number that, multiplied by the divisor,
+    gives the number divided. This holds for negative numbers too, so the
+    sign of a quotient follows the same rule as the sign of a product. The
+    numbers without their signs are divided as usual. The quotient is
+    positive when the two numbers have the same sign, and negative when
+    their signs are different.
+  fr: >
+    Diviser, c'est chercher le nombre qui, multiplié par le diviseur, donne
+    le nombre divisé. Cela vaut aussi pour les nombres négatifs, et le
+    signe d'un quotient suit donc la même règle que le signe d'un produit.
+    On divise comme d'habitude les nombres sans leur signe. Le quotient est
+    positif quand les deux nombres ont le même signe, et négatif quand
+    leurs signes sont différents.
+examples:
+  en:
+    - (−6) ÷ 2 = −3, since (−3) × 2 = −6.
+    - Two players share a loss of 6 points equally. Each one's score changes by (−6) ÷ 2 = −3 points.
+    - 6 ÷ (−2) = −3, since (−3) × (−2) = 6.
+    - (−12) ÷ (−4) = 3, since 3 × (−4) = −12.
+  fr:
+    - (−6) ÷ 2 = −3, puisque (−3) × 2 = −6.
+    - Deux joueurs se partagent également une perte de 6 points. Le score de chacun change de (−6) ÷ 2 = −3 points.
+    - 6 ÷ (−2) = −3, puisque (−3) × (−2) = 6.
+    - (−12) ÷ (−4) = 3, puisque 3 × (−4) = −12.
+notes:
+  en:
+    - No leap of its own. Division was already the search for a missing factor, and the change in what a product is belongs to multiplying-by-a-negative-number.
+    - The examples keep to divisions that come out exactly. Negative fractions and negative decimal numbers are left to later nodes.
+  fr:
+    - Pas de saut conceptuel propre. La division était déjà la recherche d'un facteur manquant, et le changement dans ce qu'est un produit appartient à multiplying-by-a-negative-number.
+    - Les exemples s'en tiennent aux divisions qui tombent juste. Les fractions négatives et les nombres décimaux négatifs sont laissés à des nœuds ultérieurs.
+requires:
+  - sign-of-a-product

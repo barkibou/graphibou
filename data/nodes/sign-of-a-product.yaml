@@ -1,0 +1,50 @@
+label:
+  en: The sign of a product
+  fr: Le signe d'un produit
+aliases:
+  en:
+    - Rule of signs
+    - Multiplying integers
+  fr:
+    - Règle des signes
+    - Produit de deux nombres relatifs
+flags:
+  - milestone
+  - fluency
+topics:
+  - negative-numbers
+  - multiplication
+description:
+  en: >
+    To multiply two numbers that have signs, the numbers without their
+    signs are multiplied as usual, and the sign of the product is found by
+    a rule. When the two numbers have the same sign, the product is
+    positive. When they have different signs, the product is negative.
+  fr: >
+    Pour multiplier deux nombres qui ont un signe, on multiplie comme
+    d'habitude les nombres sans leur signe, et le signe du produit se
+    trouve par une règle. Quand les deux nombres ont le même signe, le
+    produit est positif. Quand ils ont des signes différents, le produit
+    est négatif.
+examples:
+  en:
+    - (−4) × (−5) = 20. The signs are the same, so the product is positive.
+    - (−3) × 4 = −12. The signs are different, so the product is negative.
+    - 6 × (−2) = −12.
+    - (−7) × (−3) = 21.
+  fr:
+    - (−4) × (−5) = 20. Les signes sont les mêmes, donc le produit est positif.
+    - (−3) × 4 = −12. Les signes sont différents, donc le produit est négatif.
+    - 6 × (−2) = −12.
+    - (−7) × (−3) = 21.
+notes:
+  en:
+    - Flagged as fluency because the sign must come at once, without going back to why. Every later calculation with negative numbers uses it as a step.
+    - The rule is for products only. The common mistake is to carry it over to sums and to write 5 for (−2) + (−3), which is −5.
+    - With more than two numbers, the product is negative when the count of negative numbers is odd. That is left to a later node.
+  fr:
+    - Marqué comme automatisme parce que le signe doit venir tout de suite, sans revenir au pourquoi. Tous les calculs ultérieurs avec des nombres négatifs s'en servent comme d'une étape.
+    - La règle ne vaut que pour les produits. L'erreur courante est de l'appliquer aux sommes et d'écrire 5 pour (−2) + (−3), qui vaut −5.
+    - Avec plus de deux nombres, le produit est négatif quand le nombre de facteurs négatifs est impair. Cela est laissé à un nœud ultérieur.
+requires:
+  - multiplying-by-a-negative-number

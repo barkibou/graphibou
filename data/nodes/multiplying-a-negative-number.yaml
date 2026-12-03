@@ -1,0 +1,44 @@
+label:
+  en: Multiplying a negative number
+  fr: Multiplier un nombre négatif
+aliases:
+  en:
+    - Positive times negative
+    - Repeated addition of a negative number
+  fr:
+    - Positif fois négatif
+    - Addition répétée d'un nombre négatif
+topics:
+  - negative-numbers
+  - multiplication
+description:
+  en: >
+    A negative number can be taken several times, like any other number.
+    The product 3 × (−2) is three times −2, which is the sum of three
+    numbers equal to −2. The result is negative. It is the opposite of the
+    product of the same numbers without the sign.
+  fr: >
+    Un nombre négatif peut être pris plusieurs fois, comme n'importe quel
+    autre nombre. Le produit 3 × (−2) vaut trois fois −2, c'est-à-dire la
+    somme de trois nombres égaux à −2. Le résultat est négatif. C'est
+    l'opposé du produit des mêmes nombres sans le signe.
+examples:
+  en:
+    - In a game, a player draws three cards that each say "lose 2 points". Their score changes by 3 × (−2), which is (−2) + (−2) + (−2) = −6.
+    - The temperature goes down 2 degrees every hour. After four hours it has changed by 4 × (−2) = −8 degrees.
+    - 2 × (−5) = −10, the opposite of 2 × 5.
+    - 3 × (−4) = −12, the opposite of 3 × 4.
+  fr:
+    - Dans un jeu, une joueuse tire trois cartes qui disent chacune « perds 2 points ». Son score change de 3 × (−2), soit (−2) + (−2) + (−2) = −6.
+    - La température baisse de 2 degrés toutes les heures. Au bout de quatre heures, elle a changé de 4 × (−2) = −8 degrés.
+    - 2 × (−5) = −10, l'opposé de 2 × 5.
+    - 3 × (−4) = −12, l'opposé de 3 × 4.
+notes:
+  en:
+    - Nothing changes here in what a multiplication is. The first number still counts how many times the second is taken, as in every written product of the graph, and only the second is negative.
+    - A negative number in the first place cannot be read that way. That case is in multiplying-by-a-negative-number.
+  fr:
+    - Rien ne change ici dans ce qu'est une multiplication. Le premier nombre compte toujours combien de fois le second est pris, comme dans tous les produits écrits du graphe, et seul le second est négatif.
+    - Un nombre négatif à la première place ne peut pas se lire ainsi. Ce cas se trouve dans multiplying-by-a-negative-number.
+requires:
+  - adding-a-negative-number

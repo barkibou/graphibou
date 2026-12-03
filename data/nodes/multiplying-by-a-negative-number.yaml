@@ -1,0 +1,55 @@
+label:
+  en: Multiplying by a negative number
+  fr: Multiplier par un nombre négatif
+aliases:
+  en:
+    - Negative times negative
+    - Minus times minus is plus
+  fr:
+    - Négatif fois négatif
+    - Moins par moins donne plus
+flags:
+  - leap
+topics:
+  - negative-numbers
+  - multiplication
+description:
+  en: >
+    A number cannot be taken "minus three times", so a product whose first
+    number is negative needs a meaning. It is chosen so that what is true
+    of products stays true. Multiplying by a negative number is multiplying
+    by its opposite and then taking the opposite of the result. So (−3) × 2
+    is the opposite of 3 × 2, which is −6, and (−3) × (−2) is the opposite
+    of 3 × (−2), which is 6. The product of two negative numbers is
+    positive.
+  fr: >
+    On ne peut pas prendre un nombre « moins trois fois », et un produit
+    dont le premier nombre est négatif a donc besoin d'un sens. Ce sens est
+    choisi pour que ce qui est vrai des produits le reste. Multiplier par
+    un nombre négatif, c'est multiplier par son opposé puis prendre
+    l'opposé du résultat. Ainsi (−3) × 2 est l'opposé de 3 × 2, soit −6, et
+    (−3) × (−2) est l'opposé de 3 × (−2), soit 6. Le produit de deux
+    nombres négatifs est positif.
+examples:
+  en:
+    - The products 3 × 2 = 6, 2 × 2 = 4, 1 × 2 = 2 and 0 × 2 = 0 go down by two each time. Going on in the same way, (−1) × 2 = −2, (−2) × 2 = −4 and (−3) × 2 = −6.
+    - The order of the two numbers still does not matter, since (−3) × 2 and 2 × (−3) are both −6.
+    - The products 3 × (−2) = −6, 2 × (−2) = −4, 1 × (−2) = −2 and 0 × (−2) = 0 go up by two each time. Going on in the same way, (−1) × (−2) = 2, (−2) × (−2) = 4 and (−3) × (−2) = 6.
+    - In a game, three cards that each say "lose 2 points" are taken back from a player. Their score changes by (−3) × (−2) = 6, so it goes up six points.
+  fr:
+    - Les produits 3 × 2 = 6, 2 × 2 = 4, 1 × 2 = 2 et 0 × 2 = 0 baissent de deux à chaque fois. En continuant de la même façon, (−1) × 2 = −2, (−2) × 2 = −4 et (−3) × 2 = −6.
+    - L'ordre des deux nombres ne compte toujours pas, puisque (−3) × 2 et 2 × (−3) valent tous deux −6.
+    - Les produits 3 × (−2) = −6, 2 × (−2) = −4, 1 × (−2) = −2 et 0 × (−2) = 0 montent de deux à chaque fois. En continuant de la même façon, (−1) × (−2) = 2, (−2) × (−2) = 4 et (−3) × (−2) = 6.
+    - Dans un jeu, on reprend à un joueur trois cartes qui disaient chacune « perds 2 points ». Son score change de (−3) × (−2) = 6, il monte donc de six points.
+notes:
+  en:
+    - Until here a product was a number taken a certain number of times, and it could be seen as groups or as rows. A product by a negative number cannot be seen that way. It is not found by looking at a situation, it is fixed so that the rules already known go on working. A learner who has not made this change asks what "minus times minus" really is, and finds no picture for it.
+    - The rule that forces the choice is distributivity. (−3) × (−2) and 3 × (−2) must add up to 0 × (−2), which is 0, so (−3) × (−2) has to be the opposite of −6.
+    - Multiplying by −1 gives the opposite of a number.
+  fr:
+    - Jusqu'ici un produit était un nombre pris un certain nombre de fois, et l'on pouvait le voir en groupes ou en lignes. Un produit par un nombre négatif ne se voit pas ainsi. On ne le trouve pas en regardant une situation, il est fixé pour que les règles déjà connues continuent de fonctionner. L'élève qui n'a pas fait ce changement demande ce qu'est vraiment « moins par moins », et ne trouve pas d'image.
+    - La règle qui impose ce choix est la distributivité. (−3) × (−2) et 3 × (−2) doivent avoir pour somme 0 × (−2), c'est-à-dire 0, donc (−3) × (−2) doit être l'opposé de −6.
+    - Multiplier par −1 donne l'opposé d'un nombre.
+requires:
+  - multiplying-a-negative-number
+  - multiplying-by-one-and-zero
