@@ -2,7 +2,7 @@ const { nodes: NODES, topics: TOPICS } = "__GRAPH_DATA__";
 
 const TEXT = {
   en: {
-    legendBefore: "Needed first", legendAfter: "Builds on it",
+    legendBefore: "Needed first", legendAfter: "Builds on it", legendStrategy: "Strategy",
     legendMilestone: "Milestone", legendLeap: "Conceptual leap", legendCulture: "Culture",
     hint: "Select a concept to see what it requires and what builds on it.",
     aliases: "Also called", kind: "Kind", flags: "Flags", topics: "Topics", examples: "Examples", notes: "Editorial notes",
@@ -13,7 +13,7 @@ const TEXT = {
     search: "Search a concept", noMatch: "No concept found",
   },
   fr: {
-    legendBefore: "À connaître avant", legendAfter: "S'appuie dessus",
+    legendBefore: "À connaître avant", legendAfter: "S'appuie dessus", legendStrategy: "Stratégie",
     legendMilestone: "Étape clé", legendLeap: "Saut conceptuel", legendCulture: "Culture",
     hint: "Sélectionnez une notion pour voir ce qu'elle requiert et ce qui s'appuie dessus.",
     aliases: "Aussi appelé", kind: "Nature", flags: "Repères", topics: "Thèmes", examples: "Exemples", notes: "Notes éditoriales",
@@ -277,7 +277,7 @@ function render() {
   for (const id of ids) {
     const badges = (NODES[id].flags ?? []).map((flag) => el("span", { className: "badge flag-" + flag, title: t.flagNames[flag] ?? flag }));
     nodeEls[id].replaceChildren(NODES[id].label[lang], el("span", { className: "badges" }, badges));
-    nodeEls[id].className = "node " + state(id);
+    nodeEls[id].className = "node " + state(id) + (NODES[id].kind ? " kind-" + NODES[id].kind : "");
   }
   for (const { path, from, to } of edgeEls) {
     const onBefore = (to === selected || before.has(to)) && before.has(from);

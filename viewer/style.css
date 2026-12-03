@@ -35,6 +35,7 @@ header h1 { font-size: 16px; margin: 0; }
 }
 .legend .l-before::before { border-color: var(--before); background: var(--before-bg); }
 .legend .l-after::before { border-color: var(--after); background: var(--after-bg); }
+.legend .l-strategy::before { border-style: dashed; border-width: 1.5px; }
 /* The icon of each flag, drawn as an outline in the colour of the text around it. */
 .flag-milestone, .l-milestone { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 21.5V3.5'/%3E%3Cpath d='M6 4.5h12l-3 4.25 3 4.25H6'/%3E%3C/svg%3E"); }
 .flag-leap, .l-leap { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9.2 15v-.6c0-1-.5-1.8-1.2-2.5a5.8 5.8 0 1 1 8 0c-.7.7-1.2 1.5-1.2 2.5v.6z'/%3E%3Cpath d='M9.6 18.3h4.8'/%3E%3Cpath d='M10.7 21.3h2.6'/%3E%3C/svg%3E"); }
@@ -79,6 +80,8 @@ main { flex: 1; display: flex; min-height: 0; }
   color: var(--text); background: var(--surface);
   border: 1.5px solid var(--border); border-radius: 8px; cursor: pointer;
 }
+/* A strategy is one way among others, never a required step: its border is dashed. */
+.node.kind-strategy { border-style: dashed; }
 .node:hover { border-color: var(--text); }
 .node:focus-visible { outline: 2px solid var(--before); outline-offset: 2px; }
 .node.before { border-color: var(--before); background: var(--before-bg); }
