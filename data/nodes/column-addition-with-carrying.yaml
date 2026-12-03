@@ -1,0 +1,41 @@
+label:
+  en: Written addition with carrying
+  fr: L'addition posée avec retenue
+aliases:
+  en:
+    - Carrying
+    - Regrouping in addition
+  fr:
+    - Retenue
+kind: strategy
+topics:
+  - addition
+flags:
+  - milestone
+description:
+  en: >
+    In a written addition, the ones sometimes add up to ten or more. Ten of
+    them are then traded for a ten. The ones that are left are written under
+    the line, and a small 1 is written above the tens to stand for the new
+    ten. It is called the carry, and it is added to the sum of the tens.
+  fr: >
+    Dans une addition posée, il arrive que les unités fassent dix ou plus.
+    On échange alors dix d'entre elles contre une dizaine. On écrit sous le
+    trait les unités qui restent, et on écrit un petit 1 au-dessus des
+    dizaines pour la nouvelle dizaine. On l'appelle la retenue, et on
+    l'ajoute à la somme des dizaines.
+examples:
+  en:
+    - To find 47 + 38, write 38 under 47. For the ones, 7 + 8 = 15, which is one ten and five ones. Write 5 under the line and a small 1 above the 4. For the tens, 4 + 3 = 7, and the carry makes 8. So 47 + 38 = 85.
+    - To find 26 + 34, the ones give 6 + 4 = 10, which is one ten and no ones. Write 0 under the line and carry 1. For the tens, 2 + 3 = 5, and the carry makes 6. So 26 + 34 = 60.
+  fr:
+    - Pour trouver 47 + 38, écrire 38 sous 47. Pour les unités, 7 + 8 = 15, soit une dizaine et cinq unités. On écrit 5 sous le trait et un petit 1 au-dessus du 4. Pour les dizaines, 4 + 3 = 7, et la retenue fait 8. Donc 47 + 38 = 85.
+    - Pour trouver 26 + 34, les unités donnent 6 + 4 = 10, soit une dizaine et aucune unité. On écrit 0 sous le trait et on retient 1. Pour les dizaines, 2 + 3 = 5, et la retenue fait 6. Donc 26 + 34 = 60.
+notes:
+  en:
+    - Sums stay below one hundred. A carry out of the tens needs three-digit numbers.
+  fr:
+    - Les sommes restent en dessous de cent. Une retenue qui sort des dizaines demande les nombres à trois chiffres.
+requires:
+  - column-addition
+  - exchanging-ten-ones-for-a-ten

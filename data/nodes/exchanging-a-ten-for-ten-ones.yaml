@@ -1,0 +1,35 @@
+label:
+  en: Trading a ten for ten ones
+  fr: Échanger une dizaine contre dix unités
+aliases:
+  en:
+    - Unbundling
+    - Breaking a ten
+  fr:
+    - Casser une dizaine
+topics:
+  - quantities
+description:
+  en: >
+    Trading also works the other way round. A ten can be undone into ten
+    loose ones, and the number of objects does not change. So five tens and
+    two ones are the same number as four tens and twelve ones.
+  fr: >
+    L'échange marche aussi dans l'autre sens. Une dizaine peut être défaite
+    en dix unités isolées, et le nombre d'objets ne change pas. Ainsi cinq
+    dizaines et deux unités sont le même nombre que quatre dizaines et douze
+    unités.
+examples:
+  en:
+    - There are five bundles of ten pencils and two loose pencils. One bundle is untied. Now there are four bundles and twelve loose pencils, and still fifty-two pencils.
+    - Three tens with no ones are the same number as two tens and ten ones.
+  fr:
+    - Il y a cinq paquets de dix crayons et deux crayons seuls. On détache un paquet. Il y a maintenant quatre paquets et douze crayons seuls, et toujours cinquante-deux crayons.
+    - Trois dizaines sans unité sont le même nombre que deux dizaines et dix unités.
+notes:
+  en:
+    - Requires exchanging-ten-ones-for-a-ten because it is the same idea read backwards, and that node is where a number first takes several forms in tens and ones.
+  fr:
+    - Requiert exchanging-ten-ones-for-a-ten parce que c'est la même idée lue à l'envers, et que c'est dans ce nœud qu'un nombre prend pour la première fois plusieurs formes en dizaines et unités.
+requires:
+  - exchanging-ten-ones-for-a-ten

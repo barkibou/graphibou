@@ -1,0 +1,45 @@
+label:
+  en: Written subtraction in columns
+  fr: La soustraction posée
+aliases:
+  en:
+    - Column subtraction
+    - Vertical subtraction
+  fr:
+    - Soustraction en colonnes
+    - Poser une soustraction
+kind: strategy
+topics:
+  - subtraction
+description:
+  en: >
+    A way to subtract one two-digit number from another. The number taken
+    away is written under the number one starts from, ones under ones and
+    tens under tens, with the sign − in front and a line underneath. The
+    ones are subtracted first and the result is written under the line,
+    below the ones. Then the tens are subtracted and the result is written
+    below the tens. The number under the line is the difference.
+  fr: >
+    Une façon de soustraire un nombre à deux chiffres d'un autre. On écrit
+    le nombre que l'on enlève sous le nombre de départ, les unités sous les
+    unités et les dizaines sous les dizaines, avec le signe − devant et un
+    trait en dessous. On soustrait d'abord les unités et on écrit le
+    résultat sous le trait, sous les unités. Puis on soustrait les dizaines
+    et on écrit le résultat sous les dizaines. Le nombre écrit sous le trait
+    est la différence.
+examples:
+  en:
+    - To find 68 − 23, write 23 under 68. For the ones, 8 − 3 = 5, so 5 is written under the line on the right. For the tens, 6 − 2 = 4, so 4 is written to its left. The line now has 45 under it, and 68 − 23 = 45.
+    - To find 57 − 30, write 30 under 57. For the ones, 7 − 0 = 7. For the tens, 5 − 3 = 2. So 57 − 30 = 27.
+  fr:
+    - Pour trouver 68 − 23, écrire 23 sous 68. Pour les unités, 8 − 3 = 5, donc on écrit 5 sous le trait, à droite. Pour les dizaines, 6 − 2 = 4, donc on écrit 4 à sa gauche. Sous le trait on lit 45, et 68 − 23 = 45.
+    - Pour trouver 57 − 30, écrire 30 sous 57. Pour les unités, 7 − 0 = 7. Pour les dizaines, 5 − 3 = 2. Donc 57 − 30 = 27.
+notes:
+  en:
+    - Only covers subtractions where the top number has enough ones. For the other case there are two methods, column-subtraction-by-trading and column-subtraction-by-equal-additions.
+  fr:
+    - Ne couvre que les soustractions où le nombre du haut a assez d'unités. Pour l'autre cas il existe deux méthodes, column-subtraction-by-trading et column-subtraction-by-equal-additions.
+requires:
+  - two-digit-numbers
+  - subtraction-notation
+  - subtracting-tens-and-ones-separately

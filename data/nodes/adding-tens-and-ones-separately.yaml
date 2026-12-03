@@ -1,0 +1,37 @@
+label:
+  en: Adding tens with tens and ones with ones
+  fr: Additionner les dizaines entre elles et les unités entre elles
+aliases:
+  en:
+    - Adding by place value
+    - Partitioning
+  fr:
+    - Additionner par dizaines et unités
+topics:
+  - addition
+description:
+  en: >
+    To add two numbers made of tens and ones, the tens are put together and
+    the ones are put together. Three tens and four ones, with two tens and
+    five ones, make five tens and nine ones.
+  fr: >
+    Pour additionner deux nombres faits de dizaines et d'unités, on réunit
+    les dizaines entre elles et les unités entre elles. Trois dizaines et
+    quatre unités, avec deux dizaines et cinq unités, font cinq dizaines et
+    neuf unités.
+examples:
+  en:
+    - Thirty-four pencils are three bundles of ten and four loose pencils. Twenty-five pencils are two bundles and five loose pencils. Together there are five bundles and nine loose pencils, which is fifty-nine pencils.
+    - Forty-two plus thirty-one. Four tens and three tens make seven tens, and two ones and one more make three ones. The sum is seventy-three.
+  fr:
+    - Trente-quatre crayons, ce sont trois paquets de dix et quatre crayons seuls. Vingt-cinq crayons, ce sont deux paquets et cinq crayons seuls. Ensemble cela fait cinq paquets et neuf crayons seuls, soit cinquante-neuf crayons.
+    - Quarante-deux plus trente et un. Quatre dizaines et trois dizaines font sept dizaines, et deux unités et encore une font trois unités. La somme est soixante-treize.
+notes:
+  en:
+    - The ones add up to less than ten in every example. What to do when they reach ten is exchanging-ten-ones-for-a-ten.
+    - Uses no written digits. This is the idea that column-addition writes down.
+  fr:
+    - Dans tous les exemples les unités font moins de dix. Ce qu'il faut faire quand elles atteignent dix se trouve dans exchanging-ten-ones-for-a-ten.
+    - N'utilise aucun chiffre écrit. C'est l'idée que column-addition met par écrit.
+requires:
+  - adding-tens

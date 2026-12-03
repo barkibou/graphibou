@@ -1,0 +1,36 @@
+label:
+  en: Adding the same number to both does not change the difference
+  fr: Ajouter le même nombre aux deux ne change pas la différence
+aliases:
+  en:
+    - Constant difference
+    - Same difference
+  fr:
+    - Conservation des écarts
+    - Écarts constants
+topics:
+  - subtraction
+description:
+  en: >
+    If the same number is added to the number one starts from and to the
+    number taken away, the difference stays the same. Seven minus four is
+    three. With two more on each side, nine minus six is still three.
+  fr: >
+    Si l'on ajoute le même nombre au nombre de départ et au nombre que l'on
+    enlève, la différence reste la même. Sept moins quatre font trois. Avec
+    deux de plus de chaque côté, neuf moins six font encore trois.
+examples:
+  en:
+    - A bowl holds seven apples and four are eaten, so three are left. If the bowl had held two more apples and two more had been eaten, three would still be left.
+    - Six minus one is five. Adding three to both numbers gives nine minus four, which is five as well.
+  fr:
+    - Une corbeille contient sept pommes et quatre sont mangées, il en reste donc trois. Si la corbeille avait contenu deux pommes de plus et qu'on en avait mangé deux de plus, il en resterait encore trois.
+    - Six moins un font cinq. En ajoutant trois aux deux nombres on obtient neuf moins quatre, qui font cinq aussi.
+notes:
+  en:
+    - This is the idea behind column-subtraction-by-equal-additions, the method long taught in French schools.
+  fr:
+    - C'est l'idée sur laquelle repose column-subtraction-by-equal-additions, la méthode longtemps enseignée dans les écoles françaises.
+requires:
+  - addition
+  - subtraction

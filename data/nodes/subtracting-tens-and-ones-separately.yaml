@@ -1,0 +1,36 @@
+label:
+  en: Subtracting tens from tens and ones from ones
+  fr: Soustraire les dizaines des dizaines et les unités des unités
+aliases:
+  en:
+    - Subtracting by place value
+  fr:
+    - Soustraire par dizaines et unités
+topics:
+  - subtraction
+description:
+  en: >
+    To subtract one number made of tens and ones from another, the tens are
+    taken from the tens and the ones from the ones. Six tens and eight ones,
+    minus two tens and three ones, leave four tens and five ones.
+  fr: >
+    Pour soustraire un nombre fait de dizaines et d'unités d'un autre, on
+    enlève les dizaines aux dizaines et les unités aux unités. Six dizaines
+    et huit unités, moins deux dizaines et trois unités, font quatre
+    dizaines et cinq unités.
+examples:
+  en:
+    - Sixty-eight pencils are six bundles of ten and eight loose pencils. Taking away twenty-three pencils means taking two bundles and three loose pencils. Four bundles and five loose pencils are left, which is forty-five pencils.
+    - Fifty-seven minus thirty-four. Five tens minus three tens leave two tens, and seven ones minus four ones leave three ones. The difference is twenty-three.
+  fr:
+    - Soixante-huit crayons, ce sont six paquets de dix et huit crayons seuls. Enlever vingt-trois crayons, c'est enlever deux paquets et trois crayons seuls. Il reste quatre paquets et cinq crayons seuls, soit quarante-cinq crayons.
+    - Cinquante-sept moins trente-quatre. Cinq dizaines moins trois dizaines font deux dizaines, et sept unités moins quatre unités font trois unités. La différence est vingt-trois.
+notes:
+  en:
+    - There are enough ones to take from in every example. What to do when there are not is exchanging-a-ten-for-ten-ones.
+    - Uses no written digits. This is the idea that column-subtraction writes down.
+  fr:
+    - Dans tous les exemples il y a assez d'unités pour enlever. Ce qu'il faut faire quand il n'y en a pas assez se trouve dans exchanging-a-ten-for-ten-ones.
+    - N'utilise aucun chiffre écrit. C'est l'idée que column-subtraction met par écrit.
+requires:
+  - subtracting-tens

@@ -1,0 +1,43 @@
+label:
+  en: Written subtraction by trading a ten
+  fr: La soustraction posée par cassage
+aliases:
+  en:
+    - Borrowing
+    - Regrouping in subtraction
+    - Decomposition method
+  fr:
+    - Méthode par cassage
+    - Méthode par emprunt
+kind: strategy
+topics:
+  - subtraction
+description:
+  en: >
+    In a written subtraction, the top number sometimes has fewer ones than
+    the number taken away. One of its tens is then traded for ten ones. The
+    tens digit of the top number is crossed out and replaced by one less,
+    and a small 1 is written in front of its ones digit to show ten more
+    ones. The subtraction then goes on as usual.
+  fr: >
+    Dans une soustraction posée, il arrive que le nombre du haut ait moins
+    d'unités que le nombre que l'on enlève. On échange alors une de ses
+    dizaines contre dix unités. On barre le chiffre des dizaines du nombre
+    du haut pour le remplacer par un de moins, et on écrit un petit 1 devant
+    son chiffre des unités pour montrer dix unités de plus. La soustraction
+    se poursuit ensuite comme d'habitude.
+examples:
+  en:
+    - To find 52 − 27, write 27 under 52. Seven ones cannot be taken from two ones. One ten of 52 is traded, so the 5 is crossed out and becomes 4, and the 2 becomes 12. For the ones, 12 − 7 = 5. For the tens, 4 − 2 = 2. So 52 − 27 = 25.
+    - To find 40 − 16, one ten of 40 is traded, so the 4 becomes 3 and the 0 becomes 10. For the ones, 10 − 6 = 4. For the tens, 3 − 1 = 2. So 40 − 16 = 24.
+  fr:
+    - Pour trouver 52 − 27, écrire 27 sous 52. On ne peut pas enlever sept unités à deux unités. On échange une dizaine de 52, donc le 5 est barré et devient 4, et le 2 devient 12. Pour les unités, 12 − 7 = 5. Pour les dizaines, 4 − 2 = 2. Donc 52 − 27 = 25.
+    - Pour trouver 40 − 16, on échange une dizaine de 40, donc le 4 devient 3 et le 0 devient 10. Pour les unités, 10 − 6 = 4. Pour les dizaines, 3 − 1 = 2. Donc 40 − 16 = 24.
+notes:
+  en:
+    - The usual method in English-speaking schools, and now also taught in France. The other method is column-subtraction-by-equal-additions.
+  fr:
+    - La méthode habituelle dans les écoles anglophones, aujourd'hui enseignée aussi en France. L'autre méthode est column-subtraction-by-equal-additions.
+requires:
+  - column-subtraction
+  - exchanging-a-ten-for-ten-ones

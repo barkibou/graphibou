@@ -1,0 +1,46 @@
+label:
+  en: Written subtraction by adding ten to both numbers
+  fr: La soustraction posée par compensation
+aliases:
+  en:
+    - Equal additions method
+    - Borrow and pay back
+  fr:
+    - Méthode traditionnelle
+    - Méthode par conservation des écarts
+    - Soustraction avec retenue
+kind: strategy
+topics:
+  - subtraction
+description:
+  en: >
+    In a written subtraction, the top number sometimes has fewer ones than
+    the number taken away. Ten is then added to both numbers, which does not
+    change the difference. It is added to the top number as ten ones, with a
+    small 1 written in front of its ones digit. It is added to the bottom
+    number as one ten, with a small 1 written next to its tens digit. The
+    subtraction then goes on as usual.
+  fr: >
+    Dans une soustraction posée, il arrive que le nombre du haut ait moins
+    d'unités que le nombre que l'on enlève. On ajoute alors dix aux deux
+    nombres, ce qui ne change pas la différence. On l'ajoute au nombre du
+    haut sous la forme de dix unités, avec un petit 1 écrit devant son
+    chiffre des unités. On l'ajoute au nombre du bas sous la forme d'une
+    dizaine, avec un petit 1 écrit à côté de son chiffre des dizaines, que
+    l'on appelle la retenue. La soustraction se poursuit ensuite comme
+    d'habitude.
+examples:
+  en:
+    - To find 52 − 27, write 27 under 52. Seven ones cannot be taken from two ones. Ten is added to both numbers, so the 2 of 52 becomes 12, and the 2 tens of 27 become 3 tens. For the ones, 12 − 7 = 5. For the tens, 5 − 3 = 2. So 52 − 27 = 25.
+    - To find 40 − 16, the 0 of 40 becomes 10 and the 1 ten of 16 becomes 2 tens. For the ones, 10 − 6 = 4. For the tens, 4 − 2 = 2. So 40 − 16 = 24.
+  fr:
+    - Pour trouver 52 − 27, écrire 27 sous 52. On ne peut pas enlever sept unités à deux unités. On ajoute dix aux deux nombres, donc le 2 de 52 devient 12, et les 2 dizaines de 27 deviennent 3 dizaines. Pour les unités, 12 − 7 = 5. Pour les dizaines, 5 − 3 = 2. Donc 52 − 27 = 25.
+    - Pour trouver 40 − 16, le 0 de 40 devient 10 et la dizaine de 16 devient 2 dizaines. Pour les unités, 10 − 6 = 4. Pour les dizaines, 4 − 2 = 2. Donc 40 − 16 = 24.
+notes:
+  en:
+    - The method long taught in French schools. The other method is column-subtraction-by-trading. Both are written in both languages, since French schools now use either.
+  fr:
+    - La méthode longtemps enseignée dans les écoles françaises. L'autre méthode est column-subtraction-by-trading. Les deux sont écrites dans les deux langues, puisque les écoles françaises utilisent aujourd'hui l'une ou l'autre.
+requires:
+  - column-subtraction
+  - constant-difference

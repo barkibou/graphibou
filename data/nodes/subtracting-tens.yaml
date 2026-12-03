@@ -1,0 +1,31 @@
+label:
+  en: Subtracting tens
+  fr: Soustraire des dizaines
+aliases:
+  en:
+    - Subtracting multiples of ten
+  fr:
+    - Soustraire des dizaines entières
+topics:
+  - subtraction
+description:
+  en: >
+    Tens can be taken away in the same way as single objects. Five tens
+    minus two tens leave three tens, just as five minus two leaves three.
+    Five tens are fifty and two tens are twenty, so fifty minus twenty is
+    thirty.
+  fr: >
+    Les dizaines s'enlèvent comme des objets isolés. Cinq dizaines moins
+    deux dizaines font trois dizaines, tout comme cinq moins deux font
+    trois. Cinq dizaines, c'est cinquante, et deux dizaines, c'est vingt,
+    donc cinquante moins vingt font trente.
+examples:
+  en:
+    - There are five bundles of ten pencils and two bundles are given away. Three bundles are left, so fifty pencils minus twenty pencils is thirty pencils.
+    - Eight tens minus four tens leave four tens, so eighty minus forty is forty.
+  fr:
+    - Il y a cinq paquets de dix crayons et on en donne deux paquets. Il reste trois paquets, donc cinquante crayons moins vingt crayons font trente crayons.
+    - Huit dizaines moins quatre dizaines font quatre dizaines, donc quatre-vingts moins quarante font quarante.
+requires:
+  - grouping-in-tens
+  - subtraction

@@ -1,0 +1,48 @@
+label:
+  en: Written addition in columns
+  fr: L'addition posée
+aliases:
+  en:
+    - Column addition
+    - Vertical addition
+  fr:
+    - Addition en colonnes
+    - Poser une addition
+kind: strategy
+topics:
+  - addition
+description:
+  en: >
+    A way to add two numbers written with two digits. One number is written
+    under the other, ones under ones and tens under tens, with the sign + in
+    front and a line underneath. The ones are added first and their sum is
+    written under the line, below the ones. Then the tens are added and
+    their sum is written below the tens. The number under the line is the
+    sum.
+  fr: >
+    Une façon d'additionner deux nombres écrits avec deux chiffres. On écrit
+    un nombre sous l'autre, les unités sous les unités et les dizaines sous
+    les dizaines, avec le signe + devant et un trait en dessous. On
+    additionne d'abord les unités et on écrit leur somme sous le trait, sous
+    les unités. Puis on additionne les dizaines et on écrit leur somme sous
+    les dizaines. Le nombre écrit sous le trait est la somme.
+examples:
+  en:
+    - To find 34 + 25, write 25 under 34. For the ones, 4 + 5 = 9, so 9 is written under the line on the right. For the tens, 3 + 2 = 5, so 5 is written to its left. The line now has 59 under it, and 34 + 25 = 59.
+    - To find 42 + 30, write 30 under 42. For the ones, 2 + 0 = 2. For the tens, 4 + 3 = 7. So 42 + 30 = 72.
+  fr:
+    - Pour trouver 34 + 25, écrire 25 sous 34. Pour les unités, 4 + 5 = 9, donc on écrit 9 sous le trait, à droite. Pour les dizaines, 3 + 2 = 5, donc on écrit 5 à sa gauche. Sous le trait on lit 59, et 34 + 25 = 59.
+    - Pour trouver 42 + 30, écrire 30 sous 42. Pour les unités, 2 + 0 = 2. Pour les dizaines, 4 + 3 = 7. Donc 42 + 30 = 72.
+notes:
+  en:
+    - Only covers additions where the ones add up to less than ten. The other case is column-addition-with-carrying.
+    - Starts with the ones although the order does not matter here, because carrying needs that order.
+    - Does not require knowing the sums by heart. The method can be read and carried out by a learner who still counts to add two digits.
+  fr:
+    - Ne couvre que les additions où les unités font moins de dix. L'autre cas se trouve dans column-addition-with-carrying.
+    - On commence par les unités bien que l'ordre soit ici sans importance, parce que la retenue demande cet ordre.
+    - Ne requiert pas de connaître les sommes par cœur. La méthode peut être lue et appliquée par un élève qui compte encore pour additionner deux chiffres.
+requires:
+  - two-digit-numbers
+  - addition-notation
+  - adding-tens-and-ones-separately

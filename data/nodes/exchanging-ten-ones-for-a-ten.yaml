@@ -1,0 +1,40 @@
+label:
+  en: Trading ten ones for a ten
+  fr: Échanger dix unités contre une dizaine
+aliases:
+  en:
+    - Regrouping
+    - Bundling
+  fr:
+    - Regrouper dix unités
+topics:
+  - quantities
+flags:
+  - leap
+description:
+  en: >
+    When there are ten or more loose ones, ten of them can be bundled into a
+    new ten. The number of objects does not change, only the way it is
+    arranged. So three tens and fourteen ones are the same number as four
+    tens and four ones.
+  fr: >
+    Quand il y a dix unités isolées ou plus, on peut en regrouper dix pour
+    former une nouvelle dizaine. Le nombre d'objets ne change pas, seule
+    change la façon de les ranger. Ainsi trois dizaines et quatorze unités
+    sont le même nombre que quatre dizaines et quatre unités.
+examples:
+  en:
+    - There are three bundles of ten pencils and fourteen loose pencils. Ten of the loose pencils are tied into a new bundle. Now there are four bundles and four loose pencils, and still forty-four pencils.
+    - Two tens and ten ones are three tens, with no ones left over. That is thirty.
+  fr:
+    - Il y a trois paquets de dix crayons et quatorze crayons seuls. On attache dix des crayons seuls pour faire un nouveau paquet. Il y a maintenant quatre paquets et quatre crayons seuls, et toujours quarante-quatre crayons.
+    - Deux dizaines et dix unités font trois dizaines, sans unité restante. C'est trente.
+notes:
+  en:
+    - Until here a number had a single form in tens and ones. Now the same number takes several forms, and the learner has to hold three tens and fourteen ones and four tens and four ones as one number.
+    - Kept free of written digits. Carrying in column-addition-with-carrying is this idea written down.
+  fr:
+    - Jusqu'ici un nombre n'avait qu'une seule forme en dizaines et unités. Le même nombre en prend maintenant plusieurs, et l'élève doit tenir trois dizaines et quatorze unités et quatre dizaines et quatre unités pour un seul nombre.
+    - Ce nœud n'utilise aucun chiffre écrit. La retenue de column-addition-with-carrying est cette idée mise par écrit.
+requires:
+  - grouping-in-tens

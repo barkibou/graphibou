@@ -1,0 +1,35 @@
+label:
+  en: Adding tens
+  fr: Additionner des dizaines
+aliases:
+  en:
+    - Adding multiples of ten
+  fr:
+    - Additionner des dizaines entières
+topics:
+  - addition
+description:
+  en: >
+    Tens can be added in the same way as single objects. Three tens and two
+    tens make five tens, just as three and two make five. Three tens are
+    thirty and two tens are twenty, so thirty plus twenty is fifty.
+  fr: >
+    Les dizaines s'additionnent comme des objets isolés. Trois dizaines et
+    deux dizaines font cinq dizaines, tout comme trois et deux font cinq.
+    Trois dizaines, c'est trente, et deux dizaines, c'est vingt, donc trente
+    plus vingt font cinquante.
+examples:
+  en:
+    - Three bundles of ten pencils and two more bundles make five bundles. Thirty pencils and twenty pencils are fifty pencils.
+    - Four tens and four tens make eight tens, so forty plus forty is eighty.
+  fr:
+    - Trois paquets de dix crayons et encore deux paquets font cinq paquets. Trente crayons et vingt crayons font cinquante crayons.
+    - Quatre dizaines et quatre dizaines font huit dizaines, donc quarante plus quarante font quatre-vingts.
+notes:
+  en:
+    - Sums stay below one hundred in this node and in those that build on it. Going past a hundred needs three-digit numbers, which come later.
+  fr:
+    - Les sommes restent en dessous de cent dans ce nœud et dans ceux qui s'appuient dessus. Dépasser cent demande les nombres à trois chiffres, qui viennent plus tard.
+requires:
+  - grouping-in-tens
+  - addition
