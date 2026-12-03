@@ -1,0 +1,47 @@
+label:
+  en: More parts, smaller parts
+  fr: Plus de parts, des parts plus petites
+aliases:
+  en:
+    - Comparing unit fractions
+    - Comparing a half, a third and a quarter
+    - Comparing a half, a third and a fourth
+  fr:
+    - Comparer des fractions unitaires
+    - Comparer un demi, un tiers et un quart
+topics:
+  - fractions
+  - order
+flags:
+  - leap
+description:
+  en: >
+    The more equal parts a whole is cut into, the smaller each part is. One
+    third of a strip is longer than one quarter of the same strip, and one
+    quarter is longer than one fifth. So among fractions of one part each,
+    the one whose name comes from the larger number is the smaller.
+  fr: >
+    Plus on partage une unité en un grand nombre de parts égales, plus
+    chaque part est petite. Un tiers d'une bande est plus long qu'un quart
+    de la même bande, et un quart est plus long qu'un cinquième. Ainsi,
+    parmi des fractions d'une seule part, celle dont le nom vient du plus
+    grand nombre est la plus petite.
+examples:
+  en:
+    - Two strips of the same length are cut, one into three equal parts and the other into four. Laid along each other, a third goes further than a quarter.
+    - A cake shared equally among eight people gives smaller slices than the same cake shared among four. One eighth is less than one quarter.
+    - One half, one third, one quarter, one fifth are in order from largest to smallest.
+  fr:
+    - Deux bandes de même longueur sont coupées, l'une en trois parts égales et l'autre en quatre. Posé le long d'un quart, un tiers va plus loin.
+    - Un gâteau partagé équitablement entre huit personnes donne des parts plus petites que le même gâteau partagé entre quatre. Un huitième, c'est moins qu'un quart.
+    - Un demi, un tiers, un quart, un cinquième sont rangés du plus grand au plus petit.
+notes:
+  en:
+    - Until now a larger number always meant more. Here the number in the name of the part counts how many parts share the whole, so a larger number means less. A learner who has not made this change says that one quarter is more than one third because four is more than three.
+    - The same holds for several parts. Two thirds is more than two quarters, since the parts are as many and each is larger.
+  fr:
+    - Jusqu'ici un nombre plus grand voulait toujours dire davantage. Ici le nombre dans le nom de la part compte combien de parts se partagent l'unité, donc un nombre plus grand veut dire moins. L'élève qui n'a pas fait ce changement dit qu'un quart est plus qu'un tiers parce que quatre est plus que trois.
+    - Il en va de même avec plusieurs parts. Deux tiers, c'est plus que deux quarts, puisque les parts sont aussi nombreuses et chacune plus grande.
+requires:
+  - fractions
+  - comparing-numbers

@@ -1,0 +1,41 @@
+label:
+  en: Comparing fractions with parts of the same size
+  fr: Comparer des fractions dont les parts ont la même taille
+aliases:
+  en:
+    - Comparing fractions with the same denominator
+  fr:
+    - Comparer des fractions de même dénominateur
+topics:
+  - fractions
+  - order
+description:
+  en: >
+    When two fractions of the same whole are made of parts of the same
+    size, the one with more parts is the larger. Quarters are compared
+    with quarters and fifths with fifths just as objects are, by comparing
+    how many there are.
+  fr: >
+    Quand deux fractions d'une même unité sont faites de parts de même
+    taille, celle qui a le plus de parts est la plus grande. On compare des
+    quarts avec des quarts et des cinquièmes avec des cinquièmes comme on
+    compare des objets, en comparant leur nombre.
+examples:
+  en:
+    - Three fifths of a strip is more than two fifths of the same strip, because three parts are more than two parts of the same size.
+    - Five eighths of a cake is less than seven eighths of it.
+    - One quarter, two quarters, three quarters are in order from smallest to largest.
+  fr:
+    - Trois cinquièmes d'une bande, c'est plus que deux cinquièmes de la même bande, parce que trois parts sont plus que deux parts de même taille.
+    - Cinq huitièmes d'un gâteau, c'est moins que sept huitièmes de ce gâteau.
+    - Un quart, deux quarts, trois quarts sont rangés du plus petit au plus grand.
+notes:
+  en:
+    - Stated without written signs, so the word denominator, which belongs to fraction-notation, is only an alias.
+    - The whole must be the same. Three fifths of a short strip can be less than two fifths of a long one.
+  fr:
+    - Énoncé sans signes écrits, donc le mot dénominateur, qui relève de fraction-notation, n'est qu'un alias.
+    - L'unité doit être la même. Trois cinquièmes d'une bande courte peuvent être moins que deux cinquièmes d'une bande longue.
+requires:
+  - fractions
+  - comparing-numbers

@@ -1,0 +1,43 @@
+label:
+  en: Adding fractions with parts of the same size
+  fr: Additionner des fractions dont les parts ont la même taille
+aliases:
+  en:
+    - Adding fractions with the same denominator
+  fr:
+    - Additionner des fractions de même dénominateur
+topics:
+  - fractions
+  - addition
+description:
+  en: >
+    Fractions of the same whole made of parts of the same size are added by
+    adding their numbers of parts. The size of the parts does not change:
+    quarters added to quarters give quarters. The sum can be more than one
+    whole.
+  fr: >
+    Des fractions d'une même unité faites de parts de même taille
+    s'additionnent en additionnant leurs nombres de parts. La taille des
+    parts ne change pas : des quarts ajoutés à des quarts donnent des
+    quarts. La somme peut dépasser une unité.
+examples:
+  en:
+    - Two fifths of a strip are shaded, then one more fifth. Three fifths are shaded now, so two fifths plus one fifth is three fifths.
+    - One eighth plus four eighths is five eighths.
+    - Three quarters plus two quarters is five quarters, which is one whole and one quarter more.
+  fr:
+    - On colorie deux cinquièmes d'une bande, puis encore un cinquième. Trois cinquièmes sont maintenant coloriés, donc deux cinquièmes plus un cinquième font trois cinquièmes.
+    - Un huitième plus quatre huitièmes font cinq huitièmes.
+    - Trois quarts plus deux quarts font cinq quarts, soit une unité et encore un quart.
+notes:
+  en:
+    - The parts are added like objects, three quarters and two quarters like three apples and two apples. Once fractions are written, the usual mistake is to add the bottom numbers too.
+    - Stated without written signs, so the word denominator is only an alias.
+    - Adding fractions whose parts differ in size needs equal fractions first and comes much later.
+  fr:
+    - Les parts s'additionnent comme des objets, trois quarts et deux quarts comme trois pommes et deux pommes. Une fois les fractions écrites, l'erreur habituelle est d'additionner aussi les nombres du bas.
+    - Énoncé sans signes écrits, donc le mot dénominateur n'est qu'un alias.
+    - Additionner des fractions dont les parts n'ont pas la même taille demande d'abord les fractions égales et vient bien plus tard.
+requires:
+  - fractions-greater-than-one
+  - addition

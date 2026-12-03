@@ -1,0 +1,52 @@
+label:
+  en: The number line
+  fr: La droite graduée
+aliases:
+  en:
+    - Numbers as points on a line
+  fr:
+    - Demi-droite graduée
+    - Droite numérique
+topics:
+  - order
+  - measurement
+description:
+  en: >
+    A straight line with marks at equal distances from one another. The
+    first mark carries 0, and each mark after it carries the next number.
+    The distance between two neighbouring marks is the unit, so a number
+    says how many units its mark is from 0. Unlike the number strip, where
+    each number has a box, the numbers here sit on marks, and the line
+    between two marks is a length.
+  fr: >
+    Une ligne droite avec des repères à égale distance les uns des autres.
+    Le premier repère porte 0, et chaque repère suivant porte le nombre
+    suivant. La distance entre deux repères voisins est l'unité, donc un
+    nombre dit à combien d'unités de 0 se trouve son repère. À la
+    différence de la bande numérique, où chaque nombre a une case, les
+    nombres sont ici sur des repères, et la ligne entre deux repères est
+    une longueur.
+examples:
+  en:
+    - The mark 3 is three units from 0, because the unit laid end to end from 0 fits three times before reaching it.
+    - The mark 5 is to the right of the mark 3, further from 0, and 5 is the larger number.
+    - On a ruler, the marks with numbers form a number line, and the end of a pencil laid from 0 falls on the mark that says its length.
+  fr:
+    - Le repère 3 est à trois unités de 0, parce que l'unité reportée bout à bout depuis 0 tient trois fois avant de l'atteindre.
+    - Le repère 5 est à droite du repère 3, plus loin de 0, et 5 est le plus grand nombre.
+    - Sur une règle, les repères qui portent des nombres forment une droite graduée, et le bout d'un crayon posé à partir de 0 tombe sur le repère qui dit sa longueur.
+notes:
+  en:
+    - On the strip a number is a box, and on the line it is a point at a distance from 0. This is what later leaves room for numbers between two whole numbers.
+    - Starting at 1, or counting the marks when the units should be counted, is the usual mistake. It is why rulers are so often read one unit off.
+    - The strip starts at 1 and the line starts at 0, the place of zero before one that zero-in-counting-sequence gives.
+    - The examples keep to one-digit numbers.
+  fr:
+    - Sur la bande un nombre est une case, et sur la droite c'est un point à une certaine distance de 0. C'est ce qui laisse plus tard de la place pour des nombres entre deux nombres entiers.
+    - Partir de 1, ou compter les repères là où il faut compter les unités, est l'erreur habituelle. C'est pourquoi les règles sont si souvent lues avec une unité d'écart.
+    - La bande commence à 1 et la droite commence à 0, la place de zéro avant un que donne zero-in-counting-sequence.
+    - Les exemples s'en tiennent aux nombres à un chiffre.
+requires:
+  - number-strip
+  - zero-in-counting-sequence
+  - measuring-length-with-a-unit

@@ -1,0 +1,43 @@
+label:
+  en: Equal fractions
+  fr: Les fractions égales
+aliases:
+  en:
+    - Equivalent fractions
+  fr:
+    - Fractions équivalentes
+topics:
+  - fractions
+flags:
+  - leap
+description:
+  en: >
+    Two fractions with different names can be the same amount of the same
+    whole. When each part of a whole is cut again into smaller equal parts,
+    there are more parts in the whole and more parts taken, but the amount
+    taken has not changed. One half of a strip is the same length as two
+    quarters of it, and as four eighths.
+  fr: >
+    Deux fractions de noms différents peuvent représenter la même quantité
+    d'une même unité. Quand on recoupe chaque part d'une unité en parts
+    égales plus petites, il y a plus de parts dans l'unité et plus de parts
+    prises, mais la quantité prise n'a pas changé. Un demi d'une bande a la
+    même longueur que deux quarts de cette bande, et que quatre huitièmes.
+examples:
+  en:
+    - A strip is folded in two, and one half is shaded. Folded in two again, the strip shows four quarters, and the shaded half is two of them. One half and two quarters are equal.
+    - Three quarters of a cake are set aside, then each quarter is cut in two. The cake is now in eighths, and six of them are set aside. Three quarters and six eighths are equal.
+    - Each third of a strip is cut in two, which gives sixths. One third of the strip is two sixths.
+  fr:
+    - Une bande est pliée en deux, et un demi est colorié. Pliée encore en deux, la bande montre quatre quarts, et le demi colorié en couvre deux. Un demi et deux quarts sont égaux.
+    - On met de côté trois quarts d'un gâteau, puis on coupe chaque quart en deux. Le gâteau est maintenant en huitièmes, et six d'entre eux sont de côté. Trois quarts et six huitièmes sont égaux.
+    - Chaque tiers d'une bande est coupé en deux, ce qui donne des sixièmes. Un tiers de la bande, c'est deux sixièmes.
+notes:
+  en:
+    - A whole number has one name. A fraction has as many names as one likes, and what was a name for a cutting becomes a number that several cuttings reach.
+    - Kept free of written signs and of multiplication. The written rule, multiplying both numbers of the fraction by the same number, is a later node.
+  fr:
+    - Un nombre entier n'a qu'un nom. Une fraction en a autant que l'on veut, et ce qui était le nom d'un découpage devient un nombre que plusieurs découpages atteignent.
+    - N'utilise ni signes écrits ni multiplication. La règle écrite, multiplier les deux nombres de la fraction par un même nombre, est un nœud ultérieur.
+requires:
+  - fractions

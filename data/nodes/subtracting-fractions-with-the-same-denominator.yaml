@@ -1,0 +1,40 @@
+label:
+  en: Subtracting fractions with parts of the same size
+  fr: Soustraire des fractions dont les parts ont la même taille
+aliases:
+  en:
+    - Subtracting fractions with the same denominator
+  fr:
+    - Soustraire des fractions de même dénominateur
+topics:
+  - fractions
+  - subtraction
+description:
+  en: >
+    Fractions of the same whole made of parts of the same size are
+    subtracted by subtracting their numbers of parts. The size of the parts
+    does not change: fifths taken away from fifths leave fifths.
+  fr: >
+    Des fractions d'une même unité faites de parts de même taille se
+    soustraient en soustrayant leurs nombres de parts. La taille des parts
+    ne change pas : des cinquièmes enlevés à des cinquièmes laissent des
+    cinquièmes.
+examples:
+  en:
+    - Four fifths of a strip are shaded, and one fifth is rubbed out. Three fifths are still shaded, so four fifths minus one fifth is three fifths.
+    - Seven eighths minus two eighths is five eighths.
+    - Three quarters minus two quarters is one quarter.
+  fr:
+    - Quatre cinquièmes d'une bande sont coloriés, et on efface un cinquième. Il reste trois cinquièmes coloriés, donc quatre cinquièmes moins un cinquième font trois cinquièmes.
+    - Sept huitièmes moins deux huitièmes font cinq huitièmes.
+    - Trois quarts moins deux quarts font un quart.
+notes:
+  en:
+    - The examples stay below one whole, so this node requires fractions and not fractions-greater-than-one. Taking a fraction away from a whole, or from five quarters, works the same way once the whole is seen as all its parts.
+    - Stated without written signs, so the word denominator is only an alias.
+  fr:
+    - Les exemples restent en dessous d'une unité, donc ce nœud requiert fractions et non fractions-greater-than-one. Enlever une fraction à une unité, ou à cinq quarts, se fait de la même façon une fois l'unité vue comme l'ensemble de ses parts.
+    - Énoncé sans signes écrits, donc le mot dénominateur n'est qu'un alias.
+requires:
+  - fractions
+  - subtraction

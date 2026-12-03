@@ -1,0 +1,50 @@
+label:
+  en: Fractions on the number line
+  fr: Les fractions sur la droite graduée
+aliases:
+  en:
+    - Placing a fraction on a line
+  fr:
+    - Placer une fraction sur une droite graduée
+topics:
+  - fractions
+  - order
+flags:
+  - leap
+description:
+  en: >
+    On a number line, the length from 0 to 1 is taken as the whole. Cutting
+    it into equal parts gives new marks between 0 and 1. With four equal
+    parts, the first new mark is one quarter, the next is two quarters,
+    then three quarters, and four quarters fall on 1. The same parts carried
+    on past 1 give five quarters, six quarters and so on. A fraction is the
+    point reached from 0 by that many parts.
+  fr: >
+    Sur une droite graduée, la longueur de 0 à 1 est prise comme unité. La
+    partager en parts égales donne de nouveaux repères entre 0 et 1. Avec
+    quatre parts égales, le premier nouveau repère est un quart, le suivant
+    deux quarts, puis trois quarts, et quatre quarts tombent sur 1. Les
+    mêmes parts reportées au-delà de 1 donnent cinq quarts, six quarts et
+    ainsi de suite. Une fraction est le point atteint depuis 0 avec ce
+    nombre de parts.
+examples:
+  en:
+    - With the length from 0 to 1 cut into four equal parts, three quarters is the third new mark. It lies between 0 and 1, nearer to 1.
+    - One half is the mark midway between 0 and 1.
+    - Five quarters is one part past 1, between 1 and 2.
+    - With each unit cut into three equal parts, six thirds fall exactly on 2.
+  fr:
+    - Avec la longueur de 0 à 1 partagée en quatre parts égales, trois quarts est le troisième nouveau repère. Il se trouve entre 0 et 1, plus près de 1.
+    - Un demi est le repère situé au milieu entre 0 et 1.
+    - Cinq quarts se trouve une part après 1, entre 1 et 2.
+    - Avec chaque unité partagée en trois parts égales, six tiers tombent exactement sur 2.
+notes:
+  en:
+    - A fraction takes its place on the same line as the whole numbers. It is no longer a share of some object but a number like the others, and there turn out to be numbers between two whole numbers that follow each other.
+    - The fractions are said in words and only whole numbers are written on the line, so this node does not require fraction-notation.
+  fr:
+    - Une fraction prend place sur la même droite que les nombres entiers. Ce n'est plus une part d'un objet mais un nombre comme les autres, et l'on découvre qu'il existe des nombres entre deux nombres entiers qui se suivent.
+    - Les fractions sont dites en mots et seuls des nombres entiers sont écrits sur la droite, donc ce nœud ne requiert pas fraction-notation.
+requires:
+  - number-line
+  - fractions-greater-than-one
