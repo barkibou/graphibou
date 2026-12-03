@@ -1,0 +1,50 @@
+label:
+  en: Finding the greatest common divisor from prime factors
+  fr: Trouver le plus grand diviseur commun avec les facteurs premiers
+aliases:
+  en:
+    - GCD by prime factorisation
+    - Greatest common factor from prime factors
+  fr:
+    - PGCD par décomposition en facteurs premiers
+kind: strategy
+topics:
+  - multiples-and-divisors
+  - division
+description:
+  en: >
+    A way to find the greatest common divisor of two numbers without
+    listing all their divisors. Both numbers are written as products of
+    primes. The prime factors that appear in both writings, each taken as
+    many times as it appears in both, are multiplied together, and their
+    product is the greatest common divisor. When no prime factor is shared,
+    the only common divisor is 1.
+  fr: >
+    Une façon de trouver le plus grand diviseur commun à deux nombres sans
+    écrire la liste de tous leurs diviseurs. On écrit les deux nombres
+    comme des produits de nombres premiers. On multiplie entre eux les
+    facteurs premiers présents dans les deux écritures, chacun pris autant
+    de fois qu'il figure dans les deux, et leur produit est le plus grand
+    diviseur commun. Quand aucun facteur premier n'est partagé, le seul
+    diviseur commun est 1.
+examples:
+  en:
+    - 12 = 2 × 2 × 3 and 18 = 2 × 3 × 3. Both have one 2 and one 3, so their greatest common divisor is 2 × 3 = 6.
+    - 24 = 2 × 2 × 2 × 3 and 30 = 2 × 3 × 5. Both have one 2 and one 3, so their greatest common divisor is 6.
+    - 8 = 2 × 2 × 2 and 12 = 2 × 2 × 3. Both have two 2s, so their greatest common divisor is 2 × 2 = 4.
+    - 8 = 2 × 2 × 2 and 15 = 3 × 5 share no prime factor, so their greatest common divisor is 1.
+  fr:
+    - 12 = 2 × 2 × 3 et 18 = 2 × 3 × 3. Les deux ont une fois 2 et une fois 3, donc leur plus grand diviseur commun est 2 × 3 = 6.
+    - 24 = 2 × 2 × 2 × 3 et 30 = 2 × 3 × 5. Les deux ont une fois 2 et une fois 3, donc leur plus grand diviseur commun est 6.
+    - 8 = 2 × 2 × 2 et 12 = 2 × 2 × 3. Les deux ont deux fois 2, donc leur plus grand diviseur commun est 2 × 2 = 4.
+    - 8 = 2 × 2 × 2 et 15 = 3 × 5 n'ont aucun facteur premier en commun, donc leur plus grand diviseur commun est 1.
+notes:
+  en:
+    - A strategy, since listing the divisors, as in common-divisors, finds the same number. This way pays off with larger numbers.
+    - The smallest common multiple can be read from the same writings, by taking each prime factor as many times as it appears in the number that has it most. That is left to a later node.
+  fr:
+    - C'est une stratégie, puisque la liste des diviseurs, comme dans common-divisors, donne le même nombre. Cette façon devient avantageuse avec des nombres plus grands.
+    - Le plus petit multiple commun se lit dans les mêmes écritures, en prenant chaque facteur premier autant de fois qu'il figure dans le nombre qui l'a le plus. Cela est laissé à un nœud ultérieur.
+requires:
+  - prime-factors
+  - common-divisors

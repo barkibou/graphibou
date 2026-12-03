@@ -1,0 +1,53 @@
+label:
+  en: Writing a number as a product of primes
+  fr: Écrire un nombre comme un produit de nombres premiers
+aliases:
+  en:
+    - Prime factorisation
+    - Prime factorization
+    - Factor tree
+  fr:
+    - Décomposition en facteurs premiers
+    - Facteurs premiers
+topics:
+  - multiples-and-divisors
+  - multiplication
+description:
+  en: >
+    Every number larger than one is either prime or a product of prime
+    numbers. To find them, the number is written as a product of two
+    smaller numbers, and each of these that is not prime is split again,
+    until only primes are left. Whichever way the splitting is done, the
+    same primes come out in the end. They are called the prime factors of
+    the number.
+  fr: >
+    Tout nombre plus grand que un est soit premier, soit un produit de
+    nombres premiers. Pour les trouver, on écrit le nombre comme un produit
+    de deux nombres plus petits, et l'on décompose à son tour chacun de
+    ceux qui ne sont pas premiers, jusqu'à ce qu'il ne reste que des
+    nombres premiers. Quelle que soit la façon de décomposer, on obtient à
+    la fin les mêmes nombres premiers. On les appelle les facteurs premiers
+    du nombre.
+examples:
+  en:
+    - 12 = 3 × 4, and 4 = 2 × 2, so 12 = 3 × 2 × 2.
+    - Starting another way, 12 = 2 × 6, and 6 = 2 × 3, so 12 = 2 × 2 × 3. The prime factors are the same, two 2s and one 3.
+    - 30 = 3 × 10, and 10 = 2 × 5, so 30 = 3 × 2 × 5.
+    - 24 = 4 × 6, with 4 = 2 × 2 and 6 = 2 × 3, so 24 = 2 × 2 × 2 × 3.
+  fr:
+    - 12 = 3 × 4, et 4 = 2 × 2, donc 12 = 3 × 2 × 2.
+    - En partant autrement, 12 = 2 × 6, et 6 = 2 × 3, donc 12 = 2 × 2 × 3. Les facteurs premiers sont les mêmes, deux fois 2 et une fois 3.
+    - 30 = 3 × 10, et 10 = 2 × 5, donc 30 = 3 × 2 × 5.
+    - 24 = 4 × 6, avec 4 = 2 × 2 et 6 = 2 × 3, donc 24 = 2 × 2 × 2 × 3.
+notes:
+  en:
+    - The prime numbers are to multiplication what one is to addition, the pieces from which every number is built. That the pieces are always the same, whatever the route, is a deep fact that is only observed here.
+    - It is why one is not counted as prime. If it were, 12 would also be 1 × 2 × 2 × 3 and 1 × 1 × 2 × 2 × 3, and the writing would no longer be the only one.
+    - Splitting by any product that comes to mind is enough for small numbers. Dividing again and again by the smallest prime that works is the way that always finishes.
+  fr:
+    - Les nombres premiers sont à la multiplication ce que un est à l'addition, les pièces à partir desquelles tout nombre est construit. Que les pièces soient toujours les mêmes, quel que soit le chemin, est un fait profond qui n'est ici que constaté.
+    - C'est pourquoi un n'est pas compté comme premier. S'il l'était, 12 serait aussi 1 × 2 × 2 × 3 et 1 × 1 × 2 × 2 × 3, et l'écriture ne serait plus la seule possible.
+    - Décomposer par le premier produit qui vient à l'esprit suffit pour les petits nombres. Diviser encore et encore par le plus petit nombre premier qui convient est la façon qui aboutit toujours.
+requires:
+  - prime-numbers
+  - multiplying-several-numbers

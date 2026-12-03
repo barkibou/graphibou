@@ -1,0 +1,47 @@
+label:
+  en: Multiplying several numbers
+  fr: Multiplier plusieurs nombres
+aliases:
+  en:
+    - Product of three numbers
+    - Associativity of multiplication
+  fr:
+    - Produit de trois nombres
+    - Associativité de la multiplication
+topics:
+  - multiplication
+description:
+  en: >
+    A product can have more than two numbers, written one after the other
+    with the sign × between them. It is worked out two numbers at a time:
+    two of them are multiplied, then the result is multiplied by the next.
+    Whichever two are taken first, and in whatever order the numbers are
+    written, the product is the same.
+  fr: >
+    Un produit peut avoir plus de deux nombres, écrits à la suite avec le
+    signe × entre eux. On le calcule deux nombres à la fois : on en
+    multiplie deux, puis on multiplie le résultat par le suivant. Quels que
+    soient les deux nombres pris en premier, et quel que soit l'ordre dans
+    lequel les nombres sont écrits, le produit est le même.
+examples:
+  en:
+    - To find 2 × 3 × 4, first 2 × 3 = 6, and then 6 × 4 = 24.
+    - Starting with the other two, 3 × 4 = 12, and two twelves are 24 as well.
+    - To find 2 × 7 × 5, it is easier to start with 2 × 5 = 10, and then 10 × 7 = 70.
+    - Three boxes each hold two rows of four eggs. There are 3 × 2 × 4 eggs, which is 6 × 4 = 24.
+  fr:
+    - Pour trouver 2 × 3 × 4, d'abord 2 × 3 = 6, puis 6 × 4 = 24.
+    - En commençant par les deux autres, 3 × 4 = 12, et deux fois douze font aussi 24.
+    - Pour trouver 2 × 7 × 5, il est plus facile de commencer par 2 × 5 = 10, puis 10 × 7 = 70.
+    - Trois boîtes contiennent chacune deux rangées de quatre œufs. Il y a 3 × 2 × 4 œufs, soit 6 × 4 = 24.
+notes:
+  en:
+    - Written without brackets, since every way of grouping gives the same product. Brackets come with expressions that mix two operations.
+    - Choosing which two numbers to multiply first is a skill of its own, as the third example shows.
+  fr:
+    - Écrit sans parenthèses, puisque toutes les façons de regrouper donnent le même produit. Les parenthèses viennent avec les expressions qui mêlent deux opérations.
+    - Choisir les deux nombres à multiplier en premier est un savoir-faire à part entière, comme le montre le troisième exemple.
+requires:
+  - multiplication-notation
+  - times-tables-3-4
+  - two-digit-numbers

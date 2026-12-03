@@ -1,0 +1,53 @@
+label:
+  en: Prime numbers
+  fr: Les nombres premiers
+aliases:
+  en:
+    - Primes
+    - Composite numbers
+  fr:
+    - Nombre premier
+    - Nombres composés
+topics:
+  - multiples-and-divisors
+flags:
+  - milestone
+description:
+  en: >
+    A prime number is a number with exactly two divisors, one and itself.
+    It cannot be written as a product of two smaller numbers, and that many
+    objects cannot be set out in equal rows, except in a single row. The
+    first prime numbers are two, three, five, seven, eleven and thirteen.
+    One is not a prime number, since it has only one divisor. A number
+    larger than one that is not prime is called composite.
+  fr: >
+    Un nombre premier est un nombre qui a exactement deux diviseurs, un et
+    lui-même. Il ne peut pas s'écrire comme le produit de deux nombres plus
+    petits, et l'on ne peut pas disposer ce nombre d'objets en rangées
+    égales, sauf en une seule rangée. Les premiers nombres premiers sont
+    deux, trois, cinq, sept, onze et treize. Un n'est pas un nombre
+    premier, puisqu'il n'a qu'un seul diviseur. Un nombre plus grand que un
+    qui n'est pas premier est dit composé.
+examples:
+  en:
+    - Seven is prime. Its only divisors are one and seven, and seven counters cannot be set out in equal rows unless they are all in one row.
+    - Nine is not prime, because three is a divisor of nine. Nine counters make three rows of three.
+    - Two is the only even prime number. Every other even number has two among its divisors.
+    - Fifteen is not prime, because three times five is fifteen.
+  fr:
+    - Sept est premier. Ses seuls diviseurs sont un et sept, et l'on ne peut pas disposer sept jetons en rangées égales à moins de les mettre tous sur une seule rangée.
+    - Neuf n'est pas premier, parce que trois est un diviseur de neuf. Neuf jetons font trois rangées de trois.
+    - Deux est le seul nombre premier pair. Tout autre nombre pair a deux parmi ses diviseurs.
+    - Quinze n'est pas premier, parce que trois fois cinq font quinze.
+notes:
+  en:
+    - Odd is not the same as prime. Nine and fifteen are odd and not prime, and taking them for primes is the usual mistake.
+    - There is no end to the prime numbers, and no simple rule gives the next one. Finding all the primes up to a hundred by crossing out multiples, the sieve of Eratosthenes, would be a node of its own.
+    - Said in words, without written signs.
+  fr:
+    - Impair ne veut pas dire premier. Neuf et quinze sont impairs et ne sont pas premiers, et les prendre pour des nombres premiers est l'erreur habituelle.
+    - Il n'y a pas de fin aux nombres premiers, et aucune règle simple ne donne le suivant. Trouver tous les nombres premiers jusqu'à cent en barrant les multiples, le crible d'Ératosthène, ferait un nœud à part.
+    - Énoncé en mots, sans signes écrits.
+requires:
+  - divisors
+  - even-and-odd-numbers
