@@ -8,6 +8,7 @@ const TEXT = {
     aliases: "Also called", kind: "Kind", flags: "Flags", topics: "Topics", examples: "Examples", notes: "Editorial notes",
     requires: "Requires directly", requiredBy: "Directly required by",
     allBefore: "Everything needed first", none: "Nothing",
+    buildOn: (n) => n === 1 ? "1 concept builds on this" : n + " concepts build on this",
     kinds: { notation: "Notation", strategy: "Strategy" },
     flagNames: { milestone: "Milestone", leap: "Conceptual leap", fluency: "Fluency", culture: "Culture" },
     search: "Search a concept", noMatch: "No concept found",
@@ -19,6 +20,7 @@ const TEXT = {
     aliases: "Aussi appelé", kind: "Nature", flags: "Repères", topics: "Thèmes", examples: "Exemples", notes: "Notes éditoriales",
     requires: "Requiert directement", requiredBy: "Directement requis par",
     allBefore: "Tout ce qu'il faut connaître avant", none: "Rien",
+    buildOn: (n) => n === 1 ? "1 notion s'appuie dessus" : n + " notions s'appuient dessus",
     kinds: { notation: "Notation", strategy: "Stratégie" },
     flagNames: { milestone: "Étape clé", leap: "Saut conceptuel", fluency: "Automatisme", culture: "Culture" },
     search: "Chercher une notion", noMatch: "Aucune notion trouvée",
@@ -305,6 +307,8 @@ function render() {
   if (flags.length) panel.append(el("p", { className: "aliases", textContent: t.flags + sep + flags.join(", ") }));
   const topics = (node.topics ?? []).map((topic) => TOPICS[topic]?.[lang] ?? topic);
   if (topics.length) panel.append(el("p", { className: "aliases", textContent: t.topics + sep + topics.join(", ") }));
+  // Counts everything downstream, not only the nodes that require it directly.
+  if (after.size) panel.append(el("p", { className: "aliases", textContent: t.buildOn(after.size) }));
   panel.append(
     el("p", { textContent: node.description[lang], style: "margin-top: 12px" }),
     el("h3", { textContent: t.examples }),
