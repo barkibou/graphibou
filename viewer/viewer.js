@@ -3,24 +3,24 @@ const { nodes: NODES, topics: TOPICS } = "__GRAPH_DATA__";
 const TEXT = {
   en: {
     legendBefore: "Needed first", legendAfter: "Builds on it", legendStrategy: "Strategy",
-    legendMilestone: "Milestone", legendLeap: "Conceptual leap", legendCulture: "Culture",
+    legendMilestone: "Milestone", legendLeap: "Conceptual leap", legendFluency: "Fluency", legendCulture: "Culture",
     hint: "Select a concept to see what it requires and what builds on it.",
     aliases: "Also called", kind: "Kind", flags: "Flags", topics: "Topics", examples: "Examples", notes: "Editorial notes",
     requires: "Requires directly", requiredBy: "Directly required by",
     allBefore: "Everything needed first", none: "Nothing",
     kinds: { notation: "Notation", strategy: "Strategy" },
-    flagNames: { milestone: "Milestone", leap: "Conceptual leap", culture: "Culture" },
+    flagNames: { milestone: "Milestone", leap: "Conceptual leap", fluency: "Fluency", culture: "Culture" },
     search: "Search a concept", noMatch: "No concept found",
   },
   fr: {
     legendBefore: "À connaître avant", legendAfter: "S'appuie dessus", legendStrategy: "Stratégie",
-    legendMilestone: "Étape clé", legendLeap: "Saut conceptuel", legendCulture: "Culture",
+    legendMilestone: "Étape clé", legendLeap: "Saut conceptuel", legendFluency: "Automatisme", legendCulture: "Culture",
     hint: "Sélectionnez une notion pour voir ce qu'elle requiert et ce qui s'appuie dessus.",
     aliases: "Aussi appelé", kind: "Nature", flags: "Repères", topics: "Thèmes", examples: "Exemples", notes: "Notes éditoriales",
     requires: "Requiert directement", requiredBy: "Directement requis par",
     allBefore: "Tout ce qu'il faut connaître avant", none: "Rien",
     kinds: { notation: "Notation", strategy: "Stratégie" },
-    flagNames: { milestone: "Étape clé", leap: "Saut conceptuel", culture: "Culture" },
+    flagNames: { milestone: "Étape clé", leap: "Saut conceptuel", fluency: "Automatisme", culture: "Culture" },
     search: "Chercher une notion", noMatch: "Aucune notion trouvée",
   },
 };

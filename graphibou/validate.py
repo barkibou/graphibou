@@ -14,9 +14,10 @@ OPTIONAL_FIELDS = OPTIONAL_TEXT_FIELDS + ("kind", "topics", "flags")
 # introduced by another node, or one way of carrying it out among others.
 KINDS = ("notation", "strategy")
 # Help for finding one's way through the graph: a goal someone would name, a
-# conceptual leap that shifts how the learner thinks, or a node that is more
-# about culture than understanding and can be gone around.
-FLAGS = ("milestone", "leap", "culture")
+# conceptual leap that shifts how the learner thinks, a node that must become
+# quick and sure, or a node that is more about culture than understanding and
+# can be gone around.
+FLAGS = ("milestone", "leap", "fluency", "culture")
 
 # Every node must be written in all LANGUAGES, except the ones listed here,
 # which only make sense in some languages. In the other languages such a node

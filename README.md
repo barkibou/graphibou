@@ -89,7 +89,7 @@ aliases:            # optional: other names people search for
 kind: notation      # optional: notation or strategy, see below
 topics:             # optional: groups the node belongs to, from data/topics.yaml
   - addition
-flags:              # optional: milestone, leap or culture, see below
+flags:              # optional: milestone, leap, fluency or culture, see below
   - milestone
 description:
   en: >
@@ -147,6 +147,11 @@ Flags help someone find their way through the graph. A node can carry several.
   abstraction and treat something as a different sort of thing, such as ten
   ones becoming one ten, a digit's position carrying value, or = becoming a
   relation rather than "the result comes next". A note must say what changes.
+- `fluency`: a node that must become quick and sure, where the answer comes at
+  once without being worked out, such as the times tables. Understanding it
+  is not enough, because later written methods use it as a step. Counting
+  sequences do not carry it, since reciting them smoothly is already what
+  those nodes are.
 - `culture`: a node that is more about culture than understanding, such as
   Roman numerals, and that can be gone around. A node that is not flagged as
   culture cannot require one that is.

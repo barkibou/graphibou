@@ -39,8 +39,9 @@ header h1 { font-size: 16px; margin: 0; }
 /* The icon of each flag, drawn as an outline in the colour of the text around it. */
 .flag-milestone, .l-milestone { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 21.5V3.5'/%3E%3Cpath d='M6 4.5h12l-3 4.25 3 4.25H6'/%3E%3C/svg%3E"); }
 .flag-leap, .l-leap { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9.2 15v-.6c0-1-.5-1.8-1.2-2.5a5.8 5.8 0 1 1 8 0c-.7.7-1.2 1.5-1.2 2.5v.6z'/%3E%3Cpath d='M9.6 18.3h4.8'/%3E%3Cpath d='M10.7 21.3h2.6'/%3E%3C/svg%3E"); }
+.flag-fluency, .l-fluency { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M13.5 2.5 5 13.5h6.5l-1 8 8.500-11H12.500z'/%3E%3C/svg%3E"); }
 .flag-culture, .l-culture { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 7.5v12.5'/%3E%3Cpath d='M3 5h5.5A3.5 3.5 0 0 1 12 8.500A3.500 3.500 0 0 1 15.500 5H21v13h-6a3 3 0 0 0-3 2 3 3 0 0 0-3-2H3z'/%3E%3C/svg%3E"); }
-.legend :is(.l-milestone, .l-leap, .l-culture)::before, .badge::before {
+.legend :is(.l-milestone, .l-leap, .l-fluency, .l-culture)::before, .badge::before {
   content: ""; width: 14px; height: 14px; border: 0; border-radius: 0; background: currentColor;
   -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat;
 }
