@@ -1,0 +1,52 @@
+label:
+  en: Written addition of decimal numbers
+  fr: L'addition posée de nombres décimaux
+aliases:
+  en:
+    - Adding decimals
+    - Lining up the decimal points
+  fr:
+    - Additionner des nombres décimaux
+    - Aligner les virgules
+kind: strategy
+topics:
+  - decimals
+  - addition
+description:
+  en: >
+    Decimal numbers are added in columns like whole numbers, once each
+    digit is under a digit of the same place. The numbers are written with
+    their points one under the other, which puts ones under ones, tenths
+    under tenths and hundredths under hundredths. A missing place counts as
+    0. The columns are added from the right with the usual carries, since
+    ten hundredths make one tenth and ten tenths make one whole. A point is
+    written in the sum under the other points.
+  fr: >
+    Les nombres décimaux s'additionnent en colonnes comme les nombres
+    entiers, une fois chaque chiffre placé sous un chiffre de même rang. On
+    écrit les nombres avec leurs virgules l'une sous l'autre, ce qui met
+    les unités sous les unités, les dixièmes sous les dixièmes et les
+    centièmes sous les centièmes. Un rang absent compte pour 0. On
+    additionne les colonnes en partant de la droite avec les retenues
+    habituelles, puisque dix centièmes font un dixième et dix dixièmes font
+    une unité. On écrit une virgule dans la somme, sous les autres
+    virgules.
+examples:
+  en:
+    - To find 2.35 + 1.42, write 1.42 under 2.35, point under point. For the hundredths, 5 + 2 = 7. For the tenths, 3 + 4 = 7. For the ones, 2 + 1 = 3. So 2.35 + 1.42 = 3.77.
+    - To find 3.7 + 2.85, the points are lined up, so the 7 of 3.7 is above the 8 of 2.85 and nothing is above the 5. For the hundredths, 0 + 5 = 5. For the tenths, 7 + 8 = 15, which is one whole and five tenths, so 5 is written and 1 is carried to the ones. For the ones, 3 + 2 = 5, and the carry makes 6. So 3.7 + 2.85 = 6.55.
+    - To find 0.68 + 0.4, the hundredths give 8 + 0 = 8. For the tenths, 6 + 4 = 10, so 0 is written and 1 is carried. For the ones, 0 + 0 = 0, and the carry makes 1. So 0.68 + 0.4 = 1.08.
+  fr:
+    - Pour trouver 2,35 + 1,42, écrire 1,42 sous 2,35, virgule sous virgule. Pour les centièmes, 5 + 2 = 7. Pour les dixièmes, 3 + 4 = 7. Pour les unités, 2 + 1 = 3. Donc 2,35 + 1,42 = 3,77.
+    - Pour trouver 3,7 + 2,85, on aligne les virgules, donc le 7 de 3,7 est au-dessus du 8 de 2,85 et il n'y a rien au-dessus du 5. Pour les centièmes, 0 + 5 = 5. Pour les dixièmes, 7 + 8 = 15, soit une unité et cinq dixièmes, donc on écrit 5 et on retient 1 pour les unités. Pour les unités, 3 + 2 = 5, et la retenue fait 6. Donc 3,7 + 2,85 = 6,55.
+    - Pour trouver 0,68 + 0,4, les centièmes donnent 8 + 0 = 8. Pour les dixièmes, 6 + 4 = 10, donc on écrit 0 et on retient 1. Pour les unités, 0 + 0 = 0, et la retenue fait 1. Donc 0,68 + 0,4 = 1,08.
+notes:
+  en:
+    - Lining the numbers up on the right, as for whole numbers, is the usual mistake. It adds the 7 tenths of 3.7 to the 5 hundredths of 2.85.
+    - The examples keep to three columns, so this node requires column-addition-with-hundreds and not the node for large numbers. More columns change nothing.
+  fr:
+    - Aligner les nombres à droite, comme pour les nombres entiers, est l'erreur habituelle. Elle additionne les 7 dixièmes de 3,7 aux 5 centièmes de 2,85.
+    - Les exemples s'en tiennent à trois colonnes, donc ce nœud requiert column-addition-with-hundreds et non le nœud des grands nombres. Davantage de colonnes ne change rien.
+requires:
+  - decimal-notation
+  - column-addition-with-hundreds

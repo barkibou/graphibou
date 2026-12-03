@@ -1,0 +1,50 @@
+label:
+  en: Multiplying a decimal number by ten
+  fr: Multiplier un nombre décimal par dix
+aliases:
+  en:
+    - Moving the decimal point
+  fr:
+    - Déplacer la virgule
+topics:
+  - decimals
+  - multiplication
+flags:
+  - fluency
+description:
+  en: >
+    When a decimal number is multiplied by ten, each of its digits moves
+    one place to the left, as for whole numbers. Hundredths become tenths,
+    since ten hundredths make one tenth, tenths become ones, and ones
+    become tens. The digits are the same and in the same order, and the
+    point is now one place further to the right among them.
+  fr: >
+    Quand on multiplie un nombre décimal par dix, chacun de ses chiffres se
+    décale d'un rang vers la gauche, comme pour les nombres entiers. Les
+    centièmes deviennent des dixièmes, puisque dix centièmes font un
+    dixième, les dixièmes deviennent des unités, et les unités des
+    dizaines. Les chiffres sont les mêmes et dans le même ordre, et la
+    virgule se trouve maintenant un rang plus à droite parmi eux.
+examples:
+  en:
+    - In 2.35 the digit 2 counts ones, the 3 tenths and the 5 hundredths. In 10 × 2.35 the 2 counts tens, the 3 ones and the 5 tenths, so 10 × 2.35 = 23.5.
+    - 10 × 0.4 = 4. Ten times four tenths is four wholes, and no point is needed.
+    - 10 × 3.07 = 30.7. The 0 of 3.07 moves like the other digits.
+    - 10 × 2.5 = 25, and not 2.50, which is the same number as 2.5.
+  fr:
+    - Dans 2,35 le chiffre 2 compte des unités, le 3 des dixièmes et le 5 des centièmes. Dans 10 × 2,35 le 2 compte des dizaines, le 3 des unités et le 5 des dixièmes, donc 10 × 2,35 = 23,5.
+    - 10 × 0,4 = 4. Dix fois quatre dixièmes font quatre unités, et il n'y a plus besoin de virgule.
+    - 10 × 3,07 = 30,7. Le 0 de 3,07 se décale comme les autres chiffres.
+    - 10 × 2,5 = 25, et non 2,50, qui est le même nombre que 2,5.
+notes:
+  en:
+    - This is where "add a zero" learned as a rule gives a wrong answer, as the last example shows.
+    - The usual shortcut is "moving the point". The digits are what moves, and the point stays between the ones and the tenths.
+    - Multiplying by a hundred and dividing by ten are left for later nodes.
+  fr:
+    - C'est ici que « ajouter un zéro » appris comme une règle donne une réponse fausse, comme le montre le dernier exemple.
+    - Le raccourci habituel est « déplacer la virgule ». Ce sont les chiffres qui se décalent, et la virgule reste entre les unités et les dixièmes.
+    - Multiplier par cent et diviser par dix sont laissés à des nœuds ultérieurs.
+requires:
+  - decimal-notation
+  - multiplying-by-ten-in-writing

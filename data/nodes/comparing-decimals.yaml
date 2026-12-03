@@ -1,0 +1,50 @@
+label:
+  en: Comparing decimal numbers
+  fr: Comparer des nombres décimaux
+aliases:
+  en:
+    - Ordering decimals
+  fr:
+    - Ranger des nombres décimaux
+topics:
+  - decimals
+  - order
+flags:
+  - leap
+description:
+  en: >
+    Two decimal numbers are compared from the left, like whole numbers. The
+    one with the larger whole part is the larger. When the whole parts are
+    the same, the one with more tenths is the larger, whatever its
+    hundredths, because the hundredths left over never amount to a whole
+    tenth. When the tenths are the same too, the hundredths decide. The
+    number of digits after the point decides nothing.
+  fr: >
+    Deux nombres décimaux se comparent en partant de la gauche, comme les
+    nombres entiers. Celui qui a la plus grande partie entière est le plus
+    grand. Quand les parties entières sont les mêmes, celui qui a le plus
+    de dixièmes est le plus grand, quels que soient ses centièmes, parce
+    que les centièmes restants ne font jamais un dixième entier. Quand les
+    dixièmes sont aussi les mêmes, ce sont les centièmes qui décident. Le
+    nombre de chiffres après la virgule ne décide de rien.
+examples:
+  en:
+    - 2.5 is larger than 2.35. Both have two wholes, and 2.5 has five tenths against three.
+    - 3.2 is larger than 2.95, because it has three wholes against two.
+    - 0.47 is smaller than 0.5. It has four tenths against five, and its seven hundredths do not make up for the missing tenth.
+    - 1.36 is larger than 1.34. Both have one whole and three tenths, and six hundredths are more than four.
+  fr:
+    - 2,5 est plus grand que 2,35. Les deux ont deux unités, et 2,5 a cinq dixièmes contre trois.
+    - 3,2 est plus grand que 2,95, parce qu'il a trois unités contre deux.
+    - 0,47 est plus petit que 0,5. Il a quatre dixièmes contre cinq, et ses sept centièmes ne compensent pas le dixième manquant.
+    - 1,36 est plus grand que 1,34. Les deux ont une unité et trois dixièmes, et six centièmes sont plus que quatre.
+notes:
+  en:
+    - With whole numbers the number with more digits is always the larger. That rule has to be given up here, and a learner who keeps it says that 2.35 is larger than 2.5 because 35 is larger than 5.
+    - Writing 2.5 as 2.50 makes both numbers the same length and turns the comparison into 50 hundredths against 35. It is a useful support, but it hides the reason.
+  fr:
+    - Avec les nombres entiers, celui qui a le plus de chiffres est toujours le plus grand. Il faut ici abandonner cette règle, et l'élève qui la garde dit que 2,35 est plus grand que 2,5 parce que 35 est plus grand que 5.
+    - Écrire 2,5 sous la forme 2,50 donne la même longueur aux deux nombres et ramène la comparaison à 50 centièmes contre 35. C'est un appui utile, mais il cache la raison.
+requires:
+  - decimal-notation
+  - comparing-numbers-by-place-value

@@ -1,0 +1,62 @@
+label:
+  en: Writing decimal numbers
+  fr: Écrire les nombres décimaux
+aliases:
+  en:
+    - Decimal point
+    - Decimals
+  fr:
+    - Virgule
+    - Nombres à virgule
+kind: notation
+topics:
+  - decimals
+  - writing-numbers
+flags:
+  - milestone
+description:
+  en: >
+    A number with tenths and hundredths is written with a decimal point.
+    The digits to the left of the point write the whole part as usual. The
+    first digit to the right of the point says how many tenths there are,
+    and the second how many hundredths are left over. Each place is still
+    worth ten of the place on its right. When there are no tenths, the
+    digit 0 is written in their place, and when the whole part is nothing,
+    a 0 is written before the point.
+  fr: >
+    Un nombre qui a des dixièmes et des centièmes s'écrit avec une virgule.
+    Les chiffres à gauche de la virgule écrivent la partie entière comme
+    d'habitude. Le premier chiffre à droite de la virgule indique le nombre
+    de dixièmes, et le deuxième le nombre de centièmes restants. Chaque
+    rang vaut toujours dix fois le rang situé à sa droite. Quand il n'y a
+    pas de dixièmes, on écrit le chiffre 0 à leur place, et quand la partie
+    entière est nulle, on écrit un 0 avant la virgule.
+examples:
+  en:
+    - Two wholes, three tenths and five hundredths is written 2.35, read "two point three five".
+    - Four tenths is written 0.4.
+    - Three wholes and seven hundredths is written 3.07, with a 0 in the place of the tenths.
+    - Twelve tenths make one whole and two tenths, so they are written 1.2.
+    - Writing 2.50 says two wholes, five tenths and no hundredths, which is the same number as 2.5.
+  fr:
+    - Deux unités, trois dixièmes et cinq centièmes s'écrit 2,35, que l'on lit « deux virgule trente-cinq ».
+    - Quatre dixièmes s'écrit 0,4.
+    - Trois unités et sept centièmes s'écrit 3,07, avec un 0 à la place des dixièmes.
+    - Douze dixièmes font une unité et deux dixièmes, donc ils s'écrivent 1,2.
+    - Écrire 2,50 dit deux unités, cinq dixièmes et aucun centième, ce qui est le même nombre que 2,5.
+notes:
+  en:
+    - The two languages use different signs. English writes a point, 2.35, and French writes a comma, 2,35.
+    - The whole parts stay below one hundred so that this node requires two-digit-numbers only.
+    - Not flagged as a leap. Parts smaller than one are the leap of fractions, and a digit whose place gives its value is the leap of two-digit-numbers.
+    - French reads the digits after the comma as one number, "trente-cinq". This invites reading 2,35 as two whole numbers side by side, the mistake that comparing-decimals deals with.
+    - Thousandths and further places are left out for now.
+  fr:
+    - Les deux langues n'utilisent pas le même signe. Le français écrit une virgule, 2,35, et l'anglais écrit un point, 2.35.
+    - Les parties entières restent en dessous de cent pour que ce nœud ne requière que two-digit-numbers.
+    - Ce nœud n'est pas marqué comme saut conceptuel. Les parts plus petites que un sont le saut de fractions, et le chiffre dont la place donne la valeur est celui de two-digit-numbers.
+    - Le français lit les chiffres après la virgule comme un seul nombre, « trente-cinq ». Cela pousse à voir 2,35 comme deux nombres entiers côte à côte, l'erreur dont traite comparing-decimals.
+    - Les millièmes et les rangs suivants sont laissés de côté pour l'instant.
+requires:
+  - tenths-and-hundredths
+  - two-digit-numbers

@@ -1,0 +1,48 @@
+label:
+  en: Written multiplication of a decimal number by a whole number
+  fr: La multiplication posée d'un nombre décimal par un nombre entier
+aliases:
+  en:
+    - Multiplying a decimal
+  fr:
+    - Multiplier un nombre décimal
+kind: strategy
+topics:
+  - decimals
+  - multiplication
+description:
+  en: >
+    A way to multiply a decimal number by a one-digit number. The decimal
+    number is read as a whole number of tenths or of hundredths, and the
+    multiplication is written and worked as if the point were not there.
+    The product is then a number of tenths or of hundredths, so the point
+    is put back to say so. The product has as many digits after the point
+    as the decimal number had.
+  fr: >
+    Une façon de multiplier un nombre décimal par un nombre à un chiffre.
+    On lit le nombre décimal comme un nombre entier de dixièmes ou de
+    centièmes, et on pose et on calcule la multiplication comme si la
+    virgule n'était pas là. Le produit est alors un nombre de dixièmes ou
+    de centièmes, et on replace la virgule pour le dire. Le produit a
+    autant de chiffres après la virgule que le nombre décimal en avait.
+examples:
+  en:
+    - To find 3 × 2.4, read 2.4 as 24 tenths. For 3 × 24, the ones give 3 × 4 = 12, so 2 is written and 1 is carried. For the tens, 3 × 2 = 6, and the carry makes 7. So 3 × 24 = 72, and three times 24 tenths is 72 tenths, which is 7.2. So 3 × 2.4 = 7.2.
+    - To find 7 × 3.6, read 3.6 as 36 tenths. For 7 × 36, the ones give 7 × 6 = 42, so 2 is written and 4 is carried. For the tens, 7 × 3 = 21, and the carry makes 25. So 7 × 36 = 252, and 252 tenths is 25.2. So 7 × 3.6 = 25.2.
+    - To find 4 × 1.25, read 1.25 as 125 hundredths. The written multiplication gives 4 × 125 = 500, and 500 hundredths is 5.00, which is 5. So 4 × 1.25 = 5.
+  fr:
+    - Pour trouver 3 × 2,4, lire 2,4 comme 24 dixièmes. Pour 3 × 24, les unités donnent 3 × 4 = 12, donc on écrit 2 et on retient 1. Pour les dizaines, 3 × 2 = 6, et la retenue fait 7. Donc 3 × 24 = 72, et trois fois 24 dixièmes font 72 dixièmes, soit 7,2. Donc 3 × 2,4 = 7,2.
+    - Pour trouver 7 × 3,6, lire 3,6 comme 36 dixièmes. Pour 7 × 36, les unités donnent 7 × 6 = 42, donc on écrit 2 et on retient 4. Pour les dizaines, 7 × 3 = 21, et la retenue fait 25. Donc 7 × 36 = 252, et 252 dixièmes font 25,2. Donc 7 × 3,6 = 25,2.
+    - Pour trouver 4 × 1,25, lire 1,25 comme 125 centièmes. La multiplication posée donne 4 × 125 = 500, et 500 centièmes font 5,00, soit 5. Donc 4 × 1,25 = 5.
+notes:
+  en:
+    - The point is placed by what the product counts, tenths or hundredths. Counting the digits after the point is the rule that follows from it.
+    - The third example is the case where the rule seems to fail. The product 5.00 does have two digits after the point before it is written 5.
+    - Multiplying two decimal numbers together comes later.
+  fr:
+    - La virgule se place d'après ce que compte le produit, des dixièmes ou des centièmes. Compter les chiffres après la virgule est la règle qui en découle.
+    - Le troisième exemple est le cas où la règle semble échouer. Le produit 5,00 a bien deux chiffres après la virgule avant d'être écrit 5.
+    - Multiplier deux nombres décimaux entre eux vient plus tard.
+requires:
+  - decimal-notation
+  - column-multiplication-with-carrying

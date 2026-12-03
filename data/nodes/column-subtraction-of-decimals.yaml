@@ -1,0 +1,49 @@
+label:
+  en: Written subtraction of decimal numbers
+  fr: La soustraction posée de nombres décimaux
+aliases:
+  en:
+    - Subtracting decimals
+  fr:
+    - Soustraire des nombres décimaux
+kind: strategy
+topics:
+  - decimals
+  - subtraction
+description:
+  en: >
+    Decimal numbers are subtracted in columns like whole numbers, once each
+    digit is under a digit of the same place. The number taken away is
+    written under the other with the points one under the other. Zeros are
+    written on the right of the shorter number so that both have as many
+    digits after the point. The columns are subtracted from the right, and
+    a point is written in the difference under the other points.
+  fr: >
+    Les nombres décimaux se soustraient en colonnes comme les nombres
+    entiers, une fois chaque chiffre placé sous un chiffre de même rang. On
+    écrit le nombre que l'on enlève sous l'autre, les virgules l'une sous
+    l'autre. On écrit des zéros à droite du nombre le plus court pour que
+    les deux aient autant de chiffres après la virgule. On soustrait les
+    colonnes en partant de la droite, et on écrit une virgule dans la
+    différence, sous les autres virgules.
+examples:
+  en:
+    - To find 7.8 − 2.3, write 2.3 under 7.8, point under point. For the tenths, 8 − 3 = 5. For the ones, 7 − 2 = 5. So 7.8 − 2.3 = 5.5.
+    - To find 4.75 − 2.3, write 2.3 as 2.30 under 4.75. For the hundredths, 5 − 0 = 5. For the tenths, 7 − 3 = 4. For the ones, 4 − 2 = 2. So 4.75 − 2.3 = 2.45.
+    - To find 0.96 − 0.4, write 0.4 as 0.40. For the hundredths, 6 − 0 = 6. For the tenths, 9 − 4 = 5. For the ones, 0 − 0 = 0. So 0.96 − 0.4 = 0.56.
+  fr:
+    - Pour trouver 7,8 − 2,3, écrire 2,3 sous 7,8, virgule sous virgule. Pour les dixièmes, 8 − 3 = 5. Pour les unités, 7 − 2 = 5. Donc 7,8 − 2,3 = 5,5.
+    - Pour trouver 4,75 − 2,3, écrire 2,3 sous la forme 2,30 sous 4,75. Pour les centièmes, 5 − 0 = 5. Pour les dixièmes, 7 − 3 = 4. Pour les unités, 4 − 2 = 2. Donc 4,75 − 2,3 = 2,45.
+    - Pour trouver 0,96 − 0,4, écrire 0,4 sous la forme 0,40. Pour les centièmes, 6 − 0 = 6. Pour les dixièmes, 9 − 4 = 5. Pour les unités, 0 − 0 = 0. Donc 0,96 − 0,4 = 0,56.
+notes:
+  en:
+    - When a digit of the top number is too small, as in 5 − 2.35 written 5.00 − 2.35, the subtraction goes on with the method used for whole numbers, trading or equal additions. No example shows that case, because it would make this node require one of the two methods, and what is new here is only the lining up and the zeros.
+    - The zeros matter most when the top number is the shorter one. Without them, the 5 hundredths of 2.35 have nothing above them and are often just copied down.
+    - The examples have at most three columns and no borrowing, which column-subtraction covers but for one more column.
+  fr:
+    - Quand un chiffre du nombre du haut est trop petit, comme dans 5 − 2,35 écrit 5,00 − 2,35, la soustraction se poursuit avec la méthode utilisée pour les nombres entiers, par cassage ou par compensation. Aucun exemple ne montre ce cas, parce qu'il obligerait ce nœud à requérir l'une des deux méthodes, et que seuls l'alignement et les zéros sont nouveaux ici.
+    - Les zéros comptent surtout quand le nombre du haut est le plus court. Sans eux, les 5 centièmes de 2,35 n'ont rien au-dessus d'eux et sont souvent simplement recopiés.
+    - Les exemples ont au plus trois colonnes et aucune retenue, ce que column-subtraction couvre à une colonne près.
+requires:
+  - decimal-notation
+  - column-subtraction

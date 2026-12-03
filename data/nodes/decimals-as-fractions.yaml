@@ -1,0 +1,52 @@
+label:
+  en: Decimal numbers as fractions
+  fr: Les nombres décimaux comme fractions
+aliases:
+  en:
+    - Decimal fractions in writing
+    - Fractions with denominator 10 or 100
+  fr:
+    - Écriture fractionnaire d'un nombre décimal
+    - Fractions de dénominateur 10 ou 100
+topics:
+  - decimals
+  - fractions
+description:
+  en: >
+    A decimal number and a fraction with denominator 10 or 100 are two ways
+    of writing the same number. A number of tenths is written as a fraction
+    with that number above the bar and 10 under it, and a number of
+    hundredths with 100 under the bar. Going from one writing to the other
+    only takes reading the decimal number as a count of tenths or of
+    hundredths.
+  fr: >
+    Un nombre décimal et une fraction de dénominateur 10 ou 100 sont deux
+    écritures du même nombre. Un nombre de dixièmes s'écrit comme une
+    fraction avec ce nombre au-dessus de la barre et 10 en dessous, et un
+    nombre de centièmes avec 100 sous la barre. Passer d'une écriture à
+    l'autre demande seulement de lire le nombre décimal comme un nombre de
+    dixièmes ou de centièmes.
+examples:
+  en:
+    - 0.3 and 3/10 both write three tenths.
+    - 0.07 and 7/100 both write seven hundredths.
+    - 0.25 is two tenths and five hundredths, which is twenty-five hundredths, so it is also written 25/100.
+    - 1.2 is one whole and two tenths, which is twelve tenths, so it is also written 12/10.
+  fr:
+    - 0,3 et 3/10 écrivent tous les deux trois dixièmes.
+    - 0,07 et 7/100 écrivent tous les deux sept centièmes.
+    - 0,25, c'est deux dixièmes et cinq centièmes, soit vingt-cinq centièmes, donc il s'écrit aussi 25/100.
+    - 1,2, c'est une unité et deux dixièmes, soit douze dixièmes, donc il s'écrit aussi 12/10.
+notes:
+  en:
+    - Has no kind. It introduces no new sign and only links two ways of writing that each have their own node.
+    - Requires three-digit-numbers for the denominator 100.
+    - That 1/2 is also 0.5 is another matter. It needs equal fractions, which come later.
+  fr:
+    - Ce nœud n'a pas de nature. Il n'introduit aucun signe nouveau et relie seulement deux écritures qui ont chacune leur nœud.
+    - Requiert three-digit-numbers pour le dénominateur 100.
+    - Que 1/2 soit aussi 0,5 est une autre affaire. Cela demande les fractions égales, qui viennent plus tard.
+requires:
+  - decimal-notation
+  - fraction-notation
+  - three-digit-numbers
