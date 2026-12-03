@@ -12,6 +12,8 @@ aliases:
     - Table de dix
 topics:
   - multiplication
+flags:
+  - fluency
 description:
   en: >
     The times table of a number lists its products with the numbers from

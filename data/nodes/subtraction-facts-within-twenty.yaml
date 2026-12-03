@@ -8,6 +8,8 @@ aliases:
     - Répertoire soustractif jusqu'à vingt
 topics:
   - subtraction
+flags:
+  - fluency
 description:
   en: >
     Giving at once the differences that come from the sums up to twenty. When

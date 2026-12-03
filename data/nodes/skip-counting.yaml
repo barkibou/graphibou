@@ -8,6 +8,8 @@ aliases:
     - Compter par bonds
 topics:
   - counting
+flags:
+  - fluency
 description:
   en: >
     Saying only some of the numbers of the count, by jumping the same

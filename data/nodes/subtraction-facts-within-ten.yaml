@@ -8,6 +8,8 @@ aliases:
     - Répertoire soustractif jusqu'à dix
 topics:
   - subtraction
+flags:
+  - fluency
 description:
   en: >
     Giving at once the difference of two numbers up to ten, without counting

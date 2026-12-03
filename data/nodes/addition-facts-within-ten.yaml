@@ -9,6 +9,8 @@ aliases:
     - Tables d'addition
 topics:
   - addition
+flags:
+  - fluency
 description:
   en: >
     Once a sum has been found many times by counting, it is remembered.

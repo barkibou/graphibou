@@ -11,6 +11,8 @@ aliases:
     - Décompositions de dix
 topics:
   - quantities
+flags:
+  - fluency
 description:
   en: >
     Ten can be split into two parts in a few ways: one and nine, two and

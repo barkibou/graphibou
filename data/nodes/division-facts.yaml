@@ -8,6 +8,8 @@ aliases:
     - Répertoire de division
 topics:
   - division
+flags:
+  - fluency
 description:
   en: >
     Giving at once the quotient when a product of the times tables is

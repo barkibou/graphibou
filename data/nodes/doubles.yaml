@@ -8,6 +8,8 @@ aliases:
     - Double d'un nombre
 topics:
   - addition
+flags:
+  - fluency
 description:
   en: >
     The double of a number is the sum of that number and itself. The doubles

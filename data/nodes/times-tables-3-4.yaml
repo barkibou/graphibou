@@ -10,6 +10,8 @@ aliases:
     - Table de quatre
 topics:
   - multiplication
+flags:
+  - fluency
 description:
   en: >
     Giving at once the products of three and of four with the numbers from
