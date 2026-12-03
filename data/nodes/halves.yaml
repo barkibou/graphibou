@@ -9,6 +9,8 @@ aliases:
     - Moitié d'un nombre
 topics:
   - division
+flags:
+  - fluency
 description:
   en: >
     The half of a number is what each of two people gets when that many

@@ -11,6 +11,8 @@ aliases:
 topics:
   - multiplication
   - writing-numbers
+flags:
+  - fluency
 description:
   en: >
     When a written number is multiplied by ten, each of its digits moves
