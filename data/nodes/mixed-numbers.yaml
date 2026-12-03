@@ -1,0 +1,47 @@
+label:
+  en: Writing a fraction as a whole number and a fraction
+  fr: Écrire une fraction comme un entier plus une fraction
+aliases:
+  en:
+    - Mixed numbers
+    - Improper fractions to mixed numbers
+  fr:
+    - Décomposer une fraction
+    - Nombres mixtes
+kind: notation
+topics:
+  - fractions
+  - writing-numbers
+description:
+  en: >
+    A fraction greater than one can be written as its whole part followed
+    by the fraction that is left, which is smaller than one. Five quarters,
+    which is one whole and one quarter, is written 1 1/4, read "one and a
+    quarter". This way of writing is called a mixed number, and it stands
+    for the sum 1 + 1/4.
+  fr: >
+    Une fraction plus grande que un peut s'écrire comme sa partie entière
+    plus la fraction qui reste, qui est plus petite que un. Cinq quarts,
+    soit une unité et un quart, s'écrit 1 + 1/4, que l'on lit « un plus un
+    quart ». On dit que l'on a décomposé la fraction en un entier et une
+    fraction plus petite que un.
+examples:
+  en:
+    - 5/4 is four quarters and one quarter more, so 5/4 = 1 1/4.
+    - 7/3 is two wholes (six thirds) and one third more, so 7/3 = 2 1/3.
+    - 3/2 = 1 1/2, read "one and a half".
+  fr:
+    - 5/4, c'est quatre quarts et encore un quart, donc 5/4 = 1 + 1/4.
+    - 7/3, c'est deux unités (six tiers) et encore un tiers, donc 7/3 = 2 + 1/3.
+    - 3/2 = 1 + 1/2, soit un et demi.
+notes:
+  en:
+    - The two languages write this differently. English-speaking schools write the whole number and the fraction side by side, 1 1/4, and use this form a great deal. French schools keep the sign +, 1 + 1/4, and use it mostly to place a fraction between two whole numbers.
+    - The form without the sign + is dropped later, when two things written side by side come to mean a product.
+  fr:
+    - Les deux langues n'écrivent pas cela de la même façon. À l'école en France on garde le signe +, 1 + 1/4, et cette écriture sert surtout à encadrer une fraction entre deux entiers. Les écoles anglophones écrivent l'entier et la fraction côte à côte, 1 1/4, et utilisent beaucoup cette forme.
+    - La forme sans le signe + est abandonnée plus tard, quand deux écritures placées côte à côte en viennent à désigner un produit.
+requires:
+  - fractions-greater-than-one
+  - fraction-notation
+  - addition-notation

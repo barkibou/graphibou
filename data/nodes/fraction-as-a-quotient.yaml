@@ -1,0 +1,49 @@
+label:
+  en: A fraction as the result of a sharing
+  fr: Une fraction comme résultat d'un partage
+aliases:
+  en:
+    - Fraction as a quotient
+    - Fraction as a division
+  fr:
+    - Fraction quotient
+    - Fraction comme division
+topics:
+  - fractions
+  - division
+flags:
+  - leap
+description:
+  en: >
+    When objects that can be cut are shared equally, nothing has to be left
+    over. Three cakes shared among four people give each person three
+    quarters of a cake: each cake is cut into quarters, and each person
+    takes one quarter of every cake. So three divided by four is three
+    quarters, and in the same way any number divided by four is that many
+    quarters.
+  fr: >
+    Quand on partage équitablement des objets que l'on peut couper, il n'y
+    a plus besoin de reste. Trois gâteaux partagés entre quatre personnes
+    donnent à chacune trois quarts de gâteau : on coupe chaque gâteau en
+    quarts, et chaque personne prend un quart de chaque gâteau. Ainsi trois
+    divisé par quatre font trois quarts, et de la même façon tout nombre
+    divisé par quatre fait ce nombre de quarts.
+examples:
+  en:
+    - Three cakes are shared among four children. Each cake is cut into four quarters and each child takes one quarter from each cake, three quarters in all.
+    - Two strips of paper shared among three children give two thirds of a strip to each.
+    - Five cakes shared among four children give five quarters to each, which is one whole cake and one quarter more.
+  fr:
+    - Trois gâteaux sont partagés entre quatre enfants. On coupe chaque gâteau en quatre quarts et chaque enfant prend un quart de chaque gâteau, soit trois quarts en tout.
+    - Deux bandes de papier partagées entre trois enfants donnent deux tiers de bande à chacun.
+    - Cinq gâteaux partagés entre quatre enfants donnent cinq quarts à chacun, soit un gâteau entier et encore un quart.
+notes:
+  en:
+    - Until now three could not be divided by four, and five divided by four left a remainder. Here every division has an answer, and a fraction stops being only parts of a whole to become the answer to a division. The same three quarters is now three parts of one cake cut in four and one part of three cakes cut in four.
+    - Kept free of written signs. Once both notations are known this is written 3 ÷ 4 = 3/4, and it is why the fraction bar is later read as a division.
+  fr:
+    - Jusqu'ici trois ne pouvait pas être divisé par quatre, et cinq divisé par quatre laissait un reste. Ici toute division a une réponse, et une fraction cesse de n'être que des parts d'une unité pour devenir la réponse à une division. Les mêmes trois quarts sont maintenant trois parts d'un gâteau coupé en quatre et une part de trois gâteaux coupés en quatre.
+    - N'utilise aucun signe écrit. Une fois les deux écritures connues, cela s'écrit 3 ÷ 4 = 3/4, et c'est pourquoi la barre de fraction se lit plus tard comme une division.
+requires:
+  - fractions-greater-than-one
+  - division

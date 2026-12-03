@@ -1,0 +1,51 @@
+label:
+  en: One part of a number
+  fr: Une part d'un nombre
+aliases:
+  en:
+    - A third of, a quarter of
+    - A fourth of
+    - Unit fraction of a quantity
+  fr:
+    - Le tiers de, le quart de
+    - Fraction unitaire d'une quantité
+topics:
+  - fractions
+  - division
+description:
+  en: >
+    A whole can be a collection of objects as well as a single object.
+    Cutting it into equal parts is then sharing the objects equally, and
+    one part is one share. So a quarter of twelve is what each share holds
+    when twelve objects are shared into four equal shares, which is twelve
+    divided by four. In the same way a third of a number is that number
+    divided by three, and a fifth of it is that number divided by five.
+  fr: >
+    Une unité peut être une collection d'objets aussi bien qu'un seul
+    objet. La partager en parts égales, c'est alors partager équitablement
+    les objets, et une part est ce que contient chaque tas. Ainsi le quart
+    de douze est ce que contient chaque part quand on partage douze objets
+    en quatre parts égales, c'est-à-dire douze divisé par quatre. De même
+    le tiers d'un nombre est ce nombre divisé par trois, et son cinquième
+    est ce nombre divisé par cinq.
+examples:
+  en:
+    - Twelve biscuits are shared into four equal shares of three biscuits. Each share is a quarter of the biscuits, so a quarter of twelve is three.
+    - A third of twelve is four, because twelve divided by three is four.
+    - Ten children line up in five equal rows of two. Each row is a fifth of the children, so a fifth of ten is two.
+  fr:
+    - Douze biscuits sont partagés en quatre parts égales de trois biscuits. Chaque part est un quart des biscuits, donc le quart de douze est trois.
+    - Le tiers de douze est quatre, parce que douze divisé par trois font quatre.
+    - Dix enfants se rangent en cinq rangées égales de deux. Chaque rangée est un cinquième des enfants, donc le cinquième de dix est deux.
+notes:
+  en:
+    - This is where the half of a number, met early in halves, and the half of an object, met in fractions, turn out to be the same idea.
+    - Not every number has a quarter among the whole numbers, just as seven has no half. The examples only use numbers that share out exactly.
+    - Kept free of written signs.
+  fr:
+    - C'est ici que la moitié d'un nombre, rencontrée tôt dans halves, et la moitié d'un objet, rencontrée dans fractions, se révèlent être la même idée.
+    - Tous les nombres n'ont pas de quart parmi les nombres entiers, de même que sept n'a pas de moitié. Les exemples n'utilisent que des nombres qui se partagent exactement.
+    - N'utilise aucun signe écrit.
+requires:
+  - fractions
+  - division

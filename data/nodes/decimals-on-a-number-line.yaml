@@ -1,0 +1,46 @@
+label:
+  en: Decimal numbers on the number line
+  fr: Les nombres décimaux sur la droite graduée
+aliases:
+  en:
+    - Placing a decimal on a line
+  fr:
+    - Placer un nombre décimal sur une droite graduée
+topics:
+  - decimals
+  - order
+description:
+  en: >
+    Cutting each unit of a number line into ten equal parts gives a mark
+    for every tenth: 0.1, 0.2, 0.3 and so on up to 0.9, then 1, then 1.1.
+    Cutting each tenth into ten again gives a mark for every hundredth.
+    A decimal number is found by going first to its whole part, then on by
+    its tenths, then by its hundredths.
+  fr: >
+    Partager chaque unité d'une droite graduée en dix parts égales donne un
+    repère pour chaque dixième : 0,1, 0,2, 0,3 et ainsi de suite jusqu'à
+    0,9, puis 1, puis 1,1. Partager encore chaque dixième en dix donne un
+    repère pour chaque centième. On trouve un nombre décimal en allant
+    d'abord à sa partie entière, puis en avançant de ses dixièmes, puis de
+    ses centièmes.
+examples:
+  en:
+    - With the length from 0 to 1 cut into ten equal parts, 0.3 is the third new mark.
+    - 1.7 is seven tenths past 1, between 1 and 2 and nearer to 2.
+    - 2.35 lies between 2.3 and 2.4, midway between them.
+    - 0.5 is midway between 0 and 1, on the same mark as one half.
+  fr:
+    - Avec la longueur de 0 à 1 partagée en dix parts égales, 0,3 est le troisième nouveau repère.
+    - 1,7 se trouve sept dixièmes après 1, entre 1 et 2 et plus près de 2.
+    - 2,35 se trouve entre 2,3 et 2,4, au milieu des deux.
+    - 0,5 est au milieu entre 0 et 1, sur le même repère qu'un demi.
+notes:
+  en:
+    - Between 2.3 and 2.4, which look like neighbours, there are still nine numbers with hundredths. Unlike a whole number, a decimal number has no next number.
+    - The line also shows the comparison of comparing-decimals, since the larger number is the one further to the right.
+  fr:
+    - Entre 2,3 et 2,4, qui semblent voisins, il y a encore neuf nombres avec des centièmes. À la différence d'un nombre entier, un nombre décimal n'a pas de suivant.
+    - La droite montre aussi la comparaison de comparing-decimals, puisque le plus grand nombre est celui qui est le plus à droite.
+requires:
+  - fractions-on-a-number-line
+  - decimal-notation

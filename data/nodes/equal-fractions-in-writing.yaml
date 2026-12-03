@@ -1,0 +1,49 @@
+label:
+  en: Finding equal fractions in writing
+  fr: Trouver des fractions égales par écrit
+aliases:
+  en:
+    - Multiplying the numerator and the denominator
+    - Equivalent fractions rule
+  fr:
+    - Multiplier le numérateur et le dénominateur
+    - Règle des fractions égales
+topics:
+  - fractions
+  - multiplication
+description:
+  en: >
+    Multiplying the numerator and the denominator of a fraction by the same
+    number gives an equal fraction. Cutting each part of the whole into
+    three, for instance, makes three times as many parts in the whole and
+    three times as many parts taken, while the amount taken stays the same.
+  fr: >
+    Multiplier le numérateur et le dénominateur d'une fraction par un même
+    nombre donne une fraction égale. Couper chaque part de l'unité en
+    trois, par exemple, fait trois fois plus de parts dans l'unité et trois
+    fois plus de parts prises, alors que la quantité prise reste la même.
+examples:
+  en:
+    - Each of the 4 parts of 3/4 is cut in two. There are now 2 × 4 = 8 parts, and 2 × 3 = 6 of them are taken, so 3/4 = 6/8.
+    - Each third of 2/3 is cut into three. Since 3 × 2 = 6 and 3 × 3 = 9, 2/3 = 6/9.
+    - Each quarter of 2/4 is cut in two. Since 2 × 2 = 4 and 2 × 4 = 8, 2/4 = 4/8.
+  fr:
+    - On coupe en deux chacune des 4 parts de 3/4. Il y a maintenant 2 × 4 = 8 parts, et on en prend 2 × 3 = 6, donc 3/4 = 6/8.
+    - On coupe en trois chaque tiers de 2/3. Comme 3 × 2 = 6 et 3 × 3 = 9, 2/3 = 6/9.
+    - On coupe en deux chaque quart de 2/4. Comme 2 × 2 = 4 et 2 × 4 = 8, 2/4 = 4/8.
+notes:
+  en:
+    - The examples keep to one-digit numbers and avoid multiplying by one, so this node requires neither two-digit-numbers nor multiplying-by-one-and-zero.
+    - Only the multiplying direction. Dividing both numbers to get a simpler fraction comes later.
+    - Has no kind. It is not a way of writing something nor one method among others, but what cutting the parts again looks like on written fractions.
+    - Adding the same number to both, instead of multiplying, is the usual mistake.
+  fr:
+    - Les exemples s'en tiennent aux nombres à un chiffre et évitent de multiplier par un, donc ce nœud ne requiert ni two-digit-numbers ni multiplying-by-one-and-zero.
+    - Seulement dans le sens de la multiplication. Diviser les deux nombres pour obtenir une fraction plus simple vient plus tard.
+    - Ce nœud n'a pas de nature. Ce n'est ni une façon d'écrire ni une méthode parmi d'autres, mais ce que devient le fait de recouper les parts sur des fractions écrites.
+    - Ajouter un même nombre aux deux, au lieu de multiplier, est l'erreur habituelle.
+requires:
+  - equal-fractions
+  - fraction-notation
+  - multiplication-notation
+  - times-tables-3-4

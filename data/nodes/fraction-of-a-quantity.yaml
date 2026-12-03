@@ -1,0 +1,46 @@
+label:
+  en: A fraction of a number
+  fr: Une fraction d'un nombre
+aliases:
+  en:
+    - Fraction of a quantity
+    - Three quarters of
+    - Three fourths of
+  fr:
+    - Fraction d'une quantité
+    - Les trois quarts de
+topics:
+  - fractions
+  - multiplication
+description:
+  en: >
+    Taking several parts of a number is done in two steps. The number is
+    first divided to find one part, and that part is then taken as many
+    times as the fraction says. Three quarters of twelve is three times a
+    quarter of twelve.
+  fr: >
+    Prendre plusieurs parts d'un nombre se fait en deux étapes. On divise
+    d'abord le nombre pour trouver une part, puis on prend cette part
+    autant de fois que le dit la fraction. Les trois quarts de douze, c'est
+    trois fois le quart de douze.
+examples:
+  en:
+    - A quarter of twelve biscuits is three biscuits. Three quarters are three shares of three, and three plus three plus three is nine. So three quarters of twelve is nine.
+    - A third of twelve is four, so two thirds of twelve is two times four, which is four plus four, eight.
+    - A fifth of ten is two, so three fifths of ten is three times two, which is two plus two plus two, six.
+  fr:
+    - Le quart de douze biscuits est trois biscuits. Trois quarts font trois parts de trois, et trois plus trois plus trois font neuf. Donc les trois quarts de douze sont neuf.
+    - Le tiers de douze est quatre, donc les deux tiers de douze font deux fois quatre, soit quatre plus quatre, huit.
+    - Le cinquième de dix est deux, donc les trois cinquièmes de dix font trois fois deux, soit deux plus deux plus deux, six.
+notes:
+  en:
+    - Separate from unit-fraction-of-a-quantity, which needs division only. This node adds a multiplication.
+    - The products are worked out by adding, so this node requires multiplication and not the times tables.
+    - Kept free of written signs.
+  fr:
+    - Séparé de unit-fraction-of-a-quantity, qui ne demande que la division. Ce nœud ajoute une multiplication.
+    - Les produits sont trouvés en additionnant, donc ce nœud requiert multiplication et non les tables.
+    - N'utilise aucun signe écrit.
+requires:
+  - unit-fraction-of-a-quantity
+  - multiplication

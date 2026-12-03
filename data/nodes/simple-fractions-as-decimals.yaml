@@ -1,0 +1,54 @@
+label:
+  en: A half, a quarter and a fifth as decimal numbers
+  fr: Un demi, un quart et un cinquième en écriture décimale
+aliases:
+  en:
+    - 0.5, 0.25 and 0.75
+    - Common fractions as decimals
+    - A half and a fourth as decimals
+  fr:
+    - 0,5, 0,25 et 0,75
+    - Fractions simples en écriture décimale
+topics:
+  - fractions
+  - decimals
+flags:
+  - fluency
+description:
+  en: >
+    Some fractions that are not tenths or hundredths are equal to a
+    fraction in tenths or in hundredths, and so can be written as decimal
+    numbers. One half is five tenths, written 0.5. One fifth is two
+    tenths, written 0.2. One quarter is not a whole number of tenths, but
+    it is twenty-five hundredths, written 0.25. These few equalities are
+    met so often that they are soon known by heart.
+  fr: >
+    Certaines fractions qui ne sont ni des dixièmes ni des centièmes sont
+    égales à une fraction en dixièmes ou en centièmes, et peuvent donc
+    s'écrire comme des nombres décimaux. Un demi, c'est cinq dixièmes, ce
+    qui s'écrit 0,5. Un cinquième, c'est deux dixièmes, ce qui s'écrit
+    0,2. Un quart n'est pas un nombre entier de dixièmes, mais c'est
+    vingt-cinq centièmes, ce qui s'écrit 0,25. Ces quelques égalités se
+    rencontrent si souvent qu'elles sont vite connues par cœur.
+examples:
+  en:
+    - 1/2 = 5/10, because 5 × 1 = 5 and 5 × 2 = 10. So 1/2 is written 0.5.
+    - 1/5 = 2/10, because 2 × 1 = 2 and 2 × 5 = 10. So 1/5 is written 0.2, and 3/5, which is 6/10, is written 0.6.
+    - Four times 25 is 100 (25, 50, 75, 100), so 1/4 = 25/100, which is written 0.25.
+    - Three quarters is three times 25 hundredths, which is 75 hundredths, so 3/4 is written 0.75.
+  fr:
+    - 1/2 = 5/10, parce que 5 × 1 = 5 et 5 × 2 = 10. Donc 1/2 s'écrit 0,5.
+    - 1/5 = 2/10, parce que 2 × 1 = 2 et 2 × 5 = 10. Donc 1/5 s'écrit 0,2, et 3/5, soit 6/10, s'écrit 0,6.
+    - Quatre fois 25 font 100 (25, 50, 75, 100), donc 1/4 = 25/100, ce qui s'écrit 0,25.
+    - Trois quarts, c'est trois fois 25 centièmes, soit 75 centièmes, donc 3/4 s'écrit 0,75.
+notes:
+  en:
+    - The multiples of 25 are not in the times tables, so the third example counts them out.
+    - One third has no such writing, since no whole number of tenths or hundredths makes a third. That is left for later.
+  fr:
+    - Les multiples de 25 ne figurent pas dans les tables, donc le troisième exemple les énumère.
+    - Un tiers n'a pas d'écriture de ce genre, puisqu'aucun nombre entier de dixièmes ou de centièmes ne fait un tiers. Cela est laissé pour plus tard.
+requires:
+  - equal-fractions-in-writing
+  - decimals-as-fractions
+  - multiplying-by-one-and-zero
