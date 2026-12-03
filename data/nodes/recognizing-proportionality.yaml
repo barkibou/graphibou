@@ -1,0 +1,47 @@
+label:
+  en: Telling whether two quantities are proportional
+  fr: Reconnaître une situation de proportionnalité
+aliases:
+  en:
+    - Recognising proportionality
+    - Recognizing proportionality
+    - Non-proportional situations
+  fr:
+    - Situation de non-proportionnalité
+    - Vérifier la proportionnalité
+topics:
+  - proportionality
+description:
+  en: >
+    Two quantities that grow together are not always proportional. To tell,
+    one checks whether doubling a value of the first doubles the value of
+    the second, or whether every pair gives the same quotient. A single
+    pair that fails is enough to say that they are not proportional. This
+    often happens when one of the quantities has a fixed part that does not
+    depend on the other.
+  fr: >
+    Deux grandeurs qui augmentent ensemble ne sont pas toujours
+    proportionnelles. Pour le savoir, on vérifie si doubler une valeur de
+    la première double la valeur de la seconde, ou si tous les couples
+    donnent le même quotient. Un seul couple qui ne convient pas suffit
+    pour dire qu'elles ne sont pas proportionnelles. Cela arrive souvent
+    quand l'une des grandeurs a une partie fixe qui ne dépend pas de
+    l'autre.
+examples:
+  en:
+    - The pairs 2 and 6, 3 and 9, 5 and 15 give 6 ÷ 2 = 3, 9 ÷ 3 = 3 and 15 ÷ 5 = 3. The quotient is always the same, so the quantities are proportional.
+    - Léo is 4 years old and his sister is 6. When Léo is 8, twice as old, his sister is 10 and not 12. Their ages are not proportional, since she stays two years older.
+    - In a game, a player starts with 5 points and wins 2 points each round. After one round they have 7 points, and after two rounds 9, which is not twice 7. The score is not proportional to the number of rounds, because of the 5 points at the start.
+    - A child of eight is twice as old as a child of four, but is not twice as tall. Height is not proportional to age.
+  fr:
+    - Les couples 2 et 6, 3 et 9, 5 et 15 donnent 6 ÷ 2 = 3, 9 ÷ 3 = 3 et 15 ÷ 5 = 3. Le quotient est toujours le même, donc les grandeurs sont proportionnelles.
+    - Léo a 4 ans et sa sœur en a 6. Quand Léo a 8 ans, deux fois plus, sa sœur a 10 ans et non 12. Leurs âges ne sont pas proportionnels, puisqu'elle garde deux ans de plus.
+    - Dans un jeu, une joueuse commence avec 5 points et gagne 2 points à chaque manche. Après une manche elle a 7 points, et après deux manches 9, ce qui n'est pas le double de 7. Le score n'est pas proportionnel au nombre de manches, à cause des 5 points de départ.
+    - Un enfant de huit ans est deux fois plus âgé qu'un enfant de quatre ans, mais il n'est pas deux fois plus grand. La taille n'est pas proportionnelle à l'âge.
+notes:
+  en:
+    - The reverse of the mistake named in proportional-quantities. There a learner adds where they should multiply. Here they multiply where the situation adds.
+  fr:
+    - L'inverse de l'erreur nommée dans proportional-quantities. Là, l'élève ajoute quand il faudrait multiplier. Ici, il multiplie alors que la situation ajoute.
+requires:
+  - constant-of-proportionality

@@ -1,0 +1,47 @@
+label:
+  en: Per cent
+  fr: Pour cent
+aliases:
+  en:
+    - Percentages
+    - Percent
+  fr:
+    - Pourcentages
+topics:
+  - proportionality
+  - fractions
+description:
+  en: >
+    A percentage says how many there are for every hundred. Thirty per cent
+    of a whole is thirty for each hundred it holds, whatever its size, so
+    the part is proportional to the whole. One per cent of a whole is one
+    hundredth of it, and a hundred per cent is all of it.
+  fr: >
+    Un pourcentage dit combien il y en a pour chaque centaine. Trente pour
+    cent d'un tout, c'est trente pour chaque centaine qu'il contient,
+    quelle que soit sa taille, et la partie est donc proportionnelle au
+    tout. Un pour cent d'un tout en est un centième, et cent pour cent est
+    le tout entier.
+examples:
+  en:
+    - In a school of one hundred pupils, thirty per cent come on foot. That is thirty pupils.
+    - In a school of two hundred pupils, thirty per cent is thirty for each hundred, sixty pupils. In a school of three hundred pupils it is ninety.
+    - A book has a hundred pages. Reading twenty per cent of it is reading twenty pages.
+    - A battery at a hundred per cent is full, and a battery at zero per cent is empty.
+  fr:
+    - Dans une école de cent élèves, trente pour cent viennent à pied. Cela fait trente élèves.
+    - Dans une école de deux cents élèves, trente pour cent, c'est trente pour chaque centaine, soixante élèves. Dans une école de trois cents élèves, cela fait quatre-vingt-dix.
+    - Un livre a cent pages. En lire vingt pour cent, c'est lire vingt pages.
+    - Une batterie à cent pour cent est pleine, et une batterie à zéro pour cent est vide.
+notes:
+  en:
+    - Free of signs. The sign % is in percent-sign.
+    - A percentage is a fraction with a fixed denominator, which makes shares of different wholes easy to compare. That use is in finding-a-percentage.
+    - Percentages above a hundred, and rises and falls given in per cent, are left to later nodes.
+  fr:
+    - Sans signes. Le signe % se trouve dans percent-sign.
+    - Un pourcentage est une fraction dont le dénominateur est fixé, ce qui rend faciles à comparer des parts de touts différents. Cet usage se trouve dans finding-a-percentage.
+    - Les pourcentages au-dessus de cent, et les hausses et les baisses données en pour cent, sont laissés à des nœuds ultérieurs.
+requires:
+  - proportional-quantities
+  - tenths-and-hundredths

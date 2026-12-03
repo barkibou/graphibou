@@ -1,0 +1,53 @@
+label:
+  en: The constant of proportionality
+  fr: Le coefficient de proportionnalité
+aliases:
+  en:
+    - Proportionality factor
+    - Multiplier between two quantities
+  fr:
+    - Coefficient de proportionnalité
+    - Opérateur multiplicatif
+topics:
+  - proportionality
+description:
+  en: >
+    When two quantities are proportional, the values of the second are
+    always the values of the first multiplied by one same number. This
+    number is called the constant of proportionality. It is found by
+    dividing a value of the second quantity by the value of the first that
+    goes with it, and every pair gives the same quotient. Dividing by it
+    leads back from the second quantity to the first.
+  fr: >
+    Quand deux grandeurs sont proportionnelles, les valeurs de la seconde
+    sont toujours celles de la première multipliées par un même nombre. Ce
+    nombre s'appelle le coefficient de proportionnalité. On le trouve en
+    divisant une valeur de la seconde grandeur par la valeur de la première
+    qui va avec elle, et tous les couples donnent le même quotient. Diviser
+    par ce nombre ramène de la seconde grandeur à la première.
+examples:
+  en:
+    - The number of wheels is the number of cars multiplied by 4. Three cars have 3 × 4 = 12 wheels and five cars have 5 × 4 = 20 wheels.
+    - From the pairs alone, 12 ÷ 3 = 4 and 20 ÷ 5 = 4. The quotient is the same, and it is the constant.
+    - A car park holds 28 wheels. Dividing by the constant, 28 ÷ 4 = 7, so there are seven cars.
+    - Eggs are sold in boxes of 6, so the number of eggs is the number of boxes multiplied by 6. Eight boxes hold 8 × 6 = 48 eggs.
+  fr:
+    - Le nombre de roues est le nombre de voitures multiplié par 4. Trois voitures ont 3 × 4 = 12 roues et cinq voitures ont 5 × 4 = 20 roues.
+    - À partir des seuls couples, 12 ÷ 3 = 4 et 20 ÷ 5 = 4. Le quotient est le même, et c'est le coefficient.
+    - Un parking contient 28 roues. En divisant par le coefficient, 28 ÷ 4 = 7, donc il y a sept voitures.
+    - Les œufs se vendent par boîtes de 6, donc le nombre d'œufs est le nombre de boîtes multiplié par 6. Huit boîtes contiennent 8 × 6 = 48 œufs.
+notes:
+  en:
+    - In a proportionality table it is the number that leads from the first row to the second, the same for every column.
+    - The examples keep to whole constants. The constant can be a fraction or a decimal number, as with the eggs for pancakes, where it is a third. That is left to a later node.
+    - The product is written with the constant in second place, against the usual order of the graph, because the sentence says "the number of cars multiplied by 4".
+  fr:
+    - Dans un tableau de proportionnalité, c'est le nombre qui fait passer de la première ligne à la seconde, le même pour toutes les colonnes.
+    - Les exemples s'en tiennent à des coefficients entiers. Le coefficient peut être une fraction ou un nombre décimal, comme pour les œufs des crêpes, où il vaut un tiers. Cela est laissé à un nœud ultérieur.
+    - Le produit est écrit avec le coefficient à la seconde place, contre l'ordre habituel du graphe, parce que la phrase dit « le nombre de voitures multiplié par 4 ».
+requires:
+  - proportional-quantities
+  - division-facts
+  - division-notation
+  - multiplication-notation
+  - two-digit-numbers

@@ -1,0 +1,44 @@
+label:
+  en: The sign %
+  fr: Le signe %
+aliases:
+  en:
+    - Percent sign
+    - Per cent sign
+  fr:
+    - Signe pour cent
+kind: notation
+topics:
+  - proportionality
+  - fractions
+description:
+  en: >
+    The sign % is read "per cent" and is written after a number. Thirty per
+    cent is written 30%. Since one per cent is one hundredth, 30% and
+    30/100 write the same number.
+  fr: >
+    Le signe % se lit « pour cent » et s'écrit après un nombre. Trente pour
+    cent s'écrit 30 %. Comme un pour cent est un centième, 30 % et 30/100
+    écrivent le même nombre.
+examples:
+  en:
+    - Reading 25% aloud as "twenty-five per cent".
+    - A label that says 100% cotton means that all of the cloth is cotton.
+    - 7% and 7/100 are the same number, seven hundredths.
+    - A screen shows that a battery is at 80%.
+  fr:
+    - Lire 25 % à voix haute en disant « vingt-cinq pour cent ».
+    - Une étiquette qui indique 100 % coton veut dire que tout le tissu est en coton.
+    - 7 % et 7/100 sont le même nombre, sept centièmes.
+    - Un écran indique qu'une batterie est à 80 %.
+notes:
+  en:
+    - The two languages write it differently. French puts a space between the number and the sign, English does not.
+    - The sign comes from the Italian "per cento", written shorter and shorter over time.
+  fr:
+    - Les deux langues ne l'écrivent pas de la même façon. Le français met une espace entre le nombre et le signe, l'anglais n'en met pas.
+    - Le signe vient de l'italien « per cento », écrit de plus en plus court au fil du temps.
+requires:
+  - percentages
+  - fraction-notation
+  - three-digit-numbers

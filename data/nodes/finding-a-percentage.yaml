@@ -1,0 +1,46 @@
+label:
+  en: Writing a share as a percentage
+  fr: Exprimer une part en pourcentage
+aliases:
+  en:
+    - Finding a percentage
+    - One number as a percentage of another
+  fr:
+    - Calculer un pourcentage
+    - Trouver un pourcentage
+topics:
+  - proportionality
+  - fractions
+description:
+  en: >
+    To say what percentage a part is of a whole, the part is first written
+    as a fraction of the whole. This fraction is then changed into an equal
+    fraction with the denominator 100, and its numerator is the percentage.
+    Shares of different wholes can then be compared.
+  fr: >
+    Pour dire quel pourcentage une partie représente dans un tout, on écrit
+    d'abord la partie comme une fraction du tout. On change ensuite cette
+    fraction en une fraction égale de dénominateur 100, et son numérateur
+    est le pourcentage. Des parts de touts différents peuvent alors être
+    comparées.
+examples:
+  en:
+    - In a class of 50 pupils, 12 wear glasses. That is 12/50, which is 24/100, so 24% of the class wear glasses.
+    - Three pupils out of four eat at school. 3/4 is 75/100, so 75% of the pupils eat at school.
+    - Of 60 seats, 15 are taken. 15/60 is 1/4, which is 25%.
+    - One team wins 12 games out of 20 and another wins 25 out of 50. 12/20 is 60/100 and 25/50 is 50/100, so the first team wins the larger share, 60% against 50%.
+  fr:
+    - Dans une classe de 50 élèves, 12 portent des lunettes. Cela fait 12/50, soit 24/100, donc 24 % de la classe porte des lunettes.
+    - Trois élèves sur quatre mangent à l'école. 3/4, c'est 75/100, donc 75 % des élèves mangent à l'école.
+    - Sur 60 places, 15 sont prises. 15/60, c'est 1/4, soit 25 %.
+    - Une équipe gagne 12 matchs sur 20 et une autre en gagne 25 sur 50. 12/20, c'est 60/100 et 25/50, c'est 50/100, donc la première équipe gagne la plus grande part, 60 % contre 50 %.
+notes:
+  en:
+    - The examples keep to wholes that divide 100 or simplify to a common fraction. For any other whole the part is divided by the whole, as in fractions-as-decimals-by-division, and the hundredths of the quotient are read. That is left to a later node.
+    - The last example shows what percentages are for. 12 out of 20 and 25 out of 50 cannot be compared at a glance, and 60% and 50% can.
+  fr:
+    - Les exemples s'en tiennent à des touts qui divisent 100 ou qui se simplifient en une fraction courante. Pour tout autre tout, on divise la partie par le tout, comme dans fractions-as-decimals-by-division, et on lit les centièmes du quotient. Cela est laissé à un nœud ultérieur.
+    - Le dernier exemple montre à quoi servent les pourcentages. 12 sur 20 et 25 sur 50 ne se comparent pas d'un coup d'œil, alors que 60 % et 50 % se comparent.
+requires:
+  - percentages-as-fractions-and-decimals
+  - simplifying-fractions

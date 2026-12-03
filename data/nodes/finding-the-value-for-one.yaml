@@ -1,0 +1,46 @@
+label:
+  en: Going through one
+  fr: Passer par l'unité
+aliases:
+  en:
+    - Unitary method
+    - Unit rate
+    - Rule of three
+  fr:
+    - Retour à l'unité
+    - Règle de trois
+kind: strategy
+topics:
+  - proportionality
+description:
+  en: >
+    A way to find a missing value when two quantities are proportional. The
+    value that goes with one is found first, by dividing. The value that
+    goes with any other number is then found by multiplying.
+  fr: >
+    Une façon de trouver une valeur manquante quand deux grandeurs sont
+    proportionnelles. On cherche d'abord la valeur qui va avec un, en
+    divisant. La valeur qui va avec n'importe quel autre nombre se trouve
+    ensuite en multipliant.
+examples:
+  en:
+    - Four identical boxes hold 12 eggs. How many do seven boxes hold? One box holds 12 ÷ 4 = 3 eggs, so seven boxes hold 7 × 3 = 21 eggs.
+    - Three identical bunches have 15 flowers. One bunch has 15 ÷ 3 = 5 flowers, so eight bunches have 8 × 5 = 40 flowers.
+    - Five turns of a pedal move a bicycle forward 20 steps. One turn moves it 20 ÷ 5 = 4 steps, so six turns move it 6 × 4 = 24 steps.
+  fr:
+    - Quatre boîtes identiques contiennent 12 œufs. Combien en contiennent sept boîtes ? Une boîte contient 12 ÷ 4 = 3 œufs, donc sept boîtes contiennent 7 × 3 = 21 œufs.
+    - Trois bouquets identiques ont 15 fleurs. Un bouquet a 15 ÷ 3 = 5 fleurs, donc huit bouquets ont 8 × 5 = 40 fleurs.
+    - Cinq tours de pédale font avancer un vélo de 20 pas. Un tour le fait avancer de 20 ÷ 5 = 4 pas, donc six tours le font avancer de 6 × 4 = 24 pas.
+notes:
+  en:
+    - A strategy, since the same value can be found by doubling, by adding two pairs or with the constant of proportionality. It is the way that always works, which is why it is taught as a rule.
+    - The examples keep to values for one that are whole numbers. When six pancakes need two eggs, one pancake needs a third of an egg, and another route is easier.
+  fr:
+    - C'est une stratégie, puisque la même valeur se trouve en doublant, en additionnant deux couples ou avec le coefficient de proportionnalité. C'est la façon qui fonctionne toujours, et c'est pourquoi on l'enseigne comme une règle.
+    - Les exemples s'en tiennent à des valeurs pour un qui sont des nombres entiers. Quand six crêpes demandent deux œufs, une crêpe demande un tiers d'œuf, et un autre chemin est plus facile.
+requires:
+  - proportional-quantities
+  - division-facts
+  - division-notation
+  - multiplication-notation
+  - two-digit-numbers

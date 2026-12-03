@@ -1,0 +1,51 @@
+label:
+  en: Percentages as fractions and as decimal numbers
+  fr: Les pourcentages en fractions et en nombres décimaux
+aliases:
+  en:
+    - Converting percentages
+    - Common percentages
+  fr:
+    - Convertir un pourcentage
+    - Pourcentages usuels
+flags:
+  - fluency
+topics:
+  - proportionality
+  - fractions
+  - decimals
+description:
+  en: >
+    A percentage is a number of hundredths, so it can also be written as a
+    fraction and as a decimal number. The most common ones are worth
+    knowing at once. 50% is a half, 25% is a quarter, 75% is three
+    quarters, 10% is a tenth and 20% is a fifth.
+  fr: >
+    Un pourcentage est un nombre de centièmes, et peut donc aussi s'écrire
+    sous forme de fraction et de nombre décimal. Les plus courants sont à
+    connaître sans réfléchir. 50 %, c'est la moitié, 25 %, c'est un quart,
+    75 %, c'est trois quarts, 10 %, c'est un dixième et 20 %, c'est un
+    cinquième.
+examples:
+  en:
+    - 50% is 50/100, which is 1/2 and is written 0.5.
+    - 25% is 25/100, which is 1/4 and is written 0.25. Three times as much, 75%, is 3/4 and is written 0.75.
+    - 10% is 10/100, which is 1/10 and is written 0.1. Twice as much, 20%, is 2/10, which is 1/5 and is written 0.2.
+    - 1% is 1/100 and is written 0.01.
+    - 100% is 100/100, which is 1.
+  fr:
+    - 50 %, c'est 50/100, soit 1/2, qui s'écrit 0,5.
+    - 25 %, c'est 25/100, soit 1/4, qui s'écrit 0,25. Trois fois plus, 75 %, c'est 3/4, qui s'écrit 0,75.
+    - 10 %, c'est 10/100, soit 1/10, qui s'écrit 0,1. Deux fois plus, 20 %, c'est 2/10, soit 1/5, qui s'écrit 0,2.
+    - 1 %, c'est 1/100, qui s'écrit 0,01.
+    - 100 %, c'est 100/100, soit 1.
+notes:
+  en:
+    - Flagged as fluency because these few must come at once. Taking 25% of a number is taking a quarter of it, which is far quicker than going through hundredths.
+    - Any percentage is read as a decimal number by writing its hundredths, 37% being 0.37. Only the common ones have a simple fraction.
+  fr:
+    - Marqué comme automatisme parce que ces quelques-uns doivent venir tout de suite. Prendre 25 % d'un nombre, c'est en prendre le quart, ce qui est bien plus rapide que de passer par les centièmes.
+    - Tout pourcentage se lit comme un nombre décimal en écrivant ses centièmes, 37 % étant 0,37. Seuls les plus courants ont une fraction simple.
+requires:
+  - percent-sign
+  - simple-fractions-as-decimals

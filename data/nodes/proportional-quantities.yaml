@@ -1,0 +1,50 @@
+label:
+  en: Proportional quantities
+  fr: Grandeurs proportionnelles
+aliases:
+  en:
+    - Proportionality
+    - Direct proportion
+  fr:
+    - Proportionnalité
+    - Situation de proportionnalité
+flags:
+  - milestone
+  - leap
+topics:
+  - proportionality
+description:
+  en: >
+    Two quantities are proportional when they change together in such a way
+    that taking two, three or ten times as much of one gives two, three or
+    ten times as much of the other. The same holds for half as much. So one
+    pair of values that go together is enough to find other pairs.
+  fr: >
+    Deux grandeurs sont proportionnelles quand elles changent ensemble de
+    telle façon que prendre deux, trois ou dix fois plus de l'une donne
+    deux, trois ou dix fois plus de l'autre. Il en va de même pour la
+    moitié. Un seul couple de valeurs qui vont ensemble suffit donc pour en
+    trouver d'autres.
+examples:
+  en:
+    - A recipe needs two eggs for six pancakes. Twelve pancakes are twice as many, so they need twice as many eggs, four. Eighteen pancakes are three times as many, so they need six eggs.
+    - Three pancakes are half of six, so they need half of two eggs, one egg.
+    - Every car has four wheels, so the number of wheels is proportional to the number of cars. Five cars have twenty wheels, and ten cars, twice as many, have forty.
+    - Six pancakes need two eggs and twelve pancakes need four. Eighteen pancakes are six and twelve together, so they need two and four eggs together, which is six again.
+  fr:
+    - Une recette demande deux œufs pour six crêpes. Douze crêpes, c'est deux fois plus, donc il faut deux fois plus d'œufs, quatre. Dix-huit crêpes, c'est trois fois plus, donc il faut six œufs.
+    - Trois crêpes, c'est la moitié de six, donc il faut la moitié de deux œufs, un œuf.
+    - Chaque voiture a quatre roues, donc le nombre de roues est proportionnel au nombre de voitures. Cinq voitures ont vingt roues, et dix voitures, deux fois plus, en ont quarante.
+    - Six crêpes demandent deux œufs et douze crêpes en demandent quatre. Dix-huit crêpes, ce sont six et douze réunis, donc il faut deux et quatre œufs réunis, ce qui fait encore six.
+notes:
+  en:
+    - Until here two quantities were compared by their difference, so many more or so many fewer. Here they are tied by a multiplication, and what stays the same is neither quantity nor their difference but the link between them. A learner who has not made this change reasons by adding, and says that since six pancakes need two eggs, seven pancakes need three.
+    - Free of signs. The table that sets the pairs out is in proportionality-table, and the single number that links the two quantities is in constant-of-proportionality.
+    - The last example adds two pairs. It follows from the definition, and it is often the quickest route.
+  fr:
+    - Jusqu'ici deux grandeurs se comparaient par leur différence, tant de plus ou tant de moins. Ici elles sont liées par une multiplication, et ce qui reste le même n'est ni l'une ni l'autre, ni leur différence, mais le lien entre elles. L'élève qui n'a pas fait ce changement raisonne en ajoutant, et dit que puisque six crêpes demandent deux œufs, sept crêpes en demandent trois.
+    - Sans signes. Le tableau qui présente les couples se trouve dans proportionality-table, et le nombre unique qui lie les deux grandeurs dans constant-of-proportionality.
+    - Le dernier exemple additionne deux couples. Cela découle de la définition, et c'est souvent le chemin le plus rapide.
+requires:
+  - times-tables-3-4
+  - halves

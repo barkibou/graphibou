@@ -1,0 +1,47 @@
+label:
+  en: The proportionality table
+  fr: Le tableau de proportionnalité
+aliases:
+  en:
+    - Ratio table
+  fr:
+    - Tableau de proportionnalité
+kind: notation
+topics:
+  - proportionality
+description:
+  en: >
+    A table with two rows that sets out two proportional quantities. Each
+    row carries the values of one quantity, and two values that go together
+    are written one above the other, in the same column. A new column is
+    found from another one by multiplying or dividing both of its numbers
+    by the same number, or from two others by adding them row by row.
+  fr: >
+    Un tableau à deux lignes qui présente deux grandeurs proportionnelles.
+    Chaque ligne porte les valeurs d'une grandeur, et deux valeurs qui vont
+    ensemble s'écrivent l'une au-dessus de l'autre, dans la même colonne.
+    Une nouvelle colonne se trouve à partir d'une autre en multipliant ou
+    en divisant ses deux nombres par le même nombre, ou à partir de deux
+    autres en les additionnant ligne par ligne.
+examples:
+  en:
+    - For the pancake recipe, the row of pancakes reads 6, 12, 18 and the row of eggs under it reads 2, 4, 6. The first column says that 6 pancakes need 2 eggs.
+    - To add a column for 30 pancakes, the first column is multiplied by five. Five times 6 is 30 and five times 2 is 10, so 10 is written under 30.
+    - The same column comes from adding the columns of 12 and 18. Twelve and eighteen pancakes are 30 pancakes, and four and six eggs are 10 eggs.
+    - To add a column for 3 pancakes, the first column is divided by two, which gives 3 and 1.
+  fr:
+    - Pour la recette de crêpes, la ligne des crêpes porte 6, 12, 18 et la ligne des œufs, en dessous, porte 2, 4, 6. La première colonne dit que 6 crêpes demandent 2 œufs.
+    - Pour ajouter une colonne pour 30 crêpes, on multiplie la première colonne par cinq. Cinq fois 6 font 30 et cinq fois 2 font 10, donc on écrit 10 sous 30.
+    - La même colonne s'obtient en additionnant les colonnes de 12 et de 18. Douze et dix-huit crêpes font 30 crêpes, et quatre et six œufs font 10 œufs.
+    - Pour ajouter une colonne pour 3 crêpes, on divise la première colonne par deux, ce qui donne 3 et 1.
+notes:
+  en:
+    - A way of setting out, hence a notation. It is central in French schools, where most problems of proportionality are solved in such a table. English-speaking schools use it less and call it a ratio table.
+    - Going from one row to the other with a single multiplication is in constant-of-proportionality.
+  fr:
+    - Une façon de présenter, donc une notation. Elle est centrale à l'école en France, où la plupart des problèmes de proportionnalité se résolvent dans un tel tableau. Les écoles anglophones s'en servent moins et l'appellent ratio table.
+    - Passer d'une ligne à l'autre par une seule multiplication se trouve dans constant-of-proportionality.
+requires:
+  - proportional-quantities
+  - two-digit-numbers
+  - division

@@ -41,6 +41,7 @@ NOTATION_RULES: tuple[tuple[re.Pattern[str], str, str], ...] = (
     (re.compile(r"="), "equals-sign", "'='"),
     (re.compile(r"\b\d+/\d+\b"), "fraction-notation", "a written fraction"),
     (re.compile(r"\b\d+[.,]\d+\b"), "decimal-notation", "a decimal number"),
+    (re.compile(r"%"), "percent-sign", "'%'"),
     (re.compile(r"\d"), "digits", "written digits"),
     (re.compile(r"(?<![.,])\b\d{2}\b"), "two-digit-numbers", "a two-digit number"),
     (re.compile(r"(?<![.,])\b\d{3}\b"), "three-digit-numbers", "a three-digit number"),

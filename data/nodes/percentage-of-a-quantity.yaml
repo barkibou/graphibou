@@ -1,0 +1,50 @@
+label:
+  en: A percentage of a number
+  fr: Un pourcentage d'un nombre
+aliases:
+  en:
+    - Percentage of a quantity
+    - Percent of
+  fr:
+    - Appliquer un pourcentage
+    - Prendre un pourcentage d'une quantité
+flags:
+  - milestone
+topics:
+  - proportionality
+  - fractions
+description:
+  en: >
+    Taking a percentage of a number is taking that many hundredths of it.
+    With a common percentage, the fraction it stands for is taken. With
+    another one, the part that goes with each hundred, or with one per
+    cent, is found first.
+  fr: >
+    Prendre un pourcentage d'un nombre, c'est en prendre ce nombre de
+    centièmes. Avec un pourcentage courant, on prend la fraction qu'il
+    représente. Avec un autre, on cherche d'abord la partie qui va avec
+    chaque centaine, ou avec un pour cent.
+examples:
+  en:
+    - 50% of 60 is half of 60, which is 30.
+    - 25% of 40 is a quarter of 40, which is 10.
+    - 10% of 70 is a tenth of 70, which is 7. So 20% of 70 is twice as much, 14.
+    - 30% of 200 is thirty for each hundred, so it is 60.
+    - A school has 300 pupils and 4% of them are away. One per cent of 300 is 3, so 4% is four times 3, which is 12 pupils.
+  fr:
+    - 50 % de 60, c'est la moitié de 60, soit 30.
+    - 25 % de 40, c'est le quart de 40, soit 10.
+    - 10 % de 70, c'est le dixième de 70, soit 7. Donc 20 % de 70, c'est deux fois plus, 14.
+    - 30 % de 200, c'est trente pour chaque centaine, donc 60.
+    - Une école a 300 élèves et 4 % d'entre eux sont absents. Un pour cent de 300, c'est 3, donc 4 %, c'est quatre fois 3, soit 12 élèves.
+notes:
+  en:
+    - The examples keep to numbers where the part is found in the head. In general the number is multiplied by the percentage written as a decimal number, 30% of 45 being 0.3 × 45. That is left to a later node.
+    - The common mistake is to take the percentage for an amount, and to answer 30 for 30% of 200.
+  fr:
+    - Les exemples s'en tiennent à des nombres où la partie se trouve de tête. En général on multiplie le nombre par le pourcentage écrit en nombre décimal, 30 % de 45 étant 0,3 × 45. Cela est laissé à un nœud ultérieur.
+    - L'erreur courante est de prendre le pourcentage pour une quantité, et de répondre 30 pour 30 % de 200.
+requires:
+  - percentages-as-fractions-and-decimals
+  - fraction-of-a-quantity
+  - division-facts
