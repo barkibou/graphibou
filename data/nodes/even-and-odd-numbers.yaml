@@ -1,0 +1,47 @@
+label:
+  en: Even and odd numbers
+  fr: Les nombres pairs et impairs
+aliases:
+  en:
+    - Even numbers
+    - Odd numbers
+    - Parity
+  fr:
+    - Nombres pairs
+    - Nombres impairs
+    - Parité
+topics:
+  - multiples-and-divisors
+  - division
+description:
+  en: >
+    A number is even when that many objects can be put in pairs, or shared
+    between two people, with none left over. It is the same as having a
+    half. A number is odd when one object is left over. Even and odd
+    numbers take turns in the count: one is odd, two is even, three is odd,
+    four is even, and so on.
+  fr: >
+    Un nombre est pair quand on peut ranger ce nombre d'objets deux par
+    deux, ou les partager entre deux personnes, sans qu'il en reste. Cela
+    revient à avoir une moitié. Un nombre est impair quand il reste un
+    objet. Les nombres pairs et impairs alternent quand on compte : un est
+    impair, deux est pair, trois est impair, quatre est pair, et ainsi de
+    suite.
+examples:
+  en:
+    - Eight socks make four pairs with none left over, so eight is even.
+    - Seven socks make three pairs and one sock is left over, so seven is odd.
+    - Fourteen is even, because its half is seven. Fifteen, the next number, is odd.
+  fr:
+    - Huit chaussettes font quatre paires sans qu'il en reste, donc huit est pair.
+    - Sept chaussettes font trois paires et il reste une chaussette, donc sept est impair.
+    - Quatorze est pair, parce que sa moitié est sept. Quinze, le nombre suivant, est impair.
+notes:
+  en:
+    - Met long before multiples, so it requires halves only. The even numbers are the ones said when counting in twos, and later they are called the multiples of two.
+    - Telling an even number from its last digit is in divisibility-by-2-5-and-10.
+  fr:
+    - Rencontré bien avant les multiples, ce nœud ne requiert donc que halves. Les nombres pairs sont ceux que l'on dit en comptant de deux en deux, et on les appelle plus tard les multiples de deux.
+    - Reconnaître un nombre pair à son dernier chiffre se trouve dans divisibility-by-2-5-and-10.
+requires:
+  - halves

@@ -1,0 +1,49 @@
+label:
+  en: Common multiples of two numbers
+  fr: Les multiples communs à deux nombres
+aliases:
+  en:
+    - Least common multiple
+    - Lowest common multiple
+    - LCM
+  fr:
+    - Plus petit multiple commun
+    - PPCM
+topics:
+  - multiples-and-divisors
+  - multiplication
+description:
+  en: >
+    A common multiple of two numbers is a number that is a multiple of
+    both. It is found by listing the multiples of each and looking for the
+    numbers that are in both lists. There are always some, since the
+    product of the two numbers is one of them, and there is always a
+    smallest one. The others are the multiples of that smallest one.
+  fr: >
+    Un multiple commun à deux nombres est un nombre qui est un multiple de
+    chacun des deux. On le trouve en écrivant la liste des multiples de
+    chacun et en cherchant les nombres qui figurent dans les deux listes.
+    Il y en a toujours, puisque le produit des deux nombres en est un, et
+    il y en a toujours un plus petit que les autres. Les autres sont les
+    multiples de ce plus petit.
+examples:
+  en:
+    - The multiples of three are three, six, nine, twelve, fifteen and so on. Those of four are four, eight, twelve, sixteen and so on. Twelve is the first number in both lists, so it is their smallest common multiple.
+    - Twenty-four is also a common multiple of three and four, and so is thirty-six.
+    - The smallest common multiple of four and six is twelve, which is smaller than their product, twenty-four.
+    - The smallest common multiple of two and six is six itself, since six is already a multiple of two.
+  fr:
+    - Les multiples de trois sont trois, six, neuf, douze, quinze et ainsi de suite. Ceux de quatre sont quatre, huit, douze, seize et ainsi de suite. Douze est le premier nombre présent dans les deux listes, c'est donc leur plus petit multiple commun.
+    - Vingt-quatre est aussi un multiple commun à trois et quatre, de même que trente-six.
+    - Le plus petit multiple commun à quatre et six est douze, qui est plus petit que leur produit, vingt-quatre.
+    - Le plus petit multiple commun à deux et six est six lui-même, puisque six est déjà un multiple de deux.
+notes:
+  en:
+    - This is what giving two fractions the same denominator needs.
+    - Found by listing only. Finding it from the prime factors of the two numbers comes much later.
+  fr:
+    - C'est ce que demande la mise de deux fractions au même dénominateur.
+    - Trouvé seulement en écrivant les listes. Le trouver à partir des facteurs premiers des deux nombres vient bien plus tard.
+requires:
+  - multiples
+  - comparing-numbers

@@ -1,0 +1,48 @@
+label:
+  en: Multiples of a number
+  fr: Les multiples d'un nombre
+aliases:
+  en:
+    - Multiple
+  fr:
+    - Multiple
+topics:
+  - multiples-and-divisors
+  - multiplication
+description:
+  en: >
+    The multiples of a number are the products of that number with the
+    whole numbers. They are the numbers said when counting in steps of that
+    number, starting from it: the multiples of three are three, six, nine,
+    twelve and so on. The list does not stop at the end of the times
+    table. It goes on without end, each multiple being three more than the
+    one before.
+  fr: >
+    Les multiples d'un nombre sont les produits de ce nombre par les
+    nombres entiers. Ce sont les nombres que l'on dit en comptant de ce
+    nombre en ce nombre, à partir de lui : les multiples de trois sont
+    trois, six, neuf, douze et ainsi de suite. La liste ne s'arrête pas à
+    la fin de la table. Elle continue sans fin, chaque multiple valant
+    trois de plus que le précédent.
+examples:
+  en:
+    - Twenty-four is a multiple of six, because four times six is twenty-four.
+    - Twenty-five is not a multiple of six. It falls between four times six, twenty-four, and five times six, thirty.
+    - After ten times seven, which is seventy, the multiples of seven go on with seventy-seven and eighty-four.
+    - Twenty-four is a multiple of six and also of four, of eight and of three.
+  fr:
+    - Vingt-quatre est un multiple de six, parce que quatre fois six font vingt-quatre.
+    - Vingt-cinq n'est pas un multiple de six. Il tombe entre quatre fois six, vingt-quatre, et cinq fois six, trente.
+    - Après dix fois sept, soit soixante-dix, les multiples de sept continuent avec soixante-dix-sept et quatre-vingt-quatre.
+    - Vingt-quatre est un multiple de six, et aussi de quatre, de huit et de trois.
+notes:
+  en:
+    - Requires all the times tables, since the examples give their products as known. The multiples of two, five and ten alone could come earlier.
+    - Zero is also a multiple of every number, as zero times that number. It is left out of the lists here, and it matters little before secondary school.
+    - Said in words, without the sign ×.
+  fr:
+    - Requiert toutes les tables, puisque les exemples donnent leurs produits comme connus. Les multiples de deux, cinq et dix pourraient à eux seuls venir plus tôt.
+    - Zéro est aussi un multiple de tout nombre, comme zéro fois ce nombre. Il est laissé hors des listes ici, et il compte peu avant le collège.
+    - Énoncé en mots, sans le signe ×.
+requires:
+  - times-tables-6-to-9

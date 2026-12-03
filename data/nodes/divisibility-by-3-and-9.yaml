@@ -1,0 +1,50 @@
+label:
+  en: Telling the multiples of 3 and 9 by the sum of their digits
+  fr: Reconnaître les multiples de 3 et 9 à la somme de leurs chiffres
+aliases:
+  en:
+    - Divisibility by 3 and 9
+    - Digit sum
+  fr:
+    - Critères de divisibilité par 3 et 9
+    - Somme des chiffres
+topics:
+  - multiples-and-divisors
+  - writing-numbers
+description:
+  en: >
+    A written number is a multiple of 3 when the sum of its digits is a
+    multiple of 3, and a multiple of 9 when the sum of its digits is a
+    multiple of 9. The reason is that one ten is nine and one more. Each
+    ten can give away a nine, which is a multiple of 3 and of 9, and leaves
+    one. What is left of the whole number is then as many ones as the sum
+    of its digits.
+  fr: >
+    Un nombre écrit est un multiple de 3 quand la somme de ses chiffres est
+    un multiple de 3, et un multiple de 9 quand la somme de ses chiffres
+    est un multiple de 9. La raison est qu'une dizaine, c'est neuf et
+    encore un. Chaque dizaine peut céder un neuf, qui est un multiple de 3
+    et de 9, et laisse un. Ce qui reste du nombre entier est alors autant
+    d'unités que la somme de ses chiffres.
+examples:
+  en:
+    - The digits of 72 are 7 and 2, and seven plus two is nine. So 72 is a multiple of 9, and of 3.
+    - The digits of 51 add up to six, which is a multiple of 3 but not of 9. So 51 is a multiple of 3 and not of 9.
+    - The digits of 52 add up to seven, which is not a multiple of 3. So 52 is not a multiple of 3.
+    - 42 is 4 tens and 2 ones. The 4 tens are four nines and four ones, so beside the nines there are four and two, six ones. Six is a multiple of 3, so 42 is too.
+  fr:
+    - Les chiffres de 72 sont 7 et 2, et sept plus deux font neuf. Donc 72 est un multiple de 9, et de 3.
+    - La somme des chiffres de 51 est six, qui est un multiple de 3 mais pas de 9. Donc 51 est un multiple de 3 et pas de 9.
+    - La somme des chiffres de 52 est sept, qui n'est pas un multiple de 3. Donc 52 n'est pas un multiple de 3.
+    - 42, c'est 4 dizaines et 2 unités. Les 4 dizaines font quatre neuf et quatre unités, donc à côté des neuf il y a quatre et deux, soit six unités. Six est un multiple de 3, donc 42 aussi.
+notes:
+  en:
+    - The last digit says nothing here. 13 and 23 end in 3 and are not multiples of 3, while 12 is.
+    - The rule holds for numbers of any length, since a hundred is also a number of nines and one more. The examples keep to two digits.
+  fr:
+    - Le dernier chiffre ne dit rien ici. 13 et 23 se terminent par 3 et ne sont pas des multiples de 3, alors que 12 en est un.
+    - La règle vaut pour des nombres de n'importe quelle longueur, puisqu'une centaine fait aussi un nombre de neuf et encore un. Les exemples s'en tiennent à deux chiffres.
+requires:
+  - multiples
+  - two-digit-numbers
+  - addition-facts-within-ten

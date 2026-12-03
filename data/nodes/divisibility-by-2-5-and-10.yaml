@@ -1,0 +1,51 @@
+label:
+  en: Telling the multiples of 2, 5 and 10 by their last digit
+  fr: Reconnaître les multiples de 2, 5 et 10 à leur dernier chiffre
+aliases:
+  en:
+    - Divisibility by 2, 5 and 10
+    - Divisibility rules
+  fr:
+    - Critères de divisibilité par 2, 5 et 10
+    - Divisible par 2, par 5, par 10
+topics:
+  - multiples-and-divisors
+  - writing-numbers
+flags:
+  - fluency
+description:
+  en: >
+    A written number is a multiple of 10 when its last digit is 0, a
+    multiple of 5 when its last digit is 0 or 5, and a multiple of 2 when
+    its last digit is 0, 2, 4, 6 or 8. Only the ones need looking at,
+    because the rest of the number is a number of tens, and any number of
+    tens is already a multiple of 10, of 5 and of 2.
+  fr: >
+    Un nombre écrit est un multiple de 10 quand son dernier chiffre est 0,
+    un multiple de 5 quand son dernier chiffre est 0 ou 5, et un multiple
+    de 2 quand son dernier chiffre est 0, 2, 4, 6 ou 8. Il suffit de
+    regarder les unités, parce que le reste du nombre est un nombre de
+    dizaines, et que tout nombre de dizaines est déjà un multiple de 10,
+    de 5 et de 2.
+examples:
+  en:
+    - 70 ends in 0, so it is a multiple of 10, and of 5 and 2 as well.
+    - 85 ends in 5, so it is a multiple of 5. It is not a multiple of 10 nor of 2.
+    - 96 is 9 tens and 6 ones. The tens are a multiple of 2 and so is 6, so 96 is a multiple of 2, which is to say even.
+    - 73 ends in 3, so it is odd and it is not a multiple of 5.
+  fr:
+    - 70 se termine par 0, donc c'est un multiple de 10, et aussi de 5 et de 2.
+    - 85 se termine par 5, donc c'est un multiple de 5. Ce n'est un multiple ni de 10 ni de 2.
+    - 96, c'est 9 dizaines et 6 unités. Les dizaines sont un multiple de 2 et 6 aussi, donc 96 est un multiple de 2, autrement dit un nombre pair.
+    - 73 se termine par 3, donc il est impair et ce n'est pas un multiple de 5.
+notes:
+  en:
+    - The rule holds for numbers of any length. The examples keep to two digits so that this node requires two-digit-numbers only.
+    - This is where even numbers and multiples of two become the same thing.
+  fr:
+    - La règle vaut pour des nombres de n'importe quelle longueur. Les exemples s'en tiennent à deux chiffres pour que ce nœud ne requière que two-digit-numbers.
+    - C'est ici que les nombres pairs et les multiples de deux deviennent la même chose.
+requires:
+  - multiples
+  - even-and-odd-numbers
+  - two-digit-numbers

@@ -1,0 +1,55 @@
+label:
+  en: Divisors of a number
+  fr: Les diviseurs d'un nombre
+aliases:
+  en:
+    - Factors
+    - Divisible by
+  fr:
+    - Divisible par
+    - Est un diviseur de
+topics:
+  - multiples-and-divisors
+  - division
+description:
+  en: >
+    A number is a divisor of another when the division of the second by
+    the first leaves no remainder. The second is then said to be divisible
+    by the first. It is the same relation as being a multiple, seen from
+    the other side: three is a divisor of twelve because twelve is a
+    multiple of three. Divisors come in pairs, since three times four is
+    twelve makes both three and four divisors of twelve. Every number has
+    one and itself among its divisors.
+  fr: >
+    Un nombre est un diviseur d'un autre quand la division du second par le
+    premier ne laisse pas de reste. On dit alors que le second est
+    divisible par le premier. C'est la même relation qu'être un multiple,
+    vue de l'autre côté : trois est un diviseur de douze parce que douze
+    est un multiple de trois. Les diviseurs vont par deux, puisque trois
+    fois quatre font douze fait de trois et de quatre des diviseurs de
+    douze. Tout nombre a un et lui-même parmi ses diviseurs.
+examples:
+  en:
+    - Four is a divisor of twelve, because twelve divided by four is three, with no remainder.
+    - Five is not a divisor of twelve, because twelve divided by five is two, remainder two.
+    - The divisors of twelve are one and twelve, two and six, three and four.
+    - The only divisors of seven are one and seven.
+  fr:
+    - Quatre est un diviseur de douze, parce que douze divisé par quatre font trois, sans reste.
+    - Cinq n'est pas un diviseur de douze, parce que douze divisé par cinq font deux, reste deux.
+    - Les diviseurs de douze sont un et douze, deux et six, trois et quatre.
+    - Les seuls diviseurs de sept sont un et sept.
+notes:
+  en:
+    - English-speaking schools mostly say factor where French schools say diviseur. Divisor is kept in the label because it says what the number does.
+    - Numbers like seven, with no divisors but one and themselves, are the prime numbers. They are left to a later node.
+    - A number has a few divisors and endless multiples. Mixing the two words up is the usual mistake.
+  fr:
+    - Les écoles anglophones disent surtout factor là où l'école française dit diviseur.
+    - Les nombres comme sept, qui n'ont pas d'autres diviseurs que un et eux-mêmes, sont les nombres premiers. Ils sont laissés à un nœud ultérieur.
+    - Un nombre a quelques diviseurs et une infinité de multiples. Confondre les deux mots est l'erreur habituelle.
+requires:
+  - multiples
+  - division-with-remainder
+  - division-as-missing-factor
+  - multiplying-by-one-and-zero
