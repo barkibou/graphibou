@@ -1,0 +1,52 @@
+label:
+  en: Written division with a decimal quotient
+  fr: La division posée à quotient décimal
+aliases:
+  en:
+    - Long division with decimals in the answer
+  fr:
+    - Division décimale posée
+    - Division avec virgule au quotient
+kind: strategy
+topics:
+  - decimals
+  - division
+flags:
+  - milestone
+description:
+  en: >
+    A written division need not stop at a remainder. When no digit is left
+    to bring down and something is still left over, a point is written in
+    the quotient and a 0 is brought down beside what is left. This trades
+    the ones left over for tenths, and the division goes on with the same
+    steps. Another 0 is brought down for the hundredths, and so on until
+    nothing is left.
+  fr: >
+    Une division posée n'a pas à s'arrêter à un reste. Quand il n'y a plus
+    de chiffre à abaisser et qu'il reste encore quelque chose, on écrit une
+    virgule au quotient et on abaisse un 0 à côté du reste. Cela échange
+    les unités restantes contre des dixièmes, et la division se poursuit
+    avec les mêmes étapes. On abaisse un autre 0 pour les centièmes, et
+    ainsi de suite jusqu'à ce qu'il ne reste rien.
+examples:
+  en:
+    - To find 7 ÷ 4, there is one four in seven, with 1 × 4 = 4 and 7 − 4 = 3. No digit is left, so a point is written in the quotient and a 0 is brought down, which makes 30. There are seven fours in thirty, with 7 × 4 = 28 and 30 − 28 = 2. Another 0 is brought down, which makes 20. Twenty divided by four is five, with 5 × 4 = 20 and 20 − 20 = 0. So 7 ÷ 4 = 1.75.
+    - To find 26 ÷ 8, there are three eights in twenty-six, with 3 × 8 = 24 and 26 − 24 = 2. A point is written in the quotient and a 0 is brought down, which makes 20. There are two eights in twenty, with 2 × 8 = 16 and 20 − 16 = 4. Another 0 is brought down, which makes 40. Forty divided by eight is five. So 26 ÷ 8 = 3.25.
+    - To find 3 ÷ 4, the 3 is smaller than 4, so 0 is written in the quotient, then the point. A 0 is brought down, which makes 30, and the division goes on as in the first example. So 3 ÷ 4 = 0.75.
+  fr:
+    - Pour trouver 7 ÷ 4, en sept il y a une fois quatre, avec 1 × 4 = 4 et 7 − 4 = 3. Il ne reste aucun chiffre, donc on écrit une virgule au quotient et on abaisse un 0, ce qui fait 30. En trente il y a sept fois quatre, avec 7 × 4 = 28 et 30 − 28 = 2. On abaisse un autre 0, ce qui fait 20. Vingt divisé par quatre font cinq, avec 5 × 4 = 20 et 20 − 20 = 0. Donc 7 ÷ 4 = 1,75.
+    - Pour trouver 26 ÷ 8, en vingt-six il y a trois fois huit, avec 3 × 8 = 24 et 26 − 24 = 2. On écrit une virgule au quotient et on abaisse un 0, ce qui fait 20. En vingt il y a deux fois huit, avec 2 × 8 = 16 et 20 − 16 = 4. On abaisse un autre 0, ce qui fait 40. Quarante divisé par huit font cinq. Donc 26 ÷ 8 = 3,25.
+    - Pour trouver 3 ÷ 4, le 3 est plus petit que 4, donc on écrit 0 au quotient, puis la virgule. On abaisse un 0, ce qui fait 30, et la division se poursuit comme dans le premier exemple. Donc 3 ÷ 4 = 0,75.
+notes:
+  en:
+    - The zeros brought down are the zeros of 7.00, which is the same number as 7.
+    - Some divisions never end, such as 10 ÷ 3. They are stopped at a chosen place, and the examples avoid them.
+    - Whether to go on or to keep a remainder depends on the problem. Seven cakes can be shared into quarters, but seven children cannot.
+  fr:
+    - Les zéros abaissés sont les zéros de 7,00, qui est le même nombre que 7.
+    - Certaines divisions ne se terminent jamais, comme 10 ÷ 3. On les arrête à un rang choisi, et les exemples les évitent.
+    - Poursuivre ou garder un reste dépend du problème. On peut partager sept gâteaux en quarts, mais pas sept enfants.
+requires:
+  - column-division
+  - dividing-on-into-tenths-and-hundredths
+  - decimal-notation

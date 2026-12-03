@@ -1,0 +1,54 @@
+label:
+  en: Turning a fraction into a decimal number
+  fr: Passer d'une fraction à un nombre décimal
+aliases:
+  en:
+    - Fraction to decimal
+    - Decimal value of a fraction
+  fr:
+    - Écriture décimale d'une fraction
+    - Valeur décimale d'une fraction
+topics:
+  - fractions
+  - decimals
+flags:
+  - milestone
+description:
+  en: >
+    A fraction is the result of dividing its numerator by its denominator.
+    Carrying that division on into tenths and hundredths gives the decimal
+    number equal to the fraction. Any fraction can be treated this way,
+    whatever its denominator. For some fractions the division never ends,
+    and they have no decimal writing that stops.
+  fr: >
+    Une fraction est le résultat de la division de son numérateur par son
+    dénominateur. Poursuivre cette division jusqu'aux dixièmes et aux
+    centièmes donne le nombre décimal égal à la fraction. Toute fraction
+    peut se traiter ainsi, quel que soit son dénominateur. Pour certaines
+    fractions la division ne se termine jamais, et elles n'ont pas
+    d'écriture décimale qui s'arrête.
+examples:
+  en:
+    - 3/4 is three divided by four. Three wholes are thirty tenths, which give seven tenths each, with two tenths left. These are twenty hundredths, which give five hundredths each. So 3/4 is written 0.75.
+    - 2/5 is two divided by five. Two wholes are twenty tenths, which give four tenths each. So 2/5 is written 0.4.
+    - 7/4 is seven divided by four, which is one whole, seven tenths and five hundredths. So 7/4 is written 1.75.
+    - 1/3 is one divided by three. Ten tenths give three tenths each, with one tenth left, and ten hundredths give three hundredths each, with one hundredth left. It goes on in the same way without end, so 1/3 is a little more than 0.33 and no decimal number is exactly 1/3.
+  fr:
+    - 3/4, c'est trois divisé par quatre. Trois unités font trente dixièmes, qui donnent sept dixièmes à chacun, et il reste deux dixièmes. Cela fait vingt centièmes, qui donnent cinq centièmes à chacun. Donc 3/4 s'écrit 0,75.
+    - 2/5, c'est deux divisé par cinq. Deux unités font vingt dixièmes, qui donnent quatre dixièmes à chacun. Donc 2/5 s'écrit 0,4.
+    - 7/4, c'est sept divisé par quatre, soit une unité, sept dixièmes et cinq centièmes. Donc 7/4 s'écrit 1,75.
+    - 1/3, c'est un divisé par trois. Dix dixièmes donnent trois dixièmes à chacun, et il reste un dixième, puis dix centièmes donnent trois centièmes à chacun, et il reste un centième. Cela continue de la même façon sans fin, donc 1/3 vaut un peu plus que 0,33 et aucun nombre décimal ne vaut exactement 1/3.
+notes:
+  en:
+    - Requires the idea of dividing on, not the written method. A learner may set the division out in columns, but nothing here depends on it.
+    - Agrees with simple-fractions-as-decimals, which reaches 0.5, 0.25 and 0.75 through equal fractions. This way works for every fraction.
+    - The last example shows that fractions reach numbers that decimal numbers do not.
+  fr:
+    - Requiert l'idée de poursuivre la division, et non la méthode posée. L'élève peut poser la division, mais rien ici n'en dépend.
+    - En accord avec simple-fractions-as-decimals, qui atteint 0,5, 0,25 et 0,75 par les fractions égales. Ce moyen-ci vaut pour toute fraction.
+    - Le dernier exemple montre que les fractions atteignent des nombres que les nombres décimaux n'atteignent pas.
+requires:
+  - fraction-as-a-quotient
+  - dividing-on-into-tenths-and-hundredths
+  - fraction-notation
+  - decimal-notation

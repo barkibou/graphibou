@@ -1,0 +1,52 @@
+label:
+  en: Written multiplication of two decimal numbers
+  fr: La multiplication posée de deux nombres décimaux
+aliases:
+  en:
+    - Multiplying decimals
+  fr:
+    - Multiplier deux nombres décimaux
+kind: strategy
+topics:
+  - decimals
+  - multiplication
+flags:
+  - milestone
+description:
+  en: >
+    A way to multiply two decimal numbers. Each is read as a whole number
+    of tenths or of hundredths, and the multiplication is written and
+    worked as if the points were not there. Tenths times tenths are
+    hundredths, since one tenth of one tenth is one hundredth, so the point
+    is put back to say what the product counts. The product has as many
+    digits after the point as the two numbers have together.
+  fr: >
+    Une façon de multiplier deux nombres décimaux. On lit chacun comme un
+    nombre entier de dixièmes ou de centièmes, et on pose et on calcule la
+    multiplication comme si les virgules n'étaient pas là. Des dixièmes
+    fois des dixièmes sont des centièmes, puisque le dixième d'un dixième
+    est un centième, et on replace donc la virgule pour dire ce que compte
+    le produit. Le produit a autant de chiffres après la virgule que les
+    deux nombres en ont ensemble.
+examples:
+  en:
+    - To find 0.6 × 0.7, read them as 6 tenths and 7 tenths. Since 6 × 7 = 42, the product is 42 hundredths. So 0.6 × 0.7 = 0.42.
+    - To find 1.5 × 2.4, read them as 15 tenths and 24 tenths, and write 15 under 24. The first row is 5 × 24 = 120. For the second row, write 0 and then 1 × 24 = 24 to its left, which gives 240. Adding the two rows, 120 + 240 = 360. The product is 360 hundredths, which is 3.60. So 1.5 × 2.4 = 3.6.
+    - To find 3.2 × 4.7, the written multiplication gives 32 × 47 = 1504. The product is 1504 hundredths. So 3.2 × 4.7 = 15.04.
+  fr:
+    - Pour trouver 0,6 × 0,7, les lire comme 6 dixièmes et 7 dixièmes. Comme 6 × 7 = 42, le produit est 42 centièmes. Donc 0,6 × 0,7 = 0,42.
+    - Pour trouver 1,5 × 2,4, les lire comme 15 dixièmes et 24 dixièmes, et écrire 15 sous 24. La première ligne est 5 × 24 = 120. Pour la seconde, on écrit 0 puis 1 × 24 = 24 à sa gauche, ce qui donne 240. En additionnant les deux lignes, 120 + 240 = 360. Le produit est 360 centièmes, soit 3,60. Donc 1,5 × 2,4 = 3,6.
+    - Pour trouver 3,2 × 4,7, la multiplication posée donne 32 × 47 = 1504. Le produit est 1504 centièmes. Donc 3,2 × 4,7 = 15,04.
+notes:
+  en:
+    - Checking the size of the product catches a misplaced point. 3.2 × 4.7 is close to 3 × 5, so it is near 15 and cannot be 150.4 or 1.504.
+    - The second example is the case where the rule seems to fail. The product 3.60 does have two digits after the point before it is written 3.6.
+    - Both numbers keep to tenths, so that the product stays in hundredths.
+  fr:
+    - Vérifier l'ordre de grandeur du produit permet de repérer une virgule mal placée. 3,2 × 4,7 est proche de 3 × 5, donc voisin de 15, et ne peut pas valoir 150,4 ni 1,504.
+    - Le deuxième exemple est le cas où la règle semble échouer. Le produit 3,60 a bien deux chiffres après la virgule avant d'être écrit 3,6.
+    - Les deux nombres s'en tiennent aux dixièmes, pour que le produit reste en centièmes.
+requires:
+  - multiplying-by-a-decimal
+  - column-multiplication-of-a-decimal
+  - column-multiplication-by-a-two-digit-number

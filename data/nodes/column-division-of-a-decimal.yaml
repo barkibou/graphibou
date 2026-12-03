@@ -1,0 +1,45 @@
+label:
+  en: Written division of a decimal number by a whole number
+  fr: La division posée d'un nombre décimal par un nombre entier
+aliases:
+  en:
+    - Dividing a decimal
+  fr:
+    - Diviser un nombre décimal
+kind: strategy
+topics:
+  - decimals
+  - division
+description:
+  en: >
+    A decimal number is divided by a whole number with the same steps as a
+    whole number. The whole part is divided first. Just before the first
+    digit after the point is brought down, a point is written in the
+    quotient, because from there on the division shares tenths and then
+    hundredths. If something is left at the end, a 0 is brought down and
+    the division goes on.
+  fr: >
+    Un nombre décimal se divise par un nombre entier avec les mêmes étapes
+    qu'un nombre entier. On divise d'abord la partie entière. Juste avant
+    d'abaisser le premier chiffre après la virgule, on écrit une virgule au
+    quotient, parce qu'à partir de là la division partage des dixièmes puis
+    des centièmes. S'il reste quelque chose à la fin, on abaisse un 0 et la
+    division se poursuit.
+examples:
+  en:
+    - To find 7.2 ÷ 3, there are two threes in seven, with 2 × 3 = 6 and 7 − 6 = 1. The next digit is after the point, so a point is written in the quotient. The 2 is brought down, which makes 12. Twelve divided by three is four. So 7.2 ÷ 3 = 2.4.
+    - To find 9.36 ÷ 4, there are two fours in nine, with 2 × 4 = 8 and 9 − 8 = 1. A point is written in the quotient and the 3 is brought down, which makes 13. There are three fours in thirteen, with 3 × 4 = 12 and 13 − 12 = 1. The 6 is brought down, which makes 16. Sixteen divided by four is four. So 9.36 ÷ 4 = 2.34.
+    - To find 1.5 ÷ 6, the 1 is smaller than 6, so 0 is written in the quotient, then the point. The 5 is brought down, which makes 15. There are two sixes in fifteen, with 2 × 6 = 12 and 15 − 12 = 3. A 0 is brought down, which makes 30. Thirty divided by six is five. So 1.5 ÷ 6 = 0.25.
+  fr:
+    - Pour trouver 7,2 ÷ 3, en sept il y a deux fois trois, avec 2 × 3 = 6 et 7 − 6 = 1. Le chiffre suivant est après la virgule, donc on écrit une virgule au quotient. On abaisse le 2, ce qui fait 12. Douze divisé par trois font quatre. Donc 7,2 ÷ 3 = 2,4.
+    - Pour trouver 9,36 ÷ 4, en neuf il y a deux fois quatre, avec 2 × 4 = 8 et 9 − 8 = 1. On écrit une virgule au quotient et on abaisse le 3, ce qui fait 13. En treize il y a trois fois quatre, avec 3 × 4 = 12 et 13 − 12 = 1. On abaisse le 6, ce qui fait 16. Seize divisé par quatre font quatre. Donc 9,36 ÷ 4 = 2,34.
+    - Pour trouver 1,5 ÷ 6, le 1 est plus petit que 6, donc on écrit 0 au quotient, puis la virgule. On abaisse le 5, ce qui fait 15. En quinze il y a deux fois six, avec 2 × 6 = 12 et 15 − 12 = 3. On abaisse un 0, ce qui fait 30. Trente divisé par six font cinq. Donc 1,5 ÷ 6 = 0,25.
+notes:
+  en:
+    - Forgetting the point in the quotient, or the 0 before it as in the third example, is the usual mistake.
+    - Dividing by a decimal number comes later. It is turned into this case by multiplying both numbers by ten or a hundred.
+  fr:
+    - Oublier la virgule au quotient, ou le 0 qui la précède comme dans le troisième exemple, est l'erreur habituelle.
+    - Diviser par un nombre décimal vient plus tard. On s'y ramène en multipliant les deux nombres par dix ou par cent.
+requires:
+  - column-division-with-a-decimal-quotient

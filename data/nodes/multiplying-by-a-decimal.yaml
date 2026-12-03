@@ -1,0 +1,51 @@
+label:
+  en: Multiplying by a decimal number
+  fr: Multiplier par un nombre décimal
+aliases:
+  en:
+    - A decimal number of times
+    - Multiplying by a number smaller than one
+  fr:
+    - Un nombre décimal de fois
+    - Multiplier par un nombre plus petit que un
+topics:
+  - decimals
+  - multiplication
+flags:
+  - leap
+description:
+  en: >
+    The number of times in a multiplication can be a decimal number. Since
+    0.1 is one tenth, 0.1 times a number is one tenth of that number, and
+    0.3 times it is three tenths of it. A number of times such as 1.5 is
+    taken in two parts, once the number and five tenths of it. Multiplying
+    by a number smaller than one gives a product smaller than the number
+    one started from.
+  fr: >
+    Le nombre de fois d'une multiplication peut être un nombre décimal.
+    Puisque 0,1 est un dixième, 0,1 fois un nombre est le dixième de ce
+    nombre, et 0,3 fois ce nombre en est les trois dixièmes. Un nombre de
+    fois comme 1,5 se prend en deux parties, une fois le nombre et cinq
+    dixièmes de ce nombre. Multiplier par un nombre plus petit que un donne
+    un produit plus petit que le nombre de départ.
+examples:
+  en:
+    - 0.1 × 20 is one tenth of 20, which is 20 ÷ 10. So 0.1 × 20 = 2.
+    - 0.3 × 20 is three tenths of 20. One tenth of 20 is 2, and three times 2 is 6, so 0.3 × 20 = 6.
+    - 1.5 × 20 is once 20 and five tenths of 20, which is 20 and 10. So 1.5 × 20 = 30.
+    - 0.1 × 0.1 is one tenth of one tenth, which is one hundredth. So 0.1 × 0.1 = 0.01.
+  fr:
+    - 0,1 × 20, c'est le dixième de 20, soit 20 ÷ 10. Donc 0,1 × 20 = 2.
+    - 0,3 × 20, ce sont les trois dixièmes de 20. Le dixième de 20 est 2, et trois fois 2 font 6, donc 0,3 × 20 = 6.
+    - 1,5 × 20, c'est une fois 20 et cinq dixièmes de 20, soit 20 et 10. Donc 1,5 × 20 = 30.
+    - 0,1 × 0,1, c'est le dixième d'un dixième, soit un centième. Donc 0,1 × 0,1 = 0,01.
+notes:
+  en:
+    - Until now multiplying meant taking a number several whole times, and the product was never smaller than the number. Here the number of times stops being a count, multiplying by 0.3 means taking a fraction of the number, and the product can be smaller. A learner who keeps "multiplying makes bigger" rejects 0.3 × 20 = 6.
+    - The method for any two decimal numbers is column-multiplication-of-two-decimals.
+  fr:
+    - Jusqu'ici multiplier voulait dire prendre un nombre plusieurs fois entières, et le produit n'était jamais plus petit que ce nombre. Ici le nombre de fois cesse d'être un dénombrement, multiplier par 0,3 veut dire prendre une fraction du nombre, et le produit peut être plus petit. L'élève qui garde « multiplier agrandit » refuse 0,3 × 20 = 6.
+    - La méthode pour deux nombres décimaux quelconques est column-multiplication-of-two-decimals.
+requires:
+  - fraction-of-a-quantity
+  - dividing-by-ten

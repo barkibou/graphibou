@@ -1,0 +1,51 @@
+label:
+  en: Dividing by ten or a hundred
+  fr: Diviser par dix ou par cent
+aliases:
+  en:
+    - Moving the decimal point to the left
+  fr:
+    - Déplacer la virgule vers la gauche
+topics:
+  - decimals
+  - division
+flags:
+  - fluency
+description:
+  en: >
+    Dividing by ten undoes multiplying by ten, so each digit moves one
+    place to the right. Tens become ones, ones become tenths and tenths
+    become hundredths. Dividing by a hundred moves each digit two places.
+    With decimal numbers the division always comes out, with no remainder.
+  fr: >
+    Diviser par dix défait la multiplication par dix, donc chaque chiffre
+    se décale d'un rang vers la droite. Les dizaines deviennent des unités,
+    les unités des dixièmes et les dixièmes des centièmes. Diviser par cent
+    décale chaque chiffre de deux rangs. Avec les nombres décimaux la
+    division tombe toujours juste, sans reste.
+examples:
+  en:
+    - 23 ÷ 10 = 2.3, because 10 × 2.3 = 23. The 2 moves from the tens to the ones and the 3 from the ones to the tenths.
+    - 4 ÷ 10 = 0.4. A 0 is written before the point, since no ones are left.
+    - 250 ÷ 10 = 25.
+    - 30.7 ÷ 10 = 3.07.
+    - 235 ÷ 100 = 2.35.
+  fr:
+    - 23 ÷ 10 = 2,3, parce que 10 × 2,3 = 23. Le 2 passe des dizaines aux unités et le 3 des unités aux dixièmes.
+    - 4 ÷ 10 = 0,4. On écrit un 0 avant la virgule, puisqu'il ne reste aucune unité.
+    - 250 ÷ 10 = 25.
+    - 30,7 ÷ 10 = 3,07.
+    - 235 ÷ 100 = 2,35.
+notes:
+  en:
+    - Dividing a number by ten is taking one tenth of it.
+    - Dividing by a thousand needs thousandths and works in the same way.
+    - The rule "take off a zero" fails as soon as the number does not end in 0.
+  fr:
+    - Diviser un nombre par dix, c'est en prendre un dixième.
+    - Diviser par mille demande les millièmes et se fait de la même façon.
+    - La règle « enlever un zéro » échoue dès que le nombre ne se termine pas par 0.
+requires:
+  - multiplying-a-decimal-by-ten
+  - division-as-missing-factor
+  - division-notation

@@ -1,0 +1,41 @@
+label:
+  en: Multiplying a decimal number by a hundred or a thousand
+  fr: Multiplier un nombre décimal par cent ou par mille
+aliases:
+  en:
+    - Moving the decimal point two places
+  fr:
+    - Déplacer la virgule de deux rangs
+topics:
+  - decimals
+  - multiplication
+description:
+  en: >
+    A hundred times a decimal number is ten times ten times that number, so
+    each digit moves two places to the left. A thousand times moves each
+    digit three places. When a place between the digits and the point is
+    left empty, a 0 is written in it.
+  fr: >
+    Cent fois un nombre décimal, c'est dix fois dix fois ce nombre, donc
+    chaque chiffre se décale de deux rangs vers la gauche. Mille fois
+    décale chaque chiffre de trois rangs. Quand un rang reste vide entre
+    les chiffres et la virgule, on y écrit un 0.
+examples:
+  en:
+    - 10 × 2.35 = 23.5 and 10 × 23.5 = 235, so 100 × 2.35 = 235.
+    - 100 × 0.4 = 40. The 4 moves from the tenths to the tens, and a 0 is written in the place of the ones.
+    - 100 × 1.5 = 150.
+    - 1000 × 2.35 = 2350.
+  fr:
+    - 10 × 2,35 = 23,5 et 10 × 23,5 = 235, donc 100 × 2,35 = 235.
+    - 100 × 0,4 = 40. Le 4 passe des dixièmes aux dizaines, et on écrit un 0 à la place des unités.
+    - 100 × 1,5 = 150.
+    - 1000 × 2,35 = 2350.
+notes:
+  en:
+    - This is what changing metres into centimetres does, 2.35 m being 235 cm.
+  fr:
+    - C'est ce que fait le passage des mètres aux centimètres, 2,35 m valant 235 cm.
+requires:
+  - multiplying-a-decimal-by-ten
+  - multiplying-by-a-hundred
