@@ -1,0 +1,46 @@
+label:
+  en: A fraction of a fraction
+  fr: Une fraction d'une fraction
+aliases:
+  en:
+    - Half of a half
+    - Part of a part
+  fr:
+    - La moitié d'une moitié
+    - Une part d'une part
+topics:
+  - fractions
+  - multiplication
+description:
+  en: >
+    A fraction can itself be cut into equal parts, and some of those parts
+    taken. Half of a half of a strip is a quarter of the strip. To take a
+    fraction of a fraction in general, each part of the whole is cut again
+    into smaller equal parts. The fraction one starts from then becomes a
+    number of small parts, and the fraction wanted is taken of that number.
+  fr: >
+    Une fraction peut elle-même être partagée en parts égales, dont on
+    prend quelques-unes. La moitié de la moitié d'une bande est un quart de
+    la bande. Pour prendre en général une fraction d'une fraction, on
+    recoupe chaque part de l'unité en parts égales plus petites. La
+    fraction de départ devient alors un nombre de petites parts, et l'on
+    prend la fraction voulue de ce nombre.
+examples:
+  en:
+    - A strip is folded in two, then in two again. Half of one half is one of the four equal parts, so half of a half is a quarter.
+    - Each half of a cake is cut into three. The cake is now in sixths, so a third of a half is a sixth.
+    - To take two thirds of four fifths of a strip, each fifth is cut into three, which gives fifteenths. Four fifths are twelve fifteenths, and two thirds of twelve is eight. So two thirds of four fifths is eight fifteenths.
+  fr:
+    - Une bande est pliée en deux, puis encore en deux. La moitié d'une moitié est l'une des quatre parts égales, donc la moitié d'un demi est un quart.
+    - On coupe en trois chaque moitié d'un gâteau. Le gâteau est maintenant en sixièmes, donc le tiers d'un demi est un sixième.
+    - Pour prendre les deux tiers des quatre cinquièmes d'une bande, on coupe chaque cinquième en trois, ce qui donne des quinzièmes. Quatre cinquièmes font douze quinzièmes, et les deux tiers de douze sont huit. Donc les deux tiers de quatre cinquièmes sont huit quinzièmes.
+notes:
+  en:
+    - Brings together two earlier ideas, cutting the parts again from equal-fractions and taking a fraction of a number of things from fraction-of-a-quantity.
+    - Kept free of written signs. It is what the multiplication of two fractions means.
+  fr:
+    - Réunit deux idées antérieures, recouper les parts comme dans equal-fractions et prendre une fraction d'un nombre de choses comme dans fraction-of-a-quantity.
+    - N'utilise aucun signe écrit. C'est ce que veut dire la multiplication de deux fractions.
+requires:
+  - fraction-of-a-quantity
+  - equal-fractions

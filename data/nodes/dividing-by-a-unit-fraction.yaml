@@ -1,0 +1,48 @@
+label:
+  en: How many halves, thirds or quarters in a number
+  fr: Combien de demis, de tiers ou de quarts dans un nombre
+aliases:
+  en:
+    - Dividing by a unit fraction
+    - Dividing by a half
+  fr:
+    - Diviser par une fraction unitaire
+    - Diviser par un demi
+topics:
+  - fractions
+  - division
+flags:
+  - leap
+description:
+  en: >
+    Dividing a number by a quarter is asking how many quarters fit in it.
+    Each whole holds four quarters, so the answer is four times the
+    number. In the same way, dividing by a third gives three times the
+    number, and dividing by a half gives twice the number.
+  fr: >
+    Diviser un nombre par un quart, c'est chercher combien de quarts il
+    contient. Chaque unité contient quatre quarts, donc la réponse est
+    quatre fois le nombre. De même, diviser par un tiers donne trois fois
+    le nombre, et diviser par un demi donne deux fois le nombre.
+examples:
+  en:
+    - Three cakes are cut into quarters to make portions. Each cake gives four portions, and three times four is twelve. Three divided by a quarter is twelve.
+    - Two strips are cut into thirds, which makes six pieces. Two divided by a third is six.
+    - Five apples are cut in half, which makes ten halves. Five divided by a half is ten.
+  fr:
+    - Trois gâteaux sont coupés en quarts pour faire des portions. Chaque gâteau donne quatre portions, et trois fois quatre font douze. Trois divisé par un quart font douze.
+    - Deux bandes sont coupées en tiers, ce qui fait six morceaux. Deux divisé par un tiers font six.
+    - Cinq pommes sont coupées en deux, ce qui fait dix moitiés. Cinq divisé par un demi font dix.
+notes:
+  en:
+    - Until now dividing made smaller. Dividing by a number smaller than one gives more than the number one started from, because the question is how many small parts fit, not how much each person gets. A learner who keeps "dividing makes smaller" takes five divided by a half to be two and a half.
+    - Uses the grouping meaning of division, from making-equal-groups. Sharing among a quarter of a person means nothing.
+    - Kept free of written signs.
+  fr:
+    - Jusqu'ici diviser rendait plus petit. Diviser par un nombre plus petit que un donne plus que le nombre de départ, parce que la question est combien de petites parts tiennent dans le nombre, et non combien chacun reçoit. L'élève qui garde « diviser rend plus petit » croit que cinq divisé par un demi font deux et demi.
+    - S'appuie sur le sens de groupement de la division, celui de making-equal-groups. Partager entre un quart de personne ne veut rien dire.
+    - N'utilise aucun signe écrit.
+requires:
+  - fractions-greater-than-one
+  - division
+  - multiplication

@@ -1,0 +1,52 @@
+label:
+  en: Dividing by a fraction
+  fr: Diviser par une fraction
+aliases:
+  en:
+    - Dividing fractions
+    - Multiplying by the reciprocal
+    - Invert and multiply
+  fr:
+    - Diviser des fractions
+    - Multiplier par l'inverse
+topics:
+  - fractions
+  - division
+flags:
+  - milestone
+description:
+  en: >
+    Dividing by a fraction is multiplying by its reciprocal. Dividing by
+    3/4 asks how many times three quarters fit. Four times as many
+    quarters fit as wholes, and three quarters taken together are three
+    times as large as one quarter, so three times fewer of them fit. That
+    is multiplying by 4 and dividing by 3, which is multiplying by 4/3.
+  fr: >
+    Diviser par une fraction, c'est multiplier par son inverse. Diviser par
+    3/4, c'est chercher combien de fois trois quarts tiennent. Il tient
+    quatre fois plus de quarts que d'unités, et trois quarts pris ensemble
+    sont trois fois plus grands qu'un quart, donc il en tient trois fois
+    moins. Cela revient à multiplier par 4 et à diviser par 3, c'est-à-dire
+    à multiplier par 4/3.
+examples:
+  en:
+    - To find 3 ÷ 3/4, multiply 3 by 4/3. Three times four thirds is twelve thirds, which is four wholes. So 3 ÷ 3/4 = 4, and four portions of three quarters of a cake do use up three cakes.
+    - To find 2/3 ÷ 4/5, multiply 2/3 by 5/4. So 2/3 ÷ 4/5 = 2/3 × 5/4 = 10/12.
+    - To find 3/4 ÷ 2/3, multiply 3/4 by 3/2. So 3/4 ÷ 2/3 = 3/4 × 3/2 = 9/8, which is a little more than one.
+  fr:
+    - Pour trouver 3 ÷ 3/4, multiplier 3 par 4/3. Trois fois quatre tiers font douze tiers, soit quatre unités. Donc 3 ÷ 3/4 = 4, et quatre portions de trois quarts de gâteau utilisent bien trois gâteaux.
+    - Pour trouver 2/3 ÷ 4/5, multiplier 2/3 par 5/4. Donc 2/3 ÷ 4/5 = 2/3 × 5/4 = 10/12.
+    - Pour trouver 3/4 ÷ 2/3, multiplier 3/4 par 3/2. Donc 3/4 ÷ 2/3 = 3/4 × 3/2 = 9/8, soit un peu plus que un.
+notes:
+  en:
+    - The rule is easy to apply and hard to justify, which is why the description gives the reason before the examples.
+    - Only the second fraction is turned over. Turning over the first, or both, is the usual mistake.
+    - A quotient can be checked like any other, 4 × 3/4 being 3.
+  fr:
+    - La règle est facile à appliquer et difficile à justifier, c'est pourquoi la description donne la raison avant les exemples.
+    - Seule la seconde fraction est retournée. Retourner la première, ou les deux, est l'erreur habituelle.
+    - Un quotient se vérifie comme n'importe quel autre, 4 × 3/4 valant 3.
+requires:
+  - reciprocal-of-a-fraction
+  - dividing-by-a-unit-fraction
+  - division-notation

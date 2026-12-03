@@ -1,0 +1,47 @@
+label:
+  en: The reciprocal of a fraction
+  fr: L'inverse d'une fraction
+aliases:
+  en:
+    - Reciprocal
+    - Flipping a fraction
+  fr:
+    - Inverse d'un nombre
+    - Retourner une fraction
+topics:
+  - fractions
+  - multiplication
+description:
+  en: >
+    The reciprocal of a number is the number that gives 1 when multiplied
+    by it. The reciprocal of a fraction is found by exchanging its
+    numerator and its denominator, because the two products are then the
+    same number, and a fraction with the same number above and below the
+    bar is one whole. The reciprocal of a whole number is one part of that
+    many.
+  fr: >
+    L'inverse d'un nombre est le nombre qui donne 1 quand on le multiplie
+    par lui. L'inverse d'une fraction se trouve en échangeant son
+    numérateur et son dénominateur, parce que les deux produits sont alors
+    le même nombre, et qu'une fraction qui a le même nombre au-dessus et
+    en dessous de la barre fait une unité. L'inverse d'un nombre entier
+    est une part de ce nombre de parts.
+examples:
+  en:
+    - The reciprocal of 3/4 is 4/3, because 3/4 × 4/3 = 12/12, which is 1.
+    - The reciprocal of 2/5 is 5/2, because 2/5 × 5/2 = 10/10, which is 1.
+    - The reciprocal of 5 is one fifth, because five times one fifth is five fifths, which is one whole.
+  fr:
+    - L'inverse de 3/4 est 4/3, parce que 3/4 × 4/3 = 12/12, soit 1.
+    - L'inverse de 2/5 est 5/2, parce que 2/5 × 5/2 = 10/10, soit 1.
+    - L'inverse de 5 est un cinquième, parce que cinq fois un cinquième font cinq cinquièmes, soit une unité.
+notes:
+  en:
+    - A thin node, kept apart because dividing by a fraction needs it as a known thing.
+    - In French the word is inverse. In English inverse usually means something else, and reciprocal is the word for this.
+  fr:
+    - Un nœud mince, gardé à part parce que la division par une fraction en a besoin comme d'une chose connue.
+    - En anglais on dit reciprocal. Le mot anglais inverse désigne le plus souvent autre chose.
+requires:
+  - multiplying-fractions
+  - multiplying-a-fraction-by-a-whole-number
