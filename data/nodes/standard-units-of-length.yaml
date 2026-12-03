@@ -1,0 +1,45 @@
+label:
+  en: A shared unit of length, the centimetre
+  fr: Une unité commune de longueur, le centimètre
+aliases:
+  en:
+    - Centimetre
+    - Centimeters
+    - Standard units of length
+  fr:
+    - Centimètre
+    - Unités usuelles de longueur
+topics:
+  - measurement
+description:
+  en: >
+    The number found when measuring a length depends on the unit. The same
+    table is fewer long pencils than short pencils. To be able to tell
+    someone else a length, everyone measures with the same unit, one that
+    never changes. The centimetre is such a unit. It is about the width of
+    a fingernail, and its name is written cm for short.
+  fr: >
+    Le nombre trouvé en mesurant une longueur dépend de l'unité. La même
+    table mesure moins de grands crayons que de petits crayons. Pour
+    pouvoir dire une longueur à quelqu'un d'autre, tout le monde mesure
+    avec la même unité, qui ne change jamais. Le centimètre est une telle
+    unité. Il fait à peu près la largeur d'un ongle, et son nom s'écrit cm
+    en abrégé.
+examples:
+  en:
+    - Lea finds that her book is three pencils long, and Tom finds that the same book is five pencils long, because his pencil is shorter. With centimetres they both find the same number.
+    - Six small cubes that are each one centimetre long, laid end to end, go from one end of an eraser to the other. The eraser is six centimetres long.
+    - A crayon that is nine centimetres long is longer than one that is seven centimetres long.
+  fr:
+    - Léa trouve que son livre mesure trois crayons, et Tom trouve que le même livre mesure cinq crayons, parce que son crayon est plus court. Avec des centimètres ils trouvent tous les deux le même nombre.
+    - Six petits cubes d'un centimètre de long chacun, posés bout à bout, vont d'un bout à l'autre d'une gomme. La gomme mesure six centimètres.
+    - Un crayon de couleur de neuf centimètres est plus long qu'un autre de sept centimètres.
+notes:
+  en:
+    - The ruler is left to measuring-with-a-ruler. Here the centimetre is still an object laid end to end, like any other unit.
+    - Only metric units are used in the graph. Inches and feet are left out.
+  fr:
+    - La règle est laissée à measuring-with-a-ruler. Ici le centimètre est encore un objet que l'on reporte bout à bout, comme toute autre unité.
+    - Le graphe n'utilise que les unités métriques. Les pouces et les pieds sont laissés de côté.
+requires:
+  - measuring-length-with-a-unit

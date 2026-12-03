@@ -1,0 +1,52 @@
+label:
+  en: Changing the unit of a length
+  fr: Changer l'unité d'une longueur
+aliases:
+  en:
+    - Converting lengths
+    - Converting metres and centimetres
+    - Converting meters and centimeters
+  fr:
+    - Convertir des longueurs
+    - Conversions de longueurs
+topics:
+  - measurement
+  - writing-numbers
+description:
+  en: >
+    The same length can be written with one unit or with two. Since one
+    metre is 100 centimetres, the digit of the hundreds in a number of
+    centimetres says how many whole metres there are, and the other two
+    digits say the centimetres left over. In the same way, in a number of
+    millimetres the digit of the tens says the whole centimetres.
+  fr: >
+    Une même longueur peut s'écrire avec une unité ou avec deux. Puisqu'un
+    mètre fait 100 centimètres, le chiffre des centaines d'un nombre de
+    centimètres indique le nombre de mètres entiers, et les deux autres
+    chiffres indiquent les centimètres restants. De même, dans un nombre de
+    millimètres, le chiffre des dizaines indique les centimètres entiers.
+examples:
+  en:
+    - 3 m 25 cm is 3 hundreds of centimetres and 25 more, so 3 m 25 cm = 325 cm.
+    - 250 cm is 2 hundreds of centimetres and 50 more, so 250 cm = 2 m 50 cm.
+    - 4 m 5 cm = 405 cm, with a 0 in the place of the tens, and not 45 cm.
+    - 34 mm = 3 cm 4 mm, and 6 cm = 60 mm.
+  fr:
+    - 3 m 25 cm, ce sont 3 centaines de centimètres et 25 de plus, donc 3 m 25 cm = 325 cm.
+    - 250 cm, ce sont 2 centaines de centimètres et 50 de plus, donc 250 cm = 2 m 50 cm.
+    - 4 m 5 cm = 405 cm, avec un 0 à la place des dizaines, et non 45 cm.
+    - 34 mm = 3 cm 4 mm, et 6 cm = 60 mm.
+notes:
+  en:
+    - Nothing is calculated. The work is reading the digits of a written number as hundreds or tens, which is why this node requires three-digit-numbers.
+    - Kilometres are left out so that this node does not require four-digit-numbers. They convert in the same way, 2 km 500 m = 2500 m.
+    - The third example is the usual mistake.
+  fr:
+    - On ne calcule rien. Le travail consiste à lire les chiffres d'un nombre écrit comme des centaines ou des dizaines, c'est pourquoi ce nœud requiert three-digit-numbers.
+    - Les kilomètres sont laissés de côté pour que ce nœud ne requière pas four-digit-numbers. Ils se convertissent de la même façon, 2 km 500 m = 2500 m.
+    - Le troisième exemple est l'erreur habituelle.
+requires:
+  - metres-and-centimetres
+  - millimetres
+  - three-digit-numbers
+  - equals-sign

@@ -1,0 +1,42 @@
+label:
+  en: The millimetre
+  fr: Le millimètre
+aliases:
+  en:
+    - Centimetres and millimetres
+    - Millimeters
+  fr:
+    - Centimètres et millimètres
+topics:
+  - measurement
+description:
+  en: >
+    On a ruler, each centimetre is cut into ten equal parts by small marks.
+    Each part is one millimetre, written mm for short, so ten millimetres
+    make one centimetre. Millimetres measure small things and lengths that
+    do not fall on a whole number of centimetres.
+  fr: >
+    Sur une règle, chaque centimètre est partagé en dix parts égales par de
+    petits repères. Chaque part est un millimètre, que l'on écrit mm en
+    abrégé, donc dix millimètres font un centimètre. Les millimètres
+    servent à mesurer de petites choses et les longueurs qui ne tombent pas
+    sur un nombre entier de centimètres.
+examples:
+  en:
+    - An ant is about five millimetres long.
+    - A paper clip goes from the mark 0 to four small marks past the mark 3. It is three centimetres and four millimetres long.
+    - Three centimetres and four millimetres is three tens of millimetres and four more, which is thirty-four millimetres.
+  fr:
+    - Une fourmi mesure environ cinq millimètres.
+    - Un trombone va du repère 0 jusqu'à quatre petits repères après le repère 3. Il mesure trois centimètres et quatre millimètres.
+    - Trois centimètres et quatre millimètres, ce sont trois dizaines de millimètres et quatre de plus, soit trente-quatre millimètres.
+notes:
+  en:
+    - A centimetre is a group of ten millimetres, which is why this node requires grouping-in-tens.
+    - A millimetre is also one tenth of a centimetre. That reading needs fractions and is left to lengths-as-decimal-numbers.
+  fr:
+    - Un centimètre est un groupe de dix millimètres, c'est pourquoi ce nœud requiert grouping-in-tens.
+    - Un millimètre est aussi un dixième de centimètre. Cette lecture demande les fractions et est laissée à lengths-as-decimal-numbers.
+requires:
+  - measuring-with-a-ruler
+  - grouping-in-tens

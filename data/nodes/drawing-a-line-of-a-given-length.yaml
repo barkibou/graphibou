@@ -1,0 +1,37 @@
+label:
+  en: Drawing a line of a given length
+  fr: Tracer un trait de longueur donnée
+aliases:
+  en:
+    - Drawing a segment with a ruler
+  fr:
+    - Tracer un segment à la règle
+topics:
+  - measurement
+description:
+  en: >
+    The reverse of measuring. The length is given first, and a straight
+    line of that length is drawn along the ruler. The pencil starts at the
+    mark 0 and stops at the mark of the number given.
+  fr: >
+    L'inverse de mesurer. La longueur est donnée d'abord, et l'on trace le
+    long de la règle un trait droit de cette longueur. Le crayon part du
+    repère 0 et s'arrête au repère du nombre donné.
+examples:
+  en:
+    - To draw a line 6 cm long, hold the ruler still, put the pencil at the mark 0 and slide it along the ruler to the mark 6.
+    - A line drawn from the mark 0 to the mark 4 is 4 cm long.
+    - To check a line that should be 9 cm long, measure it again with the ruler.
+  fr:
+    - Pour tracer un trait de 6 cm, tenir la règle immobile, poser le crayon sur le repère 0 et le faire glisser le long de la règle jusqu'au repère 6.
+    - Un trait tracé du repère 0 au repère 4 mesure 4 cm.
+    - Pour vérifier un trait qui devrait mesurer 9 cm, le mesurer de nouveau avec la règle.
+notes:
+  en:
+    - Stands to measuring-with-a-ruler as making-a-collection stands to counting-objects. The number comes first and the object is made to fit it.
+    - The word segment belongs to geometry and is only an alias.
+  fr:
+    - Ce nœud est à measuring-with-a-ruler ce que making-a-collection est à counting-objects. Le nombre vient d'abord et l'objet est fabriqué pour lui correspondre.
+    - Le mot segment relève de la géométrie et n'est qu'un alias.
+requires:
+  - measuring-with-a-ruler

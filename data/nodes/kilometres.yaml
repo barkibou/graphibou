@@ -1,0 +1,43 @@
+label:
+  en: The kilometre
+  fr: Le kilomètre
+aliases:
+  en:
+    - Kilometres and metres
+    - Kilometers
+  fr:
+    - Kilomètres et mètres
+topics:
+  - measurement
+description:
+  en: >
+    The metre is too small for the distance between two places. The
+    kilometre is a larger unit, as long as one thousand metres, and its
+    name is written km for short. A kilometre cannot be seen all at once
+    like a metre. It is ten times the hundred metres that sprinters run in
+    a race.
+  fr: >
+    Le mètre est trop petit pour la distance entre deux lieux. Le kilomètre
+    est une unité plus grande, aussi longue que mille mètres, et son nom
+    s'écrit km en abrégé. Un kilomètre ne se voit pas d'un seul coup d'œil
+    comme un mètre. Il fait dix fois le cent mètres que courent les
+    sprinteurs.
+examples:
+  en:
+    - The school is one kilometre from the town hall, which is one thousand metres.
+    - A path three kilometres long is three thousand metres long.
+    - Two kilometres and five hundred metres is two thousand five hundred metres.
+  fr:
+    - L'école est à un kilomètre de la mairie, soit mille mètres.
+    - Un chemin de trois kilomètres mesure trois mille mètres.
+    - Deux kilomètres et cinq cents mètres font deux mille cinq cents mètres.
+notes:
+  en:
+    - A kilometre is a group of a thousand metres, which is why this node requires grouping-in-thousands.
+    - Unlike the other units of length, it is never laid along anything. It is read on signs and maps.
+  fr:
+    - Un kilomètre est un groupe de mille mètres, c'est pourquoi ce nœud requiert grouping-in-thousands.
+    - À la différence des autres unités de longueur, on ne le reporte jamais le long de quoi que ce soit. On le lit sur des panneaux et des cartes.
+requires:
+  - metres-and-centimetres
+  - grouping-in-thousands
