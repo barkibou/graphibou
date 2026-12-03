@@ -1,0 +1,51 @@
+label:
+  en: Writing a negative number
+  fr: Écrire un nombre négatif
+aliases:
+  en:
+    - Minus sign of a number
+    - Negative sign
+  fr:
+    - Signe d'un nombre
+    - Signe moins d'un nombre
+kind: notation
+topics:
+  - negative-numbers
+description:
+  en: >
+    A negative number is written with the sign − in front of it. Three
+    below zero is written −3 and read "minus three". It is the same sign as
+    the one for subtraction, but here no number stands before it, and it is
+    part of the writing of the number. A positive number is written as
+    before, with no sign. It is sometimes written with the sign + in front
+    of it to make clear that it is positive, so +3 and 3 are the same
+    number.
+  fr: >
+    Un nombre négatif s'écrit avec le signe − devant lui. Trois en dessous
+    de zéro s'écrit −3 et se lit « moins trois ». C'est le même signe que
+    celui de la soustraction, mais ici aucun nombre ne le précède, et il
+    fait partie de l'écriture du nombre. Un nombre positif s'écrit comme
+    avant, sans signe. On l'écrit parfois avec le signe + devant lui pour
+    bien montrer qu'il est positif, donc +3 et 3 sont le même nombre.
+examples:
+  en:
+    - A thermometer that shows five degrees below zero reads −5.
+    - The marks of a number line around zero carry −3, −2, −1, 0, 1, 2, 3.
+    - In a lift, the button for the second floor under the ground is marked −2.
+    - Reading −7 aloud as "minus seven".
+  fr:
+    - Un thermomètre qui indique cinq degrés en dessous de zéro affiche −5.
+    - Les repères d'une droite graduée autour de zéro portent −3, −2, −1, 0, 1, 2, 3.
+    - Dans un ascenseur, le bouton du deuxième étage sous le rez-de-chaussée porte −2.
+    - Lire −7 à voix haute en disant « moins sept ».
+notes:
+  en:
+    - That one sign does two jobs is a known source of trouble. In −3 it belongs to the number, in 5 − 3 it is an operation. Some textbooks write the first one raised or shorter to tell them apart.
+    - American schools often read −3 as "negative three" and keep "minus" for subtraction.
+  fr:
+    - Qu'un même signe ait deux rôles est une source connue de difficultés. Dans −3 il appartient au nombre, dans 5 − 3 il est une opération. Certains manuels écrivent le premier plus haut ou plus court pour les distinguer.
+    - Les écoles américaines lisent souvent −3 « negative three » et gardent « minus » pour la soustraction.
+requires:
+  - negative-numbers
+  - subtraction-notation
+  - addition-notation

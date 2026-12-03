@@ -1,0 +1,53 @@
+label:
+  en: Adding and subtracting across zero
+  fr: Additionner et soustraire en traversant zéro
+aliases:
+  en:
+    - Subtracting a larger number
+    - Moving along the number line
+  fr:
+    - Soustraire un nombre plus grand
+    - Se déplacer sur la droite graduée
+topics:
+  - negative-numbers
+  - addition
+  - subtraction
+description:
+  en: >
+    Adding a positive number is a move to the right on the number line, and
+    subtracting one is a move to the left, by as many units as the number
+    says. With negative numbers the move can start anywhere and can pass
+    zero. A subtraction is therefore always possible, even when the number
+    taken away is the larger one. The result is then negative.
+  fr: >
+    Ajouter un nombre positif, c'est se déplacer vers la droite sur la
+    droite graduée, et en soustraire un, c'est se déplacer vers la gauche,
+    d'autant d'unités que le dit le nombre. Avec les nombres négatifs, le
+    déplacement peut partir de n'importe où et peut passer par zéro. Une
+    soustraction est donc toujours possible, même quand le nombre retiré
+    est le plus grand. Le résultat est alors négatif.
+examples:
+  en:
+    - To find 3 − 5, start at 3 and go five units to the left. Three units reach 0 and two more reach −2, so 3 − 5 = −2.
+    - It is 2 degrees and the temperature goes down 6 degrees. It is then 2 − 6 = −4 degrees.
+    - To find −2 − 3, start at −2 and go three more units to the left, so −2 − 3 = −5. The first sign belongs to the number −2, the second is the subtraction.
+    - To find −5 + 3, start at −5 and go three units to the right, so −5 + 3 = −2.
+    - To find −2 + 6, two units reach 0 and four more reach 4, so −2 + 6 = 4.
+  fr:
+    - Pour trouver 3 − 5, on part de 3 et l'on va de cinq unités vers la gauche. Trois unités mènent à 0 et deux de plus mènent à −2, donc 3 − 5 = −2.
+    - Il fait 2 degrés et la température baisse de 6 degrés. Il fait alors 2 − 6 = −4 degrés.
+    - Pour trouver −2 − 3, on part de −2 et l'on va de trois unités de plus vers la gauche, donc −2 − 3 = −5. Le premier signe appartient au nombre −2, le second est la soustraction.
+    - Pour trouver −5 + 3, on part de −5 et l'on va de trois unités vers la droite, donc −5 + 3 = −2.
+    - Pour trouver −2 + 6, deux unités mènent à 0 et quatre de plus mènent à 4, donc −2 + 6 = 4.
+notes:
+  en:
+    - Only positive numbers are added or subtracted here. Adding or subtracting a negative number asks what the operation means, which is in adding-a-negative-number and subtracting-a-negative-number.
+    - A quick way for 3 − 5 is to take the opposite of 5 − 3. It is left out of the examples, so that this node does not require opposite-numbers.
+    - Passing zero in two steps is the same move as passing ten in addition and subtraction within twenty.
+  fr:
+    - Seuls des nombres positifs sont ajoutés ou soustraits ici. Ajouter ou soustraire un nombre négatif demande ce que veut dire l'opération, ce qui se trouve dans adding-a-negative-number et subtracting-a-negative-number.
+    - Un moyen rapide pour 3 − 5 est de prendre l'opposé de 5 − 3. Il est laissé hors des exemples, pour que ce nœud ne requière pas opposite-numbers.
+    - Passer par zéro en deux étapes est le même geste que le passage par dix dans l'addition et la soustraction jusqu'à vingt.
+requires:
+  - negative-number-notation
+  - subtraction-facts-within-ten

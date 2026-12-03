@@ -1,0 +1,42 @@
+label:
+  en: The opposite of a number
+  fr: L'opposé d'un nombre
+aliases:
+  en:
+    - Opposite numbers
+    - Additive inverse
+  fr:
+    - Nombres opposés
+topics:
+  - negative-numbers
+description:
+  en: >
+    Two numbers are opposites when they are at the same distance from zero
+    on a number line, one on each side. The opposite of a positive number
+    is the negative number written with the same digits, and the opposite
+    of a negative number is the positive one. Zero is its own opposite.
+  fr: >
+    Deux nombres sont opposés quand ils sont à la même distance de zéro sur
+    une droite graduée, de part et d'autre. L'opposé d'un nombre positif
+    est le nombre négatif écrit avec les mêmes chiffres, et l'opposé d'un
+    nombre négatif est le nombre positif. Zéro est son propre opposé.
+examples:
+  en:
+    - The opposite of 3 is −3. Both are three units from zero, 3 to the right and −3 to the left.
+    - The opposite of −5 is 5.
+    - Floor 2 and floor −2 of a building are both two floors from the ground floor, one above it and one below.
+    - Taking the opposite twice comes back to the start. The opposite of 4 is −4, and the opposite of −4 is 4.
+  fr:
+    - L'opposé de 3 est −3. Tous deux sont à trois unités de zéro, 3 à droite et −3 à gauche.
+    - L'opposé de −5 est 5.
+    - L'étage 2 et l'étage −2 d'un immeuble sont tous deux à deux étages du rez-de-chaussée, l'un au-dessus et l'autre en dessous.
+    - Prendre deux fois l'opposé ramène au départ. L'opposé de 4 est −4, et l'opposé de −4 est 4.
+notes:
+  en:
+    - Defined by position, without any operation. That a number and its opposite add up to zero comes with adding-a-negative-number.
+    - The distance from zero, which two opposites share, is called the absolute value. It is used here in plain words only.
+  fr:
+    - Défini par la position, sans aucune opération. Qu'un nombre et son opposé aient une somme nulle vient avec adding-a-negative-number.
+    - La distance à zéro, que deux opposés ont en commun, est parfois appelée valeur absolue. Elle n'est employée ici qu'en mots courants.
+requires:
+  - negative-number-notation

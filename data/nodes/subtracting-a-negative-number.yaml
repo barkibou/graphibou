@@ -1,0 +1,56 @@
+label:
+  en: Subtracting a negative number
+  fr: Soustraire un nombre négatif
+aliases:
+  en:
+    - Subtracting integers
+    - Minus a minus
+  fr:
+    - Différence de deux nombres relatifs
+    - Soustraction des nombres relatifs
+flags:
+  - milestone
+  - leap
+topics:
+  - negative-numbers
+  - subtraction
+description:
+  en: >
+    Subtracting a negative number comes to adding its opposite. The
+    difference between two numbers is what must be added to the second to
+    reach the first, and to go from a negative number up to a number above
+    it the move is to the right. With this, every subtraction can be turned
+    into an addition, since subtracting any number is adding its opposite.
+  fr: >
+    Soustraire un nombre négatif revient à ajouter son opposé. La
+    différence entre deux nombres est ce qu'il faut ajouter au second pour
+    atteindre le premier, et pour monter d'un nombre négatif à un nombre
+    situé au-dessus de lui, le déplacement se fait vers la droite. Toute
+    soustraction peut ainsi être changée en addition, puisque soustraire un
+    nombre, c'est ajouter son opposé.
+examples:
+  en:
+    - It is 3 degrees at noon and it was −2 degrees in the morning. From −2 up to 3 there are five degrees, so 3 − (−2) = 5, which is 3 + 2.
+    - The differences 3 − 2 = 1, 3 − 1 = 2 and 3 − 0 = 3 go up by one each time. Going on in the same way, 3 − (−1) = 4 and 3 − (−2) = 5.
+    - In a game, a player has 4 points and a card that says "lose 3 points" is taken back. Their score is 4 − (−3), which is 4 + 3 = 7.
+    - To find (−5) − (−2), add the opposite of −2, so it is −5 + 2 = −3.
+    - To find 2 − 6, the opposite of 6 can be added. 2 + (−6) is −4 as well.
+  fr:
+    - Il fait 3 degrés à midi et il faisait −2 degrés le matin. De −2 jusqu'à 3 il y a cinq degrés, donc 3 − (−2) = 5, soit 3 + 2.
+    - Les différences 3 − 2 = 1, 3 − 1 = 2 et 3 − 0 = 3 montent de un à chaque fois. En continuant de la même façon, 3 − (−1) = 4 et 3 − (−2) = 5.
+    - Dans un jeu, un joueur a 4 points et l'on annule une carte qui disait « perds 3 points ». Son score est 4 − (−3), soit 4 + 3 = 7.
+    - Pour trouver (−5) − (−2), on ajoute l'opposé de −2, ce qui donne −5 + 2 = −3.
+    - Pour trouver 2 − 6, on peut ajouter l'opposé de 6. 2 + (−6) vaut aussi −4.
+notes:
+  en:
+    - Until here subtracting meant taking away, and a loss cannot be taken out of a score that does not hold it. Subtraction stops being an action of its own and becomes the addition of the opposite, so subtracting can now give more. A learner who has not made this change finds 1 for 3 − (−2), or says that it cannot be done.
+    - The change is not the one of adding-a-negative-number, where the number gains a direction. Here it is the operation that changes, which is why this node carries a leap of its own.
+    - The milestone is here because addition and subtraction of negative numbers are complete with this node.
+    - Once subtraction is addition of the opposite, a line of additions and subtractions can be reordered freely. That use is left to a later node.
+  fr:
+    - Jusqu'ici soustraire voulait dire retirer, et l'on ne peut pas retirer une perte d'un score qui ne la contient pas. La soustraction cesse d'être une action à part et devient l'addition de l'opposé, si bien que soustraire peut désormais donner davantage. L'élève qui n'a pas fait ce changement trouve 1 pour 3 − (−2), ou dit que c'est impossible.
+    - Ce changement n'est pas celui de adding-a-negative-number, où le nombre reçoit un sens de déplacement. Ici c'est l'opération qui change, et c'est pourquoi ce nœud porte son propre saut conceptuel.
+    - L'étape clé est ici parce que l'addition et la soustraction des nombres négatifs sont complètes avec ce nœud.
+    - Une fois la soustraction devenue l'addition de l'opposé, une ligne d'additions et de soustractions peut être réordonnée librement. Cet usage est laissé à un nœud ultérieur.
+requires:
+  - adding-a-negative-number

@@ -1,0 +1,53 @@
+label:
+  en: Adding a negative number
+  fr: Ajouter un nombre négatif
+aliases:
+  en:
+    - Adding integers
+    - Sum of signed numbers
+  fr:
+    - Somme de deux nombres relatifs
+    - Addition des nombres relatifs
+flags:
+  - leap
+topics:
+  - negative-numbers
+  - addition
+description:
+  en: >
+    Adding a negative number comes to subtracting its opposite. On the
+    number line it is a move to the left. A negative number that follows
+    the sign of an operation is written in brackets, so that the two signs
+    do not touch. A number and its opposite add up to zero.
+  fr: >
+    Ajouter un nombre négatif revient à soustraire son opposé. Sur la
+    droite graduée, c'est un déplacement vers la gauche. Un nombre négatif
+    qui suit le signe d'une opération s'écrit entre parenthèses, pour que
+    les deux signes ne se touchent pas. Un nombre et son opposé ont une
+    somme égale à zéro.
+examples:
+  en:
+    - In a game, a player has 5 points and draws a card that says "lose 3 points". Their score is 5 + (−3), which is 5 − 3 = 2.
+    - The sums 5 + 2 = 7, 5 + 1 = 6 and 5 + 0 = 5 go down by one each time. Going on in the same way, 5 + (−1) = 4 and 5 + (−2) = 3.
+    - To find (−2) + (−3), start at −2 and go three units to the left, so (−2) + (−3) = −5. Two losses make a larger loss.
+    - To find 2 + (−6), take away 6 from 2, so 2 + (−6) = −4.
+    - 4 + (−4) = 0. Winning four points and losing four leaves the score as it was.
+  fr:
+    - Dans un jeu, une joueuse a 5 points et tire une carte qui dit « perds 3 points ». Son score est 5 + (−3), soit 5 − 3 = 2.
+    - Les sommes 5 + 2 = 7, 5 + 1 = 6 et 5 + 0 = 5 baissent de un à chaque fois. En continuant de la même façon, 5 + (−1) = 4 et 5 + (−2) = 3.
+    - Pour trouver (−2) + (−3), on part de −2 et l'on va de trois unités vers la gauche, donc (−2) + (−3) = −5. Deux pertes font une perte plus grande.
+    - Pour trouver 2 + (−6), on retire 6 à 2, donc 2 + (−6) = −4.
+    - 4 + (−4) = 0. Gagner quatre points et en perdre quatre laisse le score comme il était.
+notes:
+  en:
+    - Until here adding always gave more. Now the number added carries a direction of its own, and adding can give less. The operation no longer says which way the result goes. The sign of the number does.
+    - French textbooks give this as a rule in two cases, the same sign or different signs, with distances from zero added or subtracted. The rule here is the same thing said once.
+    - The order of the two numbers does not matter, as before. (−3) + 5 and 5 + (−3) are both 2.
+  fr:
+    - Jusqu'ici ajouter donnait toujours davantage. Désormais le nombre ajouté porte lui-même un sens de déplacement, et ajouter peut donner moins. Ce n'est plus l'opération qui dit de quel côté va le résultat, c'est le signe du nombre.
+    - Les manuels français donnent cela comme une règle en deux cas, même signe ou signes différents, où l'on ajoute ou soustrait les distances à zéro. La règle donnée ici est la même chose dite une seule fois.
+    - L'ordre des deux nombres ne compte pas, comme avant. (−3) + 5 et 5 + (−3) valent tous deux 2.
+requires:
+  - adding-and-subtracting-across-zero
+  - opposite-numbers
+  - brackets

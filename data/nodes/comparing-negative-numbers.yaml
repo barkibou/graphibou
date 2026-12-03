@@ -1,0 +1,47 @@
+label:
+  en: Comparing negative numbers
+  fr: Comparer des nombres négatifs
+aliases:
+  en:
+    - Ordering negative numbers
+    - Ordering integers
+  fr:
+    - Ranger des nombres relatifs
+    - Comparer des nombres relatifs
+topics:
+  - negative-numbers
+  - order
+description:
+  en: >
+    On a number line that goes from left to right, the smaller of two
+    numbers is always the one further to the left. So every negative number
+    is smaller than zero, and smaller than every positive number. Of two
+    negative numbers, the smaller is the one further from zero.
+  fr: >
+    Sur une droite graduée qui va de gauche à droite, le plus petit de deux
+    nombres est toujours celui qui est le plus à gauche. Tout nombre
+    négatif est donc plus petit que zéro, et plus petit que tout nombre
+    positif. De deux nombres négatifs, le plus petit est celui qui est le
+    plus loin de zéro.
+examples:
+  en:
+    - −5 is smaller than −2, since it is further to the left. A night at −5 degrees is colder than a night at −2 degrees.
+    - −8 is smaller than 1, though 8 is larger than 1. A negative number is smaller than any positive one.
+    - From the smallest to the largest, the numbers 3, −4, 0 and −1 are −4, −1, 0, 3.
+    - The number just before −6 is −7, and the number just after it is −5.
+  fr:
+    - −5 est plus petit que −2, puisqu'il est plus à gauche. Une nuit à −5 degrés est plus froide qu'une nuit à −2 degrés.
+    - −8 est plus petit que 1, bien que 8 soit plus grand que 1. Un nombre négatif est plus petit que tout nombre positif.
+    - Du plus petit au plus grand, les nombres 3, −4, 0 et −1 se rangent −4, −1, 0, 3.
+    - Le nombre juste avant −6 est −7, et le nombre juste après est −5.
+notes:
+  en:
+    - The trap is to compare the digits and to say that −5 is larger than −2 because 5 is larger than 2. Among negative numbers the order of the digits is turned round.
+    - Not flagged as a leap. The change is the one of negative-numbers, a number being a position and no longer an amount, and this node follows it on the same line.
+    - Written in words, since the signs < and > have no node yet.
+  fr:
+    - Le piège est de comparer les chiffres et de dire que −5 est plus grand que −2 parce que 5 est plus grand que 2. Parmi les nombres négatifs, l'ordre des chiffres est retourné.
+    - Non marqué comme saut conceptuel. Le changement est celui de negative-numbers, un nombre étant une position et non plus une quantité, et ce nœud le suit sur la même ligne.
+    - Écrit en mots, puisque les signes < et > n'ont pas encore de nœud.
+requires:
+  - negative-number-notation
