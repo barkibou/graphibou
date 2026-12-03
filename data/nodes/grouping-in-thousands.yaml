@@ -1,0 +1,43 @@
+label:
+  en: Grouping in thousands
+  fr: Grouper par mille
+aliases:
+  en:
+    - Thousands, hundreds, tens and ones
+  fr:
+    - Milliers, centaines, dizaines et unités
+topics:
+  - quantities
+description:
+  en: >
+    Ten hundreds make one thousand, and a group of a thousand objects is
+    called a thousand. The hundreds of a very large collection are put into
+    groups of ten in their turn. The numbers of thousands, of hundreds left
+    over, of tens left over and of ones left over tell together how many
+    objects there are. Each new unit is ten of the one before.
+  fr: >
+    Dix centaines font mille, et un groupe de mille objets s'appelle un
+    millier. Les centaines d'une très grande collection sont à leur tour
+    rangées par groupes de dix. Les nombres de milliers, de centaines
+    restantes, de dizaines restantes et d'unités restantes disent ensemble
+    combien il y a d'objets. Chaque nouvelle unité vaut dix fois la
+    précédente.
+examples:
+  en:
+    - Ten boxes of a hundred pencils fill a crate, which holds one thousand pencils.
+    - Two thousand three hundred and forty-five pencils make two crates of a thousand, three boxes of a hundred, four bundles of ten and five loose pencils.
+    - Three crates and four bundles, with no box and no loose pencil, are three thousand and forty pencils.
+  fr:
+    - Dix boîtes de cent crayons remplissent une caisse, qui contient mille crayons.
+    - Deux mille trois cent quarante-cinq crayons forment deux caisses de mille, trois boîtes de cent, quatre paquets de dix et cinq crayons seuls.
+    - Trois caisses et quatre paquets, sans aucune boîte ni crayon seul, font trois mille quarante crayons.
+notes:
+  en:
+    - The third time the same grouping is applied. From here on the rule can be seen to go on without end, which is what the larger numbers rely on.
+    - Kept free of written digits. Writing these numbers is four-digit-numbers.
+  fr:
+    - C'est la troisième fois que le même groupement s'applique. À partir d'ici on voit que la règle se poursuit sans fin, et c'est sur elle que reposent les nombres plus grands.
+    - Ce nœud n'utilise aucun chiffre écrit. L'écriture de ces nombres se trouve dans four-digit-numbers.
+requires:
+  - grouping-in-hundreds
+  - counting-to-10000

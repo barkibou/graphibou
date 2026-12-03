@@ -1,0 +1,38 @@
+label:
+  en: Counting to ten thousand
+  fr: Compter jusqu'à dix mille
+topics:
+  - counting
+description:
+  en: >
+    Carrying on the count after one thousand. The words from one to nine
+    hundred and ninety-nine are said again after "one thousand", which
+    gives one thousand and one, one thousand and two, …, one thousand nine
+    hundred and ninety-nine. Then comes two thousand, and the same happens
+    after it, and after three thousand, four thousand, and so on up to nine
+    thousand. After nine thousand nine hundred and ninety-nine comes ten
+    thousand.
+  fr: >
+    Continuer à compter après mille. On reprend les mots de un à neuf cent
+    quatre-vingt-dix-neuf après « mille », ce qui donne mille un, mille
+    deux, …, mille neuf cent quatre-vingt-dix-neuf. Vient ensuite deux
+    mille, après lequel on recommence, puis trois mille, quatre mille, et
+    ainsi de suite jusqu'à neuf mille. Après neuf mille neuf cent
+    quatre-vingt-dix-neuf vient dix mille.
+examples:
+  en:
+    - After one thousand and ninety-nine comes one thousand one hundred.
+    - Reciting "two thousand nine hundred and ninety-eight, two thousand nine hundred and ninety-nine, three thousand, three thousand and one".
+    - After nine thousand nine hundred and ninety-nine comes ten thousand.
+  fr:
+    - Après mille quatre-vingt-dix-neuf vient mille cent.
+    - Réciter « deux mille neuf cent quatre-vingt-dix-huit, deux mille neuf cent quatre-vingt-dix-neuf, trois mille, trois mille un ».
+    - Après neuf mille neuf cent quatre-vingt-dix-neuf vient dix mille.
+notes:
+  en:
+    - Regular in both languages, like counting-to-1000.
+  fr:
+    - « Mille » ne prend jamais de s (deux mille, trois mille).
+    - Régulier dans les deux langues, comme counting-to-1000.
+requires:
+  - counting-to-1000

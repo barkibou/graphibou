@@ -1,0 +1,38 @@
+label:
+  en: Writing numbers up to 9999
+  fr: Écrire les nombres jusqu'à 9999
+kind: notation
+topics:
+  - writing-numbers
+description:
+  en: >
+    The numbers from one thousand to nine thousand nine hundred and
+    ninety-nine are written with four digits side by side. From left to
+    right, the digits say how many thousands there are, then how many
+    hundreds, tens and ones are left over. The digit 0 is written wherever
+    there are none, so that the other digits stay where they belong.
+  fr: >
+    Les nombres de mille à neuf mille neuf cent quatre-vingt-dix-neuf
+    s'écrivent avec quatre chiffres côte à côte. De gauche à droite, les
+    chiffres indiquent le nombre de milliers, puis le nombre de centaines,
+    de dizaines et d'unités restantes. On écrit le chiffre 0 partout où il
+    n'y en a pas, pour que les autres chiffres restent à leur place.
+examples:
+  en:
+    - Two thousand three hundred and forty-five is 2 thousands, 3 hundreds, 4 tens and 5 ones, so it is written 2345.
+    - Three thousand and forty is 3 thousands, 0 hundreds, 4 tens and 0 ones, so it is written 3040.
+    - Three thousand and five is 3 thousands, 0 hundreds, 0 tens and 5 ones, so it is written 3005.
+    - One thousand is written 1000.
+  fr:
+    - Deux mille trois cent quarante-cinq, c'est 2 milliers, 3 centaines, 4 dizaines et 5 unités, donc on écrit 2345.
+    - Trois mille quarante, c'est 3 milliers, 0 centaine, 4 dizaines et 0 unité, donc on écrit 3040.
+    - Trois mille cinq, c'est 3 milliers, 0 centaine, 0 dizaine et 5 unités, donc on écrit 3005.
+    - Mille s'écrit 1000.
+notes:
+  en:
+    - The thousands are often set apart, with a comma in English (2,345) and a space in French (2 345). The graph writes the digits together, so that the same writing serves both languages.
+  fr:
+    - Les milliers sont souvent séparés, par une espace en français (2 345) et par une virgule en anglais (2,345). Le graphe écrit les chiffres ensemble, pour que la même écriture serve aux deux langues.
+requires:
+  - three-digit-numbers
+  - grouping-in-thousands

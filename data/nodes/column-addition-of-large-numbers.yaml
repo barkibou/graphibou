@@ -1,0 +1,49 @@
+label:
+  en: Written addition of large numbers
+  fr: L'addition posée de grands nombres
+aliases:
+  en:
+    - Column addition with thousands
+    - Written addition of four-digit numbers
+  fr:
+    - Addition posée avec des milliers
+    - Addition posée de nombres à quatre chiffres
+kind: strategy
+topics:
+  - addition
+description:
+  en: >
+    Written addition goes on in the same way with as many columns as the
+    numbers need. The columns are added one after the other from the right,
+    ones, tens, hundreds, then thousands. Each time a column adds up to ten
+    or more, ten of its units are traded for one unit of the next column.
+    What is left is written under the line and a carry is written above
+    the next column.
+  fr: >
+    L'addition posée se poursuit de la même façon avec autant de colonnes
+    que les nombres en demandent. On additionne les colonnes l'une après
+    l'autre en partant de la droite, unités, dizaines, centaines, puis
+    milliers. Chaque fois qu'une colonne fait dix ou plus, on échange dix
+    de ses unités contre une unité de la colonne suivante. On écrit sous le
+    trait ce qui reste et une retenue au-dessus de la colonne suivante.
+examples:
+  en:
+    - To find 2345 + 1232, write 1232 under 2345. For the ones, 5 + 2 = 7. For the tens, 4 + 3 = 7. For the hundreds, 3 + 2 = 5. For the thousands, 2 + 1 = 3. So 2345 + 1232 = 3577.
+    - To find 2764 + 1583, the ones give 4 + 3 = 7. For the tens, 6 + 8 = 14, so 4 is written and 1 is carried. For the hundreds, 7 + 5 = 12, and the carry makes 13, which is one thousand and three hundreds. Write 3 under the line and a small 1 above the thousands. For the thousands, 2 + 1 = 3, and the carry makes 4. So 2764 + 1583 = 4347.
+    - To find 847 + 385, the ones give 7 + 5 = 12, so 2 is written and 1 is carried. For the tens, 4 + 8 = 12, and the carry makes 13, so 3 is written and 1 is carried. For the hundreds, 8 + 3 = 11, and the carry makes 12. Neither number has thousands, so the new thousand is written directly under the line, to the left of the 2. So 847 + 385 = 1232.
+  fr:
+    - Pour trouver 2345 + 1232, écrire 1232 sous 2345. Pour les unités, 5 + 2 = 7. Pour les dizaines, 4 + 3 = 7. Pour les centaines, 3 + 2 = 5. Pour les milliers, 2 + 1 = 3. Donc 2345 + 1232 = 3577.
+    - Pour trouver 2764 + 1583, les unités donnent 4 + 3 = 7. Pour les dizaines, 6 + 8 = 14, donc on écrit 4 et on retient 1. Pour les centaines, 7 + 5 = 12, et la retenue fait 13, soit un millier et trois centaines. On écrit 3 sous le trait et un petit 1 au-dessus des milliers. Pour les milliers, 2 + 1 = 3, et la retenue fait 4. Donc 2764 + 1583 = 4347.
+    - Pour trouver 847 + 385, les unités donnent 7 + 5 = 12, donc on écrit 2 et on retient 1. Pour les dizaines, 4 + 8 = 12, et la retenue fait 13, donc on écrit 3 et on retient 1. Pour les centaines, 8 + 3 = 11, et la retenue fait 12. Aucun des deux nombres n'a de milliers, donc le nouveau millier s'écrit directement sous le trait, à gauche du 2. Donc 847 + 385 = 1232.
+notes:
+  en:
+    - The last node for written addition. The method has no limit on the number of columns, so there is no further node for ten thousands or millions. The examples keep to four digits because that is as far as the graph writes numbers for now.
+    - Has no node in words behind it, and no node for trading hundreds and thousands. Both would repeat adding-hundreds-tens-and-ones-separately and exchanging-tens-and-hundreds one rank up without anything new, and that ten hundreds make a thousand comes from grouping-in-thousands.
+    - The third example is the case left out of column-addition-with-hundreds, three-digit numbers whose sum passes one thousand.
+  fr:
+    - C'est le dernier nœud pour l'addition posée. La méthode ne limite pas le nombre de colonnes, et il n'y a donc pas d'autre nœud pour les dizaines de mille ou les millions. Les exemples s'en tiennent à quatre chiffres parce que le graphe n'écrit pas de nombres plus grands pour l'instant.
+    - Ce nœud n'a pas de nœud en mots derrière lui, ni de nœud pour l'échange entre centaines et milliers. Les deux répéteraient adding-hundreds-tens-and-ones-separately et exchanging-tens-and-hundreds un rang plus haut sans rien de nouveau, et le fait que dix centaines font un millier vient de grouping-in-thousands.
+    - Le troisième exemple est le cas laissé de côté par column-addition-with-hundreds, celui de nombres à trois chiffres dont la somme dépasse mille.
+requires:
+  - column-addition-with-hundreds
+  - four-digit-numbers
