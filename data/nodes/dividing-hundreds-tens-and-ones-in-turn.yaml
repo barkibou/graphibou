@@ -1,0 +1,49 @@
+label:
+  en: Dividing hundreds, tens and ones in turn
+  fr: Diviser tour à tour les centaines, les dizaines et les unités
+aliases:
+  en:
+    - Dividing by place value
+  fr:
+    - Partager les centaines, puis les dizaines, puis les unités
+topics:
+  - division
+description:
+  en: >
+    To share a large number equally, its hundreds are shared first, then
+    its tens, then its ones. The hundreds left over after the first sharing
+    are traded for tens and shared with the other tens, and the tens left
+    over are traded for ones in the same way. Each person's share is made
+    of the hundreds, tens and ones received. Unlike the other operations,
+    division starts with the largest units, because what is left over is
+    passed down to the smaller ones.
+  fr: >
+    Pour partager équitablement un grand nombre, on partage d'abord ses
+    centaines, puis ses dizaines, puis ses unités. Les centaines qui
+    restent après le premier partage sont échangées contre des dizaines et
+    partagées avec les autres dizaines, et les dizaines qui restent sont
+    échangées de même contre des unités. La part de chacun est faite des
+    centaines, des dizaines et des unités reçues. Contrairement aux autres
+    opérations, la division commence par les plus grandes unités, parce que
+    ce qui reste descend vers les plus petites.
+examples:
+  en:
+    - Eighty-four pencils, in eight bundles of ten and four loose pencils, are shared among four children. Each child gets two bundles and one loose pencil, which is twenty-one pencils.
+    - Ninety-six pencils are shared among four children. The nine bundles give two bundles to each child, and one bundle is left over. It is untied, which makes sixteen loose pencils with the six others, and each child gets four of them. Each child has twenty-four pencils.
+    - Eight hundred and fifty-two shared among three. The eight hundreds give two hundreds each, with two hundreds left over. These are twenty tens, which makes twenty-five tens with the five others, and they give eight tens each, with one ten left over. It is ten ones, which makes twelve ones with the two others, and they give four ones each. Each share is two hundred and eighty-four.
+    - Two hundred and fifty-two shared among six. Two hundreds are too few to give one to each, so they are traded and there are twenty-five tens. They give four tens each, with one ten left over. The twelve ones give two ones each. Each share is forty-two.
+  fr:
+    - Quatre-vingt-quatre crayons, en huit paquets de dix et quatre crayons seuls, sont partagés entre quatre enfants. Chaque enfant reçoit deux paquets et un crayon seul, soit vingt et un crayons.
+    - Quatre-vingt-seize crayons sont partagés entre quatre enfants. Les neuf paquets donnent deux paquets à chaque enfant, et il reste un paquet. On le détache, ce qui fait seize crayons seuls avec les six autres, et chaque enfant en reçoit quatre. Chaque enfant a vingt-quatre crayons.
+    - Huit cent cinquante-deux partagé entre trois. Les huit centaines donnent deux centaines à chacun, et il reste deux centaines. Ce sont vingt dizaines, ce qui fait vingt-cinq dizaines avec les cinq autres, et elles donnent huit dizaines à chacun, avec une dizaine de reste. Ce sont dix unités, ce qui fait douze unités avec les deux autres, et elles donnent quatre unités à chacun. Chaque part est deux cent quatre-vingt-quatre.
+    - Deux cent cinquante-deux partagé entre six. Deux centaines ne suffisent pas pour en donner une à chacun, donc on les échange et il y a vingt-cinq dizaines. Elles donnent quatre dizaines à chacun, avec une dizaine de reste. Les douze unités donnent deux unités à chacun. Chaque part est quarante-deux.
+notes:
+  en:
+    - Uses no written digits. This is the idea that column-division writes down.
+    - Every example comes out with nothing left over at the end. A last remainder changes nothing in the idea and appears in column-division.
+  fr:
+    - N'utilise aucun chiffre écrit. C'est l'idée que column-division met par écrit.
+    - Dans tous les exemples il ne reste rien à la fin. Un dernier reste ne change rien à l'idée et apparaît dans column-division.
+requires:
+  - division-with-remainder
+  - exchanging-tens-and-hundreds

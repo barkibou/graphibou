@@ -1,0 +1,76 @@
+label:
+  en: Written division by a one-digit number
+  fr: La division posée par un nombre à un chiffre
+aliases:
+  en:
+    - Long division
+    - Short division
+    - Bus stop method
+  fr:
+    - Poser une division
+    - Division à la potence
+kind: strategy
+topics:
+  - division
+flags:
+  - milestone
+description:
+  en: >
+    A way to divide a two-digit or three-digit number by a one-digit
+    number, called the divisor. The number being divided is written under a
+    bracket, with the divisor to its left. The work starts from the left,
+    with the largest units. At each step one finds how many times the
+    divisor fits in the number in hand, and that digit is written above the bracket, over the
+    last digit used. That digit is multiplied by the divisor, and the
+    product is written underneath and subtracted, which shows what is left
+    over. The next digit is brought down beside what is left, and the step
+    is repeated. The number above the bracket is the quotient, and what is
+    left at the end is the remainder.
+  fr: >
+    Une façon de diviser un nombre à deux ou trois chiffres par un nombre à
+    un chiffre, appelé le diviseur. On écrit le nombre à diviser à gauche
+    et le diviseur à droite, séparés par un trait vertical, avec un trait
+    horizontal sous le diviseur. On commence par la gauche, par les plus
+    grandes unités. À chaque étape on cherche combien de fois le diviseur
+    tient dans le nombre en cours, et on écrit ce chiffre sous le diviseur, à la suite
+    des précédents. On multiplie ce chiffre par le diviseur, et on écrit le
+    produit sous le nombre en cours pour le soustraire, ce qui montre ce
+    qui reste. On abaisse le chiffre suivant à côté de ce reste, et on
+    recommence. Le nombre écrit sous le diviseur est le quotient, et ce qui
+    reste à la fin est le reste.
+examples:
+  en:
+    - To find 96 ÷ 4, start with the 9 tens. There are two fours in nine, so 2 is written above the 9. Then 2 × 4 = 8 is written under the 9, and 9 − 8 = 1. The 6 is brought down, which makes 16. Sixteen divided by four is four, so 4 is written above the 6. Then 4 × 4 = 16 and 16 − 16 = 0. So 96 ÷ 4 = 24.
+    - To find 852 ÷ 3, there are two threes in eight, with 2 × 3 = 6 and 8 − 6 = 2. The 5 is brought down, which makes 25. There are eight threes in twenty-five, with 8 × 3 = 24 and 25 − 24 = 1. The 2 is brought down, which makes 12. Twelve divided by three is four, with 4 × 3 = 12 and 12 − 12 = 0. So 852 ÷ 3 = 284.
+    - To find 252 ÷ 6, the 2 is smaller than 6, so the first two digits are taken together. There are four sixes in twenty-five, with 4 × 6 = 24 and 25 − 24 = 1. The 2 is brought down, which makes 12. Twelve divided by six is two, with 2 × 6 = 12 and 12 − 12 = 0. So 252 ÷ 6 = 42.
+    - To find 624 ÷ 3, six divided by three is two, with 2 × 3 = 6 and 6 − 6 = 0. The 2 is brought down. It is smaller than 3, so 0 is written in the quotient and the 4 is brought down, which makes 24. Twenty-four divided by three is eight, with 8 × 3 = 24 and 24 − 24 = 0. So 624 ÷ 3 = 208.
+    - To divide 437 by 5, the first two digits are taken together. There are eight fives in forty-three, with 8 × 5 = 40 and 43 − 40 = 3. The 7 is brought down, which makes 37. There are seven fives in thirty-seven, with 7 × 5 = 35 and 37 − 35 = 2. No digit is left to bring down, so the quotient is 87 and the remainder is 2.
+  fr:
+    - Pour trouver 96 ÷ 4, commencer par les 9 dizaines. En neuf il y a deux fois quatre, donc on écrit 2 sous le diviseur. Puis on écrit 2 × 4 = 8 sous le 9, et 9 − 8 = 1. On abaisse le 6, ce qui fait 16. Seize divisé par quatre font quatre, donc on écrit 4 à droite du 2. Puis 4 × 4 = 16 et 16 − 16 = 0. Donc 96 ÷ 4 = 24.
+    - Pour trouver 852 ÷ 3, en huit il y a deux fois trois, avec 2 × 3 = 6 et 8 − 6 = 2. On abaisse le 5, ce qui fait 25. En vingt-cinq il y a huit fois trois, avec 8 × 3 = 24 et 25 − 24 = 1. On abaisse le 2, ce qui fait 12. Douze divisé par trois font quatre, avec 4 × 3 = 12 et 12 − 12 = 0. Donc 852 ÷ 3 = 284.
+    - Pour trouver 252 ÷ 6, le 2 est plus petit que 6, donc on prend ensemble les deux premiers chiffres. En vingt-cinq il y a quatre fois six, avec 4 × 6 = 24 et 25 − 24 = 1. On abaisse le 2, ce qui fait 12. Douze divisé par six font deux, avec 2 × 6 = 12 et 12 − 12 = 0. Donc 252 ÷ 6 = 42.
+    - Pour trouver 624 ÷ 3, six divisé par trois font deux, avec 2 × 3 = 6 et 6 − 6 = 0. On abaisse le 2. Il est plus petit que 3, donc on écrit 0 au quotient et on abaisse le 4, ce qui fait 24. Vingt-quatre divisé par trois font huit, avec 8 × 3 = 24 et 24 − 24 = 0. Donc 624 ÷ 3 = 208.
+    - Pour diviser 437 par 5, on prend ensemble les deux premiers chiffres. En quarante-trois il y a huit fois cinq, avec 8 × 5 = 40 et 43 − 40 = 3. On abaisse le 7, ce qui fait 37. En trente-sept il y a sept fois cinq, avec 7 × 5 = 35 et 37 − 35 = 2. Il ne reste aucun chiffre à abaisser, donc le quotient est 87 et le reste est 2.
+notes:
+  en:
+    - The two languages describe different layouts. English-speaking schools write the quotient above a bracket, French schools write it under the divisor, to the right of the number divided. The steps are the same.
+    - This is the form with every subtraction written out, which a learner can follow step by step. In short division the subtractions are done in the head and only what is left over is written, small, in front of the next digit.
+    - Each step is a division with a remainder. The product and the subtraction are how that remainder is found.
+    - Forgetting the 0 of the quotient, as in the fourth example, is the usual mistake.
+    - A last remainder is in this node and not in one of its own, because it changes nothing in the method.
+    - Does not require knowing the times tables by heart, although in practice the method is slow without them.
+    - Dividing by a two-digit number needs estimating each digit of the quotient and comes later.
+  fr:
+    - Les deux langues décrivent des dispositions différentes. À l'école en France le quotient s'écrit sous le diviseur, à droite du nombre divisé. Dans les écoles anglophones il s'écrit au-dessus du nombre divisé. Les étapes sont les mêmes.
+    - C'est la forme où chaque soustraction est écrite, que l'élève peut suivre pas à pas. Plus tard les soustractions se font de tête et on n'écrit que les restes.
+    - Chaque étape est une division avec reste. Le produit et la soustraction servent à trouver ce reste.
+    - Oublier le 0 du quotient, comme dans le quatrième exemple, est l'erreur habituelle.
+    - Un dernier reste figure dans ce nœud et non dans un nœud à part, parce qu'il ne change rien à la méthode.
+    - Ne requiert pas de connaître les tables par cœur, même si en pratique la méthode est lente sans elles.
+    - Diviser par un nombre à deux chiffres demande d'estimer chaque chiffre du quotient et vient plus tard.
+requires:
+  - dividing-hundreds-tens-and-ones-in-turn
+  - three-digit-numbers
+  - division-notation
+  - multiplication-notation
+  - column-subtraction

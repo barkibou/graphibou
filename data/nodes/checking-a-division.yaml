@@ -1,0 +1,42 @@
+label:
+  en: Checking a division by multiplying
+  fr: Vérifier une division en multipliant
+aliases:
+  en:
+    - Quotient times divisor plus remainder
+  fr:
+    - Preuve de la division
+    - Quotient fois diviseur plus reste
+topics:
+  - division
+  - multiplication
+description:
+  en: >
+    A division can be checked by putting the objects back together. The
+    quotient multiplied by the number divided by, with the remainder added,
+    must give back the number that was divided. The remainder must also be
+    smaller than the number divided by.
+  fr: >
+    Une division se vérifie en réunissant à nouveau les objets. Le quotient
+    multiplié par le nombre par lequel on divise, auquel on ajoute le
+    reste, doit redonner le nombre que l'on a divisé. Le reste doit aussi
+    être plus petit que le nombre par lequel on divise.
+examples:
+  en:
+    - Seventeen divided by five is three, remainder two. Three times five is fifteen, and two more make seventeen, so the division is right.
+    - Fourteen biscuits were shared among three children, four each with two left over. Three shares of four are twelve biscuits, and the two left over make fourteen.
+    - Someone finds that fourteen divided by three is three, remainder five. Three times three is nine, and five more do make fourteen, but five is not smaller than three. The division is not finished.
+  fr:
+    - Dix-sept divisé par cinq font trois, reste deux. Trois fois cinq font quinze, et encore deux font dix-sept, donc la division est juste.
+    - Quatorze biscuits ont été partagés entre trois enfants, quatre chacun et il en reste deux. Trois parts de quatre font douze biscuits, et les deux qui restent font quatorze.
+    - Quelqu'un trouve que quatorze divisé par trois font trois, reste cinq. Trois fois trois font neuf, et encore cinq font bien quatorze, mais cinq n'est pas plus petit que trois. La division n'est pas terminée.
+notes:
+  en:
+    - Extends division-as-missing-factor to divisions that leave a remainder.
+    - Stated in words, with no written signs.
+  fr:
+    - Prolonge division-as-missing-factor aux divisions qui laissent un reste.
+    - Énoncé en mots, sans signes écrits.
+requires:
+  - division-with-remainder
+  - division-as-missing-factor
