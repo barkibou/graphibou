@@ -1,0 +1,44 @@
+label:
+  en: Rounding a number
+  fr: Arrondir un nombre
+aliases:
+  en:
+    - Rounding to the nearest ten
+    - Rounding to the nearest hundred
+  fr:
+    - Arrondir à la dizaine
+    - Arrondir à la centaine
+topics:
+  - order
+description:
+  en: >
+    Rounding a number to the nearest ten is replacing it by the closest
+    number made of whole tens. Every number lies between two of them, and
+    the closer one is chosen. A number exactly halfway is rounded up, by
+    agreement. Rounding to the nearest hundred works in the same way with
+    whole hundreds.
+  fr: >
+    Arrondir un nombre à la dizaine, c'est le remplacer par le nombre de
+    dizaines entières le plus proche. Tout nombre se trouve entre deux
+    d'entre eux, et l'on choisit le plus proche. Un nombre situé exactement
+    au milieu s'arrondit au plus grand, par convention. Arrondir à la
+    centaine se fait de la même façon avec des centaines entières.
+examples:
+  en:
+    - Forty-seven lies between forty and fifty. It is three away from fifty and seven away from forty, so it rounds to fifty.
+    - Sixty-two rounds to sixty.
+    - Forty-five is as far from forty as from fifty. It rounds to fifty.
+    - Three hundred and eighty lies between three hundred and four hundred, and is closer to four hundred. To the nearest hundred it rounds to four hundred.
+  fr:
+    - Quarante-sept se trouve entre quarante et cinquante. Il est à trois de cinquante et à sept de quarante, donc il s'arrondit à cinquante.
+    - Soixante-deux s'arrondit à soixante.
+    - Quarante-cinq est aussi loin de quarante que de cinquante. Il s'arrondit à cinquante.
+    - Trois cent quatre-vingts se trouve entre trois cents et quatre cents, et il est plus proche de quatre cents. À la centaine, il s'arrondit à quatre cents.
+notes:
+  en:
+    - Stated in words. On written numbers it becomes looking at the digit to the right of the place being rounded to.
+  fr:
+    - Énoncé en mots. Sur des nombres écrits, cela revient à regarder le chiffre à droite du rang auquel on arrondit.
+requires:
+  - comparing-numbers-by-place-value
+  - subtraction-as-missing-addend

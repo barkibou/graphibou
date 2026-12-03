@@ -1,0 +1,50 @@
+label:
+  en: Thousands and millions as units
+  fr: Les milliers et les millions comme unités
+aliases:
+  en:
+    - Periods of a number
+    - Ten thousands and hundred thousands
+  fr:
+    - Classe des mille, classe des millions
+    - Dizaines de mille et centaines de mille
+topics:
+  - quantities
+description:
+  en: >
+    A thousand is a unit that is grouped in its turn like single objects.
+    Ten thousands make a ten thousand, and ten of those make a hundred
+    thousand, so thousands come in ones, tens and hundreds just as objects
+    do. A thousand thousands make one million, and millions are again
+    counted in ones, tens and hundreds. A large number is therefore made of
+    so many millions, so many thousands and so many ones, each of them a
+    number below one thousand.
+  fr: >
+    Un millier est une unité qui se groupe à son tour comme des objets
+    isolés. Dix milliers font une dizaine de mille, et dix dizaines de
+    mille font une centaine de mille. Les milliers vont donc par unités,
+    dizaines et centaines, tout comme les objets. Mille milliers font un
+    million, et les millions se comptent à leur tour par unités, dizaines
+    et centaines. Un grand nombre est ainsi fait de tant de millions, tant
+    de milliers et tant d'unités, chacun étant un nombre inférieur à mille.
+examples:
+  en:
+    - Forty-five thousand three hundred is forty-five thousands and three hundred ones. The forty-five thousands are four ten thousands and five thousands.
+    - Ten crates of a thousand pencils fill a pallet of ten thousand pencils, and ten pallets fill a lorry of one hundred thousand pencils.
+    - Two million four hundred and six thousand and fifteen is two millions, four hundred and six thousands and fifteen ones.
+  fr:
+    - Quarante-cinq mille trois cents, ce sont quarante-cinq milliers et trois cents unités. Les quarante-cinq milliers sont quatre dizaines de mille et cinq milliers.
+    - Dix caisses de mille crayons remplissent une palette de dix mille crayons, et dix palettes remplissent un camion de cent mille crayons.
+    - Deux millions quatre cent six mille quinze, ce sont deux millions, quatre cent six milliers et quinze unités.
+notes:
+  en:
+    - One node for every unit beyond the thousand, in place of one node per power of ten. The grouping in tens no longer changes. What is new is that the names go by threes.
+    - A thousand millions is called a billion in English and "un milliard" in French, where "un billion" is a million millions. The node stops at millions to stay clear of this.
+    - Kept free of written digits. Writing these numbers is writing-large-numbers.
+  fr:
+    - Un seul nœud pour toutes les unités au-delà du millier, au lieu d'un nœud par puissance de dix. Le groupement par dix ne change plus. Ce qui est nouveau, c'est que les noms vont trois par trois.
+    - Mille millions s'appellent un milliard en français et « a billion » en anglais, alors qu'un billion français vaut un million de millions. Le nœud s'arrête aux millions pour rester à l'écart de cette différence.
+    - Ce nœud n'utilise aucun chiffre écrit. L'écriture de ces nombres se trouve dans writing-large-numbers.
+requires:
+  - grouping-in-thousands
+  - counting-to-a-million

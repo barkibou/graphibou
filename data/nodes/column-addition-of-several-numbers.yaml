@@ -1,0 +1,40 @@
+label:
+  en: Written addition of several numbers
+  fr: L'addition posée de plusieurs nombres
+aliases:
+  en:
+    - Column addition of three numbers
+  fr:
+    - Addition posée de trois nombres
+kind: strategy
+topics:
+  - addition
+description:
+  en: >
+    Three numbers or more can be added in a single written addition. They
+    are written one under the other, ones under ones and tens under tens,
+    and each column is added from top to bottom. The carry can now be more
+    than 1, since a column may add up to twenty or more.
+  fr: >
+    Trois nombres ou davantage peuvent s'additionner dans une seule
+    addition posée. On les écrit les uns sous les autres, les unités sous
+    les unités et les dizaines sous les dizaines, et on additionne chaque
+    colonne de haut en bas. La retenue peut maintenant dépasser 1, puisqu'une
+    colonne peut faire vingt ou plus.
+examples:
+  en:
+    - To find 47 + 38 + 29, write the three numbers one under the other. For the ones, 7 + 8 = 15 and 15 + 9 = 24, which is two tens and four ones. Write 4 and carry 2. For the tens, 4 + 3 = 7 and 7 + 2 = 9, and the carry makes 11. So 47 + 38 + 29 = 114.
+    - To find 235 + 148 + 372, the ones give 5 + 8 = 13 and 13 + 2 = 15, so 5 is written and 1 is carried. The tens give 3 + 4 = 7 and 7 + 7 = 14, and the carry makes 15, so 5 is written and 1 is carried. The hundreds give 2 + 1 = 3 and 3 + 3 = 6, and the carry makes 7. So 235 + 148 + 372 = 755.
+  fr:
+    - Pour trouver 47 + 38 + 29, écrire les trois nombres les uns sous les autres. Pour les unités, 7 + 8 = 15 et 15 + 9 = 24, soit deux dizaines et quatre unités. On écrit 4 et on retient 2. Pour les dizaines, 4 + 3 = 7 et 7 + 2 = 9, et la retenue fait 11. Donc 47 + 38 + 29 = 114.
+    - Pour trouver 235 + 148 + 372, les unités donnent 5 + 8 = 13 et 13 + 2 = 15, donc on écrit 5 et on retient 1. Les dizaines donnent 3 + 4 = 7 et 7 + 7 = 14, et la retenue fait 15, donc on écrit 5 et on retient 1. Les centaines donnent 2 + 1 = 3 et 3 + 3 = 6, et la retenue fait 7. Donc 235 + 148 + 372 = 755.
+notes:
+  en:
+    - Each column is added in two steps, as in adding-several-numbers, so that no sum of three numbers is taken as known.
+    - This is what the last step of a multiplication with several rows needs.
+  fr:
+    - Chaque colonne s'additionne en deux étapes, comme dans adding-several-numbers, pour qu'aucune somme de trois nombres ne soit supposée connue.
+    - C'est ce dont a besoin la dernière étape d'une multiplication à plusieurs lignes.
+requires:
+  - column-addition-with-hundreds
+  - adding-several-numbers

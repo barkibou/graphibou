@@ -1,0 +1,44 @@
+label:
+  en: Written multiplication by a number of any length
+  fr: La multiplication posée par un nombre quelconque
+aliases:
+  en:
+    - Long multiplication by a three-digit number
+  fr:
+    - Multiplication posée par un nombre à trois chiffres
+kind: strategy
+topics:
+  - multiplication
+description:
+  en: >
+    Written multiplication goes on in the same way when the number of
+    times has three digits or more. There is one row for each of its
+    digits. The row of the hundreds digit starts with two 0s, the row of
+    the thousands digit with three, and so on. When a digit of the number
+    of times is 0, its row would hold only zeros and is left out. All the
+    rows are then added in columns.
+  fr: >
+    La multiplication posée se poursuit de la même façon quand le nombre de
+    fois a trois chiffres ou davantage. Il y a une ligne pour chacun de ses
+    chiffres. La ligne du chiffre des centaines commence par deux 0, celle
+    du chiffre des milliers par trois, et ainsi de suite. Quand un chiffre
+    du nombre de fois est 0, sa ligne ne contiendrait que des zéros et on
+    ne l'écrit pas. On additionne ensuite toutes les lignes en colonnes.
+examples:
+  en:
+    - To find 123 × 231, write 123 under 231. The first row is 3 × 231 = 693. For the second row, write 0 and then 2 × 231 = 462, which gives 4620. For the third row, write two 0s and then 1 × 231 = 231, which gives 23 100. Adding the three rows, 693 + 4620 + 23 100 = 28 413. So 123 × 231 = 28 413.
+    - To find 204 × 32, the first row is 4 × 32 = 128. The tens digit of 204 is 0, so there is no second row. For the row of the hundreds, write two 0s and then 2 × 32 = 64, which gives 6400. Adding the rows, 128 + 6400 = 6528. So 204 × 32 = 6528.
+  fr:
+    - Pour trouver 123 × 231, écrire 123 sous 231. La première ligne est 3 × 231 = 693. Pour la deuxième ligne, écrire 0 puis 2 × 231 = 462, ce qui donne 4620. Pour la troisième ligne, écrire deux 0 puis 1 × 231 = 231, ce qui donne 23 100. En additionnant les trois lignes, 693 + 4620 + 23 100 = 28 413. Donc 123 × 231 = 28 413.
+    - Pour trouver 204 × 32, la première ligne est 4 × 32 = 128. Le chiffre des dizaines de 204 est 0, donc il n'y a pas de deuxième ligne. Pour la ligne des centaines, écrire deux 0 puis 2 × 32 = 64, ce qui donne 6400. En additionnant les lignes, 128 + 6400 = 6528. Donc 204 × 32 = 6528.
+notes:
+  en:
+    - The last node for written multiplication.
+    - Forgetting the two 0s when a digit of the number of times is 0, as in the second example, is the usual mistake.
+  fr:
+    - C'est le dernier nœud pour la multiplication posée.
+    - Oublier les deux 0 quand un chiffre du nombre de fois est 0, comme dans le deuxième exemple, est l'erreur habituelle.
+requires:
+  - column-multiplication-by-a-two-digit-number
+  - multiplying-by-a-hundred
+  - column-addition-of-several-numbers

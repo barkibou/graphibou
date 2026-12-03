@@ -1,0 +1,53 @@
+label:
+  en: Writing large numbers
+  fr: Écrire les grands nombres
+aliases:
+  en:
+    - Reading large numbers
+    - Numbers beyond 9999
+  fr:
+    - Lire les grands nombres
+    - Nombres au-delà de 9999
+kind: notation
+topics:
+  - writing-numbers
+flags:
+  - milestone
+description:
+  en: >
+    A large number is written with its digits in groups of three, counted
+    from the right. The first group holds the ones, the next one the
+    thousands and the next one the millions. Each group is written like a
+    number below one thousand, with a 0 wherever a place is empty, so that
+    every group except the leftmost has exactly three digits. To read the
+    number, each group is read in turn, followed by "million" or
+    "thousand".
+  fr: >
+    Un grand nombre s'écrit avec ses chiffres regroupés par trois, en
+    partant de la droite. Le premier groupe contient les unités, le suivant
+    les milliers et le suivant les millions. Chaque groupe s'écrit comme un
+    nombre inférieur à mille, avec un 0 partout où un rang est vide, de
+    sorte que chaque groupe sauf celui de gauche a exactement trois
+    chiffres. Pour lire le nombre, on lit chaque groupe à son tour, suivi
+    de « million » ou de « mille ».
+examples:
+  en:
+    - Forty-five thousand three hundred is written 45 300. The group 45 counts the thousands and the group 300 the ones.
+    - Two million four hundred and six thousand and fifteen is written 2 406 015. The fifteen ones are written 015 so that the group has three digits.
+    - Reading 30 008 as "thirty thousand and eight".
+    - Reading 1 000 000 as "one million".
+  fr:
+    - Quarante-cinq mille trois cents s'écrit 45 300. Le groupe 45 compte les milliers et le groupe 300 les unités.
+    - Deux millions quatre cent six mille quinze s'écrit 2 406 015. Les quinze unités s'écrivent 015 pour que le groupe ait trois chiffres.
+    - Lire 30 008 en disant « trente mille huit ».
+    - Lire 1 000 000 en disant « un million ».
+notes:
+  en:
+    - The groups are set apart by a space here, in both languages. English usage often writes a comma (45,300), which French cannot do, since the comma is its decimal mark.
+    - The last node for writing whole numbers. Billions and beyond add a group and a word.
+  fr:
+    - Les groupes sont séparés par une espace, dans les deux langues. L'usage anglais écrit souvent une virgule (45,300), ce que le français ne peut pas faire, puisque la virgule y sépare la partie décimale.
+    - C'est le dernier nœud pour l'écriture des nombres entiers. Les milliards et au-delà ajoutent un groupe et un mot.
+requires:
+  - four-digit-numbers
+  - thousands-and-millions

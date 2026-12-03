@@ -1,0 +1,44 @@
+label:
+  en: Estimating a result
+  fr: Estimer un résultat
+aliases:
+  en:
+    - Rough answer
+    - Order of magnitude
+  fr:
+    - Ordre de grandeur
+    - Calcul approché
+topics:
+  - addition
+  - multiplication
+description:
+  en: >
+    Before or after a calculation, a rough answer can be found by rounding
+    the numbers and calculating with the rounded ones, which is quick. The
+    exact result must be close to it. An exact result that is far from the
+    estimate shows a mistake.
+  fr: >
+    Avant ou après un calcul, on peut trouver une réponse approchée en
+    arrondissant les nombres et en calculant avec les nombres arrondis, ce
+    qui va vite. Le résultat exact doit en être proche. Un résultat exact
+    éloigné de l'estimation révèle une erreur.
+examples:
+  en:
+    - Three hundred and ninety-eight plus two hundred and five is about four hundred plus two hundred, so about six hundred.
+    - Three times twenty-nine is about three times thirty, so about ninety.
+    - Someone adds three hundred and ninety-eight and two hundred and five and finds nine hundred and three. The estimate was about six hundred, so there is a mistake.
+  fr:
+    - Trois cent quatre-vingt-dix-huit plus deux cent cinq font à peu près quatre cents plus deux cents, donc à peu près six cents.
+    - Trois fois vingt-neuf font à peu près trois fois trente, donc à peu près quatre-vingt-dix.
+    - Quelqu'un additionne trois cent quatre-vingt-dix-huit et deux cent cinq et trouve neuf cent trois. L'estimation donnait à peu près six cents, donc il y a une erreur.
+notes:
+  en:
+    - An estimate catches the mistakes that change the size of a result, such as digits written in the wrong column. It does not catch a small slip.
+    - It is also how each digit of the quotient is found in column-division-by-a-two-digit-number.
+  fr:
+    - Une estimation repère les erreurs qui changent la taille d'un résultat, comme des chiffres écrits dans la mauvaise colonne. Elle ne repère pas une petite erreur.
+    - C'est aussi ainsi que l'on trouve chaque chiffre du quotient dans column-division-by-a-two-digit-number.
+requires:
+  - rounding
+  - adding-hundreds-tens-and-ones-separately
+  - multiplying-tens

@@ -1,0 +1,52 @@
+label:
+  en: Written division by a two-digit number
+  fr: La division posée par un nombre à deux chiffres
+aliases:
+  en:
+    - Long division by a two-digit divisor
+  fr:
+    - Division à deux chiffres au diviseur
+kind: strategy
+topics:
+  - division
+description:
+  en: >
+    Written division goes on in the same way when the divisor has two
+    digits, but each digit of the quotient can no longer be read off the
+    times tables. It is estimated by rounding the divisor, then tried by
+    multiplying it by the divisor. If the product is larger than the number
+    in hand, the digit is too large and the one below is tried. If what is
+    left after subtracting is not smaller than the divisor, the digit is
+    too small.
+  fr: >
+    La division posée se poursuit de la même façon quand le diviseur a deux
+    chiffres, mais chaque chiffre du quotient ne se lit plus dans les
+    tables. On l'estime en arrondissant le diviseur, puis on l'essaie en le
+    multipliant par le diviseur. Si le produit dépasse le nombre en cours,
+    le chiffre est trop grand et on essaie celui d'en dessous. Si ce qui
+    reste après la soustraction n'est pas plus petit que le diviseur, le
+    chiffre est trop petit.
+examples:
+  en:
+    - To find 96 ÷ 24, the divisor 24 is close to 20, and there are four 20s in 96, so 4 is tried. Then 4 × 24 = 96 and 96 − 96 = 0. So 96 ÷ 24 = 4.
+    - To find 864 ÷ 24, start with 86, since 8 is smaller than 24. There are four 20s in 86, so 4 is tried. But 4 × 24 = 96, which is more than 86, so the digit is 3. Then 3 × 24 = 72 and 86 − 72 = 14. The 4 is brought down, which makes 144. There are seven 20s in 144, so 7 is tried. But 7 × 24 = 168, which is more than 144, so the digit is 6. Then 6 × 24 = 144 and 144 − 144 = 0. So 864 ÷ 24 = 36.
+    - To divide 578 by 32, start with 57. The divisor 32 is close to 30, and there is one 30 in 57. Then 1 × 32 = 32 and 57 − 32 = 25. The 8 is brought down, which makes 258. There are eight 30s in 258, so 8 is tried. Then 8 × 32 = 256 and 258 − 256 = 2. The quotient is 18 and the remainder is 2.
+  fr:
+    - Pour trouver 96 ÷ 24, le diviseur 24 est proche de 20, et en 96 il y a quatre fois 20, donc on essaie 4. Puis 4 × 24 = 96 et 96 − 96 = 0. Donc 96 ÷ 24 = 4.
+    - Pour trouver 864 ÷ 24, commencer par 86, puisque 8 est plus petit que 24. En 86 il y a quatre fois 20, donc on essaie 4. Mais 4 × 24 = 96, qui dépasse 86, donc le chiffre est 3. Puis 3 × 24 = 72 et 86 − 72 = 14. On abaisse le 4, ce qui fait 144. En 144 il y a sept fois 20, donc on essaie 7. Mais 7 × 24 = 168, qui dépasse 144, donc le chiffre est 6. Puis 6 × 24 = 144 et 144 − 144 = 0. Donc 864 ÷ 24 = 36.
+    - Pour diviser 578 par 32, commencer par 57. Le diviseur 32 est proche de 30, et en 57 il y a une fois 30. Puis 1 × 32 = 32 et 57 − 32 = 25. On abaisse le 8, ce qui fait 258. En 258 il y a huit fois 30, donc on essaie 8. Puis 8 × 32 = 256 et 258 − 256 = 2. Le quotient est 18 et le reste est 2.
+notes:
+  en:
+    - What is new is that a digit of the quotient is a guess to be checked and corrected, where every earlier written method goes straight to its result.
+    - The layout is the one of column-division, in each language.
+    - The subtractions of the examples need no trade, so that the node does not depend on one of the two written subtraction methods. In general they do.
+    - The products by the divisor are written multiplications by a one-digit number, done on the side.
+  fr:
+    - Ce qui est nouveau, c'est qu'un chiffre du quotient est une supposition à vérifier et à corriger, alors que toutes les méthodes posées précédentes vont droit au résultat.
+    - La disposition est celle de column-division, dans chaque langue.
+    - Les soustractions des exemples ne demandent aucun échange, pour que le nœud ne dépende pas de l'une des deux méthodes de soustraction posée. En général elles en demandent.
+    - Les produits par le diviseur sont des multiplications posées par un nombre à un chiffre, faites à côté.
+requires:
+  - column-division
+  - estimating-a-result
+  - column-multiplication-with-carrying

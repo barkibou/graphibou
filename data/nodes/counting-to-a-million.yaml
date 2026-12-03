@@ -1,0 +1,37 @@
+label:
+  en: Counting to one million
+  fr: Compter jusqu'à un million
+topics:
+  - counting
+description:
+  en: >
+    Carrying on the count after ten thousand. The thousands are counted
+    with the same words as objects, ten thousand, eleven thousand, …,
+    ninety-nine thousand, one hundred thousand, and so on up to nine
+    hundred and ninety-nine thousand. After each of them the words from one
+    to nine hundred and ninety-nine are said again. After nine hundred and
+    ninety-nine thousand nine hundred and ninety-nine comes one million.
+  fr: >
+    Continuer à compter après dix mille. Les milliers se comptent avec les
+    mêmes mots que des objets, dix mille, onze mille, …,
+    quatre-vingt-dix-neuf mille, cent mille, et ainsi de suite jusqu'à neuf
+    cent quatre-vingt-dix-neuf mille. Après chacun d'eux on reprend les
+    mots de un à neuf cent quatre-vingt-dix-neuf. Après neuf cent
+    quatre-vingt-dix-neuf mille neuf cent quatre-vingt-dix-neuf vient un
+    million.
+examples:
+  en:
+    - After nineteen thousand nine hundred and ninety-nine comes twenty thousand.
+    - After ninety-nine thousand nine hundred and ninety-nine comes one hundred thousand.
+    - Reciting "two hundred and fifty thousand, two hundred and fifty thousand and one, two hundred and fifty thousand and two".
+  fr:
+    - Après dix-neuf mille neuf cent quatre-vingt-dix-neuf vient vingt mille.
+    - Après quatre-vingt-dix-neuf mille neuf cent quatre-vingt-dix-neuf vient cent mille.
+    - Réciter « deux cent cinquante mille, deux cent cinquante mille un, deux cent cinquante mille deux ».
+notes:
+  en:
+    - The last node for the counting sequence. Beyond a million the same pattern repeats with a new word, which is thousands-and-millions.
+  fr:
+    - C'est le dernier nœud pour la suite des nombres. Au-delà du million le même schéma se répète avec un nouveau mot, ce qui se trouve dans thousands-and-millions.
+requires:
+  - counting-to-10000

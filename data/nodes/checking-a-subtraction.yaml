@@ -1,0 +1,34 @@
+label:
+  en: Checking a subtraction by adding
+  fr: Vérifier une soustraction en additionnant
+aliases:
+  en:
+    - Adding back
+  fr:
+    - Preuve de la soustraction
+topics:
+  - subtraction
+  - addition
+description:
+  en: >
+    A subtraction can be checked by putting back what was taken away. The
+    difference added to the number taken away must give back the number
+    one started from.
+  fr: >
+    Une soustraction se vérifie en remettant ce que l'on a enlevé. La
+    différence ajoutée au nombre enlevé doit redonner le nombre de départ.
+examples:
+  en:
+    - Fifteen minus eight is seven. Seven plus eight is fifteen, so the subtraction is right.
+    - Someone finds that sixty-eight minus twenty-three is forty-one. Forty-one plus twenty-three is sixty-four, not sixty-eight, so there is a mistake.
+  fr:
+    - Quinze moins huit font sept. Sept plus huit font quinze, donc la soustraction est juste.
+    - Quelqu'un trouve que soixante-huit moins vingt-trois font quarante et un. Quarante et un plus vingt-trois font soixante-quatre, et non soixante-huit, donc il y a une erreur.
+notes:
+  en:
+    - The counterpart of checking-a-division. Stated in words, with no written signs.
+  fr:
+    - C'est le pendant de checking-a-division. Énoncé en mots, sans signes écrits.
+requires:
+  - subtraction-as-missing-addend
+  - adding-tens-and-ones-separately

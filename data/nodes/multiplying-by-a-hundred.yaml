@@ -1,0 +1,46 @@
+label:
+  en: Multiplying by a hundred or a thousand
+  fr: Multiplier par cent ou par mille
+aliases:
+  en:
+    - Multiplying by 100
+    - Multiplying by 1000
+  fr:
+    - Multiplier par 100
+    - Multiplier par 1000
+topics:
+  - multiplication
+  - writing-numbers
+description:
+  en: >
+    A hundred times a number is ten times ten times that number, so each
+    digit moves two places to the left and two 0s are written on the right.
+    A thousand times a number moves each digit three places. In the same
+    way as for the tens, three hundred times a number is three times that
+    number, and then a hundred times the result.
+  fr: >
+    Cent fois un nombre, c'est dix fois dix fois ce nombre, donc chaque
+    chiffre se décale de deux rangs vers la gauche et on écrit deux 0 à
+    droite. Mille fois un nombre décale chaque chiffre de trois rangs.
+    Comme pour les dizaines, trois cents fois un nombre, c'est trois fois
+    ce nombre, puis cent fois le résultat.
+examples:
+  en:
+    - 10 × 23 = 230 and 10 × 230 = 2300, so 100 × 23 = 2300.
+    - 100 × 142 = 14 200.
+    - 1000 × 36 = 36 000.
+    - To find 200 × 32, first 2 × 32 = 64, and then 100 × 64 = 6400.
+  fr:
+    - 10 × 23 = 230 et 10 × 230 = 2300, donc 100 × 23 = 2300.
+    - 100 × 142 = 14 200.
+    - 1000 × 36 = 36 000.
+    - Pour trouver 200 × 32, d'abord 2 × 32 = 64, puis 100 × 64 = 6400.
+notes:
+  en:
+    - One node for words and writing together, unlike multiplying-by-ten and multiplying-by-ten-in-writing, because the idea is already there and only repeats.
+  fr:
+    - Un seul nœud pour les mots et l'écriture, contrairement à multiplying-by-ten et multiplying-by-ten-in-writing, parce que l'idée est déjà là et ne fait que se répéter.
+requires:
+  - multiplying-by-ten-in-writing
+  - multiplying-by-a-multiple-of-ten
+  - writing-large-numbers
