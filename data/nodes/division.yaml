@@ -1,0 +1,63 @@
+label:
+  en: The meaning of division
+  fr: Le sens de la division
+aliases:
+  en:
+    - Division
+    - Quotient
+    - Dividing
+    - Divided by
+  fr:
+    - Division
+    - Quotient
+    - Diviser
+    - Divisé par
+topics:
+  - division
+flags:
+  - milestone
+  - leap
+description:
+  en: >
+    Dividing answers two questions with one number. Twelve objects shared
+    equally among three people give four objects to each, and twelve
+    objects put into groups of three make four groups. The words "twelve
+    divided by three" name that number, four, whatever the objects are. It
+    is called the quotient of twelve by three. The two answers agree
+    because each round of handing out one object to each of three people
+    uses up one group of three, so there are as many objects in a share as
+    there are groups of three.
+  fr: >
+    Diviser, c'est répondre à deux questions par un seul nombre. Douze
+    objets partagés équitablement entre trois personnes donnent quatre
+    objets à chacune, et douze objets rangés par paquets de trois forment
+    quatre paquets. Les mots « douze divisé par trois » désignent ce
+    nombre, quatre, quels que soient les objets. On l'appelle le quotient
+    de douze par trois. Les deux réponses coïncident parce que chaque tour
+    de distribution d'un objet à chacune des trois personnes utilise un
+    paquet de trois. Il y a donc autant d'objets dans une part que de
+    paquets de trois.
+examples:
+  en:
+    - Twelve biscuits are shared equally among three children, and each child gets four. Twelve divided by three is four.
+    - Twelve biscuits are put into bags of three, which fills four bags. Again twelve divided by three is four.
+    - Ten cards are dealt to two players, five cards each. Ten cards laid out in pairs make five pairs. Ten divided by two is five.
+  fr:
+    - Douze biscuits sont partagés équitablement entre trois enfants, et chaque enfant en reçoit quatre. Douze divisé par trois font quatre.
+    - Douze biscuits sont rangés par sachets de trois, ce qui remplit quatre sachets. Là encore douze divisé par trois font quatre.
+    - Dix cartes sont distribuées à deux joueurs, cinq cartes chacun. Dix cartes posées par paires forment cinq paires. Dix divisé par deux font cinq.
+notes:
+  en:
+    - Two situations that look nothing alike become one operation. In sharing the quotient counts the objects of a share, in grouping it counts groups, and the learner must accept that "divided by three" stands for both "among three" and "in threes".
+    - Every example comes out with nothing left over. Leftovers are division-with-remainder.
+    - Does not require multiplication. The link between the two operations is division-as-missing-factor.
+    - Uses no written signs. The sign ÷ is division-notation.
+  fr:
+    - Deux situations qui ne se ressemblent pas deviennent une seule opération. Dans le partage le quotient compte les objets d'une part, dans le groupement il compte des paquets, et l'élève doit accepter que « divisé par trois » veuille dire à la fois « entre trois » et « par trois ».
+    - Dans tous les exemples il ne reste rien. Les restes se trouvent dans division-with-remainder.
+    - Ne requiert pas multiplication. Le lien entre les deux opérations est division-as-missing-factor.
+    - N'utilise aucun signe écrit. Le signe ÷ se trouve dans division-notation.
+requires:
+  - equal-sharing
+  - making-equal-groups
+  - counting-to-20

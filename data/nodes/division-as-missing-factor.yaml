@@ -1,0 +1,45 @@
+label:
+  en: Dividing by looking for a missing factor
+  fr: Diviser en cherchant un facteur manquant
+aliases:
+  en:
+    - Division as the inverse of multiplication
+    - Missing factor
+  fr:
+    - La division, opération inverse de la multiplication
+    - Multiplication à trou
+topics:
+  - division
+  - multiplication
+description:
+  en: >
+    Twelve divided by three is the number that makes twelve when it is
+    multiplied by three. Four groups of three are twelve objects, so twelve
+    objects make four groups of three. A quotient can therefore be found
+    from a product that is already known, without sharing anything out.
+    Dividing undoes multiplying.
+  fr: >
+    Douze divisé par trois est le nombre qui donne douze quand on le
+    multiplie par trois. Quatre paquets de trois font douze objets, donc
+    douze objets forment quatre paquets de trois. Un quotient peut ainsi se
+    trouver à partir d'un produit déjà connu, sans rien distribuer. Diviser
+    défait ce que multiplier a fait.
+examples:
+  en:
+    - Ten divided by two. Five times two is ten, so ten divided by two is five.
+    - Twelve divided by four. Three times four is twelve, so twelve divided by four is three.
+    - Four times five is twenty. So twenty divided by five is four, and twenty divided by four is five.
+  fr:
+    - Dix divisé par deux. Cinq fois deux font dix, donc dix divisé par deux font cinq.
+    - Douze divisé par quatre. Trois fois quatre font douze, donc douze divisé par quatre font trois.
+    - Quatre fois cinq font vingt. Donc vingt divisé par cinq font quatre, et vingt divisé par quatre font cinq.
+notes:
+  en:
+    - Mirrors subtraction-as-missing-addend. It is what lets the times tables give the quotients.
+    - Requires commutativity-of-multiplication because one product gives two quotients, as in the third example.
+  fr:
+    - C'est le pendant de subtraction-as-missing-addend, et ce qui permet de trouver les quotients dans les tables de multiplication.
+    - Requiert commutativity-of-multiplication parce qu'un produit donne deux quotients, comme dans le troisième exemple.
+requires:
+  - division
+  - commutativity-of-multiplication

@@ -1,0 +1,40 @@
+label:
+  en: Knowing the quotients of the times tables by heart
+  fr: Connaître par cœur les quotients des tables
+aliases:
+  en:
+    - Division facts
+  fr:
+    - Répertoire de division
+topics:
+  - division
+description:
+  en: >
+    Giving at once the quotient when a product of the times tables is
+    divided by one of its two numbers, such as fifty-six divided by seven
+    or twenty-four divided by four. Each quotient is read off a product
+    that is known by heart.
+  fr: >
+    Donner tout de suite le quotient quand un produit des tables est divisé
+    par l'un de ses deux nombres, comme cinquante-six divisé par sept ou
+    vingt-quatre divisé par quatre. Chaque quotient se lit dans un produit
+    connu par cœur.
+examples:
+  en:
+    - Asked fifty-six divided by seven, answering eight straight away, because seven times eight is fifty-six.
+    - Twenty-four divided by four is six, and twenty-four divided by six is four.
+    - Asked "how many sevens in sixty-three?", answering nine.
+  fr:
+    - À la question « cinquante-six divisé par sept ? », répondre huit tout de suite, parce que sept fois huit font cinquante-six.
+    - Vingt-quatre divisé par quatre font six, et vingt-quatre divisé par six font quatre.
+    - À la question « en soixante-trois, combien de fois sept ? », répondre neuf.
+notes:
+  en:
+    - One node for all the tables, although the quotients of the first tables are known well before the last ones. It can be cut in three like the tables if a path needs it.
+    - Stated in words, with no sign ÷.
+  fr:
+    - Un seul nœud pour toutes les tables, bien que les quotients des premières tables soient connus bien avant les derniers. Il pourra être découpé en trois comme les tables si un parcours le demande.
+    - Énoncé en mots, sans le signe ÷.
+requires:
+  - division-as-missing-factor
+  - times-tables-6-to-9

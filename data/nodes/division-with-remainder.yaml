@@ -1,0 +1,45 @@
+label:
+  en: Division with a remainder
+  fr: La division avec reste
+aliases:
+  en:
+    - Remainder
+  fr:
+    - Reste
+    - Division euclidienne
+topics:
+  - division
+description:
+  en: >
+    A division does not always come out evenly. Fourteen objects shared
+    among three people give four to each, and two objects are left over.
+    Four is still called the quotient, and the two objects left over are
+    the remainder. The remainder is always smaller than the number divided
+    by, since otherwise another round of sharing, or another group, could
+    be made.
+  fr: >
+    Une division ne tombe pas toujours juste. Quatorze objets partagés
+    entre trois personnes en donnent quatre à chacune, et il reste deux
+    objets. Quatre s'appelle encore le quotient, et les deux objets
+    restants sont le reste. Le reste est toujours plus petit que le nombre
+    par lequel on divise, sinon on pourrait faire un tour de distribution
+    de plus, ou un paquet de plus.
+examples:
+  en:
+    - Fourteen biscuits are shared among three children. Each gets four and two biscuits are left over, so fourteen divided by three is four, remainder two.
+    - Eleven eggs are put into boxes of four. Two boxes are filled and three eggs are left over, so eleven divided by four is two, remainder three.
+    - Sharing fourteen biscuits among three children by giving three to each leaves five. That is enough for another round, so the sharing is not finished.
+  fr:
+    - Quatorze biscuits sont partagés entre trois enfants. Chacun en reçoit quatre et il reste deux biscuits, donc quatorze divisé par trois font quatre, reste deux.
+    - Onze œufs sont rangés par boîtes de quatre. Deux boîtes sont remplies et il reste trois œufs, donc onze divisé par quatre font deux, reste trois.
+    - Partager quatorze biscuits entre trois enfants en en donnant trois à chacun en laisse cinq. C'est assez pour un tour de plus, donc le partage n'est pas terminé.
+notes:
+  en:
+    - Kept apart from division so that the main node holds one idea, a single number answering both questions. Here the answer is two numbers.
+    - Leftovers already appear in equal-sharing and making-equal-groups. What is new is naming the remainder and the condition that it is smaller than the divisor.
+  fr:
+    - Séparé de division pour que le nœud principal porte une seule idée, un seul nombre qui répond aux deux questions. Ici la réponse est faite de deux nombres.
+    - Les restes apparaissent déjà dans equal-sharing et making-equal-groups. Ce qui est nouveau, c'est de nommer le reste et la condition qu'il soit plus petit que le diviseur.
+requires:
+  - division
+  - comparing-numbers

@@ -1,0 +1,39 @@
+label:
+  en: Making equal groups
+  fr: Faire des paquets égaux
+aliases:
+  en:
+    - Grouping
+    - Division as grouping
+  fr:
+    - Groupement
+    - Division-groupement
+topics:
+  - quantities
+description:
+  en: >
+    Putting the objects of a collection into groups of a chosen size, one
+    group after another, until there are not enough objects left for
+    another full group, and then counting the groups. Sometimes no objects
+    are left over, and sometimes a few remain.
+  fr: >
+    Ranger les objets d'une collection par paquets d'une taille choisie, un
+    paquet après l'autre, jusqu'à ce qu'il n'en reste plus assez pour faire
+    un paquet complet, puis compter les paquets. Parfois il ne reste aucun
+    objet, et parfois il en reste quelques-uns.
+examples:
+  en:
+    - Eight biscuits put into bags of two fill four bags, with none left over.
+    - Ten children line up in rows of five, which makes two rows.
+    - Seven biscuits put into bags of three fill two bags, with one biscuit left over.
+  fr:
+    - Huit biscuits rangés par sachets de deux remplissent quatre sachets, sans qu'il en reste.
+    - Dix enfants se rangent par lignes de cinq, ce qui fait deux lignes.
+    - Sept biscuits rangés par sachets de trois remplissent deux sachets, et il reste un biscuit.
+notes:
+  en:
+    - The counterpart of equal-sharing. There the number of shares is known and the size of a share is sought. Here the size of a group is known and the number of groups is sought. A learner meets them as two different situations, and division is the node that brings them together.
+  fr:
+    - C'est le pendant de equal-sharing. Là-bas on connaît le nombre de parts et on cherche la taille d'une part. Ici on connaît la taille d'un paquet et on cherche le nombre de paquets. L'élève les rencontre comme deux situations différentes, et division est le nœud qui les réunit.
+requires:
+  - equal-groups

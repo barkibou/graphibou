@@ -1,0 +1,41 @@
+label:
+  en: The sign ÷
+  fr: Le signe ÷
+aliases:
+  en:
+    - Division sign
+  fr:
+    - Signe divisé
+kind: notation
+topics:
+  - division
+description:
+  en: >
+    Writing a division with signs. The sign ÷ is read "divided by". The
+    number being divided is written before it and the number it is divided
+    by after it. So 8 ÷ 2 is a way of writing the quotient eight divided by
+    two. Since that quotient is four, 8 ÷ 2 and 4 are the same number, which
+    is written 8 ÷ 2 = 4.
+  fr: >
+    Écrire une division avec des signes. Le signe ÷ se lit « divisé par ».
+    Le nombre que l'on divise s'écrit avant lui, et celui par lequel on
+    divise s'écrit après. Ainsi 8 ÷ 2 est une façon d'écrire le quotient
+    huit divisé par deux. Comme ce quotient est quatre, 8 ÷ 2 et 4 sont le
+    même nombre, ce que l'on écrit 8 ÷ 2 = 4.
+examples:
+  en:
+    - The sentence "eight divided by two equals four" is written 8 ÷ 2 = 4.
+    - Reading 6 ÷ 3 = 2 aloud as "six divided by three equals two".
+  fr:
+    - La phrase « huit divisé par deux égale quatre » s'écrit 8 ÷ 2 = 4.
+    - Lire 6 ÷ 3 = 2 à voix haute en disant « six divisé par trois égale deux ».
+notes:
+  en:
+    - The examples keep to single digits, so that this node does not require two-digit-numbers.
+    - "The same division is also written with a colon, 8 : 2, which is common in French schools, and later with a fraction bar."
+  fr:
+    - Les exemples s'en tiennent aux nombres à un chiffre, pour que ce nœud ne requière pas two-digit-numbers.
+    - "La même division s'écrit aussi avec deux points, 8 : 2, écriture courante à l'école en France, et plus tard avec une barre de fraction."
+requires:
+  - equals-sign
+  - division

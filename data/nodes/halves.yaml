@@ -1,0 +1,43 @@
+label:
+  en: Halves
+  fr: Les moitiés
+aliases:
+  en:
+    - Half of a number
+    - Halving
+  fr:
+    - Moitié d'un nombre
+topics:
+  - division
+description:
+  en: >
+    The half of a number is what each of two people gets when that many
+    objects are shared equally between them with none left over. It is the
+    number whose double is the starting number. Some numbers, such as
+    seven, have no half among the counting numbers, because sharing them
+    between two leaves one object over.
+  fr: >
+    La moitié d'un nombre est ce que reçoit chacune de deux personnes quand
+    on partage équitablement autant d'objets entre elles sans qu'il en
+    reste. C'est le nombre dont le double est le nombre de départ. Certains
+    nombres, comme sept, n'ont pas de moitié parmi les nombres que l'on dit
+    en comptant, parce que leur partage en deux laisse un objet.
+examples:
+  en:
+    - Eight strawberries shared between two children give four to each. The half of eight is four, and the double of four is eight.
+    - The half of fourteen is seven, because seven plus seven is fourteen.
+    - Seven strawberries shared between two children give three to each, with one left over.
+  fr:
+    - Huit fraises partagées entre deux enfants en donnent quatre à chacun. La moitié de huit est quatre, et le double de quatre est huit.
+    - La moitié de quatorze est sept, parce que sept plus sept font quatorze.
+    - Sept fraises partagées entre deux enfants en donnent trois à chacun, et il en reste une.
+notes:
+  en:
+    - Met well before division, so it requires only equal-sharing and doubles. It is the first case of undoing an operation by knowing its results.
+    - Half of an object, such as half of an apple, is a different idea and belongs with fractions.
+  fr:
+    - Rencontré bien avant la division, ce nœud ne requiert donc que equal-sharing et doubles. C'est le premier cas où l'on défait une opération en connaissant ses résultats.
+    - La moitié d'un objet, comme la moitié d'une pomme, est une autre idée, qui relève des fractions.
+requires:
+  - equal-sharing
+  - doubles
