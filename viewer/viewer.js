@@ -12,6 +12,7 @@ const TEXT = {
     kinds: { notation: "Notation", strategy: "Strategy" },
     flagNames: { milestone: "Milestone", leap: "Conceptual leap", fluency: "Fluency", culture: "Culture" },
     search: "Search a concept", noMatch: "No concept found",
+    zoomOut: "Zoom out", zoomIn: "Zoom in", zoomFit: "Fit", zoomFull: "100%", zoomGroup: "Zoom",
   },
   fr: {
     legendBefore: "À connaître avant", legendAfter: "S'appuie dessus", legendStrategy: "Stratégie",
@@ -24,6 +25,7 @@ const TEXT = {
     kinds: { notation: "Notation", strategy: "Stratégie" },
     flagNames: { milestone: "Étape clé", leap: "Saut conceptuel", fluency: "Automatisme", culture: "Culture" },
     search: "Chercher une notion", noMatch: "Aucune notion trouvée",
+    zoomOut: "Dézoomer", zoomIn: "Zoomer", zoomFit: "Tout voir", zoomFull: "100 %", zoomGroup: "Zoom",
   },
 };
 
@@ -206,7 +208,7 @@ function layout() {
 const canvas = document.getElementById("canvas");
 const svg = canvas.querySelector("svg");
 const panel = document.getElementById("panel");
-let nodeEls = {}, edgeEls = [];
+let nodeEls = {}, edgeEls = [], size = { width: 0, height: 0 };
 
 function el(tag, props = {}, children = []) {
   const node = Object.assign(document.createElement(tag), props);
@@ -220,6 +222,7 @@ function draw() {
   nodeEls = {};
   edgeEls = [];
   const { pos, routes, width, height } = layout();
+  size = { width, height };
   canvas.style.width = width + "px";
   canvas.style.height = height + "px";
   svg.setAttribute("width", width);
@@ -272,6 +275,12 @@ function render() {
   document.querySelectorAll(".lang button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.lang === lang));
   searchInput.placeholder = t.search;
   searchInput.setAttribute("aria-label", t.search);
+  zoomOutButton.title = t.zoomOut;
+  zoomOutButton.setAttribute("aria-label", t.zoomOut);
+  zoomInButton.title = t.zoomIn;
+  zoomInButton.setAttribute("aria-label", t.zoomIn);
+  zoomOutButton.parentElement.setAttribute("aria-label", t.zoomGroup);
+  showZoom();
 
   const before = selected ? ancestors(selected) : new Set();
   const after = selected ? descendants(selected) : new Set();
@@ -415,10 +424,75 @@ searchInput.addEventListener("keydown", (event) => {
 });
 searchInput.addEventListener("blur", closeSearch);
 
+// Zooming scales the drawing as a whole; the layout does not change. At full
+// size the labels are readable; zoomed out, the graph is a map on which the
+// selected path and the flags still show.
+const scroller = document.getElementById("scroll");
+const zoomOutButton = document.getElementById("zoom-out");
+const zoomInButton = document.getElementById("zoom-in");
+const zoomFitButton = document.getElementById("zoom-fit");
+const ZOOM_MAX = 1, ZOOM_STEP = 1.25;
+let zoom = 1;
+
+// The padding around the graph, which does not scale with it.
+function padding() {
+  const style = getComputedStyle(scroller);
+  return {
+    left: parseFloat(style.paddingLeft), right: parseFloat(style.paddingRight),
+    top: parseFloat(style.paddingTop), bottom: parseFloat(style.paddingBottom),
+  };
+}
+
+// The scale at which the whole graph fits in the window.
+function fitZoom() {
+  const pad = padding();
+  const roomX = scroller.clientWidth - pad.left - pad.right;
+  const roomY = scroller.clientHeight - pad.top - pad.bottom;
+  return Math.min(ZOOM_MAX, roomX / size.width, roomY / size.height);
+}
+
+// The middle button goes to the whole graph, and from there back to full size.
+function showZoom() {
+  const smallest = fitZoom();
+  zoomOutButton.disabled = zoom <= smallest;
+  zoomInButton.disabled = zoom >= ZOOM_MAX;
+  zoomFitButton.disabled = smallest >= ZOOM_MAX;
+  zoomFitButton.textContent = zoom <= smallest && smallest < ZOOM_MAX ? TEXT[lang].zoomFull : TEXT[lang].zoomFit;
+}
+
+// Changes the scale while keeping in place the point under `anchor` (a
+// position in the window), or the centre of the view when there is none.
+function setZoom(value, anchor) {
+  const next = Math.min(ZOOM_MAX, Math.max(fitZoom(), value));
+  const view = scroller.getBoundingClientRect(), pad = padding();
+  const atX = anchor ? anchor.x - view.left : scroller.clientWidth / 2;
+  const atY = anchor ? anchor.y - view.top : scroller.clientHeight / 2;
+  const graphX = (scroller.scrollLeft + atX - pad.left) / zoom;
+  const graphY = (scroller.scrollTop + atY - pad.top) / zoom;
+  zoom = next;
+  canvas.style.zoom = zoom;
+  scroller.scrollLeft = graphX * zoom + pad.left - atX;
+  scroller.scrollTop = graphY * zoom + pad.top - atY;
+  showZoom();
+}
+
+zoomOutButton.addEventListener("click", () => setZoom(zoom / ZOOM_STEP));
+zoomInButton.addEventListener("click", () => setZoom(zoom * ZOOM_STEP));
+zoomFitButton.addEventListener("click", () => setZoom(zoom <= fitZoom() ? ZOOM_MAX : fitZoom()));
+// The window changing size changes the scale at which the graph fits.
+window.addEventListener("resize", () => setZoom(zoom));
+// Ctrl or Cmd with the wheel, which is also what a pinch on a trackpad sends.
+scroller.addEventListener("wheel", (event) => {
+  if (!event.ctrlKey && !event.metaKey) return;
+  event.preventDefault();
+  setZoom(zoom * Math.exp(-event.deltaY * 0.01), { x: event.clientX, y: event.clientY });
+}, { passive: false });
+
 document.querySelectorAll(".lang button").forEach((b) => b.addEventListener("click", () => {
   lang = b.dataset.lang;
   buildView();
   draw();
+  setZoom(zoom); // the graph is not the same size in both languages
   select(selected && ids.includes(selected) ? selected : null);
 }));
 document.getElementById("scroll").addEventListener("click", () => select(null));
@@ -428,3 +502,4 @@ window.addEventListener("popstate", selectFromAddress);
 buildView();
 draw();
 selectFromAddress();
+setZoom(1);
