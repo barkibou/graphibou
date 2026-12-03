@@ -1,0 +1,37 @@
+label:
+  en: Counting to one thousand
+  fr: Compter jusqu'à mille
+topics:
+  - counting
+description:
+  en: >
+    Carrying on the count after one hundred. The words from one to
+    ninety-nine are said again after "one hundred", which gives one hundred
+    and one, one hundred and two, …, one hundred and ninety-nine. Then comes
+    two hundred, and the same happens after it, and after three hundred,
+    four hundred, and so on up to nine hundred. After nine hundred and
+    ninety-nine comes one thousand.
+  fr: >
+    Continuer à compter après cent. On reprend les mots de un à
+    quatre-vingt-dix-neuf après « cent », ce qui donne cent un, cent deux,
+    …, cent quatre-vingt-dix-neuf. Vient ensuite deux cents, après lequel on
+    recommence, puis trois cents, quatre cents, et ainsi de suite jusqu'à
+    neuf cents. Après neuf cent quatre-vingt-dix-neuf vient mille.
+examples:
+  en:
+    - After one hundred and nine comes one hundred and ten.
+    - Reciting "two hundred and ninety-eight, two hundred and ninety-nine, three hundred, three hundred and one".
+    - After nine hundred and ninety-nine comes one thousand.
+  fr:
+    - Après cent neuf vient cent dix.
+    - Réciter « deux cent quatre-vingt-dix-huit, deux cent quatre-vingt-dix-neuf, trois cents, trois cent un ».
+    - Après neuf cent quatre-vingt-dix-neuf vient mille.
+notes:
+  en:
+    - British usage says "one hundred and one", American usage often drops the "and". The description follows the British form.
+    - Unlike the count up to one hundred, this step is regular in both languages, so one node serves both.
+  fr:
+    - « Cent » prend un s quand il est multiplié et termine le nombre (deux cents), mais pas quand un autre mot le suit (deux cent un).
+    - Contrairement à la suite jusqu'à cent, cette étape est régulière dans les deux langues. Un seul nœud sert donc pour les deux.
+requires:
+  - counting-to-100

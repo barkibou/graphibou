@@ -1,0 +1,43 @@
+label:
+  en: Comparing numbers by their hundreds, tens and ones
+  fr: Comparer des nombres par leurs centaines, dizaines et unités
+aliases:
+  en:
+    - Comparing large numbers
+  fr:
+    - Comparer de grands nombres
+topics:
+  - order
+description:
+  en: >
+    Two large numbers can be compared without counting from one to the
+    other. The one with more hundreds is the larger, whatever its tens and
+    ones, because the tens and ones left over never amount to a whole
+    hundred. When the hundreds are the same, the one with more tens is the
+    larger. When the tens are the same too, the ones decide.
+  fr: >
+    Deux grands nombres peuvent se comparer sans compter de l'un à l'autre.
+    Celui qui a le plus de centaines est le plus grand, quelles que soient
+    ses dizaines et ses unités, parce que les dizaines et les unités
+    restantes ne font jamais une centaine entière. Quand les centaines sont
+    les mêmes, celui qui a le plus de dizaines est le plus grand. Quand les
+    dizaines sont aussi les mêmes, ce sont les unités qui décident.
+examples:
+  en:
+    - Three hundred and twelve is larger than two hundred and eighty-nine. It has three hundreds against two, even though it has fewer tens and fewer ones.
+    - Fifty-two is larger than forty-seven, because it has five tens against four.
+    - Three hundred and sixty-eight is larger than three hundred and sixty-four. Both have three hundreds and six tens, and eight ones are more than four.
+  fr:
+    - Trois cent douze est plus grand que deux cent quatre-vingt-neuf. Il a trois centaines contre deux, bien qu'il ait moins de dizaines et moins d'unités.
+    - Cinquante-deux est plus grand que quarante-sept, parce qu'il a cinq dizaines contre quatre.
+    - Trois cent soixante-huit est plus grand que trois cent soixante-quatre. Les deux ont trois centaines et six dizaines, et huit unités sont plus que quatre.
+notes:
+  en:
+    - Covers numbers with tens only as well, since the graph had no node for comparing them by their tens.
+    - Stated without written digits. On written numbers it becomes comparing digit by digit from the left.
+  fr:
+    - Couvre aussi les nombres qui n'ont que des dizaines, puisque le graphe n'avait pas de nœud pour les comparer par leurs dizaines.
+    - Énoncé sans chiffres écrits. Sur des nombres écrits, cela revient à comparer chiffre par chiffre en partant de la gauche.
+requires:
+  - comparing-numbers
+  - grouping-in-hundreds

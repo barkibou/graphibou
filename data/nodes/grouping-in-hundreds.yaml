@@ -1,0 +1,41 @@
+label:
+  en: Grouping in hundreds
+  fr: Grouper par cent
+aliases:
+  en:
+    - Hundreds, tens and ones
+  fr:
+    - Centaines, dizaines et unités
+topics:
+  - quantities
+description:
+  en: >
+    Ten tens make one hundred, and a group of a hundred objects is called a
+    hundred. In a very large collection the tens are themselves put into
+    groups of ten. The number of hundreds, the number of tens left over and
+    the number of ones left over tell together how many objects there are.
+  fr: >
+    Dix dizaines font cent, et un groupe de cent objets s'appelle une
+    centaine. Dans une très grande collection, les dizaines sont elles-mêmes
+    rangées par groupes de dix. Le nombre de centaines, le nombre de
+    dizaines restantes et le nombre d'unités restantes disent ensemble
+    combien il y a d'objets.
+examples:
+  en:
+    - Ten bundles of ten pencils fill a box, which holds one hundred pencils.
+    - Two hundred and thirty-four pencils make two boxes of a hundred, three bundles of ten and four loose pencils.
+    - Three boxes of a hundred pencils and five loose pencils, with no bundle, are three hundred and five pencils.
+  fr:
+    - Dix paquets de dix crayons remplissent une boîte, qui contient cent crayons.
+    - Deux cent trente-quatre crayons forment deux boîtes de cent, trois paquets de dix et quatre crayons seuls.
+    - Trois boîtes de cent crayons et cinq crayons seuls, sans aucun paquet, font trois cent cinq crayons.
+notes:
+  en:
+    - The grouping that made tens out of ones is applied a second time, to the tens. Not flagged as a leap because the new sort of unit was already met in grouping-in-tens, but it is the step where base ten shows itself as a rule that repeats.
+    - Kept free of written digits. Writing these numbers is three-digit-numbers.
+  fr:
+    - Le groupement qui a fait des dizaines avec des unités s'applique une seconde fois, aux dizaines. Ce nœud n'est pas marqué comme saut conceptuel parce que la nouvelle sorte d'unité a déjà été rencontrée dans grouping-in-tens, mais c'est l'étape où la base dix apparaît comme une règle qui se répète.
+    - Ce nœud n'utilise aucun chiffre écrit. L'écriture de ces nombres se trouve dans three-digit-numbers.
+requires:
+  - grouping-in-tens
+  - counting-to-1000

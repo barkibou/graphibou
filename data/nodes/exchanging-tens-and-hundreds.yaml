@@ -1,0 +1,42 @@
+label:
+  en: Trading between tens and hundreds
+  fr: Échanger entre dizaines et centaines
+aliases:
+  en:
+    - Regrouping with hundreds
+  fr:
+    - Casser une centaine
+    - Regrouper dix dizaines
+topics:
+  - quantities
+description:
+  en: >
+    Tens and hundreds are traded just as ones and tens are. Ten tens can be
+    bundled into a new hundred, and a hundred can be undone into ten tens,
+    without changing the number of objects. So two hundreds and thirteen
+    tens are the same number as three hundreds and three tens.
+  fr: >
+    Les dizaines et les centaines s'échangent comme les unités et les
+    dizaines. Dix dizaines peuvent être regroupées en une nouvelle centaine,
+    et une centaine peut être défaite en dix dizaines, sans que le nombre
+    d'objets change. Ainsi deux centaines et treize dizaines sont le même
+    nombre que trois centaines et trois dizaines.
+examples:
+  en:
+    - There are two boxes of a hundred pencils and thirteen bundles of ten. Ten of the bundles are put into a new box. Now there are three boxes and three bundles, and still three hundred and thirty pencils.
+    - Four boxes and two bundles are four hundred and twenty pencils. One box is opened. Now there are three boxes and twelve bundles, and still four hundred and twenty pencils.
+    - Three boxes and two loose pencils have no bundle. One box is opened, which gives two boxes, ten bundles and two loose pencils. Then one bundle is untied, which gives two boxes, nine bundles and twelve loose pencils. There are still three hundred and two pencils.
+  fr:
+    - Il y a deux boîtes de cent crayons et treize paquets de dix. On range dix des paquets dans une nouvelle boîte. Il y a maintenant trois boîtes et trois paquets, et toujours trois cent trente crayons.
+    - Quatre boîtes et deux paquets font quatre cent vingt crayons. On ouvre une boîte. Il y a maintenant trois boîtes et douze paquets, et toujours quatre cent vingt crayons.
+    - Trois boîtes et deux crayons seuls ne comportent aucun paquet. On ouvre une boîte, ce qui donne deux boîtes, dix paquets et deux crayons seuls. Puis on détache un paquet, ce qui donne deux boîtes, neuf paquets et douze crayons seuls. Il y a toujours trois cent deux crayons.
+notes:
+  en:
+    - Both directions are in one node, because the idea of trading in each direction is already known for tens and ones and only the rank changes.
+    - The third example, two trades in a row, is what written subtraction needs when the top number has a zero in the tens.
+  fr:
+    - Les deux sens sont dans un seul nœud, parce que l'idée de l'échange dans chaque sens est déjà connue pour les dizaines et les unités et que seul le rang change.
+    - Le troisième exemple, deux échanges à la suite, est ce dont la soustraction posée a besoin quand le nombre du haut a un zéro aux dizaines.
+requires:
+  - exchanging-a-ten-for-ten-ones
+  - grouping-in-hundreds

@@ -1,0 +1,44 @@
+label:
+  en: Writing numbers up to 999
+  fr: Écrire les nombres jusqu'à 999
+kind: notation
+topics:
+  - writing-numbers
+flags:
+  - milestone
+description:
+  en: >
+    The numbers from one hundred to nine hundred and ninety-nine are written
+    with three digits side by side. The left digit says how many hundreds
+    there are, the middle digit how many tens are left over, and the right
+    digit how many ones are left over. When there are no tens or no ones,
+    the digit 0 is written in their place, so that the other digits stay
+    where they belong.
+  fr: >
+    Les nombres de cent à neuf cent quatre-vingt-dix-neuf s'écrivent avec
+    trois chiffres côte à côte. Le chiffre de gauche indique le nombre de
+    centaines, celui du milieu le nombre de dizaines restantes, et celui de
+    droite le nombre d'unités restantes. Quand il n'y a pas de dizaines ou
+    pas d'unités, on écrit le chiffre 0 à leur place, pour que les autres
+    chiffres restent à la leur.
+examples:
+  en:
+    - Two hundred and thirty-four is 2 hundreds, 3 tens and 4 ones, so it is written 234.
+    - Three hundred and five is 3 hundreds, 0 tens and 5 ones, so it is written 305.
+    - Three hundred and fifty is 3 hundreds, 5 tens and 0 ones, so it is written 350.
+    - One hundred is 1 hundred, 0 tens and 0 ones, so it is written 100.
+  fr:
+    - Deux cent trente-quatre, c'est 2 centaines, 3 dizaines et 4 unités, donc on écrit 234.
+    - Trois cent cinq, c'est 3 centaines, 0 dizaine et 5 unités, donc on écrit 305.
+    - Trois cent cinquante, c'est 3 centaines, 5 dizaines et 0 unité, donc on écrit 350.
+    - Cent, c'est 1 centaine, 0 dizaine et 0 unité, donc on écrit 100.
+notes:
+  en:
+    - The 0 in the middle is the usual difficulty. Three hundred and five written as it is heard gives 3005 or 35.
+    - Not flagged as a leap. The position of a digit carrying value is the leap of two-digit-numbers, and this node extends it by one place.
+  fr:
+    - Le 0 du milieu est la difficulté habituelle. Trois cent cinq écrit comme on l'entend donne 3005 ou 35.
+    - Ce nœud n'est pas marqué comme saut conceptuel. La position d'un chiffre qui porte une valeur est le saut de two-digit-numbers, et ce nœud le prolonge d'un rang.
+requires:
+  - two-digit-numbers
+  - grouping-in-hundreds

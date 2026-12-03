@@ -1,0 +1,39 @@
+label:
+  en: Adding hundreds, tens and ones separately
+  fr: Additionner séparément les centaines, les dizaines et les unités
+aliases:
+  en:
+    - Adding hundreds
+  fr:
+    - Additionner des centaines
+topics:
+  - addition
+description:
+  en: >
+    Hundreds are added in the same way as tens and as single objects. To
+    add two numbers made of hundreds, tens and ones, the hundreds are put
+    together, the tens are put together and the ones are put together.
+  fr: >
+    Les centaines s'additionnent comme les dizaines et comme des objets
+    isolés. Pour additionner deux nombres faits de centaines, de dizaines
+    et d'unités, on réunit les centaines entre elles, les dizaines entre
+    elles et les unités entre elles.
+examples:
+  en:
+    - Three hundreds and two hundreds make five hundreds, so three hundred plus two hundred is five hundred.
+    - Two hundred and thirty-four plus one hundred and fifty-two. Two hundreds and one hundred make three hundreds, three tens and five tens make eight tens, and four ones and two ones make six ones. The sum is three hundred and eighty-six.
+    - Four hundred and ten plus two hundred and thirty-five makes six hundreds, four tens and five ones, which is six hundred and forty-five.
+  fr:
+    - Trois centaines et deux centaines font cinq centaines, donc trois cents plus deux cents font cinq cents.
+    - Deux cent trente-quatre plus cent cinquante-deux. Deux centaines et une centaine font trois centaines, trois dizaines et cinq dizaines font huit dizaines, et quatre unités et deux unités font six unités. La somme est trois cent quatre-vingt-six.
+    - Quatre cent dix plus deux cent trente-cinq font six centaines, quatre dizaines et cinq unités, soit six cent quarante-cinq.
+notes:
+  en:
+    - The tens and the ones each add up to less than ten in every example. Otherwise a trade is needed, with exchanging-tens-and-hundreds.
+    - Adding whole hundreds is not a node of its own, unlike adding-tens, because nothing new is learned between the two.
+  fr:
+    - Dans tous les exemples les dizaines et les unités font chacune moins de dix. Sinon il faut un échange, avec exchanging-tens-and-hundreds.
+    - Additionner des centaines entières n'a pas son propre nœud, contrairement à adding-tens, parce que rien de nouveau ne s'apprend entre les deux.
+requires:
+  - adding-tens-and-ones-separately
+  - grouping-in-hundreds

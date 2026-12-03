@@ -1,0 +1,48 @@
+label:
+  en: Written subtraction of three-digit numbers by adding to both numbers
+  fr: La soustraction posée par compensation de nombres à trois chiffres
+aliases:
+  en:
+    - Equal additions with hundreds
+  fr:
+    - Méthode traditionnelle avec des centaines
+kind: strategy
+topics:
+  - subtraction
+description:
+  en: >
+    Written subtraction by equal additions goes on in the same way with a
+    third column, for the hundreds. When the top number has fewer tens than
+    the number taken away, one hundred is added to both numbers, which does
+    not change the difference. It is added to the top number as ten tens,
+    with a small 1 written in front of its tens digit. It is added to the
+    bottom number as one hundred, with a small 1 written next to its
+    hundreds digit.
+  fr: >
+    La soustraction posée par compensation se poursuit de la même façon avec
+    une troisième colonne, celle des centaines. Quand le nombre du haut a
+    moins de dizaines que le nombre que l'on enlève, on ajoute cent aux deux
+    nombres, ce qui ne change pas la différence. On l'ajoute au nombre du
+    haut sous la forme de dix dizaines, avec un petit 1 écrit devant son
+    chiffre des dizaines. On l'ajoute au nombre du bas sous la forme d'une
+    centaine, avec une retenue écrite à côté de son chiffre des centaines.
+examples:
+  en:
+    - To find 586 − 234, write 234 under 586. For the ones, 6 − 4 = 2. For the tens, 8 − 3 = 5. For the hundreds, 5 − 2 = 3. So 586 − 234 = 352.
+    - To find 524 − 187, ten is added to both numbers, so the 4 of 524 becomes 14 and the 8 tens of 187 become 9 tens. For the ones, 14 − 7 = 7. Nine tens cannot be taken from two tens, so one hundred is added to both numbers. The 2 of 524 becomes 12 and the 1 hundred of 187 becomes 2 hundreds. For the tens, 12 − 9 = 3. For the hundreds, 5 − 2 = 3. So 524 − 187 = 337.
+    - To find 302 − 147, the 2 of 302 becomes 12 and the 4 tens of 147 become 5 tens. For the ones, 12 − 7 = 5. Then the 0 of 302 becomes 10 and the 1 hundred of 147 becomes 2 hundreds. For the tens, 10 − 5 = 5. For the hundreds, 3 − 2 = 1. So 302 − 147 = 155.
+  fr:
+    - Pour trouver 586 − 234, écrire 234 sous 586. Pour les unités, 6 − 4 = 2. Pour les dizaines, 8 − 3 = 5. Pour les centaines, 5 − 2 = 3. Donc 586 − 234 = 352.
+    - Pour trouver 524 − 187, on ajoute dix aux deux nombres, donc le 4 de 524 devient 14 et les 8 dizaines de 187 deviennent 9 dizaines. Pour les unités, 14 − 7 = 7. On ne peut pas enlever neuf dizaines à deux dizaines, donc on ajoute cent aux deux nombres. Le 2 de 524 devient 12 et la centaine de 187 devient 2 centaines. Pour les dizaines, 12 − 9 = 3. Pour les centaines, 5 − 2 = 3. Donc 524 − 187 = 337.
+    - Pour trouver 302 − 147, le 2 de 302 devient 12 et les 4 dizaines de 147 deviennent 5 dizaines. Pour les unités, 12 − 7 = 5. Puis le 0 de 302 devient 10 et la centaine de 147 devient 2 centaines. Pour les dizaines, 10 − 5 = 5. Pour les centaines, 3 − 2 = 1. Donc 302 − 147 = 155.
+notes:
+  en:
+    - A zero in the tens of the top number, as in the third example, needs no special step in this method, unlike in column-subtraction-by-trading-with-hundreds.
+    - Does not require exchanging-tens-and-hundreds. Nothing is traded, and that ten tens are one hundred comes from grouping-in-hundreds.
+  fr:
+    - Un zéro aux dizaines du nombre du haut, comme dans le troisième exemple, ne demande aucune étape particulière avec cette méthode, contrairement à column-subtraction-by-trading-with-hundreds.
+    - Ne requiert pas exchanging-tens-and-hundreds. Rien n'est échangé, et le fait que dix dizaines font une centaine vient de grouping-in-hundreds.
+requires:
+  - column-subtraction-by-equal-additions
+  - three-digit-numbers
+  - subtracting-hundreds-tens-and-ones-separately

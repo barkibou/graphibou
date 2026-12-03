@@ -1,0 +1,46 @@
+label:
+  en: Written addition of three-digit numbers
+  fr: L'addition posée de nombres à trois chiffres
+aliases:
+  en:
+    - Column addition with hundreds
+  fr:
+    - Addition posée avec des centaines
+kind: strategy
+topics:
+  - addition
+description:
+  en: >
+    Written addition goes on in the same way with a third column, for the
+    hundreds. The ones are added first, then the tens, then the hundreds.
+    When the tens add up to ten or more, ten of them are traded for a
+    hundred. The tens that are left are written under the line and a carry
+    is written above the hundreds, just as for the ones.
+  fr: >
+    L'addition posée se poursuit de la même façon avec une troisième
+    colonne, celle des centaines. On additionne d'abord les unités, puis
+    les dizaines, puis les centaines. Quand les dizaines font dix ou plus,
+    on en échange dix contre une centaine. On écrit sous le trait les
+    dizaines qui restent et une retenue au-dessus des centaines, comme pour
+    les unités.
+examples:
+  en:
+    - To find 234 + 152, write 152 under 234. For the ones, 4 + 2 = 6. For the tens, 3 + 5 = 8. For the hundreds, 2 + 1 = 3. So 234 + 152 = 386.
+    - To find 347 + 285, the ones give 7 + 5 = 12, so 2 is written and 1 is carried. For the tens, 4 + 8 = 12, and the carry makes 13, which is one hundred and three tens. Write 3 under the line and a small 1 above the hundreds. For the hundreds, 3 + 2 = 5, and the carry makes 6. So 347 + 285 = 632.
+    - To find 47 + 85, the ones give 7 + 5 = 12, so 2 is written and 1 is carried. For the tens, 4 + 8 = 12, and the carry makes 13. Neither number has hundreds, so the new hundred is written directly under the line, to the left of the 3. So 47 + 85 = 132.
+  fr:
+    - Pour trouver 234 + 152, écrire 152 sous 234. Pour les unités, 4 + 2 = 6. Pour les dizaines, 3 + 5 = 8. Pour les centaines, 2 + 1 = 3. Donc 234 + 152 = 386.
+    - Pour trouver 347 + 285, les unités donnent 7 + 5 = 12, donc on écrit 2 et on retient 1. Pour les dizaines, 4 + 8 = 12, et la retenue fait 13, soit une centaine et trois dizaines. On écrit 3 sous le trait et un petit 1 au-dessus des centaines. Pour les centaines, 3 + 2 = 5, et la retenue fait 6. Donc 347 + 285 = 632.
+    - Pour trouver 47 + 85, les unités donnent 7 + 5 = 12, donc on écrit 2 et on retient 1. Pour les dizaines, 4 + 8 = 12, et la retenue fait 13. Aucun des deux nombres n'a de centaines, donc la nouvelle centaine s'écrit directement sous le trait, à gauche du 3. Donc 47 + 85 = 132.
+notes:
+  en:
+    - Sums stay below one thousand. A carry out of the hundreds needs four-digit numbers.
+    - The third example is the case left out of column-addition-with-carrying, two-digit numbers whose sum passes one hundred.
+  fr:
+    - Les sommes restent en dessous de mille. Une retenue qui sort des centaines demande les nombres à quatre chiffres.
+    - Le troisième exemple est le cas laissé de côté par column-addition-with-carrying, celui de nombres à deux chiffres dont la somme dépasse cent.
+requires:
+  - column-addition-with-carrying
+  - three-digit-numbers
+  - adding-hundreds-tens-and-ones-separately
+  - exchanging-tens-and-hundreds

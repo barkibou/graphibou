@@ -1,0 +1,38 @@
+label:
+  en: Subtracting hundreds, tens and ones separately
+  fr: Soustraire séparément les centaines, les dizaines et les unités
+aliases:
+  en:
+    - Subtracting hundreds
+  fr:
+    - Soustraire des centaines
+topics:
+  - subtraction
+description:
+  en: >
+    Hundreds are subtracted in the same way as tens and as single objects.
+    To subtract one number made of hundreds, tens and ones from another,
+    the hundreds are taken from the hundreds, the tens from the tens and
+    the ones from the ones.
+  fr: >
+    Les centaines se soustraient comme les dizaines et comme des objets
+    isolés. Pour soustraire un nombre fait de centaines, de dizaines et
+    d'unités d'un autre, on enlève les centaines aux centaines, les
+    dizaines aux dizaines et les unités aux unités.
+examples:
+  en:
+    - Five hundreds minus two hundreds leave three hundreds, so five hundred minus two hundred is three hundred.
+    - Five hundred and eighty-six minus two hundred and thirty-four. Five hundreds minus two hundreds leave three hundreds, eight tens minus three tens leave five tens, and six ones minus four ones leave two ones. The difference is three hundred and fifty-two.
+    - Seven hundred and sixty-eight minus four hundred and five leaves three hundreds, six tens and three ones, which is three hundred and sixty-three.
+  fr:
+    - Cinq centaines moins deux centaines font trois centaines, donc cinq cents moins deux cents font trois cents.
+    - Cinq cent quatre-vingt-six moins deux cent trente-quatre. Cinq centaines moins deux centaines font trois centaines, huit dizaines moins trois dizaines font cinq dizaines, et six unités moins quatre unités font deux unités. La différence est trois cent cinquante-deux.
+    - Sept cent soixante-huit moins quatre cent cinq font trois centaines, six dizaines et trois unités, soit trois cent soixante-trois.
+notes:
+  en:
+    - There are enough tens and enough ones to take from in every example. Otherwise a trade is needed, with exchanging-tens-and-hundreds.
+  fr:
+    - Dans tous les exemples il y a assez de dizaines et assez d'unités pour enlever. Sinon il faut un échange, avec exchanging-tens-and-hundreds.
+requires:
+  - subtracting-tens-and-ones-separately
+  - grouping-in-hundreds
