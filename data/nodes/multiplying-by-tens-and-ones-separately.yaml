@@ -1,0 +1,37 @@
+label:
+  en: Multiplying by the tens and by the ones separately
+  fr: Multiplier séparément par les dizaines et par les unités
+aliases:
+  en:
+    - Partial products
+  fr:
+    - Produits partiels
+topics:
+  - multiplication
+description:
+  en: >
+    To take a number twenty-three times, it is taken twenty times and three
+    times, and the two results are added. The number of times is split into
+    its tens and its ones, and each part gives a product of its own.
+  fr: >
+    Pour prendre vingt-trois fois un nombre, on le prend vingt fois et trois
+    fois, puis on additionne les deux résultats. Le nombre de fois est
+    décomposé en dizaines et en unités, et chaque partie donne son propre
+    produit.
+examples:
+  en:
+    - Twenty-three children each have twelve pencils. Twenty of the children have two hundred and forty pencils between them, and the other three have thirty-six. Two hundred and forty plus thirty-six is two hundred and seventy-six, so twenty-three times twelve is two hundred and seventy-six.
+    - Thirty-two times twenty-one. Thirty times twenty-one is six hundred and thirty, and two times twenty-one is forty-two. The product is six hundred and seventy-two.
+  fr:
+    - Vingt-trois enfants ont chacun douze crayons. Vingt des enfants ont deux cent quarante crayons à eux tous, et les trois autres en ont trente-six. Deux cent quarante plus trente-six font deux cent soixante-seize, donc vingt-trois fois douze font deux cent soixante-seize.
+    - Trente-deux fois vingt et un. Trente fois vingt et un font six cent trente, et deux fois vingt et un font quarante-deux. Le produit est six cent soixante-douze.
+notes:
+  en:
+    - The two products add up without any trade in every example, so that this node does not depend on a way of adding larger numbers.
+    - Uses no written digits. This is the idea that column-multiplication-by-a-two-digit-number writes down.
+  fr:
+    - Dans tous les exemples les deux produits s'additionnent sans aucun échange, pour que ce nœud ne dépende pas d'une façon d'additionner de plus grands nombres.
+    - N'utilise aucun chiffre écrit. C'est l'idée que column-multiplication-by-a-two-digit-number met par écrit.
+requires:
+  - multiplying-by-a-multiple-of-ten
+  - adding-hundreds-tens-and-ones-separately

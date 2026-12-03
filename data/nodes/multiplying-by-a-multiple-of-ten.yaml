@@ -1,0 +1,37 @@
+label:
+  en: Multiplying by twenty, thirty, forty…
+  fr: Multiplier par vingt, trente, quarante…
+aliases:
+  en:
+    - Multiplying by a multiple of ten
+  fr:
+    - Multiplier par un multiple de dix
+topics:
+  - multiplication
+description:
+  en: >
+    Twenty groups are two lots of ten groups. So taking a number twenty
+    times is taking it ten times and then taking the result twice. In the
+    same way, thirty times a number is three times ten times that number,
+    and so on for the other tens.
+  fr: >
+    Vingt groupes, ce sont deux lots de dix groupes. Prendre vingt fois un
+    nombre, c'est donc le prendre dix fois, puis prendre deux fois le
+    résultat. De même trente fois un nombre, c'est trois fois dix fois ce
+    nombre, et ainsi de suite pour les autres dizaines.
+examples:
+  en:
+    - Twenty children each have twelve pencils. Ten of the children have one hundred and twenty pencils between them, and the other ten have as many. Two times one hundred and twenty is two hundred and forty, so twenty times twelve is two hundred and forty.
+    - Thirty times twenty-one. Ten times twenty-one is two hundred and ten, and three times two hundred and ten is six hundred and thirty.
+  fr:
+    - Vingt enfants ont chacun douze crayons. Dix des enfants ont cent vingt crayons à eux tous, et les dix autres en ont autant. Deux fois cent vingt font deux cent quarante, donc vingt fois douze font deux cent quarante.
+    - Trente fois vingt et un. Dix fois vingt et un font deux cent dix, et trois fois deux cent dix font six cent trente.
+notes:
+  en:
+    - The two steps can be done in the other order, three times the number first and ten times the result. That is the order the written method uses, and it gives the same number.
+    - Uses no written digits.
+  fr:
+    - Les deux étapes peuvent se faire dans l'autre ordre, trois fois le nombre d'abord puis dix fois le résultat. C'est l'ordre que suit la méthode posée, et il donne le même nombre.
+    - N'utilise aucun chiffre écrit.
+requires:
+  - multiplying-by-ten

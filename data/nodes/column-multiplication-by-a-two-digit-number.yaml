@@ -1,0 +1,55 @@
+label:
+  en: Written multiplication by a two-digit number
+  fr: La multiplication posée par un nombre à deux chiffres
+aliases:
+  en:
+    - Long multiplication
+  fr:
+    - Multiplication posée à deux chiffres
+    - Multiplication à plusieurs lignes
+kind: strategy
+topics:
+  - multiplication
+flags:
+  - milestone
+description:
+  en: >
+    A written multiplication where the number of times has two digits is
+    done in two rows. The first row is the product by the ones digit,
+    found as in a multiplication by a one-digit number. The second row is
+    the product by the tens. A 0 is written first, in the place of the
+    ones, because this product is ten times larger, and then the number is
+    multiplied by the tens digit. A second line is drawn under them and the
+    two rows are added in columns. Their sum is the product.
+  fr: >
+    Une multiplication posée où le nombre de fois a deux chiffres se fait
+    en deux lignes. La première ligne est le produit par le chiffre des
+    unités, trouvé comme dans une multiplication par un nombre à un
+    chiffre. La seconde ligne est le produit par les dizaines. On écrit
+    d'abord un 0, à la place des unités, parce que ce produit est dix fois
+    plus grand, puis on multiplie le nombre par le chiffre des dizaines. On
+    trace un second trait et on additionne les deux lignes en colonnes.
+    Leur somme est le produit.
+examples:
+  en:
+    - To find 12 × 23, write 12 under 23. The first row is 2 × 23 = 46. For the second row, write 0 and then 1 × 23 = 23 to its left, which gives 230. Adding the two rows, 46 + 230 = 276. So 12 × 23 = 276.
+    - To find 47 × 68, write 47 under 68. The first row is 7 × 68 = 476. For the second row, write 0 and then 4 × 68 = 272 to its left, which gives 2720. Adding the two rows, 476 + 2720 = 3196. So 47 × 68 = 3196.
+    - To find 30 × 26, the first row is 0 × 26 = 0. For the second row, write 0 and then 3 × 26 = 78, which gives 780. So 30 × 26 = 780.
+  fr:
+    - Pour trouver 12 × 23, écrire 12 sous 23. La première ligne est 2 × 23 = 46. Pour la seconde ligne, écrire 0 puis 1 × 23 = 23 à sa gauche, ce qui donne 230. En additionnant les deux lignes, 46 + 230 = 276. Donc 12 × 23 = 276.
+    - Pour trouver 47 × 68, écrire 47 sous 68. La première ligne est 7 × 68 = 476. Pour la seconde ligne, écrire 0 puis 4 × 68 = 272 à sa gauche, ce qui donne 2720. En additionnant les deux lignes, 476 + 2720 = 3196. Donc 47 × 68 = 3196.
+    - Pour trouver 30 × 26, la première ligne est 0 × 26 = 0. Pour la seconde ligne, écrire 0 puis 3 × 26 = 78, ce qui donne 780. Donc 30 × 26 = 780.
+notes:
+  en:
+    - The carries of the two rows are kept apart, and those of the first row are crossed out before the second row is started. Mixing them up is a usual mistake, as is forgetting the 0 of the second row.
+    - Products stay below ten thousand, so the number being multiplied has two digits, or three when it is small.
+    - A number of times with three digits adds a third row starting with two zeros. It needs multiplying by a hundred and is not in the graph yet.
+  fr:
+    - Les retenues des deux lignes ne se mélangent pas, et on barre celles de la première ligne avant de commencer la seconde. Les confondre est une erreur habituelle, tout comme oublier le 0 de la seconde ligne.
+    - Les produits restent en dessous de dix mille. Le nombre que l'on multiplie a donc deux chiffres, ou trois quand il est petit.
+    - Un nombre de fois à trois chiffres ajoute une troisième ligne qui commence par deux zéros. Cela demande de multiplier par cent et ne figure pas encore dans le graphe.
+requires:
+  - column-multiplication-with-carrying
+  - multiplying-by-tens-and-ones-separately
+  - multiplying-by-ten-in-writing
+  - column-addition-of-large-numbers

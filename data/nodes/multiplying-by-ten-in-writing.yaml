@@ -1,0 +1,45 @@
+label:
+  en: Multiplying a written number by ten
+  fr: Multiplier par dix un nombre écrit
+aliases:
+  en:
+    - Shifting the digits
+    - Writing a zero on the right
+  fr:
+    - Décaler les chiffres
+    - Écrire un zéro à droite
+topics:
+  - multiplication
+  - writing-numbers
+description:
+  en: >
+    When a written number is multiplied by ten, each of its digits moves
+    one place to the left, since ones become tens, tens become hundreds and
+    hundreds become thousands. No ones are left, so a 0 is written in the
+    place of the ones. The product is the same digits followed by a 0.
+  fr: >
+    Quand on multiplie par dix un nombre écrit, chacun de ses chiffres se
+    décale d'un rang vers la gauche, puisque les unités deviennent des
+    dizaines, les dizaines des centaines et les centaines des milliers. Il
+    ne reste aucune unité, donc on écrit un 0 à la place des unités. Le
+    produit s'écrit avec les mêmes chiffres suivis d'un 0.
+examples:
+  en:
+    - In 23 the digit 2 counts tens and the digit 3 counts ones. In 10 × 23 the 2 counts hundreds and the 3 counts tens, so 10 × 23 = 230.
+    - 10 × 142 = 1420.
+    - 10 × 305 = 3050. The 0 of 305 moves like the other digits.
+  fr:
+    - Dans 23 le chiffre 2 compte des dizaines et le chiffre 3 des unités. Dans 10 × 23 le 2 compte des centaines et le 3 des dizaines, donc 10 × 23 = 230.
+    - 10 × 142 = 1420.
+    - 10 × 305 = 3050. Le 0 de 305 se décale comme les autres chiffres.
+notes:
+  en:
+    - Described as digits moving, with the 0 as a consequence. "Add a zero" learned as the rule itself fails later with decimal numbers.
+    - Has no kind. It is neither a way of writing multiplication nor one method among others, but what multiplying by ten looks like on written numbers.
+  fr:
+    - Décrit comme un décalage des chiffres, dont le 0 est une conséquence. « Ajouter un zéro » appris comme la règle elle-même échoue plus tard avec les nombres décimaux.
+    - Ce nœud n'a pas de nature. Ce n'est ni une façon d'écrire la multiplication ni une méthode parmi d'autres, mais ce que devient la multiplication par dix sur des nombres écrits.
+requires:
+  - multiplying-by-ten
+  - four-digit-numbers
+  - multiplication-notation

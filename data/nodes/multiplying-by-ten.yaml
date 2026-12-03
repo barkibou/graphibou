@@ -1,0 +1,44 @@
+label:
+  en: Multiplying by ten
+  fr: Multiplier par dix
+aliases:
+  en:
+    - Ten times a number
+  fr:
+    - Dix fois un nombre
+topics:
+  - multiplication
+description:
+  en: >
+    Taking a number ten times turns each of its ones into a ten, each of
+    its tens into a hundred and each of its hundreds into a thousand,
+    because ten ones are a ten, ten tens are a hundred and ten hundreds are
+    a thousand. So ten times a number with two tens and three ones is a
+    number with two hundreds and three tens.
+  fr: >
+    Prendre dix fois un nombre change chacune de ses unités en dizaine,
+    chacune de ses dizaines en centaine et chacune de ses centaines en
+    millier, parce que dix unités font une dizaine, dix dizaines une
+    centaine et dix centaines un millier. Ainsi dix fois un nombre de deux
+    dizaines et trois unités, c'est un nombre de deux centaines et trois
+    dizaines.
+examples:
+  en:
+    - Ten children each have twenty-three pencils, in two bundles of ten and three loose pencils. Each child's first bundle goes into one box of a hundred and each child's second bundle into another, and the loose pencils make three new bundles. That is two boxes and three bundles, so ten times twenty-three is two hundred and thirty.
+    - Ten times one hundred and forty-two is one thousand, four hundreds and two tens, which is one thousand four hundred and twenty.
+    - Ten times sixty is six hundred, since ten times six tens are six hundreds.
+  fr:
+    - Dix enfants ont chacun vingt-trois crayons, en deux paquets de dix et trois crayons seuls. Le premier paquet de chaque enfant va dans une boîte de cent et le second dans une autre, et les crayons seuls forment trois nouveaux paquets. Cela fait deux boîtes et trois paquets, donc dix fois vingt-trois font deux cent trente.
+    - Dix fois cent quarante-deux font un millier, quatre centaines et deux dizaines, soit mille quatre cent vingt.
+    - Dix fois soixante font six cents, puisque dix fois six dizaines font six centaines.
+notes:
+  en:
+    - Uses no written digits. What this does to the writing of a number is multiplying-by-ten-in-writing.
+    - Requires commutativity-of-multiplication because ten times three ones is read as three times ten ones, three tens.
+  fr:
+    - N'utilise aucun chiffre écrit. Ce que cela fait à l'écriture d'un nombre se trouve dans multiplying-by-ten-in-writing.
+    - Requiert commutativity-of-multiplication parce que dix fois trois unités se lit comme trois fois dix unités, soit trois dizaines.
+requires:
+  - commutativity-of-multiplication
+  - multiplying-hundreds-tens-and-ones-separately
+  - grouping-in-thousands
