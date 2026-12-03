@@ -1,0 +1,58 @@
+label:
+  en: Calculating from left to right
+  fr: Calculer de gauche à droite
+aliases:
+  en:
+    - Chain of additions and subtractions
+    - Chain of multiplications and divisions
+  fr:
+    - Suite d'additions et de soustractions
+    - Suite de multiplications et de divisions
+kind: notation
+topics:
+  - expressions
+description:
+  en: >
+    When additions and subtractions follow one another on a line, they are
+    done in the order in which they are written, from left to right. The
+    first two numbers are worked out, then the result with the next number,
+    and so on to the end of the line. The same holds for a line of
+    multiplications and divisions. The order matters as soon as the line
+    has a subtraction or a division, since starting somewhere else gives
+    another number.
+  fr: >
+    Quand des additions et des soustractions se suivent sur une ligne, on
+    les effectue dans l'ordre où elles sont écrites, de gauche à droite. On
+    calcule avec les deux premiers nombres, puis avec le résultat et le
+    nombre suivant, et ainsi de suite jusqu'au bout de la ligne. Il en va
+    de même pour une ligne de multiplications et de divisions. L'ordre
+    compte dès que la ligne contient une soustraction ou une division,
+    puisque commencer ailleurs donne un autre nombre.
+examples:
+  en:
+    - A bus carries ten passengers. Four get off, then three get on. The line 10 − 4 + 3 tells the story in order. First 10 − 4 = 6, then 6 + 3 = 9.
+    - In 10 − 4 + 3, starting with 4 + 3 = 7 would leave 10 − 7 = 3. That is the wrong number, since the three passengers get on and are not taken away.
+    - To find 12 − 5 − 2, first 12 − 5 = 7, then 7 − 2 = 5.
+    - To find 12 ÷ 2 × 3, first 12 ÷ 2 = 6, then 6 × 3 = 18.
+    - To find 24 ÷ 4 ÷ 2, first 24 ÷ 4 = 6, then 6 ÷ 2 = 3.
+  fr:
+    - Un bus transporte dix passagers. Quatre descendent, puis trois montent. La ligne 10 − 4 + 3 raconte l'histoire dans l'ordre. D'abord 10 − 4 = 6, puis 6 + 3 = 9.
+    - Dans 10 − 4 + 3, commencer par 4 + 3 = 7 laisserait 10 − 7 = 3. Ce n'est pas le bon nombre, puisque les trois passagers montent et ne sont pas retirés.
+    - Pour trouver 12 − 5 − 2, d'abord 12 − 5 = 7, puis 7 − 2 = 5.
+    - Pour trouver 12 ÷ 2 × 3, d'abord 12 ÷ 2 = 6, puis 6 × 3 = 18.
+    - Pour trouver 24 ÷ 4 ÷ 2, d'abord 24 ÷ 4 = 6, puis 6 ÷ 2 = 3.
+notes:
+  en:
+    - A rule of writing, the same as the direction of reading. A line with only additions, or only multiplications, needs no rule, since any order gives the same number, as adding-several-numbers and multiplying-several-numbers say.
+    - One node for both pairs of operations, since the rule is the same. Lines that mix an addition with a multiplication are left to multiplication-before-addition.
+  fr:
+    - Une règle d'écriture, la même que le sens de la lecture. Une ligne qui n'a que des additions, ou que des multiplications, n'a pas besoin de règle, puisque tout ordre donne le même nombre, comme le disent adding-several-numbers et multiplying-several-numbers.
+    - Un seul nœud pour les deux paires d'opérations, puisque la règle est la même. Les lignes qui mêlent une addition et une multiplication sont laissées à multiplication-before-addition.
+requires:
+  - subtraction-facts-within-twenty
+  - division-facts
+  - addition-notation
+  - subtraction-notation
+  - multiplication-notation
+  - division-notation
+  - two-digit-numbers

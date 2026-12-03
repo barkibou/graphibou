@@ -1,0 +1,60 @@
+label:
+  en: Multiplying and dividing before adding and subtracting
+  fr: Multiplier et diviser avant d'additionner et de soustraire
+aliases:
+  en:
+    - Order of operations
+    - Operator precedence
+    - BODMAS
+    - BIDMAS
+    - PEMDAS
+  fr:
+    - Priorités opératoires
+    - Priorité de la multiplication
+    - Ordre des opérations
+kind: notation
+flags:
+  - milestone
+  - leap
+topics:
+  - expressions
+description:
+  en: >
+    On a line without brackets that mixes the operations, the
+    multiplications and divisions are done first, and the additions and
+    subtractions after them. A product or a quotient inside a sum therefore
+    counts as one number. When an addition or a subtraction has to be done
+    before a multiplication, brackets say so.
+  fr: >
+    Sur une ligne sans parenthèses qui mêle les opérations, on effectue
+    d'abord les multiplications et les divisions, et ensuite les additions
+    et les soustractions. Un produit ou un quotient à l'intérieur d'une
+    somme compte donc pour un seul nombre. Quand une addition ou une
+    soustraction doit être effectuée avant une multiplication, des
+    parenthèses le disent.
+examples:
+  en:
+    - To find 2 + 3 × 4, the product comes first, 3 × 4 = 12, and then 2 + 12 = 14.
+    - One bag holds two apples and three bags hold four apples each. There are 2 + 3 × 4 apples, two and three fours, which is 14.
+    - In 2 + 3 × 4, going from left to right would give 5 × 4 = 20. That is the result of (2 + 3) × 4, another calculation, five bags of four apples.
+    - To find 10 − 6 ÷ 2, first 6 ÷ 2 = 3, and then 10 − 3 = 7.
+    - To find 2 × 3 + 2 × 4, the two products first, 6 and 8, and then 6 + 8 = 14.
+  fr:
+    - Pour trouver 2 + 3 × 4, le produit vient en premier, 3 × 4 = 12, puis 2 + 12 = 14.
+    - Un sac contient deux pommes et trois sacs contiennent quatre pommes chacun. Il y a 2 + 3 × 4 pommes, deux et trois fois quatre, soit 14.
+    - Dans 2 + 3 × 4, aller de gauche à droite donnerait 5 × 4 = 20. C'est le résultat de (2 + 3) × 4, un autre calcul, cinq sacs de quatre pommes.
+    - Pour trouver 10 − 6 ÷ 2, d'abord 6 ÷ 2 = 3, puis 10 − 3 = 7.
+    - Pour trouver 2 × 3 + 2 × 4, les deux produits d'abord, 6 et 8, puis 6 + 8 = 14.
+notes:
+  en:
+    - Until here a line of signs was calculated in the order in which it is read. Now the order of calculating is no longer the order of writing, and nothing on the line shows it. A learner who has not made this change finds 20 for 2 + 3 × 4.
+    - A convention, but not an arbitrary one. Sums of products are the most common calculations, as in the bags of apples, and the rule lets them be written without brackets.
+    - The English mnemonics put the letters in a single file, which wrongly suggests that division comes before multiplication, or addition before subtraction. Operations of the same kind are done from left to right.
+    - Many simple calculators work from left to right as the keys are pressed, and give 20 for 2 + 3 × 4.
+  fr:
+    - Jusqu'ici une ligne de signes se calculait dans l'ordre où elle se lit. Désormais l'ordre du calcul n'est plus l'ordre de l'écriture, et rien sur la ligne ne le montre. L'élève qui n'a pas fait ce changement trouve 20 pour 2 + 3 × 4.
+    - Une convention, mais qui n'est pas arbitraire. Les sommes de produits sont les calculs les plus courants, comme avec les sacs de pommes, et la règle permet de les écrire sans parenthèses.
+    - Les moyens mnémotechniques anglais rangent les lettres en une seule file, ce qui laisse croire à tort que la division passe avant la multiplication, ou l'addition avant la soustraction. Les opérations de même sorte s'effectuent de gauche à droite.
+    - Beaucoup de calculatrices simples calculent de gauche à droite à mesure que l'on appuie sur les touches, et donnent 20 pour 2 + 3 × 4.
+requires:
+  - brackets

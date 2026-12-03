@@ -1,0 +1,51 @@
+label:
+  en: Brackets
+  fr: Les parenthèses
+aliases:
+  en:
+    - Parentheses
+    - Round brackets
+  fr:
+    - Parenthèses
+kind: notation
+topics:
+  - expressions
+description:
+  en: >
+    Brackets, written ( and ), are put around a part of a calculation to
+    say that this part is worked out first. The bracket then stands for one
+    number, its result, and the rest of the line is calculated with that
+    number. Brackets make it possible to write on one line a calculation
+    that is not done from left to right.
+  fr: >
+    Les parenthèses, écrites ( et ), entourent une partie d'un calcul pour
+    dire que cette partie est effectuée en premier. La parenthèse vaut
+    alors un seul nombre, son résultat, et le reste de la ligne se calcule
+    avec ce nombre. Les parenthèses permettent d'écrire sur une seule ligne
+    un calcul qui ne se fait pas de gauche à droite.
+examples:
+  en:
+    - To find 10 − (4 + 3), the bracket comes first, 4 + 3 = 7, and then 10 − 7 = 3. Without brackets, 10 − 4 + 3 is 9.
+    - Ten birds sit on a wire. A group of four flies away, and so does a group of three. The number of birds left is 10 − (4 + 3), ten minus all those that left.
+    - To find 12 − (5 − 2), first 5 − 2 = 3, and then 12 − 3 = 9.
+    - To find 12 ÷ (2 × 3), first 2 × 3 = 6, and then 12 ÷ 6 = 2. Without brackets, 12 ÷ 2 × 3 is 18.
+    - In (10 − 4) + 3 the brackets change nothing, since 10 − 4 is done first anyway.
+  fr:
+    - Pour trouver 10 − (4 + 3), la parenthèse vient en premier, 4 + 3 = 7, puis 10 − 7 = 3. Sans parenthèses, 10 − 4 + 3 vaut 9.
+    - Dix oiseaux sont posés sur un fil. Un groupe de quatre s'envole, et un groupe de trois aussi. Le nombre d'oiseaux restants est 10 − (4 + 3), dix moins tous ceux qui sont partis.
+    - Pour trouver 12 − (5 − 2), d'abord 5 − 2 = 3, puis 12 − 3 = 9.
+    - Pour trouver 12 ÷ (2 × 3), d'abord 2 × 3 = 6, puis 12 ÷ 6 = 2. Sans parenthèses, 12 ÷ 2 × 3 vaut 18.
+    - Dans (10 − 4) + 3 les parenthèses ne changent rien, puisque 10 − 4 est de toute façon effectué en premier.
+notes:
+  en:
+    - The examples keep each line to additions and subtractions, or to multiplications and divisions, so that the only rule needed outside the brackets is calculating-from-left-to-right. Lines that mix the two kinds are in multiplication-before-addition.
+    - A bracket can hold another bracket, and the innermost one is then worked out first. No example goes that far here.
+    - That 10 − (4 + 3) is also 10 − 4 − 3 is a property of subtraction, left to a later node.
+    - Called parentheses in American English, where brackets means the square ones.
+  fr:
+    - Les exemples s'en tiennent, sur chaque ligne, aux additions et soustractions ou aux multiplications et divisions, pour que la seule règle nécessaire hors des parenthèses soit calculating-from-left-to-right. Les lignes qui mêlent les deux sortes sont dans multiplication-before-addition.
+    - Une parenthèse peut en contenir une autre, et la plus intérieure est alors effectuée en premier. Aucun exemple ne va jusque-là ici.
+    - Que 10 − (4 + 3) soit aussi 10 − 4 − 3 est une propriété de la soustraction, laissée à un nœud ultérieur.
+    - Appelées parentheses en anglais américain, où brackets désigne les crochets.
+requires:
+  - calculating-from-left-to-right
