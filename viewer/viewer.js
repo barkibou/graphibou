@@ -4,7 +4,7 @@ const TEXT = {
   en: {
     legendBefore: "Needed first", legendAfter: "Builds on it", legendStrategy: "Strategy",
     legendMilestone: "Milestone", legendLeap: "Conceptual leap", legendFluency: "Fluency", legendCulture: "Culture",
-    hint: "Select a concept to see what it requires and what builds on it.",
+    hint: "Select a concept to see what it requires and what builds on it. Double-click it to show only those.",
     aliases: "Also called", kind: "Kind", flags: "Flags", topics: "Topics", examples: "Examples", notes: "Editorial notes",
     requires: "Requires directly", requiredBy: "Directly required by",
     allBefore: "Everything needed first", none: "Nothing",
@@ -13,11 +13,13 @@ const TEXT = {
     flagNames: { milestone: "Milestone", leap: "Conceptual leap", fluency: "Fluency", culture: "Culture" },
     search: "Search a concept", noMatch: "No concept found",
     zoomOut: "Zoom out", zoomIn: "Zoom in", zoomFit: "Fit", zoomFull: "100%", zoomGroup: "Zoom",
+    focus: "Focus", focusTitle: "Show only the selected concept, what it requires and what builds on it (or double-click a concept)",
+    focusLeave: "Back to the whole graph",
   },
   fr: {
     legendBefore: "À connaître avant", legendAfter: "S'appuie dessus", legendStrategy: "Stratégie",
     legendMilestone: "Étape clé", legendLeap: "Saut conceptuel", legendFluency: "Automatisme", legendCulture: "Culture",
-    hint: "Sélectionnez une notion pour voir ce qu'elle requiert et ce qui s'appuie dessus.",
+    hint: "Sélectionnez une notion pour voir ce qu'elle requiert et ce qui s'appuie dessus. Double-cliquez dessus pour n'afficher que celles-là.",
     aliases: "Aussi appelé", kind: "Nature", flags: "Repères", topics: "Thèmes", examples: "Exemples", notes: "Notes éditoriales",
     requires: "Requiert directement", requiredBy: "Directement requis par",
     allBefore: "Tout ce qu'il faut connaître avant", none: "Rien",
@@ -26,15 +28,24 @@ const TEXT = {
     flagNames: { milestone: "Étape clé", leap: "Saut conceptuel", fluency: "Automatisme", culture: "Culture" },
     search: "Chercher une notion", noMatch: "Aucune notion trouvée",
     zoomOut: "Dézoomer", zoomIn: "Zoomer", zoomFit: "Tout voir", zoomFull: "100 %", zoomGroup: "Zoom",
+    focus: "Vue ciblée", focusTitle: "N'afficher que la notion sélectionnée, ce qu'elle requiert et ce qui s'appuie dessus (ou double-cliquer sur une notion)",
+    focusLeave: "Revenir au graphe entier",
   },
 };
 
-const NODE_W = 190, NODE_H = 58, GAP_X = 28, GAP_Y = 64;
+// Two edges that run side by side need less room between them than two nodes.
+const NODE_W = 160, NODE_H = 86, GAP_X = 24, GAP_Y = 64, GAP_EDGES = 12;
 
 let lang = (navigator.language || "").toLowerCase().startsWith("en") ? "en" : "fr";
 let selected = null;
+// The node the drawing is focused on, if any: only that node, what it requires
+// and what builds on it are then drawn. Only the Focus button and a double
+// click set it, so that selecting nodes never moves them.
+let focused = null;
 // The graph as seen in the current language (see buildView).
 let ids = [], requires = {}, requiredBy = {};
+// The part of it that is drawn (see shownGraph).
+let shown = [], shownRequires = {};
 
 // Everything reachable from `start` by following `next` (not including start).
 function reach(start, next) {
@@ -78,29 +89,38 @@ function buildView() {
   for (const id of ids) for (const req of requires[id]) requiredBy[req].push(id);
 }
 
+// The nodes to draw, and for each the nodes it requires among them: the whole
+// graph, or the focused node with everything before and after it.
+function shownGraph() {
+  if (!focused) return { list: ids, links: requires };
+  const family = new Set([focused, ...ancestors(focused), ...descendants(focused)]);
+  const list = ids.filter((id) => family.has(id));
+  return { list, links: Object.fromEntries(list.map((id) => [id, requires[id].filter((req) => family.has(req))])) };
+}
+
 // Layered layout. A node sits one row below its deepest prerequisite. An edge
 // that spans several rows gets an invisible waypoint in each row it crosses,
 // so that it is given room between the nodes instead of passing behind them.
 // Rows are then ordered to reduce crossings, and nodes and waypoints are placed
 // as close as possible to the ones they are linked to.
-function layout() {
+function layout(list, links) {
   const depth = {};
   const depthOf = (id) => {
     if (!(id in depth)) {
       depth[id] = 0; // guards against cycles
-      depth[id] = requires[id].length ? 1 + Math.max(...requires[id].map(depthOf)) : 0;
+      depth[id] = links[id].length ? 1 + Math.max(...links[id].map(depthOf)) : 0;
     }
     return depth[id];
   };
 
   // Items are nodes (with an id and a width) and waypoints (no id, no width).
   const rows = [], item = {}, routes = {};
-  for (const id of ids) {
+  for (const id of list) {
     item[id] = { id, w: NODE_W, up: [], down: [] };
     (rows[depthOf(id)] ??= []).push(item[id]);
   }
-  for (const id of ids) {
-    for (const req of requires[id]) {
+  for (const id of list) {
+    for (const req of links[id]) {
       const via = [];
       let prev = item[req];
       for (let d = depth[req] + 1; d < depth[id]; d++) {
@@ -122,10 +142,10 @@ function layout() {
   const crossings = () => {
     let count = 0;
     for (const row of rows) {
-      const links = row.flatMap((it) => it.up.map((above) => [above.rank, it.rank]));
-      for (let i = 0; i < links.length; i++) {
-        for (let j = i + 1; j < links.length; j++) {
-          if ((links[i][0] - links[j][0]) * (links[i][1] - links[j][1]) < 0) count++;
+      const pairs = row.flatMap((it) => it.up.map((above) => [above.rank, it.rank]));
+      for (let i = 0; i < pairs.length; i++) {
+        for (let j = i + 1; j < pairs.length; j++) {
+          if ((pairs[i][0] - pairs[j][0]) * (pairs[i][1] - pairs[j][1]) < 0) count++;
         }
       }
     }
@@ -152,7 +172,7 @@ function layout() {
   // Horizontal positions (x is the centre of an item). `fit` moves the items
   // of a row as close as possible to where they want to be, without changing
   // their order or letting them overlap.
-  const apart = (a, b) => (a.w + b.w) / 2 + GAP_X;
+  const apart = (a, b) => (a.w + b.w) / 2 + (a.w || b.w ? GAP_X : GAP_EDGES);
   const fit = (row, wanted) => {
     const blocks = [];
     let offset = 0;
@@ -216,19 +236,31 @@ function el(tag, props = {}, children = []) {
   return node;
 }
 
+// A layout is worked out once for each graph that gets drawn.
+const layouts = new Map();
+let drawn = null;
+
+// Draws the graph to show, and says whether it differs from the one in place.
 function draw() {
+  const graph = shownGraph();
+  const key = lang + " " + (focused ?? "");
+  if (key === drawn) return false;
+  drawn = key;
+  shown = graph.list;
+  shownRequires = graph.links;
   Object.values(nodeEls).forEach((button) => button.remove());
   svg.replaceChildren();
   nodeEls = {};
   edgeEls = [];
-  const { pos, routes, width, height } = layout();
+  if (!layouts.has(key)) layouts.set(key, layout(shown, shownRequires));
+  const { pos, routes, width, height } = layouts.get(key);
   size = { width, height };
   canvas.style.width = width + "px";
   canvas.style.height = height + "px";
   svg.setAttribute("width", width);
   svg.setAttribute("height", height);
-  for (const id of ids) {
-    for (const req of requires[id]) {
+  for (const id of shown) {
+    for (const req of shownRequires[id]) {
       // From the bottom of the prerequisite, straight down through each
       // waypoint's row, to the top of the node.
       const stops = [[pos[req].x + NODE_W / 2, pos[req].y + NODE_H]];
@@ -253,9 +285,11 @@ function draw() {
       left: pos[id].x + "px", top: pos[id].y + "px", width: NODE_W + "px", height: NODE_H + "px",
     });
     button.addEventListener("click", (event) => { event.stopPropagation(); select(id); });
+    button.addEventListener("dblclick", (event) => { event.stopPropagation(); focusOn(focused === id ? null : id); });
     canvas.append(button);
     nodeEls[id] = button;
   }
+  return true;
 }
 
 function linkList(list, cls) {
@@ -281,11 +315,15 @@ function render() {
   zoomInButton.setAttribute("aria-label", t.zoomIn);
   zoomOutButton.parentElement.setAttribute("aria-label", t.zoomGroup);
   showZoom();
+  focusButton.textContent = t.focus;
+  focusButton.title = focused ? t.focusLeave : t.focusTitle;
+  focusButton.setAttribute("aria-pressed", focused !== null);
+  focusButton.disabled = !focused && !selected;
 
   const before = selected ? ancestors(selected) : new Set();
   const after = selected ? descendants(selected) : new Set();
   const state = (id) => id === selected ? "selected" : before.has(id) ? "before" : after.has(id) ? "after" : selected ? "dim" : "";
-  for (const id of ids) {
+  for (const id of shown) {
     const badges = (NODES[id].flags ?? []).map((flag) => el("span", { className: "badge flag-" + flag, title: t.flagNames[flag] ?? flag }));
     nodeEls[id].replaceChildren(NODES[id].label[lang], el("span", { className: "badges" }, badges));
     nodeEls[id].className = "node " + state(id) + (NODES[id].kind ? " kind-" + NODES[id].kind : "");
@@ -336,12 +374,27 @@ function render() {
 // Selecting a node records it in the address (#node-id), so that a selection
 // can be shared as a link and the back button returns to the previous one.
 function select(id, record = true) {
+  const previous = selected;
   selected = id;
   if (record && decodeURIComponent(location.hash.slice(1)) !== (id ?? "")) {
     history.pushState(null, "", id ? "#" + id : location.pathname + location.search);
   }
+  // A node that the focused drawing does not hold brings the whole graph back.
+  if (focused && (!ids.includes(focused) || (id && !shown.includes(id)))) focused = null;
+  // A new drawing is brought to a scale that fits, and centred on the node
+  // that is selected or was just left.
+  const redrawn = draw();
+  if (redrawn) setZoom(zoom);
   render();
-  if (id) nodeEls[id].scrollIntoView({ block: "nearest", inline: "nearest" });
+  const where = redrawn ? "center" : "nearest";
+  (nodeEls[id] ?? (redrawn ? nodeEls[previous] : null))?.scrollIntoView({ block: where, inline: where });
+}
+
+// Focuses the drawing on a node, or goes back to the whole graph (null). The
+// selection stays; a node that gets the focus is selected as well.
+function focusOn(id) {
+  focused = id;
+  select(id ?? selected, id !== null && id !== selected);
 }
 
 function selectFromAddress() {
@@ -431,6 +484,7 @@ const scroller = document.getElementById("scroll");
 const zoomOutButton = document.getElementById("zoom-out");
 const zoomInButton = document.getElementById("zoom-in");
 const zoomFitButton = document.getElementById("zoom-fit");
+const focusButton = document.getElementById("focus");
 const ZOOM_MAX = 1, ZOOM_STEP = 1.25;
 let zoom = 1;
 
@@ -491,15 +545,20 @@ scroller.addEventListener("wheel", (event) => {
 document.querySelectorAll(".lang button").forEach((b) => b.addEventListener("click", () => {
   lang = b.dataset.lang;
   buildView();
-  draw();
-  setZoom(zoom); // the graph is not the same size in both languages
+  // Redraws, since the graph is not the same in both languages.
   select(selected && ids.includes(selected) ? selected : null);
 }));
+focusButton.addEventListener("click", () => focusOn(focused ? null : selected));
 document.getElementById("scroll").addEventListener("click", () => select(null));
-document.addEventListener("keydown", (event) => { if (event.key === "Escape") select(null); });
+// A double click on the background leaves the focused drawing.
+document.getElementById("scroll").addEventListener("dblclick", () => { if (focused) focusOn(null); });
+// Escape clears the selection, and with nothing selected leaves the focused drawing.
+document.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape") return;
+  if (selected) select(null);
+  else if (focused) focusOn(null);
+});
 window.addEventListener("popstate", selectFromAddress);
 
 buildView();
-draw();
 selectFromAddress();
-setZoom(1);
