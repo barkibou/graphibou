@@ -1,0 +1,56 @@
+label:
+  en: Fractions of a whole
+  fr: Les fractions d'une unité
+aliases:
+  en:
+    - Fractions
+    - Half, third, quarter
+    - Half, third, fourth
+    - Parts of a whole
+  fr:
+    - Fractions
+    - Demi, tiers, quart
+    - Moitié d'un objet
+    - Parts égales d'une unité
+topics:
+  - fractions
+flags:
+  - milestone
+  - leap
+description:
+  en: >
+    Cutting one whole, such as a strip of paper or a cake, into equal parts,
+    and taking one or several of them. When the whole is cut into two equal
+    parts, each part is a half; into three, a third; into four, a quarter;
+    into five, a fifth, and so on. Taking three of the four equal parts gives
+    three quarters of the whole. The parts must all be the same size: cutting
+    a strip into four unequal pieces does not make quarters.
+  fr: >
+    Partager une unité, comme une bande de papier ou un gâteau, en parts
+    égales, et en prendre une ou plusieurs. Quand l'unité est partagée en
+    deux parts égales, chaque part est un demi ; en trois, un tiers ; en
+    quatre, un quart ; en cinq, un cinquième, et ainsi de suite. Prendre
+    trois des quatre parts égales donne trois quarts de l'unité. Les parts
+    doivent toutes avoir la même taille : couper une bande en quatre morceaux
+    inégaux ne fait pas des quarts.
+examples:
+  en:
+    - A strip of paper is folded in two so that both parts have the same length. Each part is one half of the strip.
+    - A strip is cut into four equal parts and three of them are shaded. The shaded part is three quarters of the strip.
+    - A cake is cut into three equal slices. One slice is one third of the cake, and two slices are two thirds.
+  fr:
+    - Une bande de papier est pliée en deux de sorte que les deux parts aient la même longueur. Chaque part est la moitié de la bande, un demi.
+    - Une bande est coupée en quatre parts égales et trois d'entre elles sont coloriées. La partie coloriée représente trois quarts de la bande.
+    - Un gâteau est coupé en trois parts égales. Une part est un tiers du gâteau, et deux parts sont deux tiers.
+notes:
+  en:
+    - "A number stops counting only whole objects and now names a part of a single object. It takes two counts to say it: how many equal parts make the whole, and how many of those parts are taken."
+    - Introduced as parts of a single whole, before division. Seeing a fraction as a quotient or as a point on a number line comes in later nodes.
+    - Uses no written signs. Writing fractions with a bar is fraction-notation.
+  fr:
+    - "Un nombre cesse de ne compter que des objets entiers pour désigner une partie d'un seul objet. Il faut deux nombres pour le dire : en combien de parts égales l'unité est partagée, et combien de ces parts on prend."
+    - Introduit comme parts d'une seule unité, avant la division. Voir une fraction comme un quotient ou comme un point sur une droite graduée vient dans des nœuds ultérieurs.
+    - N'utilise aucun signe écrit. L'écriture avec une barre de fraction se trouve dans fraction-notation.
+requires:
+  - counting-objects
+  - comparing-lengths

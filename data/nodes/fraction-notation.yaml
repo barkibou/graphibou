@@ -1,0 +1,46 @@
+label:
+  en: Writing a fraction
+  fr: Écrire une fraction
+aliases:
+  en:
+    - Fraction bar
+    - Numerator and denominator
+  fr:
+    - Barre de fraction
+    - Numérateur et dénominateur
+kind: notation
+topics:
+  - fractions
+  - writing-numbers
+description:
+  en: >
+    Writing a fraction with two numbers separated by a horizontal bar,
+    written with a slash in plain text, such as 3/4. The number under the
+    bar (written after the slash here), called the denominator, says into
+    how many equal parts the whole is cut. The number above the bar (written
+    before the slash here), called the numerator, says how many of those
+    parts are taken.
+  fr: >
+    Écrire une fraction avec deux nombres séparés par une barre horizontale,
+    notée par une barre oblique en texte courant, comme 3/4. Le nombre sous
+    la barre (écrit après la barre oblique ici), appelé le dénominateur, dit
+    en combien de parts égales l'unité est partagée. Le nombre au-dessus de
+    la barre (écrit avant la barre oblique ici), appelé le numérateur, dit
+    combien de ces parts on prend.
+examples:
+  en:
+    - Three quarters is written 3/4. The denominator 4 says the whole is cut into four equal parts, and the numerator 3 says three of them are taken.
+    - Reading 1/2 aloud as "one half" and 2/3 as "two thirds".
+    - One fifth is written 1/5, and two fifths is written 2/5.
+  fr:
+    - Trois quarts s'écrit 3/4. Le dénominateur 4 dit que l'unité est partagée en quatre parts égales, et le numérateur 3 dit qu'on en prend trois.
+    - Lire 1/2 à voix haute en disant « un demi » et 2/3 en disant « deux tiers ».
+    - Un cinquième s'écrit 1/5, et deux cinquièmes s'écrit 2/5.
+notes:
+  en:
+    - Keeps to single digits so that this node does not require two-digit-numbers.
+  fr:
+    - S'en tient aux nombres à un chiffre pour que ce nœud ne requière pas two-digit-numbers.
+requires:
+  - fractions
+  - digits

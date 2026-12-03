@@ -1,0 +1,44 @@
+label:
+  en: Tenths and hundredths
+  fr: Les dixièmes et les centièmes
+aliases:
+  en:
+    - Decimal fractions
+  fr:
+    - Fractions décimales
+topics:
+  - fractions
+description:
+  en: >
+    Cutting one whole into ten equal parts gives tenths, so ten tenths make
+    one whole. Cutting each tenth into ten equal parts cuts the whole into
+    one hundred equal parts, called hundredths, so ten hundredths make one
+    tenth and one hundred hundredths make one whole. The same grouping by ten
+    that builds tens and hundreds now goes the other way, into parts smaller
+    than one.
+  fr: >
+    Partager une unité en dix parts égales donne des dixièmes, donc dix
+    dixièmes font une unité. Partager chaque dixième en dix parts égales
+    partage l'unité en cent parts égales, appelées centièmes, donc dix
+    centièmes font un dixième et cent centièmes font une unité. Le même
+    groupement par dix qui forme les dizaines et les centaines va maintenant
+    dans l'autre sens, vers des parts plus petites que un.
+examples:
+  en:
+    - A strip is cut into ten equal parts. Three parts are three tenths of the strip, and ten parts make the whole strip again.
+    - Twelve tenths make one whole (ten tenths) and two tenths more.
+    - Twenty-five hundredths are two tenths (twenty hundredths) and five hundredths more.
+  fr:
+    - Une bande est coupée en dix parts égales. Trois parts sont trois dixièmes de la bande, et dix parts redonnent toute la bande.
+    - Douze dixièmes font une unité (dix dixièmes) et deux dixièmes en plus.
+    - Vingt-cinq centièmes font deux dixièmes (vingt centièmes) et cinq centièmes en plus.
+notes:
+  en:
+    - Bridges fractions and base-ten grouping, and is the direct basis for decimal notation.
+    - Kept free of written signs, like grouping-in-tens and grouping-in-hundreds.
+  fr:
+    - Fait le lien entre les fractions et le groupement par dix, et sert de base directe à l'écriture décimale.
+    - N'utilise aucun signe écrit, comme grouping-in-tens et grouping-in-hundreds.
+requires:
+  - fractions-greater-than-one
+  - grouping-in-hundreds

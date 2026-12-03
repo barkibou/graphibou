@@ -1,0 +1,48 @@
+label:
+  en: Fractions equal to or greater than one
+  fr: Les fractions égales ou supérieures à un
+aliases:
+  en:
+    - Fractions greater than one
+    - Improper fractions
+  fr:
+    - Fractions plus grandes que un
+    - Fractions supérieures à l'unité
+topics:
+  - fractions
+flags:
+  - leap
+description:
+  en: >
+    Taking all the equal parts of a whole gives one whole back: four quarters
+    make one, and three thirds make one. One can also keep taking parts of
+    the same size from a second whole, so a fraction can be larger than one.
+    Five quarters is one whole and one quarter more, and seven thirds is two
+    wholes and one third more.
+  fr: >
+    Prendre toutes les parts égales d'une unité redonne une unité entière :
+    quatre quarts font un, et trois tiers font un. On peut aussi continuer à
+    prendre des parts de même taille dans une seconde unité, de sorte qu'une
+    fraction peut être plus grande que un. Cinq quarts, c'est une unité et
+    encore un quart, et sept tiers, ce sont deux unités et encore un tiers.
+examples:
+  en:
+    - Four quarters of a strip make one whole strip.
+    - Five quarters of a cake are one whole cake and one quarter of a second cake.
+    - Seven thirds make two wholes (six thirds) and one third left over.
+  fr:
+    - Quatre quarts d'une bande font une bande entière.
+    - Cinq quarts de gâteau représentent un gâteau entier et un quart d'un second gâteau.
+    - Sept tiers font deux unités (six tiers) et un tiers en plus.
+notes:
+  en:
+    - A fraction stops being only a piece broken off one object and becomes a number that can be equal to or larger than one. A learner who still thinks of a fraction only as part of a single cake rejects five quarters as impossible.
+    - Requires making-equal-groups because turning parts into wholes (such as seven thirds into two wholes and one third) is putting the parts into groups of the size of one whole.
+    - Kept free of written signs.
+  fr:
+    - Une fraction cesse d'être seulement un morceau pris dans un objet pour devenir un nombre qui peut être égal ou supérieur à un. Un élève qui ne voit une fraction que comme une part d'un seul gâteau refuse cinq quarts comme impossible.
+    - Requiert making-equal-groups parce que regrouper des parts en unités entières (comme sept tiers en deux unités et un tiers) revient à faire des paquets de la taille d'une unité.
+    - N'utilise aucun signe écrit.
+requires:
+  - fractions
+  - making-equal-groups
