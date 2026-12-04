@@ -1,0 +1,45 @@
+label:
+  en: Adding in a convenient order
+  fr: Additionner dans un ordre commode
+aliases:
+  en:
+    - Looking for tens when adding
+    - Regrouping the numbers of a sum
+  fr:
+    - Regrouper les termes d'une somme
+    - Chercher les compléments à dix
+kind: strategy
+topics:
+  - addition
+description:
+  en: >
+    A way to add several numbers more easily. Since the order of the
+    numbers does not change a sum, two numbers that go well together are
+    added first, most often two numbers that make ten. The numbers that are
+    left are then added to the result.
+  fr: >
+    Une façon d'additionner plusieurs nombres plus facilement. Comme
+    l'ordre des nombres ne change pas une somme, on additionne d'abord deux
+    nombres qui vont bien ensemble, le plus souvent deux nombres qui font
+    dix. Les nombres qui restent sont ensuite ajoutés au résultat.
+examples:
+  en:
+    - Three plus eight plus seven. Three and seven make ten, and ten and eight make eighteen.
+    - Six plus five plus four. Six and four make ten, and ten and five make fifteen.
+    - Two plus nine plus one plus eight. Two and eight make ten, nine and one make ten, and ten and ten make twenty.
+  fr:
+    - Trois plus huit plus sept. Trois et sept font dix, et dix et huit font dix-huit.
+    - Six plus cinq plus quatre. Six et quatre font dix, et dix et cinq font quinze.
+    - Deux plus neuf plus un plus huit. Deux et huit font dix, neuf et un font dix, et dix et dix font vingt.
+notes:
+  en:
+    - A strategy, since adding the numbers in the order they come, as in adding-several-numbers, gives the same sum.
+    - Free of signs, so that it can be reached early. The same search for round numbers serves later with tens and hundreds.
+  fr:
+    - C'est une stratégie, puisque additionner les nombres dans l'ordre où ils viennent, comme dans adding-several-numbers, donne la même somme.
+    - Sans signes, pour être accessible tôt. La même recherche de nombres ronds sert plus tard avec les dizaines et les centaines.
+requires:
+  - adding-several-numbers
+  - commutativity-of-addition
+  - number-bonds-to-ten
+  - teens-as-ten-and-some

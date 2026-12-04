@@ -1,0 +1,52 @@
+label:
+  en: Rises and falls in per cent
+  fr: Les hausses et les baisses en pourcentage
+aliases:
+  en:
+    - Percentage increase and decrease
+    - Percentage change
+  fr:
+    - Augmentation et réduction en pourcentage
+    - Pourcentage d'évolution
+flags:
+  - milestone
+topics:
+  - proportionality
+  - decimals
+description:
+  en: >
+    A rise of so many per cent adds that percentage of a quantity to the
+    quantity itself, and a fall takes it away. The percentage is always
+    taken of the quantity before the change. A rise or a fall is also one
+    multiplication. A rise of 20% leaves 120% of the quantity, which is a
+    multiplication by 1.2, and a fall of 20% leaves 80% of it, which is a
+    multiplication by 0.8.
+  fr: >
+    Une hausse de tant pour cent ajoute ce pourcentage d'une quantité à la
+    quantité elle-même, et une baisse le retire. Le pourcentage est
+    toujours pris sur la quantité d'avant le changement. Une hausse ou une
+    baisse est aussi une seule multiplication. Une hausse de 20 % laisse
+    120 % de la quantité, ce qui est une multiplication par 1,2, et une
+    baisse de 20 % en laisse 80 %, ce qui est une multiplication par 0,8.
+examples:
+  en:
+    - A club of 50 members grows by 20%. 20% of 50 is 10, so it now has 60 members. In one step, 1.2 × 50 = 60.
+    - A class of 40 pupils falls by 25%. 25% of 40 is 10, so 30 pupils are left. In one step, 0.75 × 40 = 30.
+    - A rise of 100% doubles a quantity, since it adds the whole quantity to itself.
+    - A team has 100 points. A rise of 10% brings it to 110. A fall of 10% then takes away 11 points, not 10, and leaves 99. A rise and a fall of the same percentage do not cancel.
+  fr:
+    - Un club de 50 membres augmente de 20 %. 20 % de 50, c'est 10, donc il a maintenant 60 membres. En une étape, 1,2 × 50 = 60.
+    - Une classe de 40 élèves baisse de 25 %. 25 % de 40, c'est 10, donc il reste 30 élèves. En une étape, 0,75 × 40 = 30.
+    - Une hausse de 100 % double une quantité, puisqu'elle ajoute la quantité entière à elle-même.
+    - Une équipe a 100 points. Une hausse de 10 % l'amène à 110. Une baisse de 10 % retire ensuite 11 points, et non 10, et laisse 99. Une hausse et une baisse du même pourcentage ne s'annulent pas.
+notes:
+  en:
+    - The last example is the trap of the node. A percentage is always a percentage of something, and after the rise that something has changed.
+    - Finding the percentage of a change from the values before and after, and going back to the value before a change, are not covered.
+    - Prices are the usual setting for this. They are left out because money has no node in this graph.
+  fr:
+    - Le dernier exemple est le piège de ce nœud. Un pourcentage est toujours un pourcentage de quelque chose, et après la hausse ce quelque chose a changé.
+    - Trouver le pourcentage d'un changement à partir des valeurs d'avant et d'après, et revenir à la valeur d'avant un changement, ne sont pas traités.
+    - Les prix sont le cadre habituel de ce sujet. Ils sont laissés de côté parce que la monnaie n'a pas de nœud dans ce graphe.
+requires:
+  - percentage-as-a-multiplier

@@ -1,0 +1,43 @@
+label:
+  en: The sign of a product of several numbers
+  fr: Le signe d'un produit de plusieurs nombres
+aliases:
+  en:
+    - Counting the negative factors
+  fr:
+    - Compter les facteurs négatifs
+topics:
+  - negative-numbers
+  - multiplication
+description:
+  en: >
+    In a product of several numbers, the negative numbers can be paired,
+    and each pair gives a positive product. So the sign depends only on how
+    many negative numbers there are. When their count is even, the product
+    is positive. When it is odd, the product is negative.
+  fr: >
+    Dans un produit de plusieurs nombres, les nombres négatifs peuvent être
+    regroupés par deux, et chaque paire donne un produit positif. Le signe
+    ne dépend donc que du nombre de facteurs négatifs. Quand ils sont en
+    nombre pair, le produit est positif. Quand ils sont en nombre impair,
+    le produit est négatif.
+examples:
+  en:
+    - (−2) × (−3) × (−2) has three negative numbers, so it is negative. 2 × 3 × 2 = 12, so the product is −12.
+    - (−2) × 3 × (−5) has two negative numbers, so it is positive, and the product is 30.
+    - (−2) × (−2) × (−2) × (−2) has four negative numbers, so it is positive, and the product is 16.
+    - 4 × (−5) × 2 has one negative number, so it is negative, and the product is −40.
+  fr:
+    - (−2) × (−3) × (−2) a trois nombres négatifs, donc il est négatif. 2 × 3 × 2 = 12, donc le produit est −12.
+    - (−2) × 3 × (−5) a deux nombres négatifs, donc il est positif, et le produit est 30.
+    - (−2) × (−2) × (−2) × (−2) a quatre nombres négatifs, donc il est positif, et le produit est 16.
+    - 4 × (−5) × 2 a un seul nombre négatif, donc il est négatif, et le produit est −40.
+notes:
+  en:
+    - The third example is a power of a negative number. Such a power is positive when the exponent is even and negative when it is odd, which is not written with an exponent here.
+  fr:
+    - Le troisième exemple est une puissance d'un nombre négatif. Une telle puissance est positive quand l'exposant est pair et négative quand il est impair, ce qui n'est pas écrit ici avec un exposant.
+requires:
+  - sign-of-a-product
+  - multiplying-several-numbers
+  - even-and-odd-numbers

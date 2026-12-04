@@ -1,0 +1,51 @@
+label:
+  en: Reordering additions and subtractions
+  fr: Réordonner une suite d'additions et de soustractions
+aliases:
+  en:
+    - Algebraic sum
+    - Each number travels with its sign
+  fr:
+    - Somme algébrique
+    - Chaque nombre se déplace avec son signe
+topics:
+  - negative-numbers
+  - expressions
+description:
+  en: >
+    Since subtracting a number is adding its opposite, a line of additions
+    and subtractions is a sum of positive and negative numbers. The numbers
+    of a sum can be taken in any order, so each number of the line can be
+    moved, as long as the sign in front of it moves with it. The numbers
+    that are added can then be gathered on one side and those that are
+    subtracted on the other.
+  fr: >
+    Puisque soustraire un nombre, c'est ajouter son opposé, une ligne
+    d'additions et de soustractions est une somme de nombres positifs et
+    négatifs. Les nombres d'une somme peuvent être pris dans n'importe quel
+    ordre, donc chaque nombre de la ligne peut être déplacé, à condition
+    que le signe placé devant lui se déplace avec lui. On peut alors
+    regrouper d'un côté les nombres ajoutés et de l'autre les nombres
+    soustraits.
+examples:
+  en:
+    - 5 − 8 + 3 − 2 is the sum 5 + (−8) + 3 + (−2).
+    - Moving each number with its sign, 5 − 8 + 3 − 2 is 5 + 3 − 8 − 2. The numbers added make 8 and those subtracted make 10, so the result is 8 − 10 = −2.
+    - From left to right the same line gives −3, then 0, then −2.
+    - To find 7 − 9 + 3, it is easier to write 7 + 3 − 9, which is 10 − 9 = 1.
+    - In 6 − 4 + 1 the 4 cannot be swapped with the 6 on its own. 4 − 6 + 1 is another calculation. With its sign it can, since −4 + 6 + 1 is 3 as well.
+  fr:
+    - 5 − 8 + 3 − 2 est la somme 5 + (−8) + 3 + (−2).
+    - En déplaçant chaque nombre avec son signe, 5 − 8 + 3 − 2 vaut 5 + 3 − 8 − 2. Les nombres ajoutés font 8 et les nombres soustraits font 10, donc le résultat est 8 − 10 = −2.
+    - De gauche à droite, la même ligne donne −3, puis 0, puis −2.
+    - Pour trouver 7 − 9 + 3, il est plus facile d'écrire 7 + 3 − 9, soit 10 − 9 = 1.
+    - Dans 6 − 4 + 1, le 4 ne peut pas être échangé seul avec le 6. 4 − 6 + 1 est un autre calcul. Avec son signe, il le peut, puisque −4 + 6 + 1 vaut aussi 3.
+notes:
+  en:
+    - With this the sign − in front of a number is read in one way only, as part of the number, whether it stood for a subtraction or for a negative number. It is the reading that expressions with letters rely on.
+    - It does not undo calculating-from-left-to-right. That rule still gives the result, and this node says which changes leave the result the same.
+  fr:
+    - Avec cela, le signe − placé devant un nombre se lit d'une seule façon, comme une partie du nombre, qu'il ait désigné une soustraction ou un nombre négatif. C'est la lecture sur laquelle reposent les expressions avec des lettres.
+    - Cela n'annule pas calculating-from-left-to-right. Cette règle donne toujours le résultat, et ce nœud dit quels changements laissent le résultat inchangé.
+requires:
+  - subtracting-a-negative-number

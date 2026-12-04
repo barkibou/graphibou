@@ -27,8 +27,8 @@ examples:
     - Deux plus deux plus deux. Deux plus deux font quatre, et quatre plus deux font six.
 notes:
   en:
-    - Says nothing about choosing which numbers to add first. Adding in a convenient order, such as pairing two numbers that make ten, is a strategy for a later node.
+    - Says nothing about choosing which numbers to add first. Adding in a convenient order, such as pairing two numbers that make ten, is the strategy in adding-in-a-convenient-order.
   fr:
-    - Ne dit rien du choix des nombres à additionner en premier. Additionner dans un ordre commode, par exemple en rapprochant deux nombres qui font dix, est une stratégie pour un nœud ultérieur.
+    - Ne dit rien du choix des nombres à additionner en premier. Additionner dans un ordre commode, par exemple en rapprochant deux nombres qui font dix, est la stratégie de adding-in-a-convenient-order.
 requires:
   - addition

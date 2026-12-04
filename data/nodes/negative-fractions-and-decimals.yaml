@@ -1,0 +1,57 @@
+label:
+  en: Negative fractions and negative decimal numbers
+  fr: Les fractions et les nombres décimaux négatifs
+aliases:
+  en:
+    - Negative decimals
+    - Negative fractions
+    - Rational numbers
+  fr:
+    - Décimaux relatifs
+    - Nombres rationnels
+topics:
+  - negative-numbers
+  - fractions
+  - decimals
+description:
+  en: >
+    The number line holds fractions and decimal numbers on the left of
+    zero as it does on the right. Each of them is the opposite of a
+    positive one and is written with the sign − in front. They are
+    compared, added, subtracted, multiplied and divided by the same rules
+    as the negative whole numbers.
+  fr: >
+    La droite graduée porte des fractions et des nombres décimaux à gauche
+    de zéro comme elle en porte à droite. Chacun est l'opposé d'un nombre
+    positif et s'écrit avec le signe − devant. On les compare, on les
+    additionne, on les soustrait, on les multiplie et on les divise selon
+    les mêmes règles que les nombres entiers négatifs.
+examples:
+  en:
+    - −0.5 is the opposite of 0.5. It sits halfway between −1 and 0.
+    - −2.5 sits between −3 and −2. It is smaller than −2, since it is further to the left.
+    - A thermometer shows −1.5 degrees, between −2 and −1.
+    - −1/2 and −0.5 are the same number, as 1/2 and 0.5 are.
+    - (−1) ÷ 2 = −0.5. A division of negative numbers that does not come out exactly gives a negative decimal number or a negative fraction.
+    - −0.5 + 1 = 0.5, a move of one unit to the right that passes zero.
+  fr:
+    - −0,5 est l'opposé de 0,5. Il se place à mi-chemin entre −1 et 0.
+    - −2,5 se place entre −3 et −2. Il est plus petit que −2, puisqu'il est plus à gauche.
+    - Un thermomètre indique −1,5 degré, entre −2 et −1.
+    - −1/2 et −0,5 sont le même nombre, comme 1/2 et 0,5.
+    - (−1) ÷ 2 = −0,5. Une division de nombres négatifs qui ne tombe pas juste donne un nombre décimal négatif ou une fraction négative.
+    - −0,5 + 1 = 0,5, un déplacement d'une unité vers la droite qui passe par zéro.
+notes:
+  en:
+    - Nothing new happens here. The two extensions of the whole numbers, below zero and between the marks, were made separately and are only put together.
+    - The trap is on the number line. −2.5 is to the left of −2, where a learner who reads "two and a bit" places it to the right.
+    - A negative fraction is written with the sign in front of the whole fraction. The same number can be written with the sign on the numerator, which is not shown here.
+  fr:
+    - Rien de nouveau ne se passe ici. Les deux extensions des nombres entiers, en dessous de zéro et entre les repères, ont été faites séparément et sont seulement réunies.
+    - Le piège est sur la droite graduée. −2,5 est à gauche de −2, là où l'élève qui lit « deux et quelque chose » le place à droite.
+    - Une fraction négative s'écrit avec le signe devant toute la fraction. Le même nombre peut s'écrire avec le signe au numérateur, ce qui n'est pas montré ici.
+requires:
+  - comparing-negative-numbers
+  - dividing-negative-numbers
+  - decimals-on-a-number-line
+  - simple-fractions-as-decimals

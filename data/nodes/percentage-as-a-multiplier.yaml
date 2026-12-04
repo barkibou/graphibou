@@ -36,10 +36,10 @@ examples:
 notes:
   en:
     - With this, any percentage of any number is one multiplication, 30% of 45 being 0.3 × 45, worked out with a written multiplication. The examples keep to products found in the head.
-    - The last example goes above a hundred per cent. As a multiplier a percentage has no upper limit, and a rise of fifty per cent is a multiplication by 1.5. Rises and falls are not covered here.
+    - The last example goes above a hundred per cent. As a multiplier a percentage has no upper limit, and a rise of fifty per cent is a multiplication by 1.5. Rises and falls are in percentage-change.
   fr:
     - Avec cela, tout pourcentage de tout nombre est une seule multiplication, 30 % de 45 étant 0,3 × 45, calculé par une multiplication posée. Les exemples s'en tiennent à des produits trouvés de tête.
-    - Le dernier exemple dépasse cent pour cent. Comme multiplicateur, un pourcentage n'a pas de limite, et une hausse de cinquante pour cent est une multiplication par 1,5. Les hausses et les baisses ne sont pas traitées ici.
+    - Le dernier exemple dépasse cent pour cent. Comme multiplicateur, un pourcentage n'a pas de limite, et une hausse de cinquante pour cent est une multiplication par 1,5. Les hausses et les baisses se trouvent dans percentage-change.
 requires:
   - percentage-of-a-quantity
   - non-whole-constant-of-proportionality

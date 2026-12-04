@@ -1,0 +1,46 @@
+label:
+  en: Subtracting a difference
+  fr: Soustraire une différence
+aliases:
+  en:
+    - Removing brackets that hold a subtraction
+    - Subtracting too much and giving back
+  fr:
+    - Supprimer des parenthèses qui contiennent une soustraction
+    - Retirer trop puis rendre
+topics:
+  - expressions
+  - subtraction
+description:
+  en: >
+    Subtracting a difference gives the same result as subtracting its first
+    number and then adding its second. Taking away the whole first number
+    takes away too much, by exactly the second number, which is therefore
+    given back. With signs, 10 − (4 − 3) and 10 − 4 + 3 are the same
+    number.
+  fr: >
+    Soustraire une différence donne le même résultat que soustraire son
+    premier nombre puis ajouter son second. Retirer le premier nombre en
+    entier, c'est retirer trop, d'exactement le second nombre, que l'on
+    rend donc. Avec les signes, 10 − (4 − 3) et 10 − 4 + 3 sont le même
+    nombre.
+examples:
+  en:
+    - 10 − (4 − 3) = 10 − 4 + 3. On the left, 4 − 3 = 1 and 10 − 1 = 9. On the right, 10 − 4 = 6 and 6 + 3 = 9.
+    - Ten birds sit on a wire. Four fly off, but three of them come straight back. Only 4 − 3 birds have left, and the wire holds 10 − 4 + 3 birds.
+    - 12 − (5 − 2) = 12 − 5 + 2. Both sides are 9.
+    - To find 15 − 9, nine is written 10 − 1. Then 15 − (10 − 1) = 15 − 10 + 1, which is 5 + 1 = 6.
+  fr:
+    - 10 − (4 − 3) = 10 − 4 + 3. À gauche, 4 − 3 = 1 et 10 − 1 = 9. À droite, 10 − 4 = 6 et 6 + 3 = 9.
+    - Dix oiseaux sont posés sur un fil. Quatre s'envolent, mais trois d'entre eux reviennent aussitôt. Seuls 4 − 3 oiseaux sont partis, et le fil porte 10 − 4 + 3 oiseaux.
+    - 12 − (5 − 2) = 12 − 5 + 2. Les deux côtés valent 9.
+    - Pour trouver 15 − 9, on écrit neuf sous la forme 10 − 1. Alors 15 − (10 − 1) = 15 − 10 + 1, soit 5 + 1 = 6.
+notes:
+  en:
+    - Together with subtracting-a-sum, this gives the rule for brackets that follow the sign −. When they are removed, every sign inside is turned into the other one.
+    - The last example is the written form of subtracting nine by subtracting ten and adding one.
+  fr:
+    - Avec subtracting-a-sum, cela donne la règle des parenthèses précédées du signe −. Quand on les supprime, chaque signe à l'intérieur est changé en l'autre.
+    - Le dernier exemple est la forme écrite de la soustraction de neuf par soustraction de dix et ajout de un.
+requires:
+  - subtracting-a-sum

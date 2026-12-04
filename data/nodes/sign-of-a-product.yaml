@@ -41,10 +41,10 @@ notes:
   en:
     - Flagged as fluency because the sign must come at once, without going back to why. Every later calculation with negative numbers uses it as a step.
     - The rule is for products only. The common mistake is to carry it over to sums and to write 5 for (−2) + (−3), which is −5.
-    - With more than two numbers, the product is negative when the count of negative numbers is odd. That is left to a later node.
+    - With more than two numbers, the product is negative when the count of negative numbers is odd. That is in sign-of-a-product-of-several-numbers.
   fr:
     - Marqué comme automatisme parce que le signe doit venir tout de suite, sans revenir au pourquoi. Tous les calculs ultérieurs avec des nombres négatifs s'en servent comme d'une étape.
     - La règle ne vaut que pour les produits. L'erreur courante est de l'appliquer aux sommes et d'écrire 5 pour (−2) + (−3), qui vaut −5.
-    - Avec plus de deux nombres, le produit est négatif quand le nombre de facteurs négatifs est impair. Cela est laissé à un nœud ultérieur.
+    - Avec plus de deux nombres, le produit est négatif quand le nombre de facteurs négatifs est impair. Cela se trouve dans sign-of-a-product-of-several-numbers.
 requires:
   - multiplying-by-a-negative-number

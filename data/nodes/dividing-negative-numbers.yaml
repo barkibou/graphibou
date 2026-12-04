@@ -40,9 +40,9 @@ examples:
 notes:
   en:
     - No leap of its own. Division was already the search for a missing factor, and the change in what a product is belongs to multiplying-by-a-negative-number.
-    - The examples keep to divisions that come out exactly. Negative fractions and negative decimal numbers are left to later nodes.
+    - The examples keep to divisions that come out exactly. Negative fractions and negative decimal numbers are in negative-fractions-and-decimals.
   fr:
     - Pas de saut conceptuel propre. La division était déjà la recherche d'un facteur manquant, et le changement dans ce qu'est un produit appartient à multiplying-by-a-negative-number.
-    - Les exemples s'en tiennent aux divisions qui tombent juste. Les fractions négatives et les nombres décimaux négatifs sont laissés à des nœuds ultérieurs.
+    - Les exemples s'en tiennent aux divisions qui tombent juste. Les fractions négatives et les nombres décimaux négatifs se trouvent dans negative-fractions-and-decimals.
 requires:
   - sign-of-a-product

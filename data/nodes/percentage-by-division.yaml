@@ -1,0 +1,43 @@
+label:
+  en: Finding a percentage by dividing
+  fr: Calculer un pourcentage par une division
+aliases:
+  en:
+    - Part divided by whole
+  fr:
+    - Diviser la partie par le tout
+topics:
+  - proportionality
+  - decimals
+description:
+  en: >
+    Any share can be written as a percentage. The part is divided by the
+    whole, which gives a decimal number, and the hundredths of this number
+    are read as the percentage. What comes after the hundredths gives a
+    percentage that is itself a decimal number.
+  fr: >
+    N'importe quelle part peut s'exprimer en pourcentage. On divise la
+    partie par le tout, ce qui donne un nombre décimal, et on lit les
+    centièmes de ce nombre comme le pourcentage. Ce qui vient après les
+    centièmes donne un pourcentage qui est lui-même un nombre décimal.
+examples:
+  en:
+    - Seven pupils out of 20 walk to school. 7 ÷ 20 = 0.35, which is 35 hundredths, so 35% of the pupils walk.
+    - Nine seats out of 12 are taken. 9 ÷ 12 = 0.75, so 75% of the seats are taken.
+    - Three pupils out of 8 play music. 3 ÷ 8 = 0.375, which is 37 hundredths and 5 thousandths, so 37.5% of the pupils play music.
+  fr:
+    - Sept élèves sur 20 viennent à pied. 7 ÷ 20 = 0,35, soit 35 centièmes, donc 35 % des élèves viennent à pied.
+    - Neuf places sur 12 sont prises. 9 ÷ 12 = 0,75, donc 75 % des places sont prises.
+    - Trois élèves sur 8 font de la musique. 3 ÷ 8 = 0,375, soit 37 centièmes et 5 millièmes, donc 37,5 % des élèves font de la musique.
+notes:
+  en:
+    - Not a strategy, although finding-a-percentage reaches some of the same results. An equal fraction with the denominator 100 only exists for some wholes, and it cannot give 37.5%. Dividing works for every whole.
+    - When the division does not stop, as for one out of three, the percentage is cut off, 33% or 33.3%.
+  fr:
+    - Ce n'est pas une stratégie, bien que finding-a-percentage atteigne une partie des mêmes résultats. Une fraction égale de dénominateur 100 n'existe que pour certains touts, et elle ne peut pas donner 37,5 %. La division fonctionne pour tous les touts.
+    - Quand la division ne s'arrête pas, comme pour un sur trois, le pourcentage est coupé, 33 % ou 33,3 %.
+requires:
+  - finding-a-percentage
+  - fractions-as-decimals-by-division
+  - thousandths
+  - division-notation

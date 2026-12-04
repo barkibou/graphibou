@@ -1,0 +1,54 @@
+label:
+  en: Decimal writings that never end
+  fr: Les écritures décimales qui ne finissent pas
+aliases:
+  en:
+    - Recurring decimals
+    - Repeating decimals
+  fr:
+    - Écriture décimale périodique
+    - Développement décimal illimité
+topics:
+  - decimals
+  - fractions
+description:
+  en: >
+    When a fraction is turned into a decimal writing by dividing, the
+    division does not always stop. As soon as a remainder comes back that
+    was already met, the same digits come back too, and they repeat without
+    end. The fraction is then not a decimal number. Its decimal writing can
+    only be cut off, which gives a value close to it, and the three dots
+    written after the digits say that they go on.
+  fr: >
+    Quand on change une fraction en écriture décimale par une division, la
+    division ne s'arrête pas toujours. Dès qu'un reste déjà rencontré
+    revient, les mêmes chiffres reviennent aussi, et ils se répètent sans
+    fin. La fraction n'est alors pas un nombre décimal. Son écriture
+    décimale ne peut qu'être coupée, ce qui donne une valeur proche, et les
+    trois points écrits après les chiffres disent qu'ils continuent.
+examples:
+  en:
+    - 1/3 is 1 ÷ 3. Each step leaves a remainder of 1 and gives a 3, so 1/3 = 0.333…
+    - 2/3 is 2 ÷ 3. Each step leaves a remainder of 2 and gives a 6, so 2/3 = 0.666…
+    - 1/6 is 1 ÷ 6. The first step gives a 1 and leaves 4, and every step after gives a 6 and leaves 4 again, so 1/6 = 0.1666…
+    - 0.33 is a little less than 1/3, and three times 0.33 is 0.99, not 1.
+    - 3/4 is 0.75. The division stops, so 3/4 is a decimal number.
+  fr:
+    - 1/3, c'est 1 ÷ 3. Chaque étape laisse un reste de 1 et donne un 3, donc 1/3 = 0,333…
+    - 2/3, c'est 2 ÷ 3. Chaque étape laisse un reste de 2 et donne un 6, donc 2/3 = 0,666…
+    - 1/6, c'est 1 ÷ 6. La première étape donne un 1 et laisse 4, et chaque étape suivante donne un 6 et laisse encore 4, donc 1/6 = 0,1666…
+    - 0,33 est un peu moins que 1/3, et trois fois 0,33 font 0,99, et non 1.
+    - 3/4, c'est 0,75. La division s'arrête, donc 3/4 est un nombre décimal.
+notes:
+  en:
+    - This is why fractions cannot be given up for decimals. A third has an exact writing as a fraction and none as a decimal number.
+    - The repeating digits are also marked with a bar over them or with dots, in ways that differ from one country to another. Only the three dots are used here.
+    - A fraction in its simplest form is a decimal number exactly when its denominator has no prime factors other than 2 and 5. That is not covered.
+  fr:
+    - C'est pourquoi les fractions ne peuvent pas être abandonnées au profit des décimaux. Un tiers a une écriture exacte en fraction et n'en a aucune en nombre décimal.
+    - Les chiffres qui se répètent se notent aussi avec une barre au-dessus ou avec des points, de façons qui diffèrent d'un pays à l'autre. Seuls les trois points sont employés ici.
+    - Une fraction sous sa forme la plus simple est un nombre décimal exactement quand son dénominateur n'a pas d'autres facteurs premiers que 2 et 5. Cela n'est pas traité.
+requires:
+  - fractions-as-decimals-by-division
+  - thousandths
+  - division-notation

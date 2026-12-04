@@ -37,9 +37,9 @@ examples:
 notes:
   en:
     - Forgetting the point in the quotient, or the 0 before it as in the third example, is the usual mistake.
-    - Dividing by a decimal number comes later. It is turned into this case by multiplying both numbers by ten or a hundred.
+    - Dividing by a decimal number is in dividing-by-a-decimal. It is turned into this case by multiplying both numbers by ten or a hundred.
   fr:
     - Oublier la virgule au quotient, ou le 0 qui la précède comme dans le troisième exemple, est l'erreur habituelle.
-    - Diviser par un nombre décimal vient plus tard. On s'y ramène en multipliant les deux nombres par dix ou par cent.
+    - Diviser par un nombre décimal se trouve dans dividing-by-a-decimal. On s'y ramène en multipliant les deux nombres par dix ou par cent.
 requires:
   - column-division-with-a-decimal-quotient

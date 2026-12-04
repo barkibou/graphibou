@@ -36,10 +36,10 @@ examples:
     - Une équipe gagne 12 matchs sur 20 et une autre en gagne 25 sur 50. 12/20, c'est 60/100 et 25/50, c'est 50/100, donc la première équipe gagne la plus grande part, 60 % contre 50 %.
 notes:
   en:
-    - The examples keep to wholes that divide 100 or simplify to a common fraction. For any other whole the part is divided by the whole, as in fractions-as-decimals-by-division, and the hundredths of the quotient are read. That is left to a later node.
+    - The examples keep to wholes that divide 100 or simplify to a common fraction. For any other whole the part is divided by the whole, as in fractions-as-decimals-by-division, and the hundredths of the quotient are read. That is in percentage-by-division.
     - The last example shows what percentages are for. 12 out of 20 and 25 out of 50 cannot be compared at a glance, and 60% and 50% can.
   fr:
-    - Les exemples s'en tiennent à des touts qui divisent 100 ou qui se simplifient en une fraction courante. Pour tout autre tout, on divise la partie par le tout, comme dans fractions-as-decimals-by-division, et on lit les centièmes du quotient. Cela est laissé à un nœud ultérieur.
+    - Les exemples s'en tiennent à des touts qui divisent 100 ou qui se simplifient en une fraction courante. Pour tout autre tout, on divise la partie par le tout, comme dans fractions-as-decimals-by-division, et on lit les centièmes du quotient. Cela se trouve dans percentage-by-division.
     - Le dernier exemple montre à quoi servent les pourcentages. 12 sur 20 et 25 sur 50 ne se comparent pas d'un coup d'œil, alors que 60 % et 50 % se comparent.
 requires:
   - percentages-as-fractions-and-decimals

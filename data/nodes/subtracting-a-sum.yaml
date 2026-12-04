@@ -37,11 +37,11 @@ examples:
 notes:
   en:
     - The common mistake is to drop the brackets and keep the sign, writing 10 − 4 + 3, which is 9.
-    - Subtracting a difference is not covered. 10 − (4 − 3) is 10 − 4 + 3, since taking away 4 takes away 3 too many.
+    - Subtracting a difference is in subtracting-a-difference. 10 − (4 − 3) is 10 − 4 + 3, since taking away 4 takes away 3 too many.
     - It is the written form of what subtracting through ten does in the head, 15 − 7 being 15 − 5 − 2.
   fr:
     - L'erreur courante est de supprimer les parenthèses en gardant le signe, et d'écrire 10 − 4 + 3, qui vaut 9.
-    - La soustraction d'une différence n'est pas traitée. 10 − (4 − 3) vaut 10 − 4 + 3, puisque retirer 4, c'est retirer 3 de trop.
+    - La soustraction d'une différence se trouve dans subtracting-a-difference. 10 − (4 − 3) vaut 10 − 4 + 3, puisque retirer 4, c'est retirer 3 de trop.
     - C'est la forme écrite de ce que fait de tête la soustraction avec passage par la dizaine, 15 − 7 étant 15 − 5 − 2.
 requires:
   - brackets

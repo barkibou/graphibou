@@ -46,11 +46,11 @@ notes:
     - Until here subtracting meant taking away, and a loss cannot be taken out of a score that does not hold it. Subtraction stops being an action of its own and becomes the addition of the opposite, so subtracting can now give more. A learner who has not made this change finds 1 for 3 − (−2), or says that it cannot be done.
     - The change is not the one of adding-a-negative-number, where the number gains a direction. Here it is the operation that changes, which is why this node carries a leap of its own.
     - The milestone is here because addition and subtraction of negative numbers are complete with this node.
-    - Once subtraction is addition of the opposite, a line of additions and subtractions can be reordered freely. That use is left to a later node.
+    - Once subtraction is addition of the opposite, a line of additions and subtractions can be reordered freely. That use is in reordering-additions-and-subtractions.
   fr:
     - Jusqu'ici soustraire voulait dire retirer, et l'on ne peut pas retirer une perte d'un score qui ne la contient pas. La soustraction cesse d'être une action à part et devient l'addition de l'opposé, si bien que soustraire peut désormais donner davantage. L'élève qui n'a pas fait ce changement trouve 1 pour 3 − (−2), ou dit que c'est impossible.
     - Ce changement n'est pas celui de adding-a-negative-number, où le nombre reçoit un sens de déplacement. Ici c'est l'opération qui change, et c'est pourquoi ce nœud porte son propre saut conceptuel.
     - L'étape clé est ici parce que l'addition et la soustraction des nombres négatifs sont complètes avec ce nœud.
-    - Une fois la soustraction devenue l'addition de l'opposé, une ligne d'additions et de soustractions peut être réordonnée librement. Cet usage est laissé à un nœud ultérieur.
+    - Une fois la soustraction devenue l'addition de l'opposé, une ligne d'additions et de soustractions peut être réordonnée librement. Cet usage se trouve dans reordering-additions-and-subtractions.
 requires:
   - adding-a-negative-number
