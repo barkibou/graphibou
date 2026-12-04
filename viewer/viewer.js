@@ -5,7 +5,7 @@ const TEXT = {
     legendBefore: "Needed first", legendAfter: "Builds on it", legendStrategy: "Strategy",
     legendMilestone: "Milestone", legendLeap: "Conceptual leap", legendFluency: "Fluency",
     hint: "Select a concept to see what it requires and what builds on it. Double-click it to show only those.",
-    aliases: "Also called", kind: "Kind", flags: "Flags", topics: "Topics", examples: "Examples", notes: "Editorial notes",
+    aliases: "Also called", kind: "Kind", flags: "Flags", topics: "Topics", examples: "Examples", notes: "Editorial notes", sources: "Sources",
     requires: "Requires directly", requiredBy: "Directly required by",
     allBefore: "Everything needed first", none: "Nothing",
     buildOn: (n) => n === 1 ? "1 concept builds on this" : n + " concepts build on this",
@@ -20,7 +20,7 @@ const TEXT = {
     legendBefore: "À connaître avant", legendAfter: "S'appuie dessus", legendStrategy: "Stratégie",
     legendMilestone: "Étape clé", legendLeap: "Saut conceptuel", legendFluency: "Automatisme",
     hint: "Sélectionnez une notion pour voir ce qu'elle requiert et ce qui s'appuie dessus. Double-cliquez dessus pour n'afficher que celles-là.",
-    aliases: "Aussi appelé", kind: "Nature", flags: "Repères", topics: "Thèmes", examples: "Exemples", notes: "Notes éditoriales",
+    aliases: "Aussi appelé", kind: "Nature", flags: "Repères", topics: "Thèmes", examples: "Exemples", notes: "Notes éditoriales", sources: "Sources",
     requires: "Requiert directement", requiredBy: "Directement requis par",
     allBefore: "Tout ce qu'il faut connaître avant", none: "Rien",
     buildOn: (n) => n === 1 ? "1 notion s'appuie dessus" : n + " notions s'appuient dessus",
@@ -368,6 +368,12 @@ function render() {
   if (notes?.length) panel.append(
     el("h3", { textContent: t.notes }),
     el("ul", { className: "notes" }, notes.map((note) => el("li", { textContent: note }))),
+  );
+  if (node.sources?.length) panel.append(
+    el("h3", { textContent: t.sources }),
+    el("ul", { className: "notes" }, node.sources.map((source) => el("li", {}, [
+      el("a", { textContent: source.title, href: source.url, target: "_blank", rel: "noopener noreferrer" }),
+    ]))),
   );
 }
 

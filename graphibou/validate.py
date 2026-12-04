@@ -9,7 +9,7 @@ from graphibou.loader import LANGUAGES, NODES_DIR, TOPICS_FILE, read_yaml
 FIELDS = ("label", "description", "examples", "requires")
 # Optional fields written by language, and the other optional fields.
 OPTIONAL_TEXT_FIELDS = ("aliases", "notes")
-OPTIONAL_FIELDS = OPTIONAL_TEXT_FIELDS + ("kind", "topics", "flags")
+OPTIONAL_FIELDS = OPTIONAL_TEXT_FIELDS + ("kind", "topics", "flags", "sources")
 # What a node is, when it is not the idea itself: a way of writing an idea
 # introduced by another node, or one way of carrying it out among others.
 KINDS = ("notation", "strategy")
@@ -136,6 +136,19 @@ def check_fields(data: dict[str, Any], languages: tuple[str, ...], topics: set[s
                 problems.append("'flags' lists a flag twice")
             if "leap" in flags and not data.get("notes"):
                 problems.append("a conceptual leap needs a note saying what changes")
+    # Where a claim of fact from outside mathematics, such as history, comes from.
+    sources = data.get("sources")
+    if sources is not None:
+        if not isinstance(sources, list) or not sources:
+            problems.append("'sources' must be a non-empty list of entries with a 'title' and a 'url'")
+        else:
+            for entry in sources:
+                if not isinstance(entry, dict) or set(entry) != {"title", "url"}:
+                    problems.append("each entry of 'sources' must have a 'title' and a 'url', and nothing else")
+                elif not is_text(entry["title"]) or not is_text(entry["url"]):
+                    problems.append("a 'title' or a 'url' in 'sources' is empty")
+                elif not entry["url"].startswith("https://"):
+                    problems.append(f"the source '{entry['url']}' must be an https address")
     tagged = data.get("topics")
     if tagged is not None:
         if not isinstance(tagged, list) or not tagged or not all(isinstance(t, str) for t in tagged):

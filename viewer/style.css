@@ -122,6 +122,7 @@ aside p { margin: 0; }
 aside ul { margin: 0; padding-left: 18px; }
 aside li { margin-bottom: 6px; }
 .id, .aliases, .empty, .notes { color: var(--muted); font-size: 13px; }
+.notes a { color: inherit; }
 .id { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
 .links { display: flex; flex-wrap: wrap; gap: 6px; }
 .links button {

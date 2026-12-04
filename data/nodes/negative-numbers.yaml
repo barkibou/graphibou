@@ -55,5 +55,12 @@ notes:
     - Cette résistance est celle qu'ont eue les mathématiciens. Les nombres négatifs étaient employés en Chine il y a environ deux mille ans et leurs règles ont été écrites en Inde au septième siècle, mais à la fin du dix-huitième siècle certains mathématiciens européens les refusaient encore et les disaient absurdes.
     - Sans signes. L'écriture de ces nombres avec le signe − se trouve dans negative-number-notation.
     - Le thermomètre et l'ascenseur ne servent ici que d'objets vus tous les jours. Aucun n'est un nœud du graphe.
+sources:
+  - title: History of Negative Numbers (University of Texas at Austin)
+    url: https://web.ma.utexas.edu/users/mks/326K/Negnos.html
+  - title: The History of Negative Numbers (NRICH)
+    url: https://nrich.maths.org/node/55920
+  - title: East Asian mathematics, the great early period (Britannica)
+    url: https://www.britannica.com/science/East-Asian-mathematics/The-great-early-period-1st-7th-centuries
 requires:
   - number-line

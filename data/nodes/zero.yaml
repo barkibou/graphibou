@@ -28,5 +28,8 @@ notes:
   fr:
     - "Rien devient un nombre : une collection vide a quand même un nombre d'objets, même s'il n'y a rien à pointer."
     - L'humanité aussi y a mis longtemps. Un signe pour une place vide était employé à Babylone bien avant que zéro soit traité comme un nombre, avec des règles pour calculer avec lui, en Inde au septième siècle. Il s'est répandu en Europe à partir de 1200 environ.
+sources:
+  - title: A history of Zero (MacTutor, University of St Andrews)
+    url: https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/
 requires:
   - counting-objects

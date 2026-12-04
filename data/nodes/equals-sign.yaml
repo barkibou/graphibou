@@ -34,6 +34,11 @@ notes:
   fr:
     - Introduit seul, avant toute opération, pour qu'aucune opération ne s'approprie le signe et qu'il ne soit pas appris comme « le résultat vient ensuite ». Ce qu'il signifie quand des opérations apparaissent d'un côté ou de l'autre se trouve dans reading-equalities-both-ways.
     - Le signe a été imprimé pour la première fois en 1557 par Robert Recorde, lassé d'écrire « est égal à ». Il a choisi deux traits parallèles de même longueur parce que deux choses ne peuvent pas être plus égales. Le signe a été fait pour dire que deux choses sont les mêmes, pas pour annoncer un résultat.
+sources:
+  - title: Robert Recorde (MacTutor, University of St Andrews)
+    url: https://mathshistory.st-andrews.ac.uk/DNB/Recorde.html
+  - title: The Whetstone of Witte (Wikipedia)
+    url: https://en.wikipedia.org/wiki/The_Whetstone_of_Witte
 requires:
   - digits
   - comparing-numbers

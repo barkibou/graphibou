@@ -53,6 +53,11 @@ notes:
     - Écrire des lettres à la place des nombres de façon systématique ne date que de 1591, avec François Viète. Avant cela, les problèmes de ce genre étaient énoncés et résolus avec des mots.
     - La lettre a deux usages qui se ressemblent. Dans le sac, c'est un nombre qui existe et que l'on ne connaît pas. Avec les voitures, c'est n'importe quel nombre, et l'expression est une règle. Les deux sont dans ce nœud, puisque l'écriture est la même.
     - La lettre n est employée dans tout le graphe, et non a ou x, qui pourraient se lire comme un mot en anglais ou comme le signe de la multiplication.
+sources:
+  - title: François Viète (MacTutor, University of St Andrews)
+    url: https://mathshistory.st-andrews.ac.uk/Biographies/Viete/
+  - title: In artem analyticem isagoge (Britannica)
+    url: https://www.britannica.com/topic/In-artem-analyticem-isagoge
 requires:
   - addition-notation
   - multiplication-notation

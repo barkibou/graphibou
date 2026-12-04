@@ -109,6 +109,9 @@ examples:
 notes:              # optional: editorial remarks for contributors and teachers
   en:
     - Why this node is cut the way it is.
+sources:            # optional: where a claim of fact comes from, see below
+  - title: Name of the page or book
+    url: https://example.org/page
 requires:
   - id-of-a-prerequisite
 ```
@@ -118,6 +121,12 @@ languages. Use `requires: []` for a node with no prerequisite.
 
 A French colon (with a space before it) inside a list item breaks the YAML
 unless the whole item is quoted. The validator reports it.
+
+`sources` is for claims of fact that come from outside mathematics, such as a
+date or a name in a historical note. A reader cannot check those from the node
+itself, so the node says where they come from. The mathematics needs no source.
+A source has a `title` and an `https` address, and is the same for both
+languages.
 
 ### Topics
 
@@ -174,7 +183,7 @@ The tools are a small Python package, `graphibou`, run with
 [uv](https://docs.astral.sh/uv/), which installs what is needed on the first
 run.
 
-Check the graph (fields, languages, kinds, topics, flags, duplicate labels,
+Check the graph (fields, languages, kinds, topics, flags, sources, duplicate labels,
 operator typography, unknown references, cycles, redundant edges, isolated
 nodes, the strategy rule, and written notation prerequisites):
 
