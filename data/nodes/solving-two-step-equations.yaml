@@ -41,9 +41,9 @@ examples:
 notes:
   en:
     - The order of undoing is the reverse of the order of operations. In 3n + 2 the multiplication is done first, so it is undone last.
-    - The examples keep to solutions that are positive whole numbers. Solutions that are negative or fractions, equations with the letter on both sides and equations with brackets are not covered.
+    - The examples keep to solutions that are positive whole numbers. Solutions that are negative or fractions are in equations-with-negative-or-fractional-solutions, the letter on both sides in equations-with-the-letter-on-both-sides, and brackets in equations-with-brackets.
   fr:
     - L'ordre dans lequel on défait est l'inverse de l'ordre des opérations. Dans 3n + 2, la multiplication est effectuée en premier, donc elle est défaite en dernier.
-    - Les exemples s'en tiennent à des solutions entières et positives. Les solutions négatives ou fractionnaires, les équations où la lettre figure des deux côtés et les équations avec des parenthèses ne sont pas traitées.
+    - Les exemples s'en tiennent à des solutions entières et positives. Les solutions négatives ou fractionnaires se trouvent dans equations-with-negative-or-fractional-solutions, la lettre des deux côtés dans equations-with-the-letter-on-both-sides, et les parenthèses dans equations-with-brackets.
 requires:
   - solving-one-step-equations

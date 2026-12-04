@@ -1,0 +1,45 @@
+label:
+  en: Equations with brackets
+  fr: Les équations avec des parenthèses
+aliases:
+  en:
+    - Expanding before solving
+  fr:
+    - Développer avant de résoudre
+topics:
+  - algebra
+description:
+  en: >
+    When the letter of an equation is inside a bracket, the bracket is
+    expanded first. The equation then has no brackets, and it is solved as
+    before. When the bracket is only multiplied by a number that divides
+    the other side, both sides can also be divided by that number.
+  fr: >
+    Quand la lettre d'une équation se trouve dans une parenthèse, on
+    développe d'abord la parenthèse. L'équation n'a alors plus de
+    parenthèses, et elle se résout comme avant. Quand la parenthèse est
+    seulement multipliée par un nombre qui divise l'autre côté, on peut
+    aussi diviser les deux côtés par ce nombre.
+examples:
+  en:
+    - 3(n + 2) = 21. Expanding gives 3n + 6 = 21. Then 3n = 15, so n = 5.
+    - The same equation another way. Dividing both sides by 3 gives n + 2 = 7, so n = 5.
+    - 2(n − 4) = 10. Expanding gives 2n − 8 = 10. Then 2n = 18, so n = 9.
+    - 4(n + 1) + 2 = 18. Expanding gives 4n + 4 + 2 = 18, which is 4n + 6 = 18. Then 4n = 12, so n = 3.
+    - Three bags each hold n marbles and 2 more, and there are 21 marbles in all. Each bag holds 7 marbles, so n = 5.
+  fr:
+    - 3(n + 2) = 21. Développer donne 3n + 6 = 21. Alors 3n = 15, donc n = 5.
+    - La même équation d'une autre façon. Diviser les deux côtés par 3 donne n + 2 = 7, donc n = 5.
+    - 2(n − 4) = 10. Développer donne 2n − 8 = 10. Alors 2n = 18, donc n = 9.
+    - 4(n + 1) + 2 = 18. Développer donne 4n + 4 + 2 = 18, soit 4n + 6 = 18. Alors 4n = 12, donc n = 3.
+    - Trois sacs contiennent chacun n billes et 2 de plus, et il y a 21 billes en tout. Chaque sac contient 7 billes, donc n = 5.
+notes:
+  en:
+    - Nothing new is needed, only two things already known used one after the other. It has a node because the choice between expanding and dividing has to be made, and because expanding is where most mistakes of sign and of forgotten products happen.
+    - Dividing first sees the whole bracket as one number, which is the reading that brackets gave in the first place.
+  fr:
+    - Rien de nouveau n'est nécessaire, seulement deux choses déjà connues employées l'une après l'autre. Ce nœud existe parce qu'il faut choisir entre développer et diviser, et parce que c'est en développant que se produisent la plupart des erreurs de signe et de produit oublié.
+    - Diviser d'abord revient à voir toute la parenthèse comme un seul nombre, ce qui est la lecture que brackets a donnée dès le départ.
+requires:
+  - expanding-with-a-letter
+  - solving-two-step-equations

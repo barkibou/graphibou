@@ -1,0 +1,50 @@
+label:
+  en: Equations with the letter on both sides
+  fr: Les équations où la lettre figure des deux côtés
+aliases:
+  en:
+    - Unknown on both sides
+    - Variables on both sides
+  fr:
+    - Inconnue dans les deux membres
+    - Équation à inconnue dans les deux membres
+topics:
+  - algebra
+description:
+  en: >
+    When the letter appears on both sides of an equation, no operation can
+    be undone to reach it, since it is in two places. The same multiple of
+    the letter is then taken from both sides, as the same number would be.
+    This leaves the letter on one side only, and the equation is solved as
+    before.
+  fr: >
+    Quand la lettre figure des deux côtés d'une équation, on ne peut
+    défaire aucune opération pour l'atteindre, puisqu'elle est à deux
+    endroits. On retire alors le même multiple de la lettre des deux côtés,
+    comme on le ferait d'un même nombre. La lettre ne reste plus que d'un
+    côté, et l'équation se résout comme avant.
+examples:
+  en:
+    - 5n + 2 = 3n + 10. Taking 3n from both sides gives 2n + 2 = 10. Then 2n = 8, so n = 4.
+    - To check, the left side is 5 × 4 + 2 = 22 and the right side is 3 × 4 + 10 = 22.
+    - A balance holds five bags and 2 marbles against three bags and 10 marbles. Taking three bags off each pan keeps it level, with two bags and 2 marbles against 10 marbles.
+    - 4n = n + 12. Taking n from both sides leaves three times n on the left, so 3n = 12 and n = 4.
+    - 2n + 9 = 5n. Taking 2n from both sides gives 9 = 3n, so n = 3. The letter may end up on the right.
+  fr:
+    - 5n + 2 = 3n + 10. Retirer 3n des deux côtés donne 2n + 2 = 10. Alors 2n = 8, donc n = 4.
+    - Pour vérifier, le côté gauche vaut 5 × 4 + 2 = 22 et le côté droit vaut 3 × 4 + 10 = 22.
+    - Une balance porte cinq sacs et 2 billes face à trois sacs et 10 billes. Retirer trois sacs de chaque plateau la laisse en équilibre, avec deux sacs et 2 billes face à 10 billes.
+    - 4n = n + 12. Retirer n des deux côtés laisse trois fois n à gauche, donc 3n = 12 et n = 4.
+    - 2n + 9 = 5n. Retirer 2n des deux côtés donne 9 = 3n, donc n = 3. La lettre peut se retrouver à droite.
+notes:
+  en:
+    - Not flagged as a leap, though it is where many learners get stuck. An equation with the letter on one side can be solved without touching the letter, by undoing each operation on numbers, as in "I think of a number". Here that way fails and 3n has to be taken away without knowing what it is. But calculating with the letter is the change of letter-for-a-number, already used in collecting-like-terms, and doing the same thing to both sides is in solving-one-step-equations. This node is where both are needed at once.
+    - Taking the smaller multiple of the letter keeps what is left positive. In the last example taking 5n from both sides would work too, but would need negative numbers.
+    - An equation of this kind can have no solution, such as n + 1 = n, or be true for every value, such as 2n = n + n. Neither case is covered.
+  fr:
+    - Non marqué comme saut conceptuel, bien que beaucoup d'élèves bloquent ici. Une équation où la lettre n'est que d'un côté peut se résoudre sans toucher à la lettre, en défaisant chaque opération sur des nombres, comme dans « je pense à un nombre ». Ici cette façon échoue, et il faut retirer 3n sans savoir ce qu'il vaut. Mais calculer avec la lettre est le changement de letter-for-a-number, déjà employé dans collecting-like-terms, et faire la même chose des deux côtés se trouve dans solving-one-step-equations. Ce nœud est celui où les deux sont nécessaires en même temps.
+    - Retirer le plus petit multiple de la lettre garde positif ce qui reste. Dans le dernier exemple, retirer 5n des deux côtés fonctionnerait aussi, mais demanderait des nombres négatifs.
+    - Une équation de ce genre peut n'avoir aucune solution, comme n + 1 = n, ou être vraie pour toutes les valeurs, comme 2n = n + n. Aucun de ces cas n'est traité.
+requires:
+  - solving-two-step-equations
+  - collecting-like-terms

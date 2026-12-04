@@ -1,0 +1,49 @@
+label:
+  en: Turning a problem into an equation
+  fr: Mettre un problème en équation
+aliases:
+  en:
+    - Word problems with an equation
+    - Setting up an equation
+  fr:
+    - Mise en équation
+    - Résoudre un problème avec une équation
+flags:
+  - milestone
+topics:
+  - algebra
+description:
+  en: >
+    A problem can be solved by writing it as an equation. The number that
+    is asked for is given a letter, and what the problem says about it is
+    written as an equality with that letter. The equation is solved, and
+    its solution is then read again as an answer to the problem, in a
+    sentence, and checked against what the problem says.
+  fr: >
+    Un problème peut se résoudre en l'écrivant sous la forme d'une
+    équation. On donne une lettre au nombre qui est demandé, et l'on écrit
+    ce que le problème en dit comme une égalité avec cette lettre. On
+    résout l'équation, puis on relit sa solution comme une réponse au
+    problème, dans une phrase, et on la vérifie avec ce que dit le
+    problème.
+examples:
+  en:
+    - Three full boxes of eggs and 4 loose eggs make 22 eggs. How many eggs does a box hold? Calling this number n, 3n + 4 = 22. Then 3n = 18 and n = 6, so a box holds 6 eggs. Three boxes of 6 and 4 more are 22.
+    - Tom has some marbles and Léa has three times as many. Together they have 24. Calling Tom's number n, Léa has 3n, and n + 3n = 24. One bag and three bags are four bags, so 4n = 24 and n = 6. Tom has 6 marbles and Léa has 18.
+    - Léa is 2 years older than Tom, and their ages add up to 20. Calling Tom's age n, Léa's is n + 2, and n + n + 2 = 20. So 2n + 2 = 20, then 2n = 18 and n = 9. Tom is 9 and Léa is 11.
+  fr:
+    - Trois boîtes d'œufs pleines et 4 œufs à part font 22 œufs. Combien d'œufs contient une boîte ? En appelant n ce nombre, 3n + 4 = 22. Alors 3n = 18 et n = 6, donc une boîte contient 6 œufs. Trois boîtes de 6 et 4 de plus font 22.
+    - Tom a des billes et Léa en a trois fois plus. Ensemble ils en ont 24. En appelant n le nombre de Tom, Léa en a 3n, et n + 3n = 24. Un sac et trois sacs font quatre sacs, donc 4n = 24 et n = 6. Tom a 6 billes et Léa en a 18.
+    - Léa a 2 ans de plus que Tom, et la somme de leurs âges est 20. En appelant n l'âge de Tom, celui de Léa est n + 2, et n + n + 2 = 20. Donc 2n + 2 = 20, puis 2n = 18 et n = 9. Tom a 9 ans et Léa en a 11.
+notes:
+  en:
+    - The hard part is the first step, choosing what the letter stands for and saying it. In the second and third examples two numbers are unknown, and one of them is written with the letter of the other.
+    - The solution of the equation is not yet the answer. It answers for the letter, and the problem may ask for something else, as Léa's marbles. A solution can also make no sense for the problem, such as a negative number of eggs.
+    - The first example can be solved without a letter, by undoing. The equation earns its place when the unknown appears twice, as in the other two.
+  fr:
+    - Le plus difficile est la première étape, choisir ce que désigne la lettre et le dire. Dans le deuxième et le troisième exemple, deux nombres sont inconnus, et l'un d'eux s'écrit avec la lettre de l'autre.
+    - La solution de l'équation n'est pas encore la réponse. Elle répond pour la lettre, et le problème peut demander autre chose, comme les billes de Léa. Une solution peut aussi n'avoir aucun sens pour le problème, comme un nombre d'œufs négatif.
+    - Le premier exemple peut se résoudre sans lettre, en défaisant les opérations. L'équation devient utile quand l'inconnue apparaît deux fois, comme dans les deux autres.
+requires:
+  - solving-two-step-equations
+  - collecting-like-terms

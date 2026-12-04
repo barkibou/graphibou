@@ -1,0 +1,51 @@
+label:
+  en: Equations with a negative or fractional solution
+  fr: Les équations dont la solution est négative ou fractionnaire
+aliases:
+  en:
+    - Solutions that are not whole numbers
+  fr:
+    - Solution non entière
+    - Solution relative ou fractionnaire
+topics:
+  - algebra
+  - negative-numbers
+  - fractions
+description:
+  en: >
+    The solution of an equation is whatever number the last step gives. A
+    subtraction can go below zero, which gives a negative solution, and a
+    division may not come out exactly, which gives a fraction. The steps
+    are the same as with whole numbers, and the solution is checked in the
+    same way.
+  fr: >
+    La solution d'une équation est le nombre que donne la dernière étape,
+    quel qu'il soit. Une soustraction peut passer sous zéro, ce qui donne
+    une solution négative, et une division peut ne pas tomber juste, ce qui
+    donne une fraction. Les étapes sont les mêmes qu'avec les nombres
+    entiers, et la solution se vérifie de la même façon.
+examples:
+  en:
+    - n + 5 = 2. Taking 5 from both sides gives n = 2 − 5, so n = −3. To check, −3 + 5 = 2.
+    - 2n + 7 = 3. Taking 7 from both sides gives 2n = −4. Dividing both sides by 2 gives n = −2. To check, 2 × (−2) + 7 is −4 + 7, which is 3.
+    - 3n = 2. Dividing both sides by 3 gives n = 2 ÷ 3, which is the fraction 2/3. Three times two thirds is six thirds, which is 2.
+    - 4n + 1 = 3. Taking 1 from both sides gives 4n = 2, so n = 2/4, which is 1/2 or 0.5.
+  fr:
+    - n + 5 = 2. Retirer 5 des deux côtés donne n = 2 − 5, donc n = −3. Pour vérifier, −3 + 5 = 2.
+    - 2n + 7 = 3. Retirer 7 des deux côtés donne 2n = −4. Diviser les deux côtés par 2 donne n = −2. Pour vérifier, 2 × (−2) + 7 vaut −4 + 7, soit 3.
+    - 3n = 2. Diviser les deux côtés par 3 donne n = 2 ÷ 3, c'est-à-dire la fraction 2/3. Trois fois deux tiers font six tiers, soit 2.
+    - 4n + 1 = 3. Retirer 1 des deux côtés donne 4n = 2, donc n = 2/4, soit 1/2 ou 0,5.
+notes:
+  en:
+    - These are the equations that guessing does not solve. Nobody tries two thirds, and the method is what finds it.
+    - A fraction is the exact solution. For 3n = 2, the decimal writing 0.66 is close and is not a solution.
+    - Equations where the letter is multiplied by a negative number, or subtracted, such as 10 − 2n = 4, are not covered.
+  fr:
+    - Ce sont les équations que le tâtonnement ne résout pas. Personne n'essaie deux tiers, et c'est la méthode qui le trouve.
+    - Une fraction est la solution exacte. Pour 3n = 2, l'écriture décimale 0,66 est proche et n'est pas une solution.
+    - Les équations où la lettre est multipliée par un nombre négatif, ou soustraite, comme 10 − 2n = 4, ne sont pas traitées.
+requires:
+  - solving-two-step-equations
+  - dividing-negative-numbers
+  - fraction-as-a-quotient
+  - simple-fractions-as-decimals
