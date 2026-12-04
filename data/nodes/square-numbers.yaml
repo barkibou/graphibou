@@ -1,0 +1,46 @@
+label:
+  en: The square of a number
+  fr: Le carré d'un nombre
+aliases:
+  en:
+    - Square numbers
+    - Perfect squares
+  fr:
+    - Carrés parfaits
+    - Nombres carrés
+topics:
+  - powers
+  - multiplication
+description:
+  en: >
+    The square of a number is that number multiplied by itself. It is the
+    number of objects set out in as many rows as there are objects in each
+    row, which makes the shape of a square. The numbers obtained this way
+    are called square numbers.
+  fr: >
+    Le carré d'un nombre est ce nombre multiplié par lui-même. C'est le
+    nombre d'objets disposés en autant de lignes qu'il y a d'objets dans
+    chaque ligne, ce qui dessine un carré. Les nombres obtenus ainsi sont
+    appelés des carrés.
+examples:
+  en:
+    - Four rows of four counters make a square of sixteen counters. Sixteen is the square of four.
+    - Seven times seven is forty-nine, so the square of seven is forty-nine.
+    - The squares of two, three, four and five are four, nine, sixteen and twenty-five.
+    - Twelve counters can be set out in three rows of four, but not in a square. Twelve is not a square number.
+  fr:
+    - Quatre lignes de quatre jetons forment un carré de seize jetons. Seize est le carré de quatre.
+    - Sept fois sept font quarante-neuf, donc le carré de sept est quarante-neuf.
+    - Les carrés de deux, trois, quatre et cinq sont quatre, neuf, seize et vingt-cinq.
+    - Douze jetons peuvent être disposés en trois lignes de quatre, mais pas en carré. Douze n'est pas un carré.
+notes:
+  en:
+    - Free of signs. Writing a square with a small raised 2 is in exponent-notation.
+    - The squares are the diagonal of the multiplication table, and are known with the tables.
+    - The square as a shape and its area are geometry, which this graph does not cover. The word is used here for the picture of rows only.
+  fr:
+    - Sans signes. L'écriture d'un carré avec un petit 2 en hauteur se trouve dans exponent-notation.
+    - Les carrés sont la diagonale de la table de multiplication, et sont connus avec les tables.
+    - Le carré comme figure et son aire relèvent de la géométrie, que ce graphe ne couvre pas. Le mot ne sert ici que pour l'image des lignes.
+requires:
+  - times-tables-6-to-9

@@ -1,0 +1,50 @@
+label:
+  en: Multiplying a number by itself several times
+  fr: Multiplier un nombre plusieurs fois par lui-même
+aliases:
+  en:
+    - Powers of a number
+    - Cube of a number
+    - Repeated multiplication
+  fr:
+    - Puissances d'un nombre
+    - Cube d'un nombre
+    - Multiplication répétée
+topics:
+  - powers
+  - multiplication
+description:
+  en: >
+    A product can be made of one number repeated several times. Such a
+    product is called a power of that number. With the number written
+    twice it is its square, and with the number written three times it is
+    its cube. Each new multiplication by the same number gives the next
+    power, and the powers of a number grow very quickly.
+  fr: >
+    Un produit peut être fait d'un seul nombre répété plusieurs fois. Un
+    tel produit s'appelle une puissance de ce nombre. Avec le nombre écrit
+    deux fois, c'est son carré, et avec le nombre écrit trois fois, c'est
+    son cube. Chaque nouvelle multiplication par le même nombre donne la
+    puissance suivante, et les puissances d'un nombre grandissent très
+    vite.
+examples:
+  en:
+    - The cube of 2 is 2 × 2 × 2 = 8. Eight small blocks make a large block with two layers of two rows of two.
+    - The cube of 3 is 3 × 3 × 3, which is 9 × 3 = 27.
+    - A sheet of paper folded in two has 2 layers. Folded again it has 2 × 2 = 4 layers, and folded a third time it has 2 × 2 × 2 = 8 layers.
+    - The powers of 2 are 2, 4, 8, 16, 32, 64. Each one is twice the one before, and 2 × 2 × 2 × 2 × 2 × 2 = 64 already.
+  fr:
+    - Le cube de 2 est 2 × 2 × 2 = 8. Huit petits cubes forment un grand cube de deux étages de deux lignes de deux.
+    - Le cube de 3 est 3 × 3 × 3, soit 9 × 3 = 27.
+    - Une feuille de papier pliée en deux a 2 épaisseurs. Pliée encore, elle en a 2 × 2 = 4, et pliée une troisième fois, elle en a 2 × 2 × 2 = 8.
+    - Les puissances de 2 sont 2, 4, 8, 16, 32, 64. Chacune est le double de la précédente, et 2 × 2 × 2 × 2 × 2 × 2 = 64 déjà.
+notes:
+  en:
+    - Written out in full with the sign ×. The short writing with a raised number is in exponent-notation.
+    - Multiplication was first met as an addition repeated. A power is a multiplication repeated in the same way, but the two numbers no longer play like roles, since the cube of 2 is 8 and the square of 3 is 9.
+  fr:
+    - Écrit en entier avec le signe ×. L'écriture courte avec un nombre en hauteur se trouve dans exponent-notation.
+    - La multiplication a d'abord été rencontrée comme une addition répétée. Une puissance est une multiplication répétée de la même façon, mais les deux nombres ne jouent plus des rôles semblables, puisque le cube de 2 est 8 et le carré de 3 est 9.
+requires:
+  - square-numbers
+  - multiplying-several-numbers

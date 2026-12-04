@@ -1,0 +1,63 @@
+label:
+  en: Writing a power with an exponent
+  fr: Écrire une puissance avec un exposant
+aliases:
+  en:
+    - Exponents
+    - Indices
+    - Squared and cubed
+  fr:
+    - Exposants
+    - Notation puissance
+    - Au carré et au cube
+kind: notation
+flags:
+  - milestone
+topics:
+  - powers
+  - expressions
+description:
+  en: >
+    A power is written with the number that is repeated and, raised and
+    smaller to its right, the number of times it is written in the product.
+    This small number is called the exponent. So 5² is 5 × 5 and is read
+    "five squared", 2³ is 2 × 2 × 2 and is read "two cubed", and 3⁴ is
+    3 × 3 × 3 × 3 and is read "three to the power of four". The exponent
+    belongs only to the number it is written on, and a power is worked out
+    before the multiplications and divisions of the line.
+  fr: >
+    Une puissance s'écrit avec le nombre qui est répété et, en hauteur et
+    plus petit à sa droite, le nombre de fois où il est écrit dans le
+    produit. Ce petit nombre s'appelle l'exposant. Ainsi 5² vaut 5 × 5 et
+    se lit « cinq au carré », 2³ vaut 2 × 2 × 2 et se lit « deux au cube »,
+    et 3⁴ vaut 3 × 3 × 3 × 3 et se lit « trois puissance quatre ».
+    L'exposant ne porte que sur le nombre sur lequel il est écrit, et une
+    puissance est calculée avant les multiplications et les divisions de la
+    ligne.
+examples:
+  en:
+    - 5² is 5 × 5, which is 25.
+    - 2³ is 2 × 2 × 2, which is 8. It is not 2 × 3, which is 6.
+    - 3⁴ is 3 × 3 × 3 × 3, which is 9 × 9 = 81.
+    - 2³ is 8 and 3² is 9. Swapping the number and its exponent changes the result.
+    - To find 2 × 3², the power comes first, 3² = 9, and then 2 × 9 = 18.
+  fr:
+    - 5², c'est 5 × 5, soit 25.
+    - 2³, c'est 2 × 2 × 2, soit 8. Ce n'est pas 2 × 3, qui vaut 6.
+    - 3⁴, c'est 3 × 3 × 3 × 3, soit 9 × 9 = 81.
+    - 2³ vaut 8 et 3² vaut 9. Échanger le nombre et son exposant change le résultat.
+    - Pour trouver 2 × 3², la puissance vient en premier, 3² = 9, puis 2 × 9 = 18.
+notes:
+  en:
+    - The common mistake is to read the exponent as a number to multiply by, and to find 6 for 2³.
+    - American schools read 3⁴ as "three to the fourth power". French also says "trois exposant quatre".
+    - Powers take the first place in the order of operations, before the multiplications of multiplication-before-addition. To apply an exponent to a whole product or a sum, brackets are needed.
+    - The exponents 1 and 0, and negative exponents, are not covered.
+  fr:
+    - L'erreur courante est de lire l'exposant comme un nombre par lequel multiplier, et de trouver 6 pour 2³.
+    - Les écoles américaines lisent 3⁴ « three to the fourth power ». En français on dit aussi « trois exposant quatre ».
+    - Les puissances occupent la première place dans l'ordre des opérations, avant les multiplications de multiplication-before-addition. Pour appliquer un exposant à tout un produit ou à une somme, il faut des parenthèses.
+    - Les exposants 1 et 0, et les exposants négatifs, ne sont pas traités.
+requires:
+  - powers
+  - multiplication-before-addition

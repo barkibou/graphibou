@@ -1,0 +1,48 @@
+label:
+  en: Powers of ten
+  fr: Les puissances de dix
+aliases:
+  en:
+    - Ten to the power of
+  fr:
+    - Dix puissance
+topics:
+  - powers
+  - writing-numbers
+description:
+  en: >
+    The powers of ten are the numbers written with a 1 followed by zeros.
+    Each multiplication by ten adds one zero, so the exponent says how many
+    zeros follow the 1. They are the values of the places in which the
+    digits of a number are written, and a number can be written as a sum of
+    its digits multiplied by powers of ten.
+  fr: >
+    Les puissances de dix sont les nombres qui s'écrivent avec un 1 suivi
+    de zéros. Chaque multiplication par dix ajoute un zéro, donc l'exposant
+    dit combien de zéros suivent le 1. Ce sont les valeurs des rangs où
+    s'écrivent les chiffres d'un nombre, et un nombre peut s'écrire comme
+    la somme de ses chiffres multipliés par des puissances de dix.
+examples:
+  en:
+    - 10² is 10 × 10, which is 100, a hundred.
+    - 10³ is 10 × 10 × 10, which is 1 000, a thousand.
+    - 10⁶ is written with a 1 and six zeros, 1 000 000, a million.
+    - 4 000 is 4 × 10³, and 300 is 3 × 10².
+    - 4 300 is 4 × 10³ + 3 × 10².
+  fr:
+    - 10², c'est 10 × 10, soit 100, cent.
+    - 10³, c'est 10 × 10 × 10, soit 1 000, mille.
+    - 10⁶ s'écrit avec un 1 et six zéros, 1 000 000, un million.
+    - 4 000, c'est 4 × 10³, et 300, c'est 3 × 10².
+    - 4 300, c'est 4 × 10³ + 3 × 10².
+notes:
+  en:
+    - Nothing new about numbers here. Grouping in tens, then tens of tens, has been the way of writing numbers since two-digit-numbers, and the exponent only gives the groups a common name.
+    - Writing any number with one power of ten, as in scientific notation, and the powers of ten smaller than one, are not covered.
+  fr:
+    - Rien de nouveau ici sur les nombres. Grouper par dix, puis par dizaines de dizaines, est la façon d'écrire les nombres depuis two-digit-numbers, et l'exposant ne fait que donner aux groupes un nom commun.
+    - Écrire un nombre quelconque avec une seule puissance de dix, comme dans la notation scientifique, et les puissances de dix plus petites que un, ne sont pas traités.
+requires:
+  - exponent-notation
+  - writing-large-numbers
+  - multiplying-by-ten-in-writing

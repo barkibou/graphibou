@@ -1,0 +1,48 @@
+label:
+  en: Writing prime factors with exponents
+  fr: Écrire les facteurs premiers avec des exposants
+aliases:
+  en:
+    - Prime factorisation in index form
+    - Prime factorization with exponents
+  fr:
+    - Décomposition en produit de puissances de nombres premiers
+kind: notation
+topics:
+  - powers
+  - multiples-and-divisors
+description:
+  en: >
+    When a prime factor appears several times in the writing of a number as
+    a product of primes, the repeated factors are gathered into one power.
+    Each prime number is then written once, with an exponent that says how
+    many times it is a factor. A prime that appears once is written without
+    an exponent.
+  fr: >
+    Quand un facteur premier figure plusieurs fois dans l'écriture d'un
+    nombre comme produit de nombres premiers, on regroupe les facteurs
+    répétés en une seule puissance. Chaque nombre premier est alors écrit
+    une seule fois, avec un exposant qui dit combien de fois il est
+    facteur. Un nombre premier qui ne figure qu'une fois s'écrit sans
+    exposant.
+examples:
+  en:
+    - 12 = 2 × 2 × 3, which is written 12 = 2² × 3.
+    - 24 = 2 × 2 × 2 × 3, which is written 24 = 2³ × 3.
+    - 36 = 2 × 2 × 3 × 3, which is written 36 = 2² × 3².
+    - 30 = 2 × 3 × 5 has no repeated factor, so its writing does not change.
+    - Read the other way, 2² × 5 is 4 × 5, which is 20.
+  fr:
+    - 12 = 2 × 2 × 3, ce qui s'écrit 12 = 2² × 3.
+    - 24 = 2 × 2 × 2 × 3, ce qui s'écrit 24 = 2³ × 3.
+    - 36 = 2 × 2 × 3 × 3, ce qui s'écrit 36 = 2² × 3².
+    - 30 = 2 × 3 × 5 n'a aucun facteur répété, donc son écriture ne change pas.
+    - Dans l'autre sens, 2² × 5, c'est 4 × 5, soit 20.
+notes:
+  en:
+    - A shorter writing and nothing more. It pays off with larger numbers, and it makes the two methods with prime factors easier to state. The greatest common divisor takes each shared prime with the smaller exponent, the smallest common multiple takes each prime with the larger one.
+  fr:
+    - Une écriture plus courte et rien de plus. Elle devient avantageuse avec des nombres plus grands, et elle rend plus faciles à énoncer les deux méthodes qui utilisent les facteurs premiers. Le plus grand diviseur commun prend chaque nombre premier partagé avec le plus petit exposant, le plus petit multiple commun prend chaque nombre premier avec le plus grand.
+requires:
+  - prime-factors
+  - exponent-notation
