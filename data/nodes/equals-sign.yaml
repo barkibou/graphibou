@@ -30,8 +30,10 @@ examples:
 notes:
   en:
     - Introduced on its own, before any operation, so that no operation owns the sign and it is not learned as "the result comes next". What it means once operations appear on either side is in reading-equalities-both-ways.
+    - The sign was first printed in 1557 by Robert Recorde, who was tired of writing "is equal to". He chose two parallel lines of the same length because no two things can be more equal. The sign was made to say that two things are the same, not to announce a result.
   fr:
     - Introduit seul, avant toute opération, pour qu'aucune opération ne s'approprie le signe et qu'il ne soit pas appris comme « le résultat vient ensuite ». Ce qu'il signifie quand des opérations apparaissent d'un côté ou de l'autre se trouve dans reading-equalities-both-ways.
+    - Le signe a été imprimé pour la première fois en 1557 par Robert Recorde, lassé d'écrire « est égal à ». Il a choisi deux traits parallèles de même longueur parce que deux choses ne peuvent pas être plus égales. Le signe a été fait pour dire que deux choses sont les mêmes, pas pour annoncer un résultat.
 requires:
   - digits
   - comparing-numbers

@@ -45,10 +45,12 @@ examples:
 notes:
   en:
     - Until here every sign on a line stood for one number that was known, and a calculation ended with a result. A letter stands for a number without saying which one, and n + 3 is a finished answer although nothing has been worked out. A learner who has not made this change asks "but how much is n?", or closes the expression by writing 3n or 4.
+    - Writing letters for numbers in a systematic way dates only from 1591, with François Viète. Before that, problems of this kind were stated and solved in words.
     - The letter has two uses that look alike. In the bag it is a number that exists and is not known. With the cars it is any number at all, and the expression is a rule. Both are in this node, since the writing is the same.
     - The letter n is used throughout the graph, and not a or x, which could be read as a word in English or as the sign of multiplication.
   fr:
     - Jusqu'ici chaque signe d'une ligne désignait un nombre connu, et un calcul se terminait par un résultat. Une lettre désigne un nombre sans dire lequel, et n + 3 est une réponse achevée alors que rien n'a été calculé. L'élève qui n'a pas fait ce changement demande « mais combien vaut n ? », ou referme l'expression en écrivant 3n ou 4.
+    - Écrire des lettres à la place des nombres de façon systématique ne date que de 1591, avec François Viète. Avant cela, les problèmes de ce genre étaient énoncés et résolus avec des mots.
     - La lettre a deux usages qui se ressemblent. Dans le sac, c'est un nombre qui existe et que l'on ne connaît pas. Avec les voitures, c'est n'importe quel nombre, et l'expression est une règle. Les deux sont dans ce nœud, puisque l'écriture est la même.
     - La lettre n est employée dans tout le graphe, et non a ou x, qui pourraient se lire comme un mot en anglais ou comme le signe de la multiplication.
 requires:

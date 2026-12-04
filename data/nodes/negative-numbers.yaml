@@ -47,10 +47,12 @@ examples:
 notes:
   en:
     - Until here a number said how many or how much, and nothing could be less than nothing. A negative number does not count a collection. It says where something is from a starting point and on which side, and zero is no longer nothing but that starting point. A learner who has not made this change says that there is no number below zero.
+    - This resistance is the one mathematicians had. Negative numbers were used in China about two thousand years ago and their rules were written down in India in the seventh century, yet at the end of the eighteenth century some European mathematicians still refused them and called them absurd.
     - Free of signs. Writing these numbers with the sign − is in negative-number-notation.
     - The thermometer and the lift are used only as things seen every day. Neither is a node of the graph.
   fr:
     - Jusqu'ici un nombre disait combien, et rien ne pouvait être moins que rien. Un nombre négatif ne compte pas une collection. Il dit où se trouve quelque chose par rapport à un point de départ, et de quel côté, et zéro n'est plus rien mais ce point de départ. L'élève qui n'a pas fait ce changement dit qu'il n'y a pas de nombre en dessous de zéro.
+    - Cette résistance est celle qu'ont eue les mathématiciens. Les nombres négatifs étaient employés en Chine il y a environ deux mille ans et leurs règles ont été écrites en Inde au septième siècle, mais à la fin du dix-huitième siècle certains mathématiciens européens les refusaient encore et les disaient absurdes.
     - Sans signes. L'écriture de ces nombres avec le signe − se trouve dans negative-number-notation.
     - Le thermomètre et l'ascenseur ne servent ici que d'objets vus tous les jours. Aucun n'est un nœud du graphe.
 requires:

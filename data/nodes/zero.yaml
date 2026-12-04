@@ -24,7 +24,9 @@ examples:
 notes:
   en:
     - "Nothing becomes a number: an empty collection still has a count, even though there is nothing to point at."
+    - It took people a long time too. A sign for an empty place was used in Babylon long before zero was treated as a number, with rules for calculating with it, in India in the seventh century. It spread in Europe from around 1200.
   fr:
     - "Rien devient un nombre : une collection vide a quand même un nombre d'objets, même s'il n'y a rien à pointer."
+    - L'humanité aussi y a mis longtemps. Un signe pour une place vide était employé à Babylone bien avant que zéro soit traité comme un nombre, avec des règles pour calculer avec lui, en Inde au septième siècle. Il s'est répandu en Europe à partir de 1200 environ.
 requires:
   - counting-objects
