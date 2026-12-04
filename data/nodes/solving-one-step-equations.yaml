@@ -1,0 +1,51 @@
+label:
+  en: Solving an equation with one operation
+  fr: Résoudre une équation à une opération
+aliases:
+  en:
+    - One-step equations
+    - Undoing an operation
+  fr:
+    - Équation à une étape
+    - Défaire une opération
+topics:
+  - algebra
+description:
+  en: >
+    When one operation has been done to the letter, the solution is found
+    by undoing it. What was added is subtracted, what was subtracted is
+    added, what was multiplied is divided and what was divided is
+    multiplied. The same thing is done to both sides, so that they stay
+    equal, like the two pans of a balance from which the same weight is
+    taken.
+  fr: >
+    Quand une seule opération a été faite sur la lettre, on trouve la
+    solution en la défaisant. Ce qui a été ajouté est soustrait, ce qui a
+    été soustrait est ajouté, ce qui a été multiplié est divisé et ce qui a
+    été divisé est multiplié. On fait la même chose des deux côtés, pour
+    qu'ils restent égaux, comme les deux plateaux d'une balance dont on
+    retire le même poids.
+examples:
+  en:
+    - n + 3 = 10. Taking 3 from both sides leaves n = 10 − 3, so n = 7.
+    - A balance holds a bag and 3 marbles on one pan and 10 marbles on the other. Taking 3 marbles off each pan keeps it level, with the bag against 7 marbles.
+    - n − 5 = 2. Adding 5 to both sides gives n = 2 + 5, so n = 7.
+    - 4n = 20. Dividing both sides by 4 gives n = 20 ÷ 4, so n = 5.
+    - n ÷ 3 = 4. Multiplying both sides by 3 gives n = 3 × 4, so n = 12.
+  fr:
+    - n + 3 = 10. Retirer 3 des deux côtés laisse n = 10 − 3, donc n = 7.
+    - Une balance porte un sac et 3 billes sur un plateau, et 10 billes sur l'autre. Retirer 3 billes de chaque plateau la laisse en équilibre, avec le sac face à 7 billes.
+    - n − 5 = 2. Ajouter 5 des deux côtés donne n = 2 + 5, donc n = 7.
+    - 4n = 20. Diviser les deux côtés par 4 donne n = 20 ÷ 4, donc n = 5.
+    - n ÷ 3 = 4. Multiplier les deux côtés par 3 donne n = 3 × 4, donc n = 12.
+notes:
+  en:
+    - These are the questions of subtraction-as-missing-addend and division-as-missing-factor, written with a letter. What is new is doing the same thing to both sides, which goes on working when the equation has several steps.
+    - The solution is checked by putting it back in the equation.
+    - The balance is used as an everyday object. Weighing has no node in this graph.
+  fr:
+    - Ce sont les questions de subtraction-as-missing-addend et de division-as-missing-factor, écrites avec une lettre. Ce qui est nouveau, c'est de faire la même chose des deux côtés, ce qui continue de fonctionner quand l'équation a plusieurs étapes.
+    - On vérifie la solution en la remettant dans l'équation.
+    - La balance est employée comme un objet de tous les jours. La pesée n'a pas de nœud dans ce graphe.
+requires:
+  - equations

@@ -1,0 +1,56 @@
+label:
+  en: A letter for a number
+  fr: Une lettre pour un nombre
+aliases:
+  en:
+    - Variable
+    - Unknown
+    - Expression with a letter
+  fr:
+    - Variable
+    - Inconnue
+    - Expression littérale
+flags:
+  - leap
+topics:
+  - algebra
+description:
+  en: >
+    A letter can be written in place of a number that is not known, or that
+    is not fixed. The letter then stands for that number, and the same
+    letter stands for the same number all along a calculation. Operations
+    are written with it as with any number, which gives an expression such
+    as n + 3 or 4 × n. The expression is itself a number, the result of the
+    calculation it describes, though it cannot be worked out until the
+    letter is given a value.
+  fr: >
+    Une lettre peut s'écrire à la place d'un nombre que l'on ne connaît
+    pas, ou qui n'est pas fixé. La lettre désigne alors ce nombre, et la
+    même lettre désigne le même nombre tout au long d'un calcul. On écrit
+    des opérations avec elle comme avec n'importe quel nombre, ce qui donne
+    une expression telle que n + 3 ou 4 × n. L'expression est elle-même un
+    nombre, le résultat du calcul qu'elle décrit, bien qu'on ne puisse pas
+    le calculer tant que la lettre n'a pas reçu de valeur.
+examples:
+  en:
+    - A bag holds marbles, and nobody has counted them. Calling their number n, the bag holds n + 3 marbles once three more are put in.
+    - Each car has four wheels. For n cars the number of wheels is 4 × n, whatever the number of cars.
+    - Léa is two years older than her brother. If her brother is n years old, Léa is n + 2 years old. This stays true every year, as n changes.
+    - A pattern is made of a row of squares with one triangle at each end. With n squares it has n + 2 shapes.
+  fr:
+    - Un sac contient des billes, que personne n'a comptées. En appelant n leur nombre, le sac contient n + 3 billes une fois que l'on en a ajouté trois.
+    - Chaque voiture a quatre roues. Pour n voitures, le nombre de roues est 4 × n, quel que soit le nombre de voitures.
+    - Léa a deux ans de plus que son frère. Si son frère a n ans, Léa a n + 2 ans. Cela reste vrai chaque année, alors que n change.
+    - Un motif est fait d'une rangée de carrés avec un triangle à chaque bout. Avec n carrés, il compte n + 2 formes.
+notes:
+  en:
+    - Until here every sign on a line stood for one number that was known, and a calculation ended with a result. A letter stands for a number without saying which one, and n + 3 is a finished answer although nothing has been worked out. A learner who has not made this change asks "but how much is n?", or closes the expression by writing 3n or 4.
+    - The letter has two uses that look alike. In the bag it is a number that exists and is not known. With the cars it is any number at all, and the expression is a rule. Both are in this node, since the writing is the same.
+    - The letter n is used throughout the graph, and not a or x, which could be read as a word in English or as the sign of multiplication.
+  fr:
+    - Jusqu'ici chaque signe d'une ligne désignait un nombre connu, et un calcul se terminait par un résultat. Une lettre désigne un nombre sans dire lequel, et n + 3 est une réponse achevée alors que rien n'a été calculé. L'élève qui n'a pas fait ce changement demande « mais combien vaut n ? », ou referme l'expression en écrivant 3n ou 4.
+    - La lettre a deux usages qui se ressemblent. Dans le sac, c'est un nombre qui existe et que l'on ne connaît pas. Avec les voitures, c'est n'importe quel nombre, et l'expression est une règle. Les deux sont dans ce nœud, puisque l'écriture est la même.
+    - La lettre n est employée dans tout le graphe, et non a ou x, qui pourraient se lire comme un mot en anglais ou comme le signe de la multiplication.
+requires:
+  - addition-notation
+  - multiplication-notation

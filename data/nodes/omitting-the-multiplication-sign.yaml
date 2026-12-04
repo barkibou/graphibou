@@ -1,0 +1,46 @@
+label:
+  en: Leaving out the sign × before a letter
+  fr: Supprimer le signe × devant une lettre
+aliases:
+  en:
+    - Implicit multiplication
+    - Coefficient
+  fr:
+    - Multiplication implicite
+    - Coefficient
+kind: notation
+topics:
+  - algebra
+description:
+  en: >
+    The sign × is left out between a number and a letter, and between a
+    number and a bracket. So 4 × n is written 4n, and 2 × (n + 1) is
+    written 2(n + 1). The number is always written first. The sign is never
+    left out between two numbers, where it would make another number.
+  fr: >
+    Le signe × n'est pas écrit entre un nombre et une lettre, ni entre un
+    nombre et une parenthèse. Ainsi 4 × n s'écrit 4n, et 2 × (n + 1)
+    s'écrit 2(n + 1). Le nombre s'écrit toujours en premier. Le signe n'est
+    jamais supprimé entre deux nombres, où il formerait un autre nombre.
+examples:
+  en:
+    - 4n is 4 × n. For n = 5 it is 4 × 5 = 20, and not 45.
+    - n × 3 is written 3n, with the number first.
+    - 3n + 2 is 3 × n + 2. For n = 4 it is 12 + 2 = 14.
+    - 2(n + 1) is 2 × (n + 1). For n = 4 it is 2 × 5 = 10.
+  fr:
+    - 4n vaut 4 × n. Pour n = 5, cela fait 4 × 5 = 20, et non 45.
+    - n × 3 s'écrit 3n, le nombre en premier.
+    - 3n + 2 vaut 3 × n + 2. Pour n = 4, cela fait 12 + 2 = 14.
+    - 2(n + 1) vaut 2 × (n + 1). Pour n = 4, cela fait 2 × 5 = 10.
+notes:
+  en:
+    - When a value is put in place of the letter, the sign has to be written again. This is the commonest slip, reading 4n for n = 5 as forty-five.
+    - 1 × n is written n, and n × n is written with an exponent. Neither is used in the examples.
+    - The number in front of the letter is called its coefficient.
+  fr:
+    - Quand on met une valeur à la place de la lettre, il faut écrire de nouveau le signe. C'est l'erreur la plus courante, lire 4n pour n = 5 comme quarante-cinq.
+    - 1 × n s'écrit n, et n × n s'écrit avec un exposant. Aucun des deux n'est employé dans les exemples.
+    - Le nombre placé devant la lettre s'appelle son coefficient.
+requires:
+  - evaluating-an-expression

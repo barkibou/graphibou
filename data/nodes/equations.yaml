@@ -1,0 +1,49 @@
+label:
+  en: Equations
+  fr: Les équations
+aliases:
+  en:
+    - Solution of an equation
+    - Testing an equality
+  fr:
+    - Solution d'une équation
+    - Tester une égalité
+flags:
+  - leap
+topics:
+  - algebra
+description:
+  en: >
+    An equation is an equality that holds a letter and that asks a
+    question. For which values of the letter are the two sides the same
+    number? Such a value is called a solution. An equation is neither true
+    nor false in itself. It becomes true or false once the letter is given
+    a value, which is how a number is tested.
+  fr: >
+    Une équation est une égalité qui contient une lettre et qui pose une
+    question. Pour quelles valeurs de la lettre les deux côtés sont-ils le
+    même nombre ? Une telle valeur s'appelle une solution. Une équation
+    n'est ni vraie ni fausse en elle-même. Elle devient vraie ou fausse
+    quand la lettre reçoit une valeur, et c'est ainsi que l'on teste un
+    nombre.
+examples:
+  en:
+    - In n + 3 = 10, the value 7 is a solution, since 7 + 3 = 10. The value 5 is not, since 5 + 3 is 8.
+    - Is 3 a solution of 2n + 1 = 9? For n = 3 the left side is 7, so it is not. For n = 4 the left side is 9, so 4 is a solution.
+    - I think of a number, double it and add one, and I get nine. The number is the solution of 2n + 1 = 9.
+    - 2n + 3n = 5n is true for every value of n. It is not a question about n but two writings of the same expression.
+  fr:
+    - Dans n + 3 = 10, la valeur 7 est une solution, puisque 7 + 3 = 10. La valeur 5 n'en est pas une, puisque 5 + 3 vaut 8.
+    - Est-ce que 3 est une solution de 2n + 1 = 9 ? Pour n = 3, le côté gauche vaut 7, donc non. Pour n = 4, le côté gauche vaut 9, donc 4 est une solution.
+    - Je pense à un nombre, je le double et j'ajoute un, et j'obtiens neuf. Ce nombre est la solution de 2n + 1 = 9.
+    - 2n + 3n = 5n est vraie pour toutes les valeurs de n. Ce n'est pas une question sur n mais deux écritures de la même expression.
+notes:
+  en:
+    - Until here an equality was a statement, and writing one that was false was a mistake. An equation is written without knowing whether it is true. It is a condition on the letter, and the work is to find what satisfies it. A learner who has not made this change sees nothing to do in n + 3 = 10 or reads it as n + 3 "makes" 10.
+    - Testing values is not a way of solving that can be relied on, but it is what gives a solution its meaning. The ways of finding one are in solving-one-step-equations.
+  fr:
+    - Jusqu'ici une égalité était une affirmation, et en écrire une fausse était une erreur. Une équation s'écrit sans savoir si elle est vraie. C'est une condition sur la lettre, et le travail est de trouver ce qui la remplit. L'élève qui n'a pas fait ce changement ne voit rien à faire dans n + 3 = 10, ou le lit comme n + 3 « fait » 10.
+    - Tester des valeurs n'est pas une façon fiable de résoudre, mais c'est ce qui donne son sens à une solution. Les façons d'en trouver une sont dans solving-one-step-equations.
+requires:
+  - omitting-the-multiplication-sign
+  - reading-equalities-both-ways

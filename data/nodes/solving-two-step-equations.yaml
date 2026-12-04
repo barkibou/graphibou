@@ -1,0 +1,49 @@
+label:
+  en: Solving an equation with two operations
+  fr: Résoudre une équation à deux opérations
+aliases:
+  en:
+    - Two-step equations
+    - Solving a linear equation
+  fr:
+    - Équation à deux étapes
+    - Équation du premier degré
+flags:
+  - milestone
+topics:
+  - algebra
+description:
+  en: >
+    When the letter has been multiplied and a number has then been added or
+    subtracted, the two operations are undone one after the other, starting
+    with the last one done. Each step does the same thing to both sides and
+    gives a simpler equation with the same solution, until the letter
+    stands alone.
+  fr: >
+    Quand la lettre a été multipliée et qu'un nombre a ensuite été ajouté
+    ou soustrait, on défait les deux opérations l'une après l'autre, en
+    commençant par la dernière effectuée. Chaque étape fait la même chose
+    des deux côtés et donne une équation plus simple qui a la même
+    solution, jusqu'à ce que la lettre soit seule.
+examples:
+  en:
+    - 3n + 2 = 14. Taking 2 from both sides gives 3n = 12. Dividing both sides by 3 gives n = 4.
+    - To check, 3 × 4 + 2 is 12 + 2, which is 14.
+    - A balance holds three bags and 2 marbles against 14 marbles. Taking 2 marbles off each pan leaves three bags against 12 marbles, so each bag holds 4.
+    - 2n − 5 = 7. Adding 5 to both sides gives 2n = 12, so n = 6.
+    - I think of a number, multiply it by 5 and add 3, and I get 18. Then 5n + 3 = 18, so 5n = 15 and n = 3.
+  fr:
+    - 3n + 2 = 14. Retirer 2 des deux côtés donne 3n = 12. Diviser les deux côtés par 3 donne n = 4.
+    - Pour vérifier, 3 × 4 + 2 vaut 12 + 2, soit 14.
+    - Une balance porte trois sacs et 2 billes face à 14 billes. Retirer 2 billes de chaque plateau laisse trois sacs face à 12 billes, donc chaque sac en contient 4.
+    - 2n − 5 = 7. Ajouter 5 des deux côtés donne 2n = 12, donc n = 6.
+    - Je pense à un nombre, je le multiplie par 5 et j'ajoute 3, et j'obtiens 18. Alors 5n + 3 = 18, donc 5n = 15 et n = 3.
+notes:
+  en:
+    - The order of undoing is the reverse of the order of operations. In 3n + 2 the multiplication is done first, so it is undone last.
+    - The examples keep to solutions that are positive whole numbers. Solutions that are negative or fractions, equations with the letter on both sides and equations with brackets are not covered.
+  fr:
+    - L'ordre dans lequel on défait est l'inverse de l'ordre des opérations. Dans 3n + 2, la multiplication est effectuée en premier, donc elle est défaite en dernier.
+    - Les exemples s'en tiennent à des solutions entières et positives. Les solutions négatives ou fractionnaires, les équations où la lettre figure des deux côtés et les équations avec des parenthèses ne sont pas traitées.
+requires:
+  - solving-one-step-equations

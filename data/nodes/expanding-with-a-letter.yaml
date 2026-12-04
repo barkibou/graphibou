@@ -1,0 +1,47 @@
+label:
+  en: Expanding a bracket that holds a letter
+  fr: Développer une expression avec une lettre
+aliases:
+  en:
+    - Expanding brackets
+    - Multiplying out
+  fr:
+    - Développer
+    - Supprimer des parenthèses
+topics:
+  - algebra
+description:
+  en: >
+    A bracket that holds a letter cannot be worked out first, since the
+    letter has no value. The number in front of it is then multiplied by
+    each number of the bracket, as for a sum or a difference of numbers.
+    This gives an equal expression without brackets.
+  fr: >
+    Une parenthèse qui contient une lettre ne peut pas être calculée en
+    premier, puisque la lettre n'a pas de valeur. On multiplie alors le
+    nombre placé devant elle par chaque nombre de la parenthèse, comme pour
+    une somme ou une différence de nombres. Cela donne une expression égale
+    sans parenthèses.
+examples:
+  en:
+    - 3(n + 2) = 3n + 6. Three bags that each hold n marbles and 2 more hold three times n marbles and 6 more.
+    - For n = 4, the left side is 3 × 6 = 18 and the right side is 12 + 6 = 18.
+    - 2(n − 4) = 2n − 8.
+    - 5(2n + 1) = 10n + 5, since five times 2n is 10n.
+  fr:
+    - 3(n + 2) = 3n + 6. Trois sacs qui contiennent chacun n billes et 2 de plus contiennent trois fois n billes et 6 de plus.
+    - Pour n = 4, le côté gauche vaut 3 × 6 = 18 et le côté droit vaut 12 + 6 = 18.
+    - 2(n − 4) = 2n − 8.
+    - 5(2n + 1) = 10n + 5, puisque cinq fois 2n font 10n.
+notes:
+  en:
+    - With numbers the bracket could always be worked out first, and multiplying-a-sum was a second route. With a letter it is the only route, which is where the property becomes necessary.
+    - The common mistake is to multiply only the first number and to write 3n + 2 for 3(n + 2).
+    - Brackets that follow a sign − are removed as in subtracting-a-sum and subtracting-a-difference. No example does it here.
+  fr:
+    - Avec des nombres, la parenthèse pouvait toujours être calculée en premier, et multiplying-a-sum était un second chemin. Avec une lettre, c'est le seul chemin, et c'est là que la propriété devient nécessaire.
+    - L'erreur courante est de ne multiplier que le premier nombre et d'écrire 3n + 2 pour 3(n + 2).
+    - Les parenthèses précédées du signe − se suppriment comme dans subtracting-a-sum et subtracting-a-difference. Aucun exemple ne le fait ici.
+requires:
+  - omitting-the-multiplication-sign
+  - multiplying-a-difference

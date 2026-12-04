@@ -1,0 +1,46 @@
+label:
+  en: Working out an expression for a value of the letter
+  fr: Calculer une expression pour une valeur de la lettre
+aliases:
+  en:
+    - Substitution
+    - Evaluating an expression
+  fr:
+    - Substituer une valeur
+    - Valeur numérique d'une expression
+topics:
+  - algebra
+  - expressions
+description:
+  en: >
+    When the letter of an expression is given a value, the expression can
+    be worked out. The value is written in place of the letter everywhere
+    the letter appears, and the calculation is done in the usual order. The
+    same expression gives a different result for each value of the letter.
+  fr: >
+    Quand la lettre d'une expression reçoit une valeur, l'expression peut
+    être calculée. On écrit la valeur à la place de la lettre partout où la
+    lettre figure, et l'on effectue le calcul dans l'ordre habituel. La
+    même expression donne un résultat différent pour chaque valeur de la
+    lettre.
+examples:
+  en:
+    - For n = 5, the expression n + 3 is 5 + 3, which is 8.
+    - For n = 5, the expression 4 × n + 2 is 4 × 5 + 2. The product first, 20, and then 20 + 2 = 22.
+    - For n = 1, the same expression 4 × n + 2 is 6, and for n = 10 it is 42.
+    - For n = 3, the expression n × n + n is 3 × 3 + 3, which is 12. Every n is replaced by the same value.
+    - Seven cars have 4 × n wheels with n = 7, which is 28 wheels.
+  fr:
+    - Pour n = 5, l'expression n + 3 vaut 5 + 3, soit 8.
+    - Pour n = 5, l'expression 4 × n + 2 vaut 4 × 5 + 2. Le produit d'abord, 20, puis 20 + 2 = 22.
+    - Pour n = 1, la même expression 4 × n + 2 vaut 6, et pour n = 10 elle vaut 42.
+    - Pour n = 3, l'expression n × n + n vaut 3 × 3 + 3, soit 12. Chaque n est remplacé par la même valeur.
+    - Sept voitures ont 4 × n roues avec n = 7, soit 28 roues.
+notes:
+  en:
+    - The writing n = 5 uses the sign = to give the letter a value. It reads "n is 5" and is an equality like any other.
+  fr:
+    - L'écriture n = 5 emploie le signe = pour donner une valeur à la lettre. Elle se lit « n vaut 5 » et c'est une égalité comme une autre.
+requires:
+  - letter-for-a-number
+  - multiplication-before-addition

@@ -1,0 +1,50 @@
+label:
+  en: Adding multiples of the same letter
+  fr: Réduire une expression
+aliases:
+  en:
+    - Collecting like terms
+    - Simplifying an expression
+    - Equal expressions
+  fr:
+    - Regrouper les termes semblables
+    - Expressions égales
+topics:
+  - algebra
+description:
+  en: >
+    Two expressions are equal when they give the same number for every
+    value of the letter. Multiples of the same letter can be added or
+    subtracted into one, by adding or subtracting the numbers in front of
+    the letter, since the letter is a common factor. A multiple of the
+    letter and a number on its own cannot be put together.
+  fr: >
+    Deux expressions sont égales quand elles donnent le même nombre pour
+    toutes les valeurs de la lettre. Les multiples d'une même lettre
+    peuvent être additionnés ou soustraits en un seul, en additionnant ou
+    en soustrayant les nombres placés devant la lettre, puisque la lettre
+    est un facteur commun. Un multiple de la lettre et un nombre seul ne
+    peuvent pas être réunis.
+examples:
+  en:
+    - 2n + 3n = 5n. Two bags and three bags of n marbles are five bags of n marbles, whatever n is.
+    - It is the common factor taken out, since 2n + 3n is (2 + 3) × n.
+    - 7n − 4n = 3n.
+    - 2n + 3 cannot be written more simply. It is not 5n. For n = 2 the first is 7 and the second is 10.
+    - 2n + 3 + 4n + 1 = 6n + 4, the multiples of n together and the numbers together.
+  fr:
+    - 2n + 3n = 5n. Deux sacs et trois sacs de n billes font cinq sacs de n billes, quel que soit n.
+    - C'est le facteur commun mis en facteur, puisque 2n + 3n vaut (2 + 3) × n.
+    - 7n − 4n = 3n.
+    - 2n + 3 ne peut pas s'écrire plus simplement. Ce n'est pas 5n. Pour n = 2, le premier vaut 7 et le second vaut 10.
+    - 2n + 3 + 4n + 1 = 6n + 4, les multiples de n ensemble et les nombres ensemble.
+notes:
+  en:
+    - One value of the letter is enough to show that two expressions are not equal, as in the fourth example. No number of values shows that they are equal. That takes a reason, here the common factor.
+    - The last example moves the numbers of a sum around, which the order of an addition allows.
+  fr:
+    - Une seule valeur de la lettre suffit pour montrer que deux expressions ne sont pas égales, comme dans le quatrième exemple. Aucun nombre de valeurs ne montre qu'elles sont égales. Il faut pour cela une raison, ici le facteur commun.
+    - Le dernier exemple déplace les nombres d'une somme, ce que l'ordre d'une addition permet.
+requires:
+  - omitting-the-multiplication-sign
+  - factoring-out
