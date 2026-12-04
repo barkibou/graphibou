@@ -14,10 +14,9 @@ OPTIONAL_FIELDS = OPTIONAL_TEXT_FIELDS + ("kind", "topics", "flags")
 # introduced by another node, or one way of carrying it out among others.
 KINDS = ("notation", "strategy")
 # Help for finding one's way through the graph: a goal someone would name, a
-# conceptual leap that shifts how the learner thinks, a node that must become
-# quick and sure, or a node that is more about culture than understanding and
-# can be gone around.
-FLAGS = ("milestone", "leap", "fluency", "culture")
+# conceptual leap that shifts how the learner thinks, or a node that must
+# become quick and sure.
+FLAGS = ("milestone", "leap", "fluency")
 
 # Every node must be written in all LANGUAGES, except the ones listed here,
 # which only make sense in some languages. In the other languages such a node
@@ -291,18 +290,6 @@ def check_graph(graph: Graph) -> tuple[dict[str, set[str]] | None, list[str]]:
     return ancestors, errors
 
 
-def check_culture(graph: Graph, nodes: Nodes) -> list[str]:
-    """Return the nodes that require a culture node without being one themselves."""
-    culture = {n for n, d in nodes.items() if isinstance(d.get("flags"), list) and "culture" in d["flags"]}
-    return [
-        f"{node_id}: requires '{req}', which is flagged as culture, without being flagged as culture itself"
-        for node_id, requires in graph.items()
-        if node_id not in culture
-        for req in requires
-        if req in culture
-    ]
-
-
 def check_strategies(graph: Graph, nodes: Nodes) -> list[str]:
     """Return the non-strategy nodes that require a strategy node."""
     strategies = {n for n, d in nodes.items() if d.get("kind") == "strategy"}
@@ -368,7 +355,6 @@ def main() -> int:
         + unused_errors
         + file_errors
         + edge_errors
-        + check_culture(graph, nodes)
         + check_strategies(graph, nodes)
         + check_labels(nodes)
         + notation_errors

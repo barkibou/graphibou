@@ -92,7 +92,7 @@ aliases:            # optional: other names people search for
 kind: notation      # optional: notation or strategy, see below
 topics:             # optional: groups the node belongs to, from data/topics.yaml
   - addition
-flags:              # optional: milestone, leap, fluency or culture, see below
+flags:              # optional: milestone, leap or fluency, see below
   - milestone
 description:
   en: >
@@ -155,9 +155,6 @@ Flags help someone find their way through the graph. A node can carry several.
   is not enough, because later written methods use it as a step. Counting
   sequences do not carry it, since reciting them smoothly is already what
   those nodes are.
-- `culture`: a node that is more about culture than understanding, such as
-  Roman numerals, and that can be gone around. A node that is not flagged as
-  culture cannot require one that is.
 
 Flags do not depend on any school programme: what is expected at the end of a
 given year is a different question. Like topics and kinds, they never create a
@@ -179,7 +176,7 @@ run.
 
 Check the graph (fields, languages, kinds, topics, flags, duplicate labels,
 operator typography, unknown references, cycles, redundant edges, isolated
-nodes, strategy/culture rules, and written notation prerequisites):
+nodes, the strategy rule, and written notation prerequisites):
 
 ```
 uv run graphibou validate
