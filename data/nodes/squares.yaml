@@ -1,0 +1,43 @@
+label:
+  en: Squares
+  fr: Les carrés
+aliases:
+  en:
+    - A square is a rectangle
+  fr:
+    - Un carré est un rectangle
+topics:
+  - geometry
+description:
+  en: >
+    A square is a rectangle whose four sides have the same length. It has
+    four right angles, as every rectangle has, and its length and its
+    width are equal. A square has only one length to give, the length of
+    its side.
+  fr: >
+    Un carré est un rectangle dont les quatre côtés ont la même longueur.
+    Il a quatre angles droits, comme tout rectangle, et sa longueur et sa
+    largeur sont égales. Un carré n'a qu'une seule longueur à donner, celle
+    de son côté.
+examples:
+  en:
+    - A rectangle 5 cm long and 5 cm wide is a square with a side of 5 cm.
+    - To check that a quadrilateral is a square, its four angles are checked with the set square and its four sides are measured.
+    - A rectangular sheet is folded so that a short side lies along a long side, and the strip that sticks out is cut off. Unfolded, the sheet is a square.
+    - A square drawn standing on a vertex is still a square. Its four sides are equal and its four angles are right.
+    - A quadrilateral with four equal sides that leans has no right angles. It is not a square.
+  fr:
+    - Un rectangle de 5 cm de long et de 5 cm de large est un carré de 5 cm de côté.
+    - Pour vérifier qu'un quadrilatère est un carré, on vérifie ses quatre angles à l'équerre et l'on mesure ses quatre côtés.
+    - On plie une feuille rectangulaire en ramenant un petit côté le long d'un grand côté, et l'on coupe la bande qui dépasse. Dépliée, la feuille est un carré.
+    - Un carré dessiné posé sur un sommet reste un carré. Ses quatre côtés sont égaux et ses quatre angles sont droits.
+    - Un quadrilatère penché à quatre côtés égaux n'a pas d'angle droit. Ce n'est pas un carré.
+notes:
+  en:
+    - A square is a rectangle, and the node is written to say so. Many learners sort shapes into squares and rectangles as two separate kinds, and refuse to call a square a rectangle. What is true of every rectangle is true of a square.
+    - A square standing on a vertex is often called a diamond and no longer seen as a square. The fourth example is there for that.
+  fr:
+    - Un carré est un rectangle, et le nœud est écrit pour le dire. Beaucoup d'élèves rangent les figures en carrés et en rectangles comme deux espèces séparées, et refusent d'appeler rectangle un carré. Ce qui est vrai de tout rectangle est vrai d'un carré.
+    - Un carré posé sur un sommet est souvent appelé losange et n'est plus vu comme un carré. Le quatrième exemple est là pour cela.
+requires:
+  - rectangles

@@ -1,0 +1,50 @@
+label:
+  en: Right angles
+  fr: Les angles droits
+aliases:
+  en:
+    - Square corner
+    - Using a set square
+  fr:
+    - Coin droit
+    - Utiliser une équerre
+topics:
+  - geometry
+description:
+  en: >
+    Two segments that start from the same point make a corner, called an
+    angle, which can be more or less open. One opening has a name. A right
+    angle is the corner of a sheet of paper, or of a set square. To check
+    an angle, the corner of the set square is laid on it. The angle is
+    right when both of its sides run along the two edges of the set
+    square.
+  fr: >
+    Deux segments qui partent d'un même point forment un coin, appelé
+    angle, qui peut être plus ou moins ouvert. Une ouverture porte un nom.
+    Un angle droit est le coin d'une feuille de papier, ou d'une équerre.
+    Pour vérifier un angle, on pose dessus le coin de l'équerre. L'angle
+    est droit quand ses deux côtés suivent les deux bords de l'équerre.
+examples:
+  en:
+    - A sheet of any shape is folded once, then folded again so that the first fold lies on itself. The corner made is a right angle, and it can be used as a set square.
+    - The corner of a book, of a door and of a window pane are right angles.
+    - The corner of the set square is laid on an angle, with one edge along one side. If the other side shows beyond the other edge, the angle is more open than a right angle. If it is hidden under the set square, the angle is less open.
+    - Two right angles are drawn, one with sides 2 cm long and one with sides 9 cm long. The set square fits both. They are the same angle.
+    - A right angle drawn tilted on the page is still a right angle. The set square is turned to check it.
+  fr:
+    - On plie une feuille de forme quelconque une fois, puis une seconde fois en ramenant le premier pli sur lui-même. Le coin obtenu est un angle droit, et il peut servir d'équerre.
+    - Le coin d'un livre, d'une porte et d'une vitre sont des angles droits.
+    - On pose le coin de l'équerre sur un angle, un bord le long d'un côté. Si l'autre côté dépasse de l'autre bord, l'angle est plus ouvert qu'un angle droit. S'il est caché sous l'équerre, l'angle est moins ouvert.
+    - On trace deux angles droits, l'un avec des côtés de 2 cm et l'autre avec des côtés de 9 cm. L'équerre convient aux deux. C'est le même angle.
+    - Un angle droit dessiné penché sur la page reste un angle droit. On tourne l'équerre pour le vérifier.
+notes:
+  en:
+    - An angle is neither a count nor a length. It is an opening, and it does not depend on how long its sides are drawn. The common mistake is to judge an angle larger because its sides are longer, and the fourth example is there for that.
+    - Only the right angle is introduced, with more open and less open. Measuring an angle in degrees is not covered.
+    - The eye recognizes a right angle easily when its sides are level and upright, and badly when it is tilted. The set square, not the eye, decides.
+  fr:
+    - Un angle n'est ni un nombre d'objets ni une longueur. C'est une ouverture, et elle ne dépend pas de la longueur à laquelle on trace ses côtés. L'erreur courante est de juger un angle plus grand parce que ses côtés sont plus longs, et le quatrième exemple est là pour cela.
+    - Seul l'angle droit est introduit, avec plus ouvert et moins ouvert. La mesure d'un angle en degrés n'est pas traitée.
+    - L'œil reconnaît facilement un angle droit quand ses côtés sont horizontal et vertical, et mal quand il est penché. C'est l'équerre qui décide, non l'œil.
+requires:
+  - segments

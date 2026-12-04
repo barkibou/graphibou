@@ -1,0 +1,48 @@
+label:
+  en: Rectangles
+  fr: Les rectangles
+aliases:
+  en:
+    - Length and width of a rectangle
+  fr:
+    - Longueur et largeur d'un rectangle
+flags:
+  - milestone
+topics:
+  - geometry
+description:
+  en: >
+    A rectangle is a quadrilateral whose four angles are right angles. Its
+    sides that face each other then have the same length. So a rectangle
+    has only two lengths to give. The longer is called its length and the
+    shorter its width.
+  fr: >
+    Un rectangle est un quadrilatère dont les quatre angles sont des
+    angles droits. Ses côtés qui se font face ont alors la même longueur.
+    Un rectangle n'a donc que deux longueurs à donner. La plus grande
+    s'appelle sa longueur et la plus petite sa largeur.
+examples:
+  en:
+    - A sheet of paper, a door and a playing card are rectangles.
+    - To check that a quadrilateral is a rectangle, the set square is laid on each of its four vertices in turn.
+    - A rectangle has two sides of 8 cm facing each other and two sides of 5 cm facing each other. Its length is 8 cm and its width is 5 cm.
+    - To draw a rectangle 6 cm long and 4 cm wide, a segment of 6 cm is drawn. At each end a segment of 4 cm is drawn with the set square, on the same side. The two free ends are joined, and the last side measures 6 cm.
+    - A quadrilateral that leans, with two angles less open than a right angle, is not a rectangle, even when its facing sides have the same length.
+  fr:
+    - Une feuille de papier, une porte et une carte à jouer sont des rectangles.
+    - Pour vérifier qu'un quadrilatère est un rectangle, on pose l'équerre sur chacun de ses quatre sommets tour à tour.
+    - Un rectangle a deux côtés de 8 cm qui se font face et deux côtés de 5 cm qui se font face. Sa longueur est 8 cm et sa largeur est 5 cm.
+    - Pour tracer un rectangle de 6 cm de long et de 4 cm de large, on trace un segment de 6 cm. À chaque extrémité, on trace à l'équerre un segment de 4 cm, du même côté. On joint les deux extrémités libres, et le dernier côté mesure 6 cm.
+    - Un quadrilatère penché, avec deux angles moins ouverts qu'un angle droit, n'est pas un rectangle, même quand ses côtés qui se font face ont la même longueur.
+notes:
+  en:
+    - A milestone because the rectangle is the shape that the number strand uses. An array is a rectangle of objects, and the area of a rectangle is what gives the product of two lengths a meaning.
+    - The rectangle is defined by its angles alone. That its facing sides are equal is then a fact that follows, which the drawing in the fourth example shows without proving.
+    - The word length is used in two ways, for the measure of any side and for the longer side of a rectangle. French has the same double use.
+  fr:
+    - Une étape clé parce que le rectangle est la figure dont se sert le fil des nombres. Une disposition en lignes et colonnes est un rectangle d'objets, et l'aire d'un rectangle est ce qui donne un sens au produit de deux longueurs.
+    - Le rectangle est défini par ses seuls angles. Que ses côtés qui se font face soient égaux est alors un fait qui en découle, que le tracé du quatrième exemple montre sans le démontrer.
+    - Le mot longueur a deux emplois, pour la mesure d'un côté quelconque et pour le plus grand côté d'un rectangle. L'anglais a le même double emploi.
+requires:
+  - polygons
+  - right-angles

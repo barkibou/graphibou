@@ -1,0 +1,46 @@
+label:
+  en: Points and segments
+  fr: Les points et les segments
+aliases:
+  en:
+    - Line segment
+    - Straight line between two points
+  fr:
+    - Segment de droite
+    - Trait droit entre deux points
+topics:
+  - geometry
+description:
+  en: >
+    A point marks a place, and is drawn as a small cross. A segment is the
+    straight line that joins two points, drawn along a ruler. The two
+    points are its ends. A segment has a length, which is measured with
+    the ruler, and between two points there is only one segment.
+  fr: >
+    Un point marque un endroit, et se dessine par une petite croix. Un
+    segment est le trait droit qui joint deux points, tracé le long d'une
+    règle. Les deux points sont ses extrémités. Un segment a une longueur,
+    qui se mesure avec la règle, et entre deux points il n'y a qu'un seul
+    segment.
+examples:
+  en:
+    - Two crosses are marked on a sheet. The ruler is laid against both, and the pencil runs along it from one cross to the other. The line drawn is a segment.
+    - A line drawn freehand between the two crosses wobbles. It is not a segment, and it is longer than the segment.
+    - A segment whose ends are 7 cm apart is 7 cm long.
+    - A stretched string between two nails shows a segment. A slack string does not.
+  fr:
+    - On marque deux croix sur une feuille. On pose la règle contre les deux, et le crayon la suit d'une croix à l'autre. Le trait tracé est un segment.
+    - Un trait tracé à main levée entre les deux croix ondule. Ce n'est pas un segment, et il est plus long que le segment.
+    - Un segment dont les extrémités sont à 7 cm l'une de l'autre mesure 7 cm.
+    - Une ficelle tendue entre deux clous montre un segment. Une ficelle détendue n'en montre pas.
+notes:
+  en:
+    - The first node of geometry. Until here a line was only something to measure. Here it becomes an object with ends, from which shapes are built.
+    - The ruler has two uses, and this node separates them. Its marks measure, and its edge draws straight. Only the edge is needed to draw a segment.
+    - Naming points with letters, and the line that goes on without end beyond the two points, are not covered.
+  fr:
+    - Le premier nœud de géométrie. Jusqu'ici un trait n'était qu'une chose à mesurer. Il devient ici un objet avec des extrémités, à partir duquel on construit les figures.
+    - La règle a deux usages, que ce nœud sépare. Ses graduations mesurent, et son bord trace droit. Seul le bord est nécessaire pour tracer un segment.
+    - Nommer les points par des lettres, et la droite qui se prolonge sans fin au-delà des deux points, ne sont pas traités.
+requires:
+  - drawing-a-line-of-a-given-length

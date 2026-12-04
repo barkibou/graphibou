@@ -29,9 +29,9 @@ examples:
 notes:
   en:
     - Stands to measuring-with-a-ruler as making-a-collection stands to counting-objects. The number comes first and the object is made to fit it.
-    - The word segment belongs to geometry and is only an alias.
+    - The word segment is only an alias here. The segment as an object, with its two ends, is in segments.
   fr:
     - Ce nœud est à measuring-with-a-ruler ce que making-a-collection est à counting-objects. Le nombre vient d'abord et l'objet est fabriqué pour lui correspondre.
-    - Le mot segment relève de la géométrie et n'est qu'un alias.
+    - Le mot segment n'est ici qu'un alias. Le segment comme objet, avec ses deux extrémités, se trouve dans segments.
 requires:
   - measuring-with-a-ruler
