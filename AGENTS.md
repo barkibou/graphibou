@@ -1,9 +1,9 @@
 # Working on Graphibou with an AI agent
 
-Instructions for AI agents (and the humans directing them). The rules of the
-graph itself live in [README.md](README.md): what `requires` means, how nodes
-are cut, YAML fields, topics, kinds, and flags. Read those sections first; this
-file only adds operational rules and house conventions.
+Instructions for AI agents (and the humans directing them). All graph rules,
+YAML fields, topics, kinds, flags, and node style conventions live in
+[README.md](README.md). Read those sections first; this file only adds
+agent workflow and code conventions.
 
 ## Guardrails & ownership
 
@@ -72,37 +72,6 @@ polite (and if everything is clean, say so briefly without inventing nits):
   with earlier nodes, misconceptions placed in `examples` instead of `notes`,
   stale *"not covered"* notes in existing files, and `sources` that do not
   match the historical claim.
-
-## Node style & conventions
-
-- **Languages**: ids, code, and docs are in English. `label`, `description`,
-  `examples`, `aliases`, and `notes` are in English and French; write natural
-  French rather than translating word for word. `examples` must match 1-for-1
-  across languages.
-- **Spelling & formatting**:
-  - American English with SI metric units (`meter`, `parentheses`, `percent`,
-    `recognize`, `factor`); put British spellings and terms in `aliases`.
-  - Decimals: `2.35` (EN) / `2,35` (FR). Percentages: `30%` (EN) / `30 %` (FR).
-    Large numbers: space separator (`45 300`).
-  - Unicode operators: `−` (U+2212), `×`, `÷`, `≤`, `≥`, `√`, `…`, `°` — never
-    ASCII `-` or `x` between numbers. Quote YAML list items containing `: `.
-- **Conventions**:
-  - `a × b` means *a* groups of *b* (number of times first).
-  - Idea nodes use no written signs, and no digits where words suffice; signs
-    belong in their `kind: notation` node.
-  - In algebra, use `n` until `several-letters`; afterwards, pick letters that
-    recall the quantity (they may differ between EN and FR, e.g. `l`/`w` vs
-    `L`/`l`).
-  - Avoid money contexts (currencies vary by country).
-- **Notes & sources**:
-  - Put learner misconceptions in `notes` (*"The common mistake is…"*), never
-    in `description` or `examples`.
-  - Refer to other nodes by their exact `id` in both languages (checked by the
-    validator).
-  - When a node could look like a `leap` and is left unflagged, explain why in
-    `notes` and name where the change is made (*"Not flagged as a leap…"*).
-  - History belongs only in `notes`, and every factual claim needs a `sources`
-    entry (`title` + `https://` `url`). No nodes about math history or culture.
 
 ## Code & viewer
 
