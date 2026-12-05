@@ -443,7 +443,7 @@ function select(id, record = true) {
   // A new drawing is brought to a scale that fits, and centred on the node
   // that is selected or was just left.
   const redrawn = draw();
-  if (redrawn) setZoom(zoom);
+  if (redrawn) setZoom(askedZoom, undefined, false);
   render();
   const where = redrawn ? "center" : "nearest";
   const target = nodeEls[id] ?? (redrawn ? nodeEls[previous] : null);
@@ -564,6 +564,10 @@ const focusButton = document.getElementById("focus");
 const topicSelect = document.getElementById("topic");
 const ZOOM_MAX = 1, ZOOM_STEP = 1.25;
 let zoom = 1;
+// The scale the reader last chose. A drawing that does not fit at that scale,
+// or is smaller than it, is shown at another one, and this one comes back
+// with the next drawing.
+let askedZoom = 1;
 
 // The padding around the graph, which does not scale with it.
 function padding() {
@@ -593,8 +597,10 @@ function showZoom() {
 
 // Changes the scale while keeping in place the point under `anchor` (a
 // position in the window), or the centre of the view when there is none.
-function setZoom(value, anchor) {
+// `chosen` says whether the reader asked for this scale.
+function setZoom(value, anchor, chosen = true) {
   const next = Math.min(ZOOM_MAX, Math.max(fitZoom(), value));
+  if (chosen) askedZoom = next;
   const view = scroller.getBoundingClientRect(), pad = padding();
   const atX = anchor ? anchor.x - view.left : scroller.clientWidth / 2;
   const atY = anchor ? anchor.y - view.top : scroller.clientHeight / 2;
@@ -611,7 +617,7 @@ zoomOutButton.addEventListener("click", () => setZoom(zoom / ZOOM_STEP));
 zoomInButton.addEventListener("click", () => setZoom(zoom * ZOOM_STEP));
 zoomFitButton.addEventListener("click", () => setZoom(zoom <= fitZoom() ? ZOOM_MAX : fitZoom()));
 // The window changing size changes the scale at which the graph fits.
-window.addEventListener("resize", () => setZoom(zoom));
+window.addEventListener("resize", () => setZoom(askedZoom, undefined, false));
 // Ctrl or Cmd with the wheel, which is also what a pinch on a trackpad sends.
 scroller.addEventListener("wheel", (event) => {
   if (!event.ctrlKey && !event.metaKey) return;
