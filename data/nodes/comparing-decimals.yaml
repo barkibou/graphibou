@@ -10,7 +10,7 @@ topics:
   - decimals
   - order
 flags:
-  - leap
+  - milestone
 description:
   en: >
     Two decimal numbers are compared from the left, like whole numbers. The
@@ -41,9 +41,11 @@ examples:
 notes:
   en:
     - With whole numbers the number with more digits is always the larger. That rule has to be given up here, and a learner who keeps it says that 2.35 is larger than 2.5 because 35 is larger than 5.
+    - Not flagged as a leap, though this is where the mistake shows. The learner who makes it reads the digits after the point as a whole number. The change they have not made is in tenths-and-hundredths, where the one is cut into smaller units.
     - Writing 2.5 as 2.50 makes both numbers the same length and turns the comparison into 50 hundredths against 35. It is a useful support, but it hides the reason.
   fr:
     - Avec les nombres entiers, celui qui a le plus de chiffres est toujours le plus grand. Il faut ici abandonner cette règle, et l'élève qui la garde dit que 2,35 est plus grand que 2,5 parce que 35 est plus grand que 5.
+    - Non marqué comme saut conceptuel, bien que ce soit ici que l'erreur se montre. L'élève qui la commet lit les chiffres après la virgule comme un nombre entier. Le changement qu'il n'a pas fait se trouve dans tenths-and-hundredths, où l'unité est partagée en unités plus petites.
     - Écrire 2,5 sous la forme 2,50 donne la même longueur aux deux nombres et ramène la comparaison à 50 centièmes contre 35. C'est un appui utile, mais il cache la raison.
 requires:
   - decimal-notation

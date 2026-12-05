@@ -12,17 +12,19 @@ topics:
   - decimals
   - multiplication
 flags:
-  - leap
+  - milestone
 description:
   en: >
-    The number of times in a multiplication can be a decimal number. Since
+    The number of times in a multiplication can be a decimal number, as
+    it can be a fraction. Since
     0.1 is one tenth, 0.1 times a number is one tenth of that number, and
     0.3 times it is three tenths of it. A number of times such as 1.5 is
     taken in two parts, once the number and five tenths of it. Multiplying
     by a number smaller than one gives a product smaller than the number
     one started from.
   fr: >
-    Le nombre de fois d'une multiplication peut être un nombre décimal.
+    Le nombre de fois d'une multiplication peut être un nombre décimal,
+    comme il peut être une fraction.
     Puisque 0,1 est un dixième, 0,1 fois un nombre est le dixième de ce
     nombre, et 0,3 fois ce nombre en est les trois dixièmes. Un nombre de
     fois comme 1,5 se prend en deux parties, une fois le nombre et cinq
@@ -41,13 +43,13 @@ examples:
     - 0,1 × 0,1, c'est le dixième d'un dixième, soit un centième. Donc 0,1 × 0,1 = 0,01.
 notes:
   en:
-    - Until now multiplying meant taking a number several whole times, and the product was never smaller than the number. Here the number of times stops being a count, multiplying by 0.3 means taking a fraction of the number, and the product can be smaller. A learner who keeps "multiplying makes bigger" rejects 0.3 × 20 = 6.
+    - Not flagged as a leap. That the number of times can be a part, so that a product can be smaller, is the change of multiplying-by-a-fraction, and 0.3 is three tenths written another way. A learner who kept "multiplying makes bigger" still rejects 0.3 × 20 = 6, and having accepted it with fractions does not always carry over to decimal numbers.
     - The method for any two decimal numbers is column-multiplication-of-two-decimals.
     - The product can be seen as the area of a rectangle in area-of-a-rectangle-with-decimal-sides, which needs geometry and is kept out of this node.
   fr:
-    - Jusqu'ici multiplier voulait dire prendre un nombre plusieurs fois entières, et le produit n'était jamais plus petit que ce nombre. Ici le nombre de fois cesse d'être un dénombrement, multiplier par 0,3 veut dire prendre une fraction du nombre, et le produit peut être plus petit. L'élève qui garde « multiplier agrandit » refuse 0,3 × 20 = 6.
+    - Non marqué comme saut conceptuel. Que le nombre de fois puisse être une part, de sorte qu'un produit puisse être plus petit, est le changement de multiplying-by-a-fraction, et 0,3 est trois dixièmes écrits autrement. L'élève qui a gardé « multiplier agrandit » refuse encore 0,3 × 20 = 6, et l'avoir accepté avec les fractions ne se transporte pas toujours aux nombres décimaux.
     - La méthode pour deux nombres décimaux quelconques est column-multiplication-of-two-decimals.
     - Le produit peut se voir comme l'aire d'un rectangle dans area-of-a-rectangle-with-decimal-sides, qui demande de la géométrie et reste hors de ce nœud.
 requires:
-  - fraction-of-a-quantity
+  - multiplying-by-a-fraction
   - dividing-by-ten

@@ -9,8 +9,6 @@ aliases:
     - Regrouper dix unités
 topics:
   - quantities
-flags:
-  - leap
 description:
   en: >
     When there are ten or more loose ones, ten of them can be bundled into a
@@ -32,9 +30,11 @@ examples:
 notes:
   en:
     - Until here a number had a single form in tens and ones. Now the same number takes several forms, and the learner has to hold three tens and fourteen ones and four tens and four ones as one number.
+    - Not flagged as a leap. That ten ones are one ten is the change of grouping-in-tens, and this node is the same fact put to use on loose ones.
     - Kept free of written digits. Carrying in column-addition-with-carrying is this idea written down.
   fr:
     - Jusqu'ici un nombre n'avait qu'une seule forme en dizaines et unités. Le même nombre en prend maintenant plusieurs, et l'élève doit tenir trois dizaines et quatorze unités et quatre dizaines et quatre unités pour un seul nombre.
+    - Non marqué comme saut conceptuel. Que dix unités fassent une dizaine est le changement de grouping-in-tens, et ce nœud est le même fait appliqué à des unités isolées.
     - Ce nœud n'utilise aucun chiffre écrit. La retenue de column-addition-with-carrying est cette idée mise par écrit.
 requires:
   - grouping-in-tens

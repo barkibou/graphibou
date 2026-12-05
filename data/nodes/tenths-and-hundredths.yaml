@@ -6,8 +6,11 @@ aliases:
     - Decimal fractions
   fr:
     - Fractions décimales
+flags:
+  - leap
 topics:
   - fractions
+  - decimals
 description:
   en: >
     Cutting one whole into ten equal parts gives tenths, so ten tenths make
@@ -34,9 +37,11 @@ examples:
     - Vingt-cinq centièmes font deux dixièmes (vingt centièmes) et cinq centièmes en plus.
 notes:
   en:
+    - What changes is the place of the one. Until here it was the smallest unit of the number system, and grouping by ten only went up, ten ones making a ten. Here the one is itself made of ten smaller units, and each of those of ten more. It is grouping-in-tens read downwards, and it is what lets a number between two whole numbers be written with digits. A learner who has not made this change reads 2.35 as two whole numbers side by side, which shows in comparing-decimals.
     - Bridges fractions and base-ten grouping, and is the direct basis for decimal notation.
     - Kept free of written signs, like grouping-in-tens and grouping-in-hundreds.
   fr:
+    - Ce qui change est la place de l'unité. Jusqu'ici elle était la plus petite unité du système de numération, et le groupement par dix ne faisait que monter, dix unités formant une dizaine. Ici l'unité est elle-même faite de dix unités plus petites, et chacune de celles-ci de dix autres. C'est grouping-in-tens lu vers le bas, et c'est ce qui permet d'écrire avec des chiffres un nombre situé entre deux nombres entiers. L'élève qui n'a pas fait ce changement lit 2,35 comme deux nombres entiers côte à côte, ce qui se montre dans comparing-decimals.
     - Fait le lien entre les fractions et le groupement par dix, et sert de base directe à l'écriture décimale.
     - N'utilise aucun signe écrit, comme grouping-in-tens et grouping-in-hundreds.
 requires:

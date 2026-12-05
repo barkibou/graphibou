@@ -9,21 +9,23 @@ aliases:
     - Diviseur décimal
     - Division par un décimal
 flags:
-  - leap
+  - milestone
 topics:
   - decimals
   - division
 description:
   en: >
     Dividing by a decimal number is asking how many times it fits in the
-    number divided. Both numbers are read in the same unit, tenths or
+    number divided, as when dividing by a half or a quarter. Both numbers
+    are read in the same unit, tenths or
     hundredths, and the division is then one of whole numbers. This comes
     to multiplying both numbers by ten or by a hundred, which does not
     change the quotient. Dividing by a number smaller than one gives a
     result larger than the number divided.
   fr: >
     Diviser par un nombre décimal, c'est chercher combien de fois il est
-    contenu dans le nombre que l'on divise. On lit les deux nombres dans la
+    contenu dans le nombre que l'on divise, comme pour diviser par un demi
+    ou par un quart. On lit les deux nombres dans la
     même unité, dixièmes ou centièmes, et la division devient une division
     de nombres entiers. Cela revient à multiplier les deux nombres par dix
     ou par cent, ce qui ne change pas le quotient. Diviser par un nombre
@@ -31,24 +33,25 @@ description:
 examples:
   en:
     - To find 3 ÷ 0.5, read 3 as 30 tenths and 0.5 as 5 tenths. Five tenths fit six times in thirty tenths, so 3 ÷ 0.5 = 6, the same as 30 ÷ 5.
-    - A ribbon 3 units long is cut into pieces half a unit long. There are six pieces, more pieces than units.
+    - The same division another way. 0.5 is a half, and each unit holds two halves, so there are six halves in 3.
     - To find 3.6 ÷ 0.4, read 36 tenths and 4 tenths. So 3.6 ÷ 0.4 = 9, the same as 36 ÷ 4.
     - To find 0.24 ÷ 0.06, read 24 hundredths and 6 hundredths. So 0.24 ÷ 0.06 = 4, the same as 24 ÷ 6.
     - 2 is 20 tenths, so 0.1 fits twenty times in 2, and 2 ÷ 0.1 = 20.
   fr:
     - Pour trouver 3 ÷ 0,5, on lit 3 comme 30 dixièmes et 0,5 comme 5 dixièmes. Cinq dixièmes sont contenus six fois dans trente dixièmes, donc 3 ÷ 0,5 = 6, comme 30 ÷ 5.
-    - Un ruban long de 3 unités est coupé en morceaux d'une demi-unité. Il y a six morceaux, plus de morceaux que d'unités.
+    - La même division d'une autre façon. 0,5 est un demi, et chaque unité contient deux demis, donc il y a six demis dans 3.
     - Pour trouver 3,6 ÷ 0,4, on lit 36 dixièmes et 4 dixièmes. Donc 3,6 ÷ 0,4 = 9, comme 36 ÷ 4.
     - Pour trouver 0,24 ÷ 0,06, on lit 24 centièmes et 6 centièmes. Donc 0,24 ÷ 0,06 = 4, comme 24 ÷ 6.
     - 2, c'est 20 dixièmes, donc 0,1 est contenu vingt fois dans 2, et 2 ÷ 0,1 = 20.
 notes:
   en:
-    - Until here dividing a number made it smaller, as sharing does. Dividing by a number smaller than one makes it larger, and only the reading "how many times does it fit" still makes sense, since nothing can be shared among half a person. The same change is flagged on the fractions side in dividing-by-a-unit-fraction.
+    - Not flagged as a leap. That dividing by a number smaller than one gives more, because the question is how many times it fits, is the change of dividing-by-a-unit-fraction, and 0.5 is a half written another way. What this node adds is the way of working it out for any decimal divisor.
     - The examples keep to quotients that are whole numbers. When the quotient is not whole, the two numbers are changed in the same way and the division is then written, as in column-division-with-a-decimal-quotient.
   fr:
-    - Jusqu'ici diviser un nombre le rendait plus petit, comme le fait un partage. Diviser par un nombre plus petit que un le rend plus grand, et seule la lecture « combien de fois est-il contenu » garde un sens, puisqu'on ne peut rien partager entre une demi-personne. Le même changement est marqué du côté des fractions dans dividing-by-a-unit-fraction.
+    - Non marqué comme saut conceptuel. Que diviser par un nombre plus petit que un donne davantage, parce que la question est combien de fois il est contenu, est le changement de dividing-by-a-unit-fraction, et 0,5 est un demi écrit autrement. Ce que ce nœud ajoute est la façon de le calculer pour un diviseur décimal quelconque.
     - Les exemples s'en tiennent à des quotients entiers. Quand le quotient n'est pas entier, on change les deux nombres de la même façon et l'on pose ensuite la division, comme dans column-division-with-a-decimal-quotient.
 requires:
+  - dividing-by-a-unit-fraction
   - dividing-by-ten
   - multiplying-a-decimal-by-a-hundred
   - division-facts

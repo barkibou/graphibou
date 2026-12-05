@@ -13,19 +13,18 @@ topics:
   - multiplication
 flags:
   - milestone
-  - leap
 description:
   en: >
-    The number of times in a multiplication can be a fraction. Two thirds
-    times a number means two thirds of that number, so the product of two
-    fractions is a fraction of a fraction. It is found by multiplying the
+    Two thirds times a number is two thirds of that number, and the
+    number can itself be a fraction. So the product of two fractions is a
+    fraction of a fraction. It is found by multiplying the
     two numerators together and the two denominators together. The product
     of the denominators says into how many small parts the whole is cut,
     and the product of the numerators says how many of them are taken.
   fr: >
-    Le nombre de fois d'une multiplication peut être une fraction. Deux
-    tiers fois un nombre veut dire les deux tiers de ce nombre, donc le
-    produit de deux fractions est une fraction d'une fraction. On le trouve
+    Deux tiers fois un nombre, ce sont les deux tiers de ce nombre, et ce
+    nombre peut lui-même être une fraction. Le produit de deux fractions
+    est donc une fraction d'une fraction. On le trouve
     en multipliant les deux numérateurs entre eux et les deux dénominateurs
     entre eux. Le produit des dénominateurs dit en combien de petites parts
     l'unité est partagée, et le produit des numérateurs dit combien on en
@@ -41,16 +40,17 @@ examples:
     - 2/3 × 3/4 = 6/12, puisque 2 × 3 = 6 et 3 × 4 = 12.
 notes:
   en:
-    - Multiplying stops meaning "several times". The product of two fractions smaller than one is smaller than each of them. A learner who keeps "multiplying makes bigger" rejects a product such as 8/15, which is smaller than 2/3 and than 4/5. The same change is asked for in multiplying-by-a-decimal, and having made it there does not always carry over to fractions.
+    - Not flagged as a leap. That the number of times can be a part, so that a product can be smaller, is the change of multiplying-by-a-fraction. It shows here again, since 8/15 is smaller than 2/3 and than 4/5, and a learner who kept "multiplying makes bigger" rejects it.
     - This is the one operation on fractions where the two numerators and the two denominators are treated alike. Carried over to addition, it gives the usual mistake there.
     - The products are not simplified here.
     - The product can be seen as the area of a rectangle in area-of-a-rectangle-with-fractional-sides, which needs geometry and is kept out of this node.
   fr:
-    - Multiplier cesse de vouloir dire « plusieurs fois ». Le produit de deux fractions plus petites que un est plus petit que chacune d'elles. L'élève qui garde « multiplier agrandit » refuse un produit comme 8/15, plus petit que 2/3 et que 4/5. Le même changement est demandé dans multiplying-by-a-decimal, et l'avoir fait là-bas ne se transporte pas toujours aux fractions.
+    - Non marqué comme saut conceptuel. Que le nombre de fois puisse être une part, de sorte qu'un produit puisse être plus petit, est le changement de multiplying-by-a-fraction. Il se montre de nouveau ici, puisque 8/15 est plus petit que 2/3 et que 4/5, et l'élève qui a gardé « multiplier agrandit » le refuse.
     - C'est la seule opération sur les fractions où les deux numérateurs et les deux dénominateurs sont traités de la même façon. Transportée à l'addition, elle y donne l'erreur habituelle.
     - Les produits ne sont pas simplifiés ici.
     - Le produit peut se voir comme l'aire d'un rectangle dans area-of-a-rectangle-with-fractional-sides, qui demande de la géométrie et reste hors de ce nœud.
 requires:
+  - multiplying-by-a-fraction
   - fraction-of-a-fraction
   - fraction-notation
   - multiplication-notation

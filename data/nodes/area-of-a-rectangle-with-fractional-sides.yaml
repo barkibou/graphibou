@@ -45,13 +45,13 @@ examples:
 notes:
   en:
     - This is where the meaning of a product given by area-of-a-rectangle goes further than groups can. Nobody can take two thirds of a group four fifths of a time, but a rectangle with those sides can be drawn and looked at. The rule of multiplying-fractions, numerators together and denominators together, is read off the drawing. The denominators count the parts of the square and the numerators count the parts covered.
-    - The last example shows why the product of two fractions smaller than one is smaller than each of them, which is the change that multiplying-fractions asks for. The rectangle is inside both strips.
+    - The last example shows why the product of two fractions smaller than one is smaller than each of them, which is the change that multiplying-by-a-fraction asks for. The rectangle is inside both strips.
     - The node sits after multiplying-fractions, so that the number strand does not depend on geometry. A learner who has both gains the picture.
     - The small parts are rectangles, not squares. A part of the unit square measures area whatever its shape, as in comparing-areas.
     - Sides larger than the unit, written as fractions or as mixed numbers, are not covered.
   fr:
     - C'est ici que le sens du produit donné par area-of-a-rectangle va plus loin que ne le peuvent les groupes. Personne ne peut prendre deux tiers d'un groupe quatre cinquièmes de fois, mais un rectangle de ces côtés se trace et se regarde. La règle de multiplying-fractions, numérateurs entre eux et dénominateurs entre eux, se lit sur le dessin. Les dénominateurs comptent les parts du carré et les numérateurs comptent les parts recouvertes.
-    - Le dernier exemple montre pourquoi le produit de deux fractions plus petites que un est plus petit que chacune d'elles, ce qui est le changement que demande multiplying-fractions. Le rectangle est à l'intérieur des deux bandes.
+    - Le dernier exemple montre pourquoi le produit de deux fractions plus petites que un est plus petit que chacune d'elles, ce qui est le changement que demande multiplying-by-a-fraction. Le rectangle est à l'intérieur des deux bandes.
     - Ce nœud vient après multiplying-fractions, afin que le fil des nombres ne dépende pas de la géométrie. Un élève qui a les deux y gagne l'image.
     - Les petites parts sont des rectangles, non des carrés. Une part du carré unité mesure une aire quelle que soit sa forme, comme dans comparing-areas.
     - Les côtés plus grands que l'unité, écrits en fractions ou en nombres mixtes, ne sont pas traités.
