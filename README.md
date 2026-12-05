@@ -1,7 +1,12 @@
 # Graphibou
 
-A map of elementary mathematical concepts, connected by "requires" edges: what
-a student needs to know before a concept can be introduced to them.
+A map of mathematical concepts, connected by "requires" edges: what a student
+needs to know before a concept can be introduced to them.
+
+It starts at counting and currently reaches first equations and formulas,
+through the four operations, fractions, decimals, negative numbers,
+proportionality and powers, with the shapes, areas and volumes that the numbers
+call for.
 
 The goal is to help students, with or without the help of an LLM, to:
 
@@ -12,6 +17,28 @@ The goal is to help students, with or without the help of an LLM, to:
 The graph is written in English and French.
 
 Browse it at <https://barkibou.github.io/graphibou/>.
+
+## Browsing the graph
+
+The page draws the graph from top to bottom, each concept below what it
+requires.
+
+- **Select a concept**, by clicking it or through the search field, to read its
+  introduction and to see what it requires (in blue) and what builds on it (in
+  orange).
+- **Focus** on it, with the Focus button or a double click, to draw only that
+  concept with everything before and after it.
+- **Choose a topic** in the menu to draw the concepts of that topic alone.
+- **Press Milestones** to draw the milestones alone, of the whole graph or of
+  the chosen topic.
+- **Zoom** with the buttons, or with Ctrl or Cmd and the mouse wheel.
+
+In a view that leaves concepts out, a link may pass through concepts that are
+not drawn. Requiring is transitive, so it is still a true link.
+
+The address records the view, so that it can be shared: `?topic=fractions` for
+a topic, `?view=milestones` for the milestones, both joined by `&`, and
+`#equal-fractions` for the selected concept. The focus is not recorded.
 
 ## What "requires" means
 
@@ -154,11 +181,17 @@ Like topics, kinds never create a dependency.
 Flags help someone find their way through the graph. A node can carry several.
 
 - `milestone`: a goal a learner or a teacher would name in itself, such as
-  counting to a hundred, as opposed to a step on the way.
+  counting to a hundred, as opposed to a step on the way. A method that is
+  extended over several nodes carries the flag once, at the node where it is
+  complete: written multiplication has it at carrying, not again for longer
+  numbers or decimals. Two methods for the same goal each carry it.
 - `leap`: a conceptual leap where the learner must move up a level of
   abstraction and treat something as a different sort of thing, such as ten
   ones becoming one ten, a digit's position carrying value, or = becoming a
   relation rather than "the result comes next". A note must say what changes.
+  The flag marks a change of meaning, not a difficulty. The same change is not
+  flagged twice along one line of nodes, and is flagged on each of two
+  separate paths that make it.
 - `fluency`: a node that must become quick and sure, where the answer comes at
   once without being worked out, such as the times tables. Understanding it
   is not enough, because later written methods use it as a step. Counting
@@ -191,8 +224,7 @@ nodes, the strategy rule, and written notation prerequisites):
 uv run graphibou validate
 ```
 
-Build the viewer, a single HTML page showing the graph and the dependency
-chain of any node:
+Build the viewer, a single HTML page described in "Browsing the graph" above:
 
 ```
 uv run graphibou viewer

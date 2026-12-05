@@ -1,7 +1,7 @@
 [project]
 name = "graphibou"
 version = "0.1.0"
-description = "A prerequisite graph of elementary mathematical concepts"
+description = "A prerequisite graph of mathematical concepts"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["pyyaml"]
