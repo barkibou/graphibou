@@ -36,12 +36,12 @@ examples:
 notes:
   en:
     - This is where the two uses of a letter meet. Once the other values are in, the letter that is left stops being a quantity that varies and becomes an unknown.
-    - The values are put in first and the equation is solved with numbers. Rewriting the formula itself so that another letter stands alone, as in c = w ÷ 4, is not covered.
+    - The values are put in first and the equation is solved with numbers. Rewriting the formula itself so that another letter stands alone, as in c = w ÷ 4, is in rearranging-a-formula.
     - A solution has to make sense for the situation. With 15 people the tables of the second example give t = 6.5, and there is no half table.
     - The examples use no geometry, so that this node stays on the algebra strand. Missing sides are found in perimeter-and-area-formulas.
   fr:
     - C'est ici que les deux emplois d'une lettre se rejoignent. Une fois les autres valeurs mises, la lettre qui reste cesse d'être une grandeur qui varie et devient une inconnue.
-    - On met d'abord les valeurs, et l'on résout l'équation avec des nombres. Réécrire la formule elle-même pour qu'une autre lettre soit seule, comme dans v = r ÷ 4, n'est pas traité.
+    - On met d'abord les valeurs, et l'on résout l'équation avec des nombres. Réécrire la formule elle-même pour qu'une autre lettre soit seule, comme dans v = r ÷ 4, se trouve dans rearranging-a-formula.
     - Une solution doit avoir un sens pour la situation. Avec 15 personnes, les tables du deuxième exemple donnent t = 6,5, et il n'y a pas de demi-table.
     - Les exemples n'emploient pas de géométrie, afin que ce nœud reste sur le fil de l'algèbre. Les côtés manquants se trouvent dans perimeter-and-area-formulas.
 requires:

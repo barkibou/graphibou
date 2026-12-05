@@ -36,10 +36,10 @@ notes:
   en:
     - The common mistake is to treat 10 − 2n = 4 as 2n − 10 = 4 or as 10 + 2n = 4, undoing as if the letter were what something is taken from. Another is to take 10 from both sides and lose the sign, reaching 2n = −6.
     - Adding the multiple of the letter to both sides is the move of equations-with-the-letter-on-both-sides, used in the other direction. It keeps every number positive.
-    - The other way is to take 10 from both sides, which gives −2n = −6, and to divide by −2. It needs dividing-negative-numbers and is not shown.
+    - The other way is to take 10 from both sides, which gives −2n = −6, and to divide by −2. It needs dividing-negative-numbers and negative-multiples-of-a-letter, and is not shown here.
   fr:
     - L'erreur courante est de traiter 10 − 2n = 4 comme 2n − 10 = 4 ou comme 10 + 2n = 4, en défaisant comme si la lettre était ce dont on retire. Une autre est de retirer 10 des deux côtés et de perdre le signe, pour arriver à 2n = −6.
     - Ajouter le multiple de la lettre des deux côtés est le geste de equations-with-the-letter-on-both-sides, employé dans l'autre sens. Il garde tous les nombres positifs.
-    - L'autre façon est de retirer 10 des deux côtés, ce qui donne −2n = −6, puis de diviser par −2. Elle demande dividing-negative-numbers et n'est pas montrée.
+    - L'autre façon est de retirer 10 des deux côtés, ce qui donne −2n = −6, puis de diviser par −2. Elle demande dividing-negative-numbers et negative-multiples-of-a-letter, et n'est pas montrée ici.
 requires:
   - equations-with-the-letter-on-both-sides

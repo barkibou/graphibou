@@ -1,0 +1,50 @@
+label:
+  en: Multiplying an inequality by a negative number
+  fr: Multiplier une inégalité par un nombre négatif
+aliases:
+  en:
+    - Reversing the inequality sign
+    - Flipping the sign
+  fr:
+    - Changer le sens d'une inégalité
+    - Inverser le signe
+topics:
+  - algebra
+  - order
+  - negative-numbers
+description:
+  en: >
+    Taking the opposites of two numbers swaps their order. 2 is less than
+    5, and −2 is greater than −5. So when both sides of an inequality are
+    multiplied or divided by the same negative number, the sign has to be
+    turned round, < becoming > and > becoming <.
+  fr: >
+    Prendre les opposés de deux nombres échange leur ordre. 2 est plus
+    petit que 5, et −2 est plus grand que −5. Quand on multiplie ou divise
+    les deux côtés d'une inégalité par le même nombre négatif, il faut
+    donc retourner le signe, < devenant > et > devenant <.
+examples:
+  en:
+    - 2 < 5. Multiplying both sides by −1 gives −2 and −5, and −2 > −5.
+    - On a number line, taking opposites is a mirror at zero. What was furthest to the right is now furthest to the left.
+    - −2n < 6. Dividing both sides by −2 and turning the sign gives n > −3.
+    - To check, n = 0 gives 0 < 6, which is true, and 0 is greater than −3. The value n = −5 gives 10 < 6, which is false, and −5 is not greater than −3.
+    - The same inequality without turning anything. Adding 2n to both sides of −2n < 6 gives 0 < 6 + 2n. Then −6 < 2n, so −3 < n, which is n > −3 again.
+  fr:
+    - 2 < 5. Multiplier les deux côtés par −1 donne −2 et −5, et −2 > −5.
+    - Sur une droite graduée, prendre les opposés est un miroir placé en zéro. Ce qui était le plus à droite est maintenant le plus à gauche.
+    - −2n < 6. Diviser les deux côtés par −2 en retournant le signe donne n > −3.
+    - Pour vérifier, n = 0 donne 0 < 6, ce qui est vrai, et 0 est plus grand que −3. La valeur n = −5 donne 10 < 6, ce qui est faux, et −5 n'est pas plus grand que −3.
+    - La même inéquation sans rien retourner. Ajouter 2n des deux côtés de −2n < 6 donne 0 < 6 + 2n. Alors −6 < 2n, donc −3 < n, soit de nouveau n > −3.
+notes:
+  en:
+    - This is the one place where solving an inequality differs from solving an equation, and where "do the same to both sides" is not enough. The reason is in comparing-negative-numbers, where the larger of two negative numbers is the one nearer zero.
+    - The rule is easily forgotten and easily applied where it does not belong, for instance when a negative number is only added. The last example shows that it can always be avoided, by moving the letter to the side where its multiple is positive.
+  fr:
+    - C'est le seul endroit où résoudre une inéquation diffère de résoudre une équation, et où « faire la même chose des deux côtés » ne suffit pas. La raison se trouve dans comparing-negative-numbers, où le plus grand de deux nombres négatifs est le plus proche de zéro.
+    - La règle s'oublie facilement et s'applique facilement là où elle n'a pas lieu d'être, par exemple quand on ajoute seulement un nombre négatif. Le dernier exemple montre qu'on peut toujours l'éviter, en amenant la lettre du côté où son multiple est positif.
+requires:
+  - solving-inequalities
+  - negative-multiples-of-a-letter
+  - dividing-negative-numbers
+  - comparing-negative-numbers

@@ -1,0 +1,48 @@
+label:
+  en: Rearranging a formula
+  fr: Transformer une formule
+aliases:
+  en:
+    - Changing the subject of a formula
+    - Solving for another letter
+  fr:
+    - Isoler une lettre dans une formule
+    - Exprimer une grandeur en fonction des autres
+topics:
+  - algebra
+description:
+  en: >
+    A formula that gives one quantity can be rewritten to give another.
+    The same thing is done to both sides, as in solving an equation, but
+    with the letters left as letters, until the letter wanted stands
+    alone. The new formula says the same as the old one, and serves every
+    time that quantity is the one to find.
+  fr: >
+    Une formule qui donne une grandeur peut être réécrite pour en donner
+    une autre. On fait la même chose des deux côtés, comme pour résoudre
+    une équation, mais en laissant les lettres telles quelles, jusqu'à ce
+    que la lettre voulue soit seule. La nouvelle formule dit la même chose
+    que l'ancienne, et sert chaque fois que cette grandeur est celle que
+    l'on cherche.
+examples:
+  en:
+    - Cars have w = 4c wheels. Dividing both sides by 4 gives c = w ÷ 4, the number of cars for w wheels. For w = 24, c = 6.
+    - Léa's age is l = t + 3. Taking 3 from both sides gives t = l − 3, Tom's age from Léa's.
+    - Tables seat p = 2t + 2 people. Taking 2 from both sides gives p − 2 = 2t, and dividing both sides by 2 gives t = (p − 2) ÷ 2.
+    - For p = 12 the new formula gives t = 10 ÷ 2 = 5, and for t = 5 the old one gives p = 12.
+  fr:
+    - Des voitures ont r = 4v roues. Diviser les deux côtés par 4 donne v = r ÷ 4, le nombre de voitures pour r roues. Pour r = 24, v = 6.
+    - L'âge de Léa est l = t + 3. Retirer 3 des deux côtés donne t = l − 3, l'âge de Tom à partir de celui de Léa.
+    - Des tables accueillent p = 2t + 2 personnes. Retirer 2 des deux côtés donne p − 2 = 2t, et diviser les deux côtés par 2 donne t = (p − 2) ÷ 2.
+    - Pour p = 12 la nouvelle formule donne t = 10 ÷ 2 = 5, et pour t = 5 l'ancienne donne p = 12.
+notes:
+  en:
+    - The steps are those of finding-a-quantity-from-a-formula, done once for all values and not once for each. What is harder is that nothing can be worked out on the way, so p − 2 stays as it is and needs its brackets.
+    - The common mistake in the third example is to write t = p − 2 ÷ 2, where only the 2 is divided.
+    - The examples use no geometry. For a rectangle the same step turns A = l × w into w = A ÷ l.
+  fr:
+    - Les étapes sont celles de finding-a-quantity-from-a-formula, faites une fois pour toutes les valeurs et non une fois pour chacune. Ce qui est plus difficile est que rien ne se calcule en chemin, de sorte que p − 2 reste tel quel et a besoin de ses parenthèses.
+    - L'erreur courante dans le troisième exemple est d'écrire t = p − 2 ÷ 2, où seul le 2 est divisé.
+    - Les exemples n'emploient pas de géométrie. Pour un rectangle, la même étape transforme A = L × l en l = A ÷ L.
+requires:
+  - finding-a-quantity-from-a-formula

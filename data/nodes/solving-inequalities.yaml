@@ -1,0 +1,52 @@
+label:
+  en: Solving an inequality
+  fr: Résoudre une inéquation
+aliases:
+  en:
+    - Solving linear inequalities
+  fr:
+    - Résolution d'une inéquation
+flags:
+  - milestone
+topics:
+  - algebra
+  - order
+description:
+  en: >
+    An inequality is solved by the same steps as an equation. Adding the
+    same number to both sides, or taking it from both, keeps the smaller
+    side smaller. So does multiplying or dividing both sides by the same
+    positive number. Each step gives an inequality with the same
+    solutions, until the letter stands alone.
+  fr: >
+    Une inéquation se résout par les mêmes étapes qu'une équation.
+    Ajouter le même nombre des deux côtés, ou le retirer des deux côtés,
+    laisse le plus petit côté plus petit. Multiplier ou diviser les deux
+    côtés par le même nombre positif aussi. Chaque étape donne une
+    inéquation qui a les mêmes solutions, jusqu'à ce que la lettre soit
+    seule.
+examples:
+  en:
+    - 2n + 3 < 11. Taking 3 from both sides gives 2n < 8. Dividing both sides by 2 gives n < 4.
+    - To check, n = 3 gives 9 < 11, which is true, and n = 5 gives 13 < 11, which is false.
+    - n − 5 > 2. Adding 5 to both sides gives n > 7.
+    - 3n > 12. Dividing both sides by 3 gives n > 4.
+    - On a balance that tips to one side, adding the same weight to both pans, or doubling what is on each, leaves it tipping the same way.
+  fr:
+    - 2n + 3 < 11. Retirer 3 des deux côtés donne 2n < 8. Diviser les deux côtés par 2 donne n < 4.
+    - Pour vérifier, n = 3 donne 9 < 11, ce qui est vrai, et n = 5 donne 13 < 11, ce qui est faux.
+    - n − 5 > 2. Ajouter 5 des deux côtés donne n > 7.
+    - 3n > 12. Diviser les deux côtés par 3 donne n > 4.
+    - Sur une balance qui penche d'un côté, ajouter le même poids sur les deux plateaux, ou doubler ce qui se trouve sur chacun, la laisse pencher du même côté.
+notes:
+  en:
+    - The boundary is the solution of the equation with the same two sides. Solving 2n + 3 = 11 gives 4, and the inequality then says on which side of 4 the solutions lie.
+    - A check takes two values, one on each side of the boundary, as in the second example.
+    - Multiplying or dividing by a negative number does not keep the smaller side smaller. That case is in inequalities-and-negative-multipliers.
+  fr:
+    - La frontière est la solution de l'équation qui a les deux mêmes côtés. Résoudre 2n + 3 = 11 donne 4, et l'inéquation dit ensuite de quel côté de 4 se trouvent les solutions.
+    - Une vérification demande deux valeurs, une de chaque côté de la frontière, comme dans le deuxième exemple.
+    - Multiplier ou diviser par un nombre négatif ne laisse pas le plus petit côté plus petit. Ce cas se trouve dans inequalities-and-negative-multipliers.
+requires:
+  - inequalities-with-a-letter
+  - solving-two-step-equations
