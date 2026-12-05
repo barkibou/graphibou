@@ -1,0 +1,60 @@
+label:
+  en: Square roots that are not whole numbers
+  fr: Les racines carrées qui ne sont pas des nombres entiers
+aliases:
+  en:
+    - Estimating a square root
+    - Irrational numbers
+  fr:
+    - Encadrer une racine carrée
+    - Nombres irrationnels
+flags:
+  - leap
+topics:
+  - powers
+  - decimals
+description:
+  en: >
+    A number that is not a square still has a square root, which lies
+    between two whole numbers that follow each other. It can be closed in
+    more and more tightly with decimal numbers, by squaring them and
+    comparing with the number. But no decimal number and no fraction has
+    exactly that number for its square. The digits of the root go on
+    without end and without repeating, and √20 is the only exact way to
+    write it.
+  fr: >
+    Un nombre qui n'est pas un carré a quand même une racine carrée, qui
+    se trouve entre deux nombres entiers qui se suivent. On peut
+    l'encadrer de plus en plus finement par des nombres décimaux, en les
+    élevant au carré et en comparant au nombre. Mais aucun nombre décimal
+    ni aucune fraction n'a exactement ce nombre pour carré. Les chiffres
+    de la racine continuent sans fin et sans se répéter, et √20 est la
+    seule façon exacte de l'écrire.
+examples:
+  en:
+    - 4² = 16 and 5² = 25, and 20 lies between them. So √20 is between 4 and 5.
+    - 4.4² = 19.36 and 4.5² = 20.25. So √20 is between 4.4 and 4.5, and nearer to 4.5.
+    - A calculator shows 4.472135955 for √20. The square of that number is very close to 20 and is not 20.
+    - √2 is between 1.4 and 1.5, since 1.4² = 1.96 and 1.5² = 2.25.
+    - 1/3 = 0.333… also has digits without end, but they repeat and 1/3 is a fraction. The digits of √2 never fall into a repeating pattern.
+  fr:
+    - 4² = 16 et 5² = 25, et 20 se trouve entre les deux. Donc √20 est entre 4 et 5.
+    - 4,4² = 19,36 et 4,5² = 20,25. Donc √20 est entre 4,4 et 4,5, et plus près de 4,5.
+    - Une calculatrice affiche 4,472135955 pour √20. Le carré de ce nombre est très proche de 20 et n'est pas 20.
+    - √2 est entre 1,4 et 1,5, puisque 1,4² = 1,96 et 1,5² = 2,25.
+    - 1/3 = 0,333… a aussi des chiffres sans fin, mais ils se répètent et 1/3 est une fraction. Les chiffres de √2 ne retombent jamais sur un motif qui se répète.
+notes:
+  en:
+    - Until here every number could be written exactly, as a whole number, a fraction or a decimal. Here is a number known only by what its square is, with a place on the number line and no writing in digits. Such numbers are called irrational.
+    - That no fraction has 2 for its square is a fact with a proof, which is not given here. No amount of calculating could show it, since the digits never end.
+    - Learners take the calculator's display for the number itself. The third example is there for that.
+    - With lengths, √2 is the length of the line from corner to corner of a square of side 1, so such a length can be drawn exactly though it cannot be written in digits.
+  fr:
+    - Jusqu'ici tout nombre pouvait s'écrire exactement, comme un nombre entier, une fraction ou un nombre décimal. Voici un nombre que l'on ne connaît que par son carré, qui a une place sur la droite graduée et aucune écriture en chiffres. De tels nombres sont dits irrationnels.
+    - Qu'aucune fraction n'ait 2 pour carré est un fait qui se démontre, et la démonstration n'est pas donnée ici. Aucun calcul ne pourrait le montrer, puisque les chiffres ne finissent jamais.
+    - Les élèves prennent l'affichage de la calculatrice pour le nombre lui-même. Le troisième exemple est là pour cela.
+    - Avec des longueurs, √2 est la longueur du trait qui joint deux coins opposés d'un carré de côté 1, de sorte qu'une telle longueur peut être tracée exactement alors qu'elle ne peut pas s'écrire en chiffres.
+requires:
+  - square-root-sign
+  - multiplying-by-a-decimal
+  - repeating-decimals

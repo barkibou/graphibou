@@ -1,0 +1,55 @@
+label:
+  en: Factorizing into two brackets
+  fr: Factoriser en deux parenthèses
+aliases:
+  en:
+    - Factorising into two brackets
+    - Factoring a quadratic
+    - Sum and product
+  fr:
+    - Factoriser un trinôme
+    - Somme et produit
+topics:
+  - algebra
+  - expressions
+description:
+  en: >
+    Expanding (n + 2)(n + 3) gives n² + 5n + 6, where 5 is the sum of 2
+    and 3 and 6 is their product. Going back from an expression of this
+    kind to two brackets is looking for two numbers from their sum and
+    their product. The pairs of numbers that give the product are tried
+    in turn until one gives the sum. When no pair does, the expression
+    cannot be written in this way with whole numbers.
+  fr: >
+    Développer (n + 2)(n + 3) donne n² + 5n + 6, où 5 est la somme de 2
+    et 3 et où 6 est leur produit. Revenir d'une expression de ce genre à
+    deux parenthèses, c'est chercher deux nombres à partir de leur somme
+    et de leur produit. On essaie tour à tour les paires de nombres qui
+    donnent le produit, jusqu'à ce que l'une donne la somme. Quand aucune
+    ne convient, l'expression ne peut pas s'écrire ainsi avec des nombres
+    entiers.
+examples:
+  en:
+    - For n² + 7n + 12, the pairs with product 12 are 1 and 12, 2 and 6, 3 and 4. Only 3 and 4 have the sum 7, so n² + 7n + 12 = (n + 3)(n + 4).
+    - To check, (n + 3)(n + 4) = n² + 4n + 3n + 12, which is n² + 7n + 12.
+    - n² + 6n + 9 = (n + 3)(n + 3), since 3 + 3 = 6 and 3 × 3 = 9.
+    - For n² + 5n + 5, the only pair with product 5 is 1 and 5, whose sum is 6. No two whole numbers fit.
+    - n² + 3n has no term without the letter. Both terms are multiples of n, so n² + 3n = n(n + 3).
+  fr:
+    - Pour n² + 7n + 12, les paires de produit 12 sont 1 et 12, 2 et 6, 3 et 4. Seuls 3 et 4 ont pour somme 7, donc n² + 7n + 12 = (n + 3)(n + 4).
+    - Pour vérifier, (n + 3)(n + 4) = n² + 4n + 3n + 12, soit n² + 7n + 12.
+    - n² + 6n + 9 = (n + 3)(n + 3), puisque 3 + 3 = 6 et 3 × 3 = 9.
+    - Pour n² + 5n + 5, la seule paire de produit 5 est 1 et 5, dont la somme est 6. Aucune paire de nombres entiers ne convient.
+    - n² + 3n n'a pas de terme sans la lettre. Les deux termes sont des multiples de n, donc n² + 3n = n(n + 3).
+notes:
+  en:
+    - Expanding follows a rule and always succeeds. Factorizing is a search, and it can fail.
+    - Only expressions with sums are covered. With negative terms the two numbers can have different signs, which follows from expanding-with-negative-terms and is not shown. Nor are expressions that begin with a multiple of n², such as 2n² + 9n + 4.
+    - Not in the French lower secondary programme, which keeps to a common factor and to difference-of-two-squares.
+  fr:
+    - Développer suit une règle et réussit toujours. Factoriser est une recherche, et elle peut échouer.
+    - Seules les expressions formées de sommes sont traitées. Avec des termes négatifs, les deux nombres peuvent avoir des signes différents, ce qui découle de expanding-with-negative-terms et n'est pas montré. Les expressions qui commencent par un multiple de n², comme 2n² + 9n + 4, ne le sont pas non plus.
+    - Hors du programme du collège français, qui s'en tient au facteur commun et à difference-of-two-squares.
+requires:
+  - expanding-two-brackets
+  - factoring-out-with-a-letter

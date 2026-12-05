@@ -43,12 +43,12 @@ notes:
     - The common mistake is in the last product. For (n − 1)(n − 4) learners write − 4 at the end, taking the sign from one bracket only.
     - Trying a value, as in the third example, catches a wrong sign at once.
     - With a bracket that only follows a sign −, as in 5 − (n − 3), this is subtracting-a-difference. The −2 in front of a bracket works the same way with a number of times.
-    - The last example is a pattern worth knowing later, a difference of two squares. It is shown and not named.
+    - The last example is a pattern worth knowing, which has its own node, difference-of-two-squares.
   fr:
     - L'erreur courante porte sur le dernier produit. Pour (n − 1)(n − 4), les élèves écrivent − 4 à la fin, en ne prenant le signe que d'une parenthèse.
     - Essayer une valeur, comme dans le troisième exemple, fait apparaître aussitôt un signe faux.
     - Avec une parenthèse qui suit seulement un signe −, comme dans 5 − (n − 3), c'est subtracting-a-difference. Le −2 devant une parenthèse fonctionne de la même façon avec un nombre de fois.
-    - Le dernier exemple est une forme utile à connaître plus tard, une différence de deux carrés. Elle est montrée et non nommée.
+    - Le dernier exemple est une forme utile à connaître, qui a son propre nœud, difference-of-two-squares.
 requires:
   - expanding-two-brackets
   - negative-multiples-of-a-letter

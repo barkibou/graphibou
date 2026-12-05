@@ -1,0 +1,49 @@
+label:
+  en: Square roots
+  fr: Les racines carrées
+aliases:
+  en:
+    - Square root of a number
+  fr:
+    - Racine carrée d'un nombre
+topics:
+  - powers
+description:
+  en: >
+    Finding a square root is undoing a square. The square root of a
+    number is the number whose square it is. The square of seven is
+    forty-nine, so the square root of forty-nine is seven. In the picture of counters set out in a
+    square, the square root is the number of counters in one row.
+  fr: >
+    Chercher une racine carrée, c'est défaire un carré. La racine carrée
+    d'un nombre est le nombre dont il est le carré. Le carré de sept est
+    quarante-neuf, donc la racine carrée de quarante-neuf est sept. Dans l'image des jetons disposés
+    en carré, la racine carrée est le nombre de jetons d'une rangée.
+examples:
+  en:
+    - The square root of twenty-five is five, since five times five is twenty-five.
+    - Thirty-six counters set out in a square make six rows of six. The square root of thirty-six is six.
+    - The square root of eighty-one is nine. It is not half of eighty-one.
+    - The square root of one hundred is ten, and the square root of one is one.
+    - No whole number has twenty for its square, since four times four is sixteen and five times five is twenty-five. So twenty has no whole number as its square root.
+  fr:
+    - La racine carrée de vingt-cinq est cinq, puisque cinq fois cinq font vingt-cinq.
+    - Trente-six jetons disposés en carré forment six rangées de six. La racine carrée de trente-six est six.
+    - La racine carrée de quatre-vingt-un est neuf. Ce n'est pas la moitié de quatre-vingt-un.
+    - La racine carrée de cent est dix, et la racine carrée de un est un.
+    - Aucun nombre entier n'a vingt pour carré, puisque quatre fois quatre font seize et que cinq fois cinq font vingt-cinq. Donc vingt n'a pas de nombre entier pour racine carrée.
+notes:
+  en:
+    - Free of signs and of written digits, like square-numbers. The sign √ is in square-root-sign.
+    - A question asked backwards, like subtraction-as-missing-addend and division-as-missing-factor. It is answered from the squares already known.
+    - The common mistake is to halve the number, by confusing the square with the double.
+    - With lengths, the square root of an area is the side of the square that has that area.
+    - Numbers that are not squares, such as 20, are in square-roots-of-non-squares. That the square of −7 is also 49 is not covered.
+  fr:
+    - Sans aucun signe ni chiffre écrit, comme square-numbers. Le signe √ se trouve dans square-root-sign.
+    - Une question posée à l'envers, comme subtraction-as-missing-addend et division-as-missing-factor. On y répond à partir des carrés déjà connus.
+    - L'erreur courante est de prendre la moitié du nombre, en confondant le carré et le double.
+    - Avec des longueurs, la racine carrée d'une aire est le côté du carré qui a cette aire.
+    - Les nombres qui ne sont pas des carrés, comme 20, se trouvent dans square-roots-of-non-squares. Que le carré de −7 soit aussi 49 n'est pas traité.
+requires:
+  - square-numbers

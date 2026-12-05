@@ -1,0 +1,53 @@
+label:
+  en: The difference of two squares
+  fr: La différence de deux carrés
+aliases:
+  en:
+    - Sum times difference
+  fr:
+    - Identité remarquable
+    - Produit d'une somme par une différence
+topics:
+  - algebra
+  - expressions
+  - powers
+description:
+  en: >
+    Multiplying the sum of two numbers by their difference gives the
+    difference of their squares, because the two middle products cancel.
+    So (n + 3)(n − 3) = n² − 9. Read the other way, a square with another
+    square taken from it can be written as a product of two brackets, one
+    with a sum and one with a difference.
+  fr: >
+    Multiplier la somme de deux nombres par leur différence donne la
+    différence de leurs carrés, parce que les deux produits du milieu
+    s'annulent. Ainsi (n + 3)(n − 3) = n² − 9. Lu dans l'autre sens, un
+    carré auquel on retire un autre carré peut s'écrire comme un produit
+    de deux parenthèses, l'une avec une somme et l'autre avec une
+    différence.
+examples:
+  en:
+    - (n + 5)(n − 5) = n² − 5n + 5n − 25, which is n² − 25.
+    - n² − 49 = (n + 7)(n − 7), since 49 is the square of 7.
+    - 21 × 19 is (20 + 1) × (20 − 1), which is 20² − 1² = 400 − 1 = 399.
+    - 8² − 2² is 64 − 4 = 60. It is also (8 + 2) × (8 − 2) = 10 × 6 = 60.
+    - n² + 9 is a sum of two squares, and cannot be written as two brackets in this way.
+  fr:
+    - (n + 5)(n − 5) = n² − 5n + 5n − 25, soit n² − 25.
+    - n² − 49 = (n + 7)(n − 7), puisque 49 est le carré de 7.
+    - 21 × 19 vaut (20 + 1) × (20 − 1), soit 20² − 1² = 400 − 1 = 399.
+    - 8² − 2² vaut 64 − 4 = 60. C'est aussi (8 + 2) × (8 − 2) = 10 × 6 = 60.
+    - n² + 9 est une somme de deux carrés, et ne peut pas s'écrire ainsi en deux parenthèses.
+notes:
+  en:
+    - A pattern that is recognized, where factorizing-into-two-brackets searches. The whole difficulty is to see a number such as 49 as a square.
+    - (n − 3)(n − 3) is not n² − 9. It is n² − 6n + 9, as expanding-with-negative-terms gives.
+    - As a picture, a square of side 8 with a square of side 2 cut from one corner can be cut and put together again as a rectangle 10 long and 6 wide.
+    - French schools call this an identité remarquable, with the squares of a sum and of a difference.
+  fr:
+    - Une forme que l'on reconnaît, là où factorizing-into-two-brackets cherche. Toute la difficulté est de voir un nombre comme 49 comme un carré.
+    - (n − 3)(n − 3) n'est pas n² − 9. C'est n² − 6n + 9, comme le donne expanding-with-negative-terms.
+    - En image, un carré de côté 8 dont on retire dans un coin un carré de côté 2 peut être découpé et recomposé en un rectangle de 10 de long et de 6 de large.
+    - C'est l'une des identités remarquables, avec les carrés d'une somme et d'une différence.
+requires:
+  - expanding-with-negative-terms

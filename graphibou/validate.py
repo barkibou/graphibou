@@ -39,11 +39,13 @@ NOTATION_RULES: tuple[tuple[re.Pattern[str], str, str], ...] = (
     (re.compile(r"÷"), "division-notation", "'÷'"),
     (re.compile(r"="), "equals-sign", "'='"),
     (re.compile(r"[<>]"), "inequality-signs", "'<' or '>'"),
+    (re.compile(r"[≤≥]"), "at-most-and-at-least-signs", "'≤' or '≥'"),
     (re.compile(r"\b\d+/\d+\b"), "fraction-notation", "a written fraction"),
     (re.compile(r"\b\d+[.,]\d+\b"), "decimal-notation", "a decimal number"),
     (re.compile(r"%"), "percent-sign", "'%'"),
     # Not after "m": cm² and m³ are names of units, learnt long before exponents.
     (re.compile(r"(?<!m)[⁰¹²³⁴-⁹]"), "exponent-notation", "an exponent"),
+    (re.compile(r"√"), "square-root-sign", "'√'"),
     (re.compile(r"\d"), "digits", "written digits"),
     (re.compile(r"(?<![.,])\b\d{2}\b"), "two-digit-numbers", "a two-digit number"),
     (re.compile(r"(?<![.,])\b\d{3}\b"), "three-digit-numbers", "a three-digit number"),

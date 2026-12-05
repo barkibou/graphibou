@@ -1,0 +1,54 @@
+label:
+  en: The sign √
+  fr: Le signe √
+aliases:
+  en:
+    - Square root sign
+    - Radical sign
+  fr:
+    - Signe racine carrée
+    - Radical
+kind: notation
+flags:
+  - milestone
+topics:
+  - powers
+  - expressions
+description:
+  en: >
+    The square root of a number is written with the sign √ in front of
+    it. So √49 = 7, read "the square root of 49 is 7". The sign undoes the
+    exponent 2, so √49 = 7 says the same as 7² = 49. When the root is
+    taken of a whole calculation, the calculation is put in brackets and
+    worked out first.
+  fr: >
+    La racine carrée d'un nombre s'écrit avec le signe √ placé devant
+    lui. Ainsi √49 = 7, qui se lit « la racine carrée de 49 est 7 ». Le
+    signe défait l'exposant 2, de sorte que √49 = 7 dit la même chose que
+    7² = 49. Quand on prend la racine de tout un calcul, le calcul est
+    mis entre parenthèses et effectué d'abord.
+examples:
+  en:
+    - √25 = 5 and √36 = 6.
+    - √64 = 8, since 8² = 64.
+    - √(9 + 16) is √25, which is 5. It is not √9 + √16, which is 3 + 4 = 7.
+    - 2 × √9 is 2 × 3 = 6.
+    - √(5²) is √25 = 5. Squaring and then taking the root gives the number back.
+  fr:
+    - √25 = 5 et √36 = 6.
+    - √64 = 8, puisque 8² = 64.
+    - √(9 + 16) vaut √25, soit 5. Ce n'est pas √9 + √16, qui vaut 3 + 4 = 7.
+    - 2 × √9 vaut 2 × 3 = 6.
+    - √(5²) vaut √25 = 5. Élever au carré puis prendre la racine redonne le nombre.
+notes:
+  en:
+    - In handwriting and in print the sign has a bar that runs over everything the root is taken of, and the bar does the work of the brackets. Brackets are written here since plain text has no bar.
+    - The common mistake is to take the root of each term of a sum, as in the third example. The root of a sum is not the sum of the roots.
+    - A calculator has a key with this sign.
+  fr:
+    - À la main et dans les livres, le signe porte une barre qui couvre tout ce dont on prend la racine, et la barre joue le rôle des parenthèses. On écrit ici des parenthèses puisque le texte brut n'a pas de barre.
+    - L'erreur courante est de prendre la racine de chaque terme d'une somme, comme dans le troisième exemple. La racine d'une somme n'est pas la somme des racines.
+    - Une calculatrice a une touche qui porte ce signe.
+requires:
+  - square-roots
+  - exponent-notation

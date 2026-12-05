@@ -1,0 +1,55 @@
+label:
+  en: The signs ≤ and ≥
+  fr: Les signes ≤ et ≥
+aliases:
+  en:
+    - Less than or equal to
+    - Greater than or equal to
+    - At most and at least
+  fr:
+    - Inférieur ou égal
+    - Supérieur ou égal
+    - Au plus et au moins
+kind: notation
+topics:
+  - order
+  - algebra
+description:
+  en: >
+    The sign ≤ is read "is less than or equal to" and the sign ≥ is read
+    "is greater than or equal to". The line under the sign is half of a
+    sign =, and says that the two sides may also be equal. So n ≤ 7 is
+    true for 7 and for every number below 7. In words, ≤ says "at most"
+    and ≥ says "at least".
+  fr: >
+    Le signe ≤ se lit « est inférieur ou égal à » et le signe ≥ se lit
+    « est supérieur ou égal à ». Le trait placé sous le signe est la
+    moitié d'un signe =, et dit que les deux côtés peuvent aussi être
+    égaux. Ainsi n ≤ 7 est vrai pour 7 et pour tout nombre en dessous
+    de 7. En mots, ≤ dit « au plus » et ≥ dit « au moins ».
+examples:
+  en:
+    - 3 ≤ 5 is true, and 5 ≤ 5 is true as well. 6 ≤ 5 is false.
+    - The solutions of n < 7 are the numbers below 7. Those of n ≤ 7 are the same numbers and 7 itself.
+    - A lift carries at most 8 people, and 3 are already in. If n more get in, then n + 3 ≤ 8. Five more can get in, since 5 + 3 = 8 and 8 ≤ 8.
+    - A game is for players who are at least 6 years old. A player aged n can play when n ≥ 6, so a player aged 6 can play.
+    - n ≥ 4 says the same as 4 ≤ n.
+  fr:
+    - 3 ≤ 5 est vrai, et 5 ≤ 5 est vrai aussi. 6 ≤ 5 est faux.
+    - Les solutions de n < 7 sont les nombres en dessous de 7. Celles de n ≤ 7 sont les mêmes nombres et 7 lui-même.
+    - Un ascenseur porte au plus 8 personnes, et 3 y sont déjà. Si n personnes de plus montent, alors n + 3 ≤ 8. Cinq personnes de plus peuvent monter, puisque 5 + 3 = 8 et 8 ≤ 8.
+    - Un jeu est destiné aux joueurs qui ont au moins 6 ans. Un joueur âgé de n ans peut jouer quand n ≥ 6, donc un joueur de 6 ans peut jouer.
+    - n ≥ 4 dit la même chose que 4 ≤ n.
+notes:
+  en:
+    - Between two given numbers these signs say less than < or > would, which is why they come with the letter. 5 ≤ 5 looks odd to learners, who read it as claiming that 5 is less than 5.
+    - Everyday words hide the boundary. Whether "up to 8", "more than 6" or "under 12" include the number named has to be settled before the sign is chosen.
+    - An inequality with ≤ or ≥ is solved by the same steps as in solving-inequalities, and the sign is turned round in the same case.
+    - French schools also read these signs "plus petit ou égal" and "plus grand ou égal".
+  fr:
+    - Entre deux nombres donnés, ces signes disent moins que < ou >, c'est pourquoi ils viennent avec la lettre. 5 ≤ 5 paraît étrange aux élèves, qui y lisent que 5 serait plus petit que 5.
+    - Les mots de tous les jours cachent la frontière. Il faut décider si « jusqu'à 8 », « plus de 6 » ou « moins de 12 » comprennent le nombre cité avant de choisir le signe.
+    - Une inéquation avec ≤ ou ≥ se résout par les mêmes étapes que dans solving-inequalities, et le signe se retourne dans le même cas.
+    - On lit aussi ces signes « plus petit ou égal » et « plus grand ou égal ».
+requires:
+  - inequalities-with-a-letter

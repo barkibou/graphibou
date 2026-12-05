@@ -45,12 +45,12 @@ notes:
   en:
     - Not flagged as a leap. That a statement with a letter is a condition, true for some values and false for others, is the change of equations. What is new is that the answer is a whole range of numbers and is itself written as an inequality.
     - Learners give one number as the answer, often the boundary. The second and third examples are there for that.
-    - The signs for "less than or equal to" and "greater than or equal to" are not in the graph, so the boundary is always left out here.
+    - The signs for "less than or equal to" and "greater than or equal to" are in at-most-and-at-least-signs. The boundary is always left out here.
     - French has a word of its own, inéquation, for an inequality to be solved.
   fr:
     - Non marqué comme saut conceptuel. Qu'un énoncé avec une lettre soit une condition, vraie pour certaines valeurs et fausse pour d'autres, est le changement de equations. Ce qui est nouveau est que la réponse est tout un ensemble de nombres et s'écrit elle-même comme une inégalité.
     - Les élèves donnent un seul nombre pour réponse, souvent la frontière. Le deuxième et le troisième exemple sont là pour cela.
-    - Les signes « inférieur ou égal » et « supérieur ou égal » ne sont pas dans le graphe, donc la frontière est toujours exclue ici.
+    - Les signes « inférieur ou égal » et « supérieur ou égal » se trouvent dans at-most-and-at-least-signs. La frontière est toujours exclue ici.
     - L'anglais n'a pas de mot propre et dit inequality pour une inégalité comme pour une inéquation.
 requires:
   - equations
