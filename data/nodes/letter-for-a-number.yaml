@@ -11,6 +11,7 @@ aliases:
     - Inconnue
     - Expression littérale
 flags:
+  - milestone
   - leap
 topics:
   - algebra

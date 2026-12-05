@@ -10,6 +10,8 @@ aliases:
     - Méthode par cassage
     - Méthode par emprunt
 kind: strategy
+flags:
+  - milestone
 topics:
   - subtraction
 description:

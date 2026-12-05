@@ -8,8 +8,6 @@ aliases:
     - Mesurer avec un étalon
 topics:
   - measurement
-flags:
-  - milestone
 description:
   en: >
     Finding how long an object is by laying identical small objects end to

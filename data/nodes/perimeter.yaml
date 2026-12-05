@@ -7,6 +7,8 @@ aliases:
   fr:
     - Longueur du tour d'une figure
     - Longueur du contour
+flags:
+  - milestone
 topics:
   - measurement
   - geometry

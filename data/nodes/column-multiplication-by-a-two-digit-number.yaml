@@ -10,8 +10,6 @@ aliases:
 kind: strategy
 topics:
   - multiplication
-flags:
-  - milestone
 description:
   en: >
     A written multiplication where the number of times has two digits is

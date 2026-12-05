@@ -10,8 +10,6 @@ kind: strategy
 topics:
   - decimals
   - multiplication
-flags:
-  - milestone
 description:
   en: >
     A way to multiply two decimal numbers. Each is read as a whole number

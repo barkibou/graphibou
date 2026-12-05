@@ -9,6 +9,8 @@ aliases:
   fr:
     - Regrouper les termes semblables
     - Expressions égales
+flags:
+  - milestone
 topics:
   - algebra
 description:

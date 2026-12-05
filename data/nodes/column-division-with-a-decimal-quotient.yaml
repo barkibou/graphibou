@@ -11,8 +11,6 @@ kind: strategy
 topics:
   - decimals
   - division
-flags:
-  - milestone
 description:
   en: >
     A written division need not stop at a remainder. When no digit is left

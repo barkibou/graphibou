@@ -10,6 +10,8 @@ aliases:
     - Méthode par conservation des écarts
     - Soustraction avec retenue
 kind: strategy
+flags:
+  - milestone
 topics:
   - subtraction
 description:
