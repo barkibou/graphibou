@@ -1,0 +1,50 @@
+label:
+  en: Checking for a right triangle from its sides
+  fr: Reconnaître un triangle rectangle à ses côtés
+aliases:
+  en:
+    - Converse of Pythagoras' theorem
+  fr:
+    - Réciproque du théorème de Pythagore
+topics:
+  - geometry
+  - powers
+description:
+  en: >
+    Pythagoras' theorem also works the other way. If the square of the
+    longest side of a triangle is equal to the sum of the squares of the
+    two other sides, the triangle is a right triangle, and its right
+    angle faces the longest side. If the two are not equal, the triangle
+    is not a right triangle. So three lengths are enough to tell, with no
+    set square.
+  fr: >
+    Le théorème de Pythagore fonctionne aussi dans l'autre sens. Si le
+    carré du plus long côté d'un triangle est égal à la somme des carrés
+    des deux autres côtés, le triangle est rectangle, et son angle droit
+    fait face au plus long côté. Si les deux ne sont pas égaux, le
+    triangle n'est pas rectangle. Trois longueurs suffisent donc pour le
+    savoir, sans équerre.
+examples:
+  en:
+    - A triangle has sides of 5 cm, 12 cm and 13 cm. 13² = 169 and 5² + 12² = 25 + 144 = 169. They are equal, so it is a right triangle.
+    - A triangle has sides of 5 cm, 6 cm and 8 cm. 8² = 64 and 5² + 6² = 25 + 36 = 61. They are not equal, so it is not a right triangle.
+    - A loop of string with 12 knots at equal spaces is pulled tight into a triangle with 3, 4 and 5 spaces on its sides. The corner between the sides of 3 and 4 is a right angle.
+    - A triangle with sides of 6 cm, 8 cm and 10 cm is a right triangle, since 36 + 64 = 100. Its sides are twice those of the last example.
+  fr:
+    - Un triangle a des côtés de 5 cm, 12 cm et 13 cm. 13² = 169 et 5² + 12² = 25 + 144 = 169. Ils sont égaux, donc le triangle est rectangle.
+    - Un triangle a des côtés de 5 cm, 6 cm et 8 cm. 8² = 64 et 5² + 6² = 25 + 36 = 61. Ils ne sont pas égaux, donc le triangle n'est pas rectangle.
+    - Une boucle de ficelle portant 12 nœuds régulièrement espacés est tendue en un triangle dont les côtés comptent 3, 4 et 5 intervalles. Le coin entre les côtés de 3 et de 4 est un angle droit.
+    - Un triangle de côtés 6 cm, 8 cm et 10 cm est rectangle, puisque 36 + 64 = 100. Ses côtés sont le double de ceux de l'exemple précédent.
+notes:
+  en:
+    - The theorem goes from the right angle to the equality. This goes from the equality to the right angle, which is a different statement and is taken as a fact here. That a statement and its converse are two things is new to learners, who use them as one.
+    - The second example uses the theorem itself. If the triangle were a right triangle the squares would be equal, and they are not.
+    - The square and the sum are worked out separately and then compared. Writing 5² + 12² = 13² at the start claims what is to be checked.
+    - Builders use the string of the third example to set out a right angle on the ground.
+  fr:
+    - Le théorème va de l'angle droit à l'égalité. Ici on va de l'égalité à l'angle droit, ce qui est un autre énoncé, admis ici. Qu'un énoncé et sa réciproque soient deux choses est nouveau pour les élèves, qui les emploient comme un seul.
+    - Le deuxième exemple emploie le théorème lui-même. Si le triangle était rectangle les carrés seraient égaux, et ils ne le sont pas.
+    - Le carré et la somme se calculent séparément puis se comparent. Écrire 5² + 12² = 13² dès le début affirme ce qu'il faut vérifier.
+    - Les maçons emploient la ficelle du troisième exemple pour tracer un angle droit sur le sol.
+requires:
+  - pythagorean-theorem

@@ -1,0 +1,46 @@
+label:
+  en: Pythagoras' theorem with letters
+  fr: Le théorème de Pythagore avec des lettres
+aliases:
+  en:
+    - a² + b² = c²
+  fr:
+    - a² + b² = c²
+topics:
+  - algebra
+  - geometry
+  - powers
+description:
+  en: >
+    Writing a and b for the two sides of the right angle of a right
+    triangle and c for its hypotenuse, in the same unit, Pythagoras'
+    theorem is a² + b² = c². The formula gives c as √(a² + b²), and a as
+    √(c² − b²).
+  fr: >
+    En notant a et b les deux côtés de l'angle droit d'un triangle
+    rectangle et c son hypoténuse, dans la même unité, le théorème de
+    Pythagore s'écrit a² + b² = c². La formule donne c sous la forme
+    √(a² + b²), et a sous la forme √(c² − b²).
+examples:
+  en:
+    - For a = 3 cm and b = 4 cm, c² = 3² + 4² = 25, so c = √25 = 5 cm.
+    - For c = 13 cm and b = 5 cm, a² + 25 = 169. Then a² = 144, so a = √144 = 12 cm.
+    - For a = 1 cm and b = 2 cm, c = √(1² + 2²), which is √5 cm.
+    - c is not a + b. For a = 3 and b = 4, a + b is 7 and c is 5.
+  fr:
+    - Pour a = 3 cm et b = 4 cm, c² = 3² + 4² = 25, donc c = √25 = 5 cm.
+    - Pour c = 13 cm et b = 5 cm, a² + 25 = 169. Alors a² = 144, donc a = √144 = 12 cm.
+    - Pour a = 1 cm et b = 2 cm, c = √(1² + 2²), soit √5 cm.
+    - c n'est pas a + b. Pour a = 3 et b = 4, a + b vaut 7 et c vaut 5.
+notes:
+  en:
+    - The letters are fixed by their places, c always being the hypotenuse. In a triangle whose sides have other names, the formula has to be rewritten with those names, and learners who know it only as a² + b² = c² put the hypotenuse in the wrong place.
+    - The second example is an equation in which the letter is squared, solved by taking a square root. Only the positive solution has a meaning for a length.
+    - The letters are the same in both languages. French schools more often name the vertices and write the sides with two letters, which the graph does not cover.
+  fr:
+    - Les lettres sont fixées par leur place, c étant toujours l'hypoténuse. Dans un triangle dont les côtés portent d'autres noms, il faut réécrire la formule avec ces noms, et les élèves qui ne la connaissent que sous la forme a² + b² = c² placent mal l'hypoténuse.
+    - Le deuxième exemple est une équation où la lettre est au carré, résolue en prenant une racine carrée. Seule la solution positive a un sens pour une longueur.
+    - Les lettres sont les mêmes dans les deux langues. En France on nomme plus souvent les sommets et l'on écrit les côtés avec deux lettres, ce que le graphe ne traite pas.
+requires:
+  - finding-a-side-of-a-right-triangle
+  - perimeter-and-area-formulas

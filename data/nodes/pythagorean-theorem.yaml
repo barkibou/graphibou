@@ -1,0 +1,69 @@
+label:
+  en: Pythagoras' theorem
+  fr: Le théorème de Pythagore
+aliases:
+  en:
+    - Pythagorean theorem
+    - Hypotenuse
+    - Squares on the sides of a right triangle
+  fr:
+    - Hypoténuse
+    - Égalité de Pythagore
+flags:
+  - milestone
+topics:
+  - geometry
+  - powers
+description:
+  en: >
+    The longest side of a right triangle, the one facing the right angle,
+    is called the hypotenuse. A square can be built on each of the three
+    sides. The square on the hypotenuse has the same area as the two
+    other squares together. In numbers, the square of the hypotenuse is
+    the sum of the squares of the two other sides. To see why, four
+    copies of the triangle are placed in the corners of a large square
+    whose side is the two short sides end to end. They leave a tilted
+    square uncovered, the one on the hypotenuse. Moved to make two
+    rectangles in the same large square, they leave the two other squares
+    uncovered.
+  fr: >
+    Le plus long côté d'un triangle rectangle, celui qui fait face à
+    l'angle droit, s'appelle l'hypoténuse. On peut construire un carré
+    sur chacun des trois côtés. Le carré construit sur l'hypoténuse a la
+    même aire que les deux autres carrés réunis. En nombres, le carré de
+    l'hypoténuse est la somme des carrés des deux autres côtés. Pour le
+    voir, on place quatre exemplaires du triangle dans les coins d'un
+    grand carré dont le côté est formé des deux petits côtés mis bout à
+    bout. Ils laissent à découvert un carré penché, celui de
+    l'hypoténuse. Déplacés pour former deux rectangles dans le même grand
+    carré, ils laissent à découvert les deux autres carrés.
+examples:
+  en:
+    - A right triangle has sides of 3 cm and 4 cm round its right angle, and a hypotenuse of 5 cm. The squares on its sides have areas of 9 cm², 16 cm² and 25 cm², and 9 + 16 = 25.
+    - The same fact in one line is 3² + 4² = 5².
+    - A right triangle with sides of 6 cm and 8 cm round its right angle has a hypotenuse of 10 cm, and 36 + 64 = 100.
+    - For the triangle of the first example the large square has a side of 7 cm and an area of 49 cm². The four triangles cover 24 cm² of it wherever they are put, so 25 cm² stay uncovered both times.
+    - The rule is about the squares, not the sides. 3 + 4 is 7, and the hypotenuse is 5.
+  fr:
+    - Un triangle rectangle a des côtés de 3 cm et 4 cm autour de son angle droit, et une hypoténuse de 5 cm. Les carrés construits sur ses côtés ont pour aires 9 cm², 16 cm² et 25 cm², et 9 + 16 = 25.
+    - Le même fait en une ligne est 3² + 4² = 5².
+    - Un triangle rectangle dont les côtés de l'angle droit mesurent 6 cm et 8 cm a une hypoténuse de 10 cm, et 36 + 64 = 100.
+    - Pour le triangle du premier exemple, le grand carré a un côté de 7 cm et une aire de 49 cm². Les quatre triangles en couvrent 24 cm² où qu'on les place, donc 25 cm² restent à découvert les deux fois.
+    - La règle porte sur les carrés, non sur les côtés. 3 + 4 font 7, et l'hypoténuse mesure 5.
+notes:
+  en:
+    - A milestone, and the place where square numbers and the square as a shape, kept apart since square-numbers, are one thing. The square of a length is the area of a square.
+    - A fact about lengths that is reached through areas. No measuring gives it, and it holds for every right triangle and for no other triangle.
+    - That the tilted shape left uncovered is a square needs its corners to be right angles. They are, since the two other angles of a right triangle make a right angle together, as angles-of-a-triangle says. The argument is shown here without that step.
+    - The common mistake is to add the sides, as in the last example, or to take the wrong side as the hypotenuse.
+    - Stated with numbers. The form with letters is in pythagorean-theorem-formula.
+  fr:
+    - Une étape clé, et l'endroit où les nombres carrés et le carré comme figure, tenus séparés depuis square-numbers, ne font plus qu'un. Le carré d'une longueur est l'aire d'un carré.
+    - Un fait sur des longueurs auquel on arrive par des aires. Aucune mesure ne le donne, et il vaut pour tout triangle rectangle et pour aucun autre triangle.
+    - Que la figure penchée laissée à découvert soit un carré demande que ses coins soient des angles droits. Ils le sont, puisque les deux autres angles d'un triangle rectangle font ensemble un angle droit, comme le dit angles-of-a-triangle. Le raisonnement est montré ici sans cette étape.
+    - L'erreur courante est d'ajouter les côtés, comme dans le dernier exemple, ou de se tromper d'hypoténuse.
+    - Énoncé avec des nombres. La forme avec des lettres se trouve dans pythagorean-theorem-formula.
+requires:
+  - area-of-a-right-triangle
+  - exponent-notation
+  - three-digit-numbers

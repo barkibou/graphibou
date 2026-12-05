@@ -1,0 +1,55 @@
+label:
+  en: Finding a side of a right triangle
+  fr: Calculer un côté d'un triangle rectangle
+aliases:
+  en:
+    - Using Pythagoras' theorem
+    - Diagonal of a rectangle
+  fr:
+    - Utiliser le théorème de Pythagore
+    - Diagonale d'un rectangle
+topics:
+  - geometry
+  - powers
+description:
+  en: >
+    When two sides of a right triangle are known, Pythagoras' theorem
+    gives the third. To find the hypotenuse, the squares of the two other
+    sides are added, and the square root of the sum is taken. To find
+    another side, the square of the known side is taken from the square
+    of the hypotenuse, and the square root of the result is taken. The
+    result is often not a whole number.
+  fr: >
+    Quand on connaît deux côtés d'un triangle rectangle, le théorème de
+    Pythagore donne le troisième. Pour trouver l'hypoténuse, on ajoute
+    les carrés des deux autres côtés, puis on prend la racine carrée de
+    la somme. Pour trouver un autre côté, on retire le carré du côté
+    connu du carré de l'hypoténuse, puis on prend la racine carrée du
+    résultat. Le résultat n'est souvent pas un nombre entier.
+examples:
+  en:
+    - The sides of the right angle measure 5 cm and 12 cm. Then 5² + 12² = 25 + 144 = 169, and √169 = 13. The hypotenuse measures 13 cm.
+    - The hypotenuse measures 10 cm and one side 6 cm. Then 10² − 6² = 100 − 36 = 64, and √64 = 8. The third side measures 8 cm.
+    - The sides of the right angle measure 2 cm and 3 cm. Then 2² + 3² = 13, so the hypotenuse measures √13 cm. Since 3.6² = 12.96, that is a little more than 3.6 cm.
+    - A rectangle 4 cm long and 3 cm wide is cut by the line from corner to corner into two right triangles. That line is their hypotenuse, and it measures 5 cm.
+    - A square of side 1 cm cut from corner to corner gives 1² + 1² = 2. The line from corner to corner measures √2 cm.
+  fr:
+    - Les côtés de l'angle droit mesurent 5 cm et 12 cm. Alors 5² + 12² = 25 + 144 = 169, et √169 = 13. L'hypoténuse mesure 13 cm.
+    - L'hypoténuse mesure 10 cm et un côté 6 cm. Alors 10² − 6² = 100 − 36 = 64, et √64 = 8. Le troisième côté mesure 8 cm.
+    - Les côtés de l'angle droit mesurent 2 cm et 3 cm. Alors 2² + 3² = 13, donc l'hypoténuse mesure √13 cm. Comme 3,6² = 12,96, cela fait un peu plus de 3,6 cm.
+    - Un rectangle de 4 cm de long et de 3 cm de large est coupé par le trait qui joint deux coins opposés en deux triangles rectangles. Ce trait est leur hypoténuse, et il mesure 5 cm.
+    - Un carré de côté 1 cm coupé d'un coin au coin opposé donne 1² + 1² = 2. Le trait qui joint les deux coins mesure √2 cm.
+notes:
+  en:
+    - The first step is to say which side is the hypotenuse, since it decides between adding and subtracting. The common mistake is to add the squares whatever side is asked for.
+    - The other common mistake is to stop at the square and give 169 cm as the length.
+    - √13 cm is the exact answer and 3.6 cm is a rounded one. Which one is wanted depends on the question.
+    - The last example is the length that square-roots-of-non-squares speaks of. It can be drawn exactly and cannot be written in digits.
+  fr:
+    - La première étape est de dire quel côté est l'hypoténuse, puisque cela décide entre ajouter et retirer. L'erreur courante est d'ajouter les carrés quel que soit le côté demandé.
+    - L'autre erreur courante est de s'arrêter au carré et de donner 169 cm pour longueur.
+    - √13 cm est la réponse exacte et 3,6 cm une réponse arrondie. Celle que l'on attend dépend de la question.
+    - Le dernier exemple est la longueur dont parle square-roots-of-non-squares. On peut la tracer exactement et on ne peut pas l'écrire en chiffres.
+requires:
+  - pythagorean-theorem
+  - square-roots-of-non-squares
