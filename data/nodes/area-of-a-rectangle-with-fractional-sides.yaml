@@ -1,0 +1,60 @@
+label:
+  en: The area of a rectangle whose sides are fractions
+  fr: L'aire d'un rectangle dont les côtés sont des fractions
+aliases:
+  en:
+    - Area model for multiplying fractions
+    - Product of two fractions as an area
+  fr:
+    - Produit de deux fractions vu comme une aire
+topics:
+  - geometry
+  - fractions
+  - multiplication
+description:
+  en: >
+    The area of a rectangle is still the product of its two sides when
+    the sides are fractions. A square whose side is the unit of length
+    has an area of 1. Cutting it into equal strips one way and into equal
+    strips the other way cuts it into small equal rectangles, as many as
+    the product of the two numbers of strips. A rectangle whose sides are
+    fractions of the unit covers some rows of some of these parts, and
+    counting them gives its area as a fraction of the square.
+  fr: >
+    L'aire d'un rectangle reste le produit de ses deux côtés quand les
+    côtés sont des fractions. Un carré dont le côté est l'unité de
+    longueur a une aire de 1. Le couper en bandes égales dans un sens et
+    en bandes égales dans l'autre sens le coupe en petits rectangles
+    égaux, autant que le produit des deux nombres de bandes. Un rectangle
+    dont les côtés sont des fractions de l'unité recouvre quelques lignes
+    de quelques-unes de ces parts, et les compter donne son aire comme
+    fraction du carré.
+examples:
+  en:
+    - A square of side 1 is cut into 5 equal strips one way and 3 equal strips the other way. It is now in 3 rows of 5 small rectangles, so each is 1/15 of the square.
+    - A rectangle 4/5 long and 2/3 wide is drawn in a corner of that square. It covers 2 rows of 4 small rectangles, which is 8 of them. Its area is 8/15, and 2/3 × 4/5 = 8/15.
+    - A square of side 1 is folded in two one way, then in two the other way. The small square in the corner has sides of 1/2 and is one of four equal parts. Its area is 1/4, and 1/2 × 1/2 = 1/4.
+    - A rectangle 3/4 long and 1/2 wide covers 3 of the 8 parts of a square cut in 4 strips and in 2 strips. Its area is 3/8.
+    - The rectangle of the second example lies inside the square of area 1, and inside the strip 4/5 long as well as the strip 2/3 wide. Its area is smaller than 1, than 4/5 and than 2/3.
+  fr:
+    - On coupe un carré de côté 1 en 5 bandes égales dans un sens et en 3 bandes égales dans l'autre sens. Il est maintenant en 3 lignes de 5 petits rectangles, donc chacun est 1/15 du carré.
+    - On trace dans un coin de ce carré un rectangle de 4/5 de long et de 2/3 de large. Il recouvre 2 lignes de 4 petits rectangles, soit 8 d'entre eux. Son aire est 8/15, et 2/3 × 4/5 = 8/15.
+    - On plie un carré de côté 1 en deux dans un sens, puis en deux dans l'autre sens. Le petit carré du coin a des côtés de 1/2 et c'est l'une des quatre parts égales. Son aire est 1/4, et 1/2 × 1/2 = 1/4.
+    - Un rectangle de 3/4 de long et de 1/2 de large recouvre 3 des 8 parts d'un carré coupé en 4 bandes et en 2 bandes. Son aire est 3/8.
+    - Le rectangle du deuxième exemple est à l'intérieur du carré d'aire 1, et à l'intérieur de la bande de 4/5 de long comme de la bande de 2/3 de large. Son aire est plus petite que 1, que 4/5 et que 2/3.
+notes:
+  en:
+    - This is where the meaning of a product given by area-of-a-rectangle goes further than groups can. Nobody can take two thirds of a group four fifths of a time, but a rectangle with those sides can be drawn and looked at. The rule of multiplying-fractions, numerators together and denominators together, is read off the drawing. The denominators count the parts of the square and the numerators count the parts covered.
+    - The last example shows why the product of two fractions smaller than one is smaller than each of them, which is the change that multiplying-fractions asks for. The rectangle is inside both strips.
+    - The node sits after multiplying-fractions, so that the number strand does not depend on geometry. A learner who has both gains the picture.
+    - The small parts are rectangles, not squares. A part of the unit square measures area whatever its shape, as in comparing-areas.
+    - Sides larger than the unit, written as fractions or as mixed numbers, are not covered.
+  fr:
+    - C'est ici que le sens du produit donné par area-of-a-rectangle va plus loin que ne le peuvent les groupes. Personne ne peut prendre deux tiers d'un groupe quatre cinquièmes de fois, mais un rectangle de ces côtés se trace et se regarde. La règle de multiplying-fractions, numérateurs entre eux et dénominateurs entre eux, se lit sur le dessin. Les dénominateurs comptent les parts du carré et les numérateurs comptent les parts recouvertes.
+    - Le dernier exemple montre pourquoi le produit de deux fractions plus petites que un est plus petit que chacune d'elles, ce qui est le changement que demande multiplying-fractions. Le rectangle est à l'intérieur des deux bandes.
+    - Ce nœud vient après multiplying-fractions, afin que le fil des nombres ne dépende pas de la géométrie. Un élève qui a les deux y gagne l'image.
+    - Les petites parts sont des rectangles, non des carrés. Une part du carré unité mesure une aire quelle que soit sa forme, comme dans comparing-areas.
+    - Les côtés plus grands que l'unité, écrits en fractions ou en nombres mixtes, ne sont pas traités.
+requires:
+  - area-of-a-rectangle
+  - multiplying-fractions

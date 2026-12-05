@@ -44,10 +44,12 @@ notes:
     - Multiplying stops meaning "several times". The product of two fractions smaller than one is smaller than each of them. A learner who keeps "multiplying makes bigger" rejects a product such as 8/15, which is smaller than 2/3 and than 4/5. The same change is asked for in multiplying-by-a-decimal, and having made it there does not always carry over to fractions.
     - This is the one operation on fractions where the two numerators and the two denominators are treated alike. Carried over to addition, it gives the usual mistake there.
     - The products are not simplified here.
+    - The product can be seen as the area of a rectangle in area-of-a-rectangle-with-fractional-sides, which needs geometry and is kept out of this node.
   fr:
     - Multiplier cesse de vouloir dire « plusieurs fois ». Le produit de deux fractions plus petites que un est plus petit que chacune d'elles. L'élève qui garde « multiplier agrandit » refuse un produit comme 8/15, plus petit que 2/3 et que 4/5. Le même changement est demandé dans multiplying-by-a-decimal, et l'avoir fait là-bas ne se transporte pas toujours aux fractions.
     - C'est la seule opération sur les fractions où les deux numérateurs et les deux dénominateurs sont traités de la même façon. Transportée à l'addition, elle y donne l'erreur habituelle.
     - Les produits ne sont pas simplifiés ici.
+    - Le produit peut se voir comme l'aire d'un rectangle dans area-of-a-rectangle-with-fractional-sides, qui demande de la géométrie et reste hors de ce nœud.
 requires:
   - fraction-of-a-fraction
   - fraction-notation

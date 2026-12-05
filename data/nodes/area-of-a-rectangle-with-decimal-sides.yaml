@@ -1,0 +1,57 @@
+label:
+  en: The area of a rectangle whose sides are decimal numbers
+  fr: L'aire d'un rectangle dont les côtés sont des nombres décimaux
+aliases:
+  en:
+    - Area model for multiplying decimals
+    - Product of two decimals as an area
+  fr:
+    - Produit de deux décimaux vu comme une aire
+topics:
+  - geometry
+  - decimals
+  - multiplication
+description:
+  en: >
+    The area of a rectangle is still the product of its two sides when
+    the sides are decimal numbers. A square of 1 cm² cut into ten strips
+    one way and ten strips the other way is in a hundred small squares
+    with a side of 0.1 cm, each of 0.01 cm². A rectangle whose sides are
+    numbers of tenths of a centimetre covers rows of these small squares,
+    and its area is their number, counted in hundredths of a square
+    centimetre.
+  fr: >
+    L'aire d'un rectangle reste le produit de ses deux côtés quand les
+    côtés sont des nombres décimaux. Un carré de 1 cm² coupé en dix
+    bandes dans un sens et en dix bandes dans l'autre sens est en cent
+    petits carrés de 0,1 cm de côté, chacun de 0,01 cm². Un rectangle dont
+    les côtés sont des nombres de dixièmes de centimètre recouvre des
+    lignes de ces petits carrés, et son aire est leur nombre, compté en
+    centièmes de centimètre carré.
+examples:
+  en:
+    - A small square with a side of 0.1 cm is one of the hundred equal parts of 1 cm². Its area is 0.01 cm², and 0.1 × 0.1 = 0.01.
+    - A rectangle 0.5 cm long and 0.3 cm wide covers 3 rows of 5 small squares, which is 15 hundredths of a square centimetre. Its area is 0.15 cm², and 0.3 × 0.5 = 0.15.
+    - A rectangle 1.2 cm long and 0.3 cm wide covers 3 rows of 12 small squares, which is 36 hundredths. Its area is 0.36 cm².
+    - A rectangle 2.5 cm long and 2 cm wide holds 2 rows of two whole squares and a half square. Each row is 2.5 cm², so its area is 5 cm².
+    - The rectangle of the second example lies inside one square centimetre. Its area is smaller than 1 cm², though both its sides were multiplied.
+  fr:
+    - Un petit carré de 0,1 cm de côté est l'une des cent parts égales de 1 cm². Son aire est 0,01 cm², et 0,1 × 0,1 = 0,01.
+    - Un rectangle de 0,5 cm de long et de 0,3 cm de large recouvre 3 lignes de 5 petits carrés, soit 15 centièmes de centimètre carré. Son aire est 0,15 cm², et 0,3 × 0,5 = 0,15.
+    - Un rectangle de 1,2 cm de long et de 0,3 cm de large recouvre 3 lignes de 12 petits carrés, soit 36 centièmes. Son aire est 0,36 cm².
+    - Un rectangle de 2,5 cm de long et de 2 cm de large contient 2 lignes de deux carrés entiers et d'un demi-carré. Chaque ligne fait 2,5 cm², donc son aire est 5 cm².
+    - Le rectangle du deuxième exemple est à l'intérieur d'un centimètre carré. Son aire est plus petite que 1 cm², bien que ses deux côtés aient été multipliés.
+notes:
+  en:
+    - The picture shows why tenths multiplied by tenths give hundredths. Each side is cut in ten, so the square is cut in a hundred. This is the reason behind the counting of decimal places in column-multiplication-of-two-decimals.
+    - It is the same drawing as in area-of-a-rectangle-with-fractional-sides, with both cuts made in ten. Neither node requires the other, as the fraction and decimal paths are kept parallel elsewhere in the graph.
+    - The node sits after multiplying-by-a-decimal, so that the number strand does not depend on geometry.
+    - Sides with hundredths are not covered.
+  fr:
+    - L'image montre pourquoi des dixièmes multipliés par des dixièmes donnent des centièmes. Chaque côté est coupé en dix, donc le carré est coupé en cent. C'est la raison du décompte des décimales dans column-multiplication-of-two-decimals.
+    - C'est le même dessin que dans area-of-a-rectangle-with-fractional-sides, avec les deux découpages faits en dix. Aucun des deux nœuds ne requiert l'autre, les chemins des fractions et des décimaux étant gardés parallèles ailleurs dans le graphe.
+    - Ce nœud vient après multiplying-by-a-decimal, afin que le fil des nombres ne dépende pas de la géométrie.
+    - Les côtés avec des centièmes ne sont pas traités.
+requires:
+  - area-of-a-rectangle
+  - multiplying-by-a-decimal

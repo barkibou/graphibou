@@ -43,9 +43,11 @@ notes:
   en:
     - Until now multiplying meant taking a number several whole times, and the product was never smaller than the number. Here the number of times stops being a count, multiplying by 0.3 means taking a fraction of the number, and the product can be smaller. A learner who keeps "multiplying makes bigger" rejects 0.3 × 20 = 6.
     - The method for any two decimal numbers is column-multiplication-of-two-decimals.
+    - The product can be seen as the area of a rectangle in area-of-a-rectangle-with-decimal-sides, which needs geometry and is kept out of this node.
   fr:
     - Jusqu'ici multiplier voulait dire prendre un nombre plusieurs fois entières, et le produit n'était jamais plus petit que ce nombre. Ici le nombre de fois cesse d'être un dénombrement, multiplier par 0,3 veut dire prendre une fraction du nombre, et le produit peut être plus petit. L'élève qui garde « multiplier agrandit » refuse 0,3 × 20 = 6.
     - La méthode pour deux nombres décimaux quelconques est column-multiplication-of-two-decimals.
+    - Le produit peut se voir comme l'aire d'un rectangle dans area-of-a-rectangle-with-decimal-sides, qui demande de la géométrie et reste hors de ce nœud.
 requires:
   - fraction-of-a-quantity
   - dividing-by-ten

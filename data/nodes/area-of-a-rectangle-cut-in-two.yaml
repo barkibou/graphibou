@@ -1,0 +1,49 @@
+label:
+  en: The area of a rectangle cut in two
+  fr: L'aire d'un rectangle coupé en deux
+aliases:
+  en:
+    - Area model for the distributive property
+    - Multiplying a sum seen as an area
+  fr:
+    - La distributivité vue comme une aire
+    - La multiplication d'une somme vue comme une aire
+topics:
+  - geometry
+  - expressions
+  - multiplication
+description:
+  en: >
+    A rectangle cut by a line straight across its length becomes two
+    rectangles of the same width, side by side. Its length is the sum of
+    their two lengths, and its area is the sum of their two areas. The
+    area found with the whole length and the area found piece by piece
+    are the same, which is what multiplying a sum says.
+  fr: >
+    Un rectangle coupé par un trait bien droit en travers de sa longueur
+    devient deux rectangles de même largeur, côte à côte. Sa longueur est
+    la somme de leurs deux longueurs, et son aire est la somme de leurs
+    deux aires. L'aire trouvée avec la longueur entière et l'aire trouvée
+    morceau par morceau sont les mêmes, ce que dit la multiplication d'une
+    somme.
+examples:
+  en:
+    - A rectangle 4 cm wide is cut into a piece 5 cm long and a piece 2 cm long. Its area is 4 × (5 + 2), and the two pieces have areas of 4 × 5 and 4 × 2. So 4 × (5 + 2) = 4 × 5 + 4 × 2, which is 20 + 8 = 28 cm².
+    - Two rectangular sheets 3 cm wide, one 6 cm long and one 4 cm long, are put end to end. They make one rectangle 3 cm wide and 10 cm long, so 3 × 6 + 3 × 4 = 3 × (6 + 4), which is 30 cm².
+    - To find the area of a rectangle 2 cm wide and 13 cm long, it is cut into a piece 10 cm long and a piece 3 cm long. The areas are 20 cm² and 6 cm², so the whole is 26 cm².
+  fr:
+    - Un rectangle de 4 cm de large est coupé en un morceau de 5 cm de long et un morceau de 2 cm de long. Son aire est 4 × (5 + 2), et les deux morceaux ont pour aires 4 × 5 et 4 × 2. Donc 4 × (5 + 2) = 4 × 5 + 4 × 2, soit 20 + 8 = 28 cm².
+    - Deux feuilles rectangulaires de 3 cm de large, l'une de 6 cm de long et l'autre de 4 cm de long, sont mises bout à bout. Elles forment un seul rectangle de 3 cm de large et de 10 cm de long, donc 3 × 6 + 3 × 4 = 3 × (6 + 4), soit 30 cm².
+    - Pour trouver l'aire d'un rectangle de 2 cm de large et de 13 cm de long, on le coupe en un morceau de 10 cm de long et un morceau de 3 cm de long. Les aires sont 20 cm² et 6 cm², donc le tout fait 26 cm².
+notes:
+  en:
+    - The node adds a picture and no new fact. multiplying-a-sum already shows it with a chocolate bar cut in two. What the rectangle adds is that the lengths need not be whole numbers, and that the same drawing later carries the product of two sums, with a rectangle cut both ways. That product is not covered.
+    - The second example reads the equality from right to left, which is factoring-out. A rectangle with a piece taken off its length shows multiplying-a-difference in the same way.
+    - That the area of the whole is the sum of the areas of the pieces is the fact about cutting stated in comparing-areas.
+  fr:
+    - Ce nœud ajoute une image et aucun fait nouveau. multiplying-a-sum le montre déjà avec une tablette de chocolat coupée en deux. Ce que le rectangle apporte est que les longueurs n'ont pas besoin d'être des nombres entiers, et que le même dessin porte plus tard le produit de deux sommes, avec un rectangle coupé dans les deux sens. Ce produit n'est pas traité.
+    - Le deuxième exemple lit l'égalité de droite à gauche, ce qui est factoring-out. Un rectangle dont on retire un morceau sur la longueur montre de même multiplying-a-difference.
+    - Que l'aire du tout soit la somme des aires des morceaux est le fait sur le découpage énoncé dans comparing-areas.
+requires:
+  - area-of-a-rectangle
+  - multiplying-a-sum
