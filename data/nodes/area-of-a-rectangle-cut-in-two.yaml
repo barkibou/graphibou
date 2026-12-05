@@ -37,11 +37,11 @@ examples:
     - Pour trouver l'aire d'un rectangle de 2 cm de large et de 13 cm de long, on le coupe en un morceau de 10 cm de long et un morceau de 3 cm de long. Les aires sont 20 cm² et 6 cm², donc le tout fait 26 cm².
 notes:
   en:
-    - The node adds a picture and no new fact. multiplying-a-sum already shows it with a chocolate bar cut in two. What the rectangle adds is that the lengths need not be whole numbers, and that the same drawing later carries the product of two sums, with a rectangle cut both ways. That product is not covered.
+    - The node adds a picture and no new fact. multiplying-a-sum already shows it with a chocolate bar cut in two. What the rectangle adds is that the lengths need not be whole numbers, and that the same drawing later carries the product of two sums, with a rectangle cut both ways. That product is in multiplying-two-sums, which uses rows of tiles and needs no geometry.
     - The second example reads the equality from right to left, which is factoring-out. A rectangle with a piece taken off its length shows multiplying-a-difference in the same way.
     - That the area of the whole is the sum of the areas of the pieces is the fact about cutting stated in comparing-areas.
   fr:
-    - Ce nœud ajoute une image et aucun fait nouveau. multiplying-a-sum le montre déjà avec une tablette de chocolat coupée en deux. Ce que le rectangle apporte est que les longueurs n'ont pas besoin d'être des nombres entiers, et que le même dessin porte plus tard le produit de deux sommes, avec un rectangle coupé dans les deux sens. Ce produit n'est pas traité.
+    - Ce nœud ajoute une image et aucun fait nouveau. multiplying-a-sum le montre déjà avec une tablette de chocolat coupée en deux. Ce que le rectangle apporte est que les longueurs n'ont pas besoin d'être des nombres entiers, et que le même dessin porte plus tard le produit de deux sommes, avec un rectangle coupé dans les deux sens. Ce produit se trouve dans multiplying-two-sums, qui emploie des rangées de carreaux et ne demande pas de géométrie.
     - Le deuxième exemple lit l'égalité de droite à gauche, ce qui est factoring-out. Un rectangle dont on retire un morceau sur la longueur montre de même multiplying-a-difference.
     - Que l'aire du tout soit la somme des aires des morceaux est le fait sur le découpage énoncé dans comparing-areas.
 requires:

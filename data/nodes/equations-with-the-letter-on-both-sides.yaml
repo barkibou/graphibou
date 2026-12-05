@@ -40,11 +40,11 @@ notes:
   en:
     - Not flagged as a leap, though it is where many learners get stuck. An equation with the letter on one side can be solved without touching the letter, by undoing each operation on numbers, as in "I think of a number". Here that way fails and 3n has to be taken away without knowing what it is. But calculating with the letter is the change of letter-for-a-number, already used in collecting-like-terms, and doing the same thing to both sides is in solving-one-step-equations. This node is where both are needed at once.
     - Taking the smaller multiple of the letter keeps what is left positive. In the last example taking 5n from both sides would work too, but would need negative numbers.
-    - An equation of this kind can have no solution, such as n + 1 = n, or be true for every value, such as 2n = n + n. Neither case is covered.
+    - An equation of this kind can have no solution, such as n + 1 = n, or be true for every value, such as 2n = n + n. Both cases are in equations-with-no-or-every-solution.
   fr:
     - Non marqué comme saut conceptuel, bien que beaucoup d'élèves bloquent ici. Une équation où la lettre n'est que d'un côté peut se résoudre sans toucher à la lettre, en défaisant chaque opération sur des nombres, comme dans « je pense à un nombre ». Ici cette façon échoue, et il faut retirer 3n sans savoir ce qu'il vaut. Mais calculer avec la lettre est le changement de letter-for-a-number, déjà employé dans collecting-like-terms, et faire la même chose des deux côtés se trouve dans solving-one-step-equations. Ce nœud est celui où les deux sont nécessaires en même temps.
     - Retirer le plus petit multiple de la lettre garde positif ce qui reste. Dans le dernier exemple, retirer 5n des deux côtés fonctionnerait aussi, mais demanderait des nombres négatifs.
-    - Une équation de ce genre peut n'avoir aucune solution, comme n + 1 = n, ou être vraie pour toutes les valeurs, comme 2n = n + n. Aucun de ces cas n'est traité.
+    - Une équation de ce genre peut n'avoir aucune solution, comme n + 1 = n, ou être vraie pour toutes les valeurs, comme 2n = n + n. Les deux cas se trouvent dans equations-with-no-or-every-solution.
 requires:
   - solving-two-step-equations
   - collecting-like-terms

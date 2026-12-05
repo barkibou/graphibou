@@ -1,0 +1,54 @@
+label:
+  en: Counting combinations with a product
+  fr: Compter des combinaisons par un produit
+aliases:
+  en:
+    - Counting pairs
+    - Every choice with every other choice
+  fr:
+    - Compter des couples
+    - Chaque choix avec chaque autre choix
+flags:
+  - leap
+topics:
+  - multiplication
+description:
+  en: >
+    When one thing is chosen from a first set and one from a second set,
+    every thing of the first can go with every thing of the second. The
+    pairs can be set out in a table, with a row for each thing of the
+    first set and a column for each thing of the second. Each box of the
+    table is one pair, so the number of pairs is the product of the two
+    numbers of things.
+  fr: >
+    Quand on choisit une chose dans un premier ensemble et une dans un
+    second, chaque chose du premier peut aller avec chaque chose du
+    second. Les couples se rangent dans un tableau, avec une ligne pour
+    chaque chose du premier ensemble et une colonne pour chaque chose du
+    second. Chaque case du tableau est un couple, donc le nombre de
+    couples est le produit des deux nombres de choses.
+examples:
+  en:
+    - Léa has three shirts and four pairs of trousers. A table with three rows and four columns has one box for each outfit. Three times four is twelve, so she can dress in twelve ways.
+    - With the red shirt there are four outfits, one for each pair of trousers. The same is true of each shirt, which gives three groups of four.
+    - A café offers two drinks and five cakes. A drink with a cake can be chosen in two times five ways, which is ten.
+    - Counted by cakes, there are five groups of two, and five times two is ten as well.
+  fr:
+    - Léa a trois chemises et quatre pantalons. Un tableau de trois lignes et quatre colonnes a une case pour chaque tenue. Trois fois quatre font douze, donc elle peut s'habiller de douze façons.
+    - Avec la chemise rouge il y a quatre tenues, une pour chaque pantalon. Il en va de même pour chaque chemise, ce qui donne trois groupes de quatre.
+    - Un café propose deux boissons et cinq gâteaux. On peut choisir une boisson avec un gâteau de deux fois cinq façons, soit dix.
+    - En comptant par gâteaux, il y a cinq groupes de deux, et cinq fois deux font dix aussi.
+notes:
+  en:
+    - What changes is what the product counts. In equal groups the product is a number of the things that are in the groups. Here it counts outfits, and an outfit is neither a shirt nor a pair of trousers. There are twelve of them and only seven pieces of clothing. The two numbers also play the same role, as the two sides of a rectangle do.
+    - This is the same change as in area-of-a-rectangle, met without geometry and with things that can be counted. It is flagged on both, since they are on separate paths.
+    - The common mistake is to add, and to answer seven. The second example brings the learner back to groups, which is the way in.
+    - Three or more choices in a row, and choices from the same set where order matters, are not covered.
+  fr:
+    - Ce qui change est ce que compte le produit. Dans des groupes égaux, le produit est un nombre de choses qui sont dans les groupes. Ici il compte des tenues, et une tenue n'est ni une chemise ni un pantalon. Il y en a douze et seulement sept vêtements. Les deux nombres jouent aussi le même rôle, comme les deux côtés d'un rectangle.
+    - C'est le même changement que dans area-of-a-rectangle, rencontré sans géométrie et avec des choses que l'on peut compter. Il est marqué sur les deux, puisqu'ils sont sur des chemins séparés.
+    - L'erreur courante est d'additionner, et de répondre sept. Le deuxième exemple ramène l'élève aux groupes, qui sont la porte d'entrée.
+    - Trois choix successifs ou plus, et les choix dans un même ensemble où l'ordre compte, ne sont pas traités.
+requires:
+  - multiplication
+  - arrays

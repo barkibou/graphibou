@@ -1,0 +1,50 @@
+label:
+  en: Equations with no solution, and equations true for every value
+  fr: Les équations sans solution, et celles qui sont vraies pour toute valeur
+aliases:
+  en:
+    - Impossible equations
+    - Identities
+  fr:
+    - Équations impossibles
+    - Identités
+topics:
+  - algebra
+description:
+  en: >
+    An equation does not always have exactly one solution. When the same
+    multiple of the letter is taken from both sides, the letter can
+    disappear from the equation, leaving an equality between two numbers.
+    If that equality is false, no value of the letter makes the equation
+    true, and it has no solution. If it is true, every value does.
+  fr: >
+    Une équation n'a pas toujours exactement une solution. Quand on retire
+    le même multiple de la lettre des deux côtés, la lettre peut
+    disparaître de l'équation, et il reste une égalité entre deux nombres.
+    Si cette égalité est fausse, aucune valeur de la lettre ne rend
+    l'équation vraie, et elle n'a pas de solution. Si elle est vraie,
+    toutes les valeurs conviennent.
+examples:
+  en:
+    - n + 1 = n. No number is one more than itself. Taking n from both sides leaves 1 = 0, which is false, so the equation has no solution.
+    - 2n + 3 = 2n + 5. Taking 2n from both sides leaves 3 = 5, which is false. Whatever is in the bags, three more marbles on one pan never balance five more on the other.
+    - n + n = 2n. Taking 2n from both sides leaves 0 = 0, which is true. Every value of n is a solution, since the two sides are the same expression written in two ways.
+    - 3n + 2 = 2 + 3n is true for every value, and 3n + 2 = 3n is true for none.
+    - 3n = 2n is neither case. Taking 2n from both sides leaves n = 0, so it has one solution, which is zero.
+  fr:
+    - n + 1 = n. Aucun nombre ne vaut un de plus que lui-même. Retirer n des deux côtés laisse 1 = 0, ce qui est faux, donc l'équation n'a pas de solution.
+    - 2n + 3 = 2n + 5. Retirer 2n des deux côtés laisse 3 = 5, ce qui est faux. Quel que soit le contenu des sacs, trois billes de plus sur un plateau n'équilibrent jamais cinq de plus sur l'autre.
+    - n + n = 2n. Retirer 2n des deux côtés laisse 0 = 0, ce qui est vrai. Toute valeur de n est solution, puisque les deux côtés sont la même expression écrite de deux façons.
+    - 3n + 2 = 2 + 3n est vraie pour toute valeur, et 3n + 2 = 3n n'est vraie pour aucune.
+    - 3n = 2n n'est aucun des deux cas. Retirer 2n des deux côtés laisse n = 0, donc elle a une solution, qui est zéro.
+notes:
+  en:
+    - Not flagged as a leap. That an equation is a question, true for some values and false for others, is the change made in equations. This node shows the two ends of it, where the answer is none or all.
+    - The common mistake when the letter disappears is to answer n = 0, taking no letter for the value zero. The last example is there to set the two apart.
+    - An equation true for every value says that two expressions are equal, which is what collecting-like-terms and expanding-with-a-letter have been writing with the same sign all along.
+  fr:
+    - Non marqué comme saut conceptuel. Qu'une équation soit une question, vraie pour certaines valeurs et fausse pour d'autres, est le changement fait dans equations. Ce nœud en montre les deux extrémités, où la réponse est aucune ou toutes.
+    - L'erreur courante quand la lettre disparaît est de répondre n = 0, en prenant l'absence de lettre pour la valeur zéro. Le dernier exemple est là pour distinguer les deux.
+    - Une équation vraie pour toute valeur dit que deux expressions sont égales, ce que collecting-like-terms et expanding-with-a-letter écrivent depuis le début avec le même signe.
+requires:
+  - equations-with-the-letter-on-both-sides

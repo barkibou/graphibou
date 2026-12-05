@@ -1,0 +1,45 @@
+label:
+  en: Equations where the letter is subtracted
+  fr: Les équations où la lettre est soustraite
+aliases:
+  en:
+    - Unknown after a minus sign
+  fr:
+    - Inconnue après un signe moins
+topics:
+  - algebra
+description:
+  en: >
+    When a multiple of the letter is subtracted in an equation, the same
+    multiple is added to both sides. On the side where it was subtracted
+    the two cancel, and the letter appears on the other side, where it is
+    added. The equation is then solved as before.
+  fr: >
+    Quand un multiple de la lettre est soustrait dans une équation, on
+    ajoute ce même multiple des deux côtés. Du côté où il était soustrait
+    les deux s'annulent, et la lettre apparaît de l'autre côté, où elle
+    est ajoutée. L'équation se résout alors comme avant.
+examples:
+  en:
+    - 10 − 2n = 4. Adding 2n to both sides gives 10 = 4 + 2n. Taking 4 from both sides gives 6 = 2n, so n = 3.
+    - To check, 10 − 2 × 3 is 10 − 6, which is 4.
+    - 9 − n = 5. Adding n to both sides gives 9 = 5 + n, so n = 4.
+    - 12 − n = 2n. Adding n to both sides gives 12 = 3n, so n = 4.
+    - Twenty marbles are shared out, and after three bags of n marbles are filled, 5 marbles are left. So 20 − 3n = 5. Adding 3n gives 20 = 5 + 3n, then 15 = 3n and n = 5.
+  fr:
+    - 10 − 2n = 4. Ajouter 2n des deux côtés donne 10 = 4 + 2n. Retirer 4 des deux côtés donne 6 = 2n, donc n = 3.
+    - Pour vérifier, 10 − 2 × 3 vaut 10 − 6, soit 4.
+    - 9 − n = 5. Ajouter n des deux côtés donne 9 = 5 + n, donc n = 4.
+    - 12 − n = 2n. Ajouter n des deux côtés donne 12 = 3n, donc n = 4.
+    - On distribue vingt billes, et après avoir rempli trois sacs de n billes, il en reste 5. Donc 20 − 3n = 5. Ajouter 3n donne 20 = 5 + 3n, puis 15 = 3n et n = 5.
+notes:
+  en:
+    - The common mistake is to treat 10 − 2n = 4 as 2n − 10 = 4 or as 10 + 2n = 4, undoing as if the letter were what something is taken from. Another is to take 10 from both sides and lose the sign, reaching 2n = −6.
+    - Adding the multiple of the letter to both sides is the move of equations-with-the-letter-on-both-sides, used in the other direction. It keeps every number positive.
+    - The other way is to take 10 from both sides, which gives −2n = −6, and to divide by −2. It needs dividing-negative-numbers and is not shown.
+  fr:
+    - L'erreur courante est de traiter 10 − 2n = 4 comme 2n − 10 = 4 ou comme 10 + 2n = 4, en défaisant comme si la lettre était ce dont on retire. Une autre est de retirer 10 des deux côtés et de perdre le signe, pour arriver à 2n = −6.
+    - Ajouter le multiple de la lettre des deux côtés est le geste de equations-with-the-letter-on-both-sides, employé dans l'autre sens. Il garde tous les nombres positifs.
+    - L'autre façon est de retirer 10 des deux côtés, ce qui donne −2n = −6, puis de diviser par −2. Elle demande dividing-negative-numbers et n'est pas montrée.
+requires:
+  - equations-with-the-letter-on-both-sides

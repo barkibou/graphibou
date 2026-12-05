@@ -1,0 +1,52 @@
+label:
+  en: Multiplying a sum by a sum
+  fr: Multiplier une somme par une somme
+aliases:
+  en:
+    - Four partial products
+    - Double distributivity
+  fr:
+    - Quatre produits partiels
+    - Double distributivité
+topics:
+  - expressions
+  - multiplication
+description:
+  en: >
+    To multiply a sum of two numbers by a sum of two numbers, each number
+    of the first sum is multiplied by each number of the second. This
+    gives four products, which are added. It is multiplying a sum done
+    twice, once for each number of the first bracket.
+  fr: >
+    Pour multiplier une somme de deux nombres par une somme de deux
+    nombres, on multiplie chaque nombre de la première somme par chaque
+    nombre de la seconde. Cela donne quatre produits, que l'on
+    additionne. C'est la multiplication d'une somme faite deux fois, une
+    fois pour chaque nombre de la première parenthèse.
+examples:
+  en:
+    - (10 + 3) × (10 + 2) = 10 × 10 + 10 × 2 + 3 × 10 + 3 × 2. The four products are 100, 20, 30 and 6, and their sum is 156. So 13 × 12 = 156.
+    - A floor has 13 rows of 12 tiles. One line is drawn after the tenth row and another after the tenth column. The floor is now in four blocks, of 10 rows of 10, 10 rows of 2, 3 rows of 10 and 3 rows of 2.
+    - In two steps, (10 + 3) × 12 is 10 × 12 + 3 × 12. Then each of these is split again, as 10 × (10 + 2) and 3 × (10 + 2).
+    - (2 + 3) × (4 + 1) = 2 × 4 + 2 × 1 + 3 × 4 + 3 × 1, which is 8 + 2 + 12 + 3 = 25. Worked the short way, it is 5 × 5 = 25.
+  fr:
+    - (10 + 3) × (10 + 2) = 10 × 10 + 10 × 2 + 3 × 10 + 3 × 2. Les quatre produits sont 100, 20, 30 et 6, et leur somme est 156. Donc 13 × 12 = 156.
+    - Un sol a 13 rangées de 12 carreaux. On trace un trait après la dixième rangée et un autre après la dixième colonne. Le sol est maintenant en quatre blocs, de 10 rangées de 10, 10 rangées de 2, 3 rangées de 10 et 3 rangées de 2.
+    - En deux temps, (10 + 3) × 12 vaut 10 × 12 + 3 × 12. Puis chacun de ces produits est encore décomposé, en 10 × (10 + 2) et 3 × (10 + 2).
+    - (2 + 3) × (4 + 1) = 2 × 4 + 2 × 1 + 3 × 4 + 3 × 1, soit 8 + 2 + 12 + 3 = 25. Par le chemin court, c'est 5 × 5 = 25.
+notes:
+  en:
+    - The common mistake is to multiply the first numbers together and the second numbers together, and to stop at two products. For 13 × 12 this gives 100 + 6. The floor of the second example shows the two blocks that are forgotten.
+    - This is what column-multiplication-by-a-two-digit-number does without saying so, with the four products gathered two by two.
+    - With numbers the brackets can be worked out first, and the four products are a second route. With a letter they are the only route, which is expanding-two-brackets.
+    - The floor is an array, so the node needs no geometry. Drawn as a rectangle cut both ways, it is the picture of area-of-a-rectangle-cut-in-two taken one step further.
+    - Sums of more than two numbers, and differences, are not covered.
+  fr:
+    - L'erreur courante est de multiplier les premiers nombres entre eux et les seconds entre eux, et de s'arrêter à deux produits. Pour 13 × 12 cela donne 100 + 6. Le sol du deuxième exemple montre les deux blocs oubliés.
+    - C'est ce que fait column-multiplication-by-a-two-digit-number sans le dire, avec les quatre produits regroupés deux par deux.
+    - Avec des nombres, on peut calculer d'abord les parenthèses, et les quatre produits sont un second chemin. Avec une lettre ils sont le seul chemin, ce qui est expanding-two-brackets.
+    - Le sol est une disposition en lignes et colonnes, donc ce nœud ne demande pas de géométrie. Dessiné comme un rectangle coupé dans les deux sens, c'est l'image de area-of-a-rectangle-cut-in-two poussée un pas plus loin.
+    - Les sommes de plus de deux nombres, et les différences, ne sont pas traitées.
+requires:
+  - multiplying-a-sum
+  - three-digit-numbers

@@ -39,11 +39,11 @@ notes:
   en:
     - These are the equations that guessing does not solve. Nobody tries two thirds, and the method is what finds it.
     - A fraction is the exact solution. For 3n = 2, the decimal writing 0.66 is close and is not a solution.
-    - Equations where the letter is multiplied by a negative number, or subtracted, such as 10 − 2n = 4, are not covered.
+    - Equations where the letter is subtracted, such as 10 − 2n = 4, are in equations-with-the-letter-subtracted.
   fr:
     - Ce sont les équations que le tâtonnement ne résout pas. Personne n'essaie deux tiers, et c'est la méthode qui le trouve.
     - Une fraction est la solution exacte. Pour 3n = 2, l'écriture décimale 0,66 est proche et n'est pas une solution.
-    - Les équations où la lettre est multipliée par un nombre négatif, ou soustraite, comme 10 − 2n = 4, ne sont pas traitées.
+    - Les équations où la lettre est soustraite, comme 10 − 2n = 4, se trouvent dans equations-with-the-letter-subtracted.
 requires:
   - solving-two-step-equations
   - dividing-negative-numbers

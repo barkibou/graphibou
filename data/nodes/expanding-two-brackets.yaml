@@ -1,0 +1,57 @@
+label:
+  en: Expanding a product of two brackets
+  fr: Développer un produit de deux parenthèses
+aliases:
+  en:
+    - Expanding double brackets
+    - Multiplying two binomials
+  fr:
+    - Double distributivité avec une lettre
+    - Développer (a + b)(c + d)
+topics:
+  - algebra
+  - expressions
+description:
+  en: >
+    Two brackets written side by side are multiplied, the sign × being
+    left out between them. When they hold a letter they cannot be worked
+    out first, so each number of the first bracket is multiplied by each
+    number of the second, which gives four products. The product of the
+    letter by itself, n × n, is written n². The multiples of the letter
+    are then collected.
+  fr: >
+    Deux parenthèses écrites côte à côte sont multipliées, le signe ×
+    étant omis entre elles. Quand elles contiennent une lettre, on ne peut
+    pas les calculer d'abord, donc on multiplie chaque nombre de la
+    première parenthèse par chaque nombre de la seconde, ce qui donne
+    quatre produits. Le produit de la lettre par elle-même, n × n, s'écrit
+    n². On regroupe ensuite les multiples de la lettre.
+examples:
+  en:
+    - (n + 2)(n + 3) = n² + 3n + 2n + 6. Since 3n + 2n = 5n, this is n² + 5n + 6.
+    - For n = 4, the left side is 6 × 7 = 42. The right side is 16 + 20 + 6 = 42.
+    - A floor has n + 2 rows of n + 3 tiles. Cut after the first n rows and the first n columns, it is in four blocks, of n rows of n, n rows of 3, 2 rows of n and 2 rows of 3.
+    - (n + 1)(n + 1) = n² + n + n + 1, which is n² + 2n + 1.
+    - (2n + 1)(n + 4) = 2n² + 8n + n + 4, which is 2n² + 9n + 4.
+  fr:
+    - (n + 2)(n + 3) = n² + 3n + 2n + 6. Comme 3n + 2n = 5n, cela fait n² + 5n + 6.
+    - Pour n = 4, le côté gauche vaut 6 × 7 = 42. Le côté droit vaut 16 + 20 + 6 = 42.
+    - Un sol a n + 2 rangées de n + 3 carreaux. Coupé après les n premières rangées et les n premières colonnes, il est en quatre blocs, de n rangées de n, n rangées de 3, 2 rangées de n et 2 rangées de 3.
+    - (n + 1)(n + 1) = n² + n + n + 1, soit n² + 2n + 1.
+    - (2n + 1)(n + 4) = 2n² + 8n + n + 4, soit 2n² + 9n + 4.
+notes:
+  en:
+    - The common mistake is to write n² + 6 for (n + 2)(n + 3), with only two of the four products. The fourth example is the best-known case, where (n + 1)(n + 1) is taken to be n² + 1. The two blocks of n tiles in the floor are what is forgotten.
+    - n² and n cannot be collected, any more than n and a number can. For n = 4 they are 16 and 4.
+    - This is the first node where the letter is multiplied by itself, so the expression is no longer a multiple of n and a number.
+    - Brackets with a sign −, such as (n − 2)(n + 3), need the sign of a product and are not covered. Nor is going back from n² + 5n + 6 to the two brackets.
+  fr:
+    - L'erreur courante est d'écrire n² + 6 pour (n + 2)(n + 3), avec seulement deux des quatre produits. Le quatrième exemple est le cas le plus connu, où l'on prend (n + 1)(n + 1) pour n² + 1. Les deux blocs de n carreaux du sol sont ce que l'on oublie.
+    - n² et n ne se regroupent pas, pas plus que n et un nombre. Pour n = 4 ils valent 16 et 4.
+    - C'est le premier nœud où la lettre est multipliée par elle-même, donc l'expression n'est plus un multiple de n et un nombre.
+    - Les parenthèses avec un signe −, comme (n − 2)(n + 3), demandent le signe d'un produit et ne sont pas traitées. Revenir de n² + 5n + 6 aux deux parenthèses ne l'est pas non plus.
+requires:
+  - multiplying-two-sums
+  - expanding-with-a-letter
+  - collecting-like-terms
+  - exponent-notation
