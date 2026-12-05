@@ -63,6 +63,10 @@ header h1 { font-size: 16px; margin: 0; }
   border: 1px solid var(--border); border-radius: 6px; background: transparent; color: var(--muted);
 }
 .toggle:disabled { opacity: 0.4; cursor: default; }
+select.toggle { max-width: 220px; }
+/* The list that opens keeps the colours of the page, whatever the closed menu has. */
+select.toggle option { color: var(--text); background: var(--surface); }
+select.toggle.on { color: var(--selected-text); background: var(--selected); border-color: var(--selected); }
 .toggle[aria-pressed="true"] { background: var(--selected); color: var(--selected-text); border-color: var(--selected); }
 .search { position: relative; }
 .search input {

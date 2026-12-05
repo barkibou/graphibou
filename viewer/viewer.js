@@ -14,7 +14,9 @@ const TEXT = {
     search: "Search a concept", noMatch: "No concept found",
     zoomOut: "Zoom out", zoomIn: "Zoom in", zoomFit: "Fit", zoomFull: "100%", zoomGroup: "Zoom",
     focus: "Focus", focusTitle: "Show only the selected concept, what it requires and what builds on it (or double-click a concept)",
-    focusLeave: "Back to the whole graph",
+    focusLeave: "Back to the whole graph", focusLeaveToTopic: "Back to the topic",
+    topic: "Topic", allTopics: "All topics",
+    topicHint: (name, n) => `Showing the ${n} concepts of the topic “${name}”. A link may pass through concepts of other topics, which are not drawn.`,
   },
   fr: {
     legendBefore: "À connaître avant", legendAfter: "S'appuie dessus", legendStrategy: "Stratégie",
@@ -29,7 +31,9 @@ const TEXT = {
     search: "Chercher une notion", noMatch: "Aucune notion trouvée",
     zoomOut: "Dézoomer", zoomIn: "Zoomer", zoomFit: "Tout voir", zoomFull: "100 %", zoomGroup: "Zoom",
     focus: "Vue ciblée", focusTitle: "N'afficher que la notion sélectionnée, ce qu'elle requiert et ce qui s'appuie dessus (ou double-cliquer sur une notion)",
-    focusLeave: "Revenir au graphe entier",
+    focusLeave: "Revenir au graphe entier", focusLeaveToTopic: "Revenir au thème",
+    topic: "Thème", allTopics: "Tous les thèmes",
+    topicHint: (name, n) => `Affichage des ${n} notions du thème « ${name} ». Un lien peut passer par des notions d'autres thèmes, qui ne sont pas dessinées.`,
   },
 };
 
@@ -42,6 +46,9 @@ let selected = null;
 // and what builds on it are then drawn. Only the Focus button and a double
 // click set it, so that selecting nodes never moves them.
 let focused = null;
+// The topic the drawing is limited to, if any. The focus, when there is one,
+// is drawn in its place, and leaving the focus comes back to the topic.
+let topic = null;
 // The graph as seen in the current language (see buildView).
 let ids = [], requires = {}, requiredBy = {};
 // The part of it that is drawn (see shownGraph).
@@ -89,13 +96,43 @@ function buildView() {
   for (const id of ids) for (const req of requires[id]) requiredBy[req].push(id);
 }
 
-// The nodes to draw, and for each the nodes it requires among them: the whole
-// graph, or the focused node with everything before and after it.
+const inTopic = (id) => (NODES[id].topics ?? []).includes(topic);
+
+// The nodes of the topic alone. A node is linked to the nearest nodes of the
+// topic that it needs, directly or through nodes of other topics: requiring is
+// transitive, so both are true links between the nodes that are drawn.
+function topicGraph() {
+  const list = ids.filter(inTopic), memo = {};
+  // The nearest nodes of the topic found by going up from a node.
+  const nearest = (id) => {
+    if (memo[id]) return memo[id];
+    const out = new Set();
+    for (const req of requires[id]) {
+      if (inTopic(req)) out.add(req);
+      else for (const passed of nearest(req)) out.add(passed);
+    }
+    return (memo[id] = out);
+  };
+  const links = {};
+  for (const id of list) {
+    const found = [...nearest(id)];
+    links[id] = found.filter((req) => !found.some((other) => other !== req && ancestors(other).has(req)));
+  }
+  return { list, links };
+}
+
+// The nodes to draw, and for each the nodes it requires among them: the
+// focused node with everything before and after it, the nodes of a topic, or
+// the whole graph.
 function shownGraph() {
-  if (!focused) return { list: ids, links: requires };
-  const family = new Set([focused, ...ancestors(focused), ...descendants(focused)]);
-  const list = ids.filter((id) => family.has(id));
-  return { list, links: Object.fromEntries(list.map((id) => [id, requires[id].filter((req) => family.has(req))])) };
+  if (focused) {
+    const family = new Set([focused, ...ancestors(focused), ...descendants(focused)]);
+    const list = ids.filter((id) => family.has(id));
+    const links = Object.fromEntries(list.map((id) => [id, requires[id].filter((req) => family.has(req))]));
+    return { list, links };
+  }
+  if (topic) return topicGraph();
+  return { list: ids, links: requires };
 }
 
 // Layered layout. A node sits one row below its deepest prerequisite. An edge
@@ -243,7 +280,7 @@ let drawn = null;
 // Draws the graph to show, and says whether it differs from the one in place.
 function draw() {
   const graph = shownGraph();
-  const key = lang + " " + (focused ?? "");
+  const key = lang + " " + (focused ?? "") + " " + (focused ? "" : topic ?? "");
   if (key === drawn) return false;
   drawn = key;
   shown = graph.list;
@@ -316,9 +353,19 @@ function render() {
   zoomOutButton.parentElement.setAttribute("aria-label", t.zoomGroup);
   showZoom();
   focusButton.textContent = t.focus;
-  focusButton.title = focused ? t.focusLeave : t.focusTitle;
+  focusButton.title = !focused ? t.focusTitle : topic ? t.focusLeaveToTopic : t.focusLeave;
   focusButton.setAttribute("aria-pressed", focused !== null);
   focusButton.disabled = !focused && !selected;
+  topicSelect.setAttribute("aria-label", t.topic);
+  topicSelect.replaceChildren(
+    el("option", { value: "", textContent: t.allTopics }),
+    ...Object.keys(TOPICS).map((name) => {
+      const count = ids.filter((id) => (NODES[id].topics ?? []).includes(name)).length;
+      return el("option", { value: name, textContent: `${TOPICS[name][lang] ?? name} (${count})` });
+    }),
+  );
+  topicSelect.value = topic ?? "";
+  topicSelect.classList.toggle("on", topic !== null && !focused);
 
   const before = selected ? ancestors(selected) : new Set();
   const after = selected ? descendants(selected) : new Set();
@@ -336,6 +383,7 @@ function render() {
 
   panel.replaceChildren();
   if (!selected) {
+    if (topic && !focused) panel.append(el("p", { textContent: t.topicHint(TOPICS[topic][lang] ?? topic, shown.length), style: "margin-bottom: 12px" }));
     panel.append(el("p", { className: "empty", textContent: t.hint }));
     return;
   }
@@ -387,13 +435,18 @@ function select(id, record = true) {
   }
   // A node that the focused drawing does not hold brings the whole graph back.
   if (focused && (!ids.includes(focused) || (id && !shown.includes(id)))) focused = null;
+  // So does a node outside the topic, when the topic is what is drawn.
+  if (topic && !focused && id && !inTopic(id)) topic = null;
   // A new drawing is brought to a scale that fits, and centred on the node
   // that is selected or was just left.
   const redrawn = draw();
   if (redrawn) setZoom(zoom);
   render();
   const where = redrawn ? "center" : "nearest";
-  (nodeEls[id] ?? (redrawn ? nodeEls[previous] : null))?.scrollIntoView({ block: where, inline: where });
+  const target = nodeEls[id] ?? (redrawn ? nodeEls[previous] : null);
+  if (target) target.scrollIntoView({ block: where, inline: where });
+  // A new drawing with no node to go to is shown from the top, at its middle.
+  else if (redrawn) scroller.scrollTo((scroller.scrollWidth - scroller.clientWidth) / 2, 0);
 }
 
 // Focuses the drawing on a node, or goes back to the whole graph (null). The
@@ -401,6 +454,14 @@ function select(id, record = true) {
 function focusOn(id) {
   focused = id;
   select(id ?? selected, id !== null && id !== selected);
+}
+
+// Limits the drawing to a topic, or goes back to the whole graph (null). The
+// focus is left, and the selection stays if the topic holds it.
+function showTopic(name) {
+  topic = name;
+  focused = null;
+  select(selected && (!topic || inTopic(selected)) ? selected : null);
 }
 
 function selectFromAddress() {
@@ -491,6 +552,7 @@ const zoomOutButton = document.getElementById("zoom-out");
 const zoomInButton = document.getElementById("zoom-in");
 const zoomFitButton = document.getElementById("zoom-fit");
 const focusButton = document.getElementById("focus");
+const topicSelect = document.getElementById("topic");
 const ZOOM_MAX = 1, ZOOM_STEP = 1.25;
 let zoom = 1;
 
@@ -555,14 +617,16 @@ document.querySelectorAll(".lang button").forEach((b) => b.addEventListener("cli
   select(selected && ids.includes(selected) ? selected : null);
 }));
 focusButton.addEventListener("click", () => focusOn(focused ? null : selected));
+topicSelect.addEventListener("change", () => showTopic(topicSelect.value || null));
 document.getElementById("scroll").addEventListener("click", () => select(null));
 // A double click on the background leaves the focused drawing.
 document.getElementById("scroll").addEventListener("dblclick", () => { if (focused) focusOn(null); });
-// Escape clears the selection, and with nothing selected leaves the focused drawing.
+// Escape clears the selection, then leaves the focused drawing, then the topic.
 document.addEventListener("keydown", (event) => {
   if (event.key !== "Escape") return;
   if (selected) select(null);
   else if (focused) focusOn(null);
+  else if (topic) showTopic(null);
 });
 window.addEventListener("popstate", selectFromAddress);
 
