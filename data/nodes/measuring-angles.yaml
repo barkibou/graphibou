@@ -1,0 +1,57 @@
+label:
+  en: Measuring an angle in degrees
+  fr: Mesurer un angle en degrés
+aliases:
+  en:
+    - Degrees
+    - Using a protractor
+    - Acute and obtuse angles
+  fr:
+    - Degrés
+    - Utiliser un rapporteur
+    - Angles aigus et obtus
+topics:
+  - measurement
+  - geometry
+description:
+  en: >
+    An angle is measured by how many small equal angles fit in its
+    opening. The unit is the degree, chosen so that a right angle holds
+    90 of them, and 35 degrees is written 35°. An angle of less than 90°
+    is less open than a right angle and is called acute. One of more than
+    90° is more open and is called obtuse. Two right angles side by side
+    make a straight line, which is 180°.
+  fr: >
+    On mesure un angle par le nombre de petits angles égaux que contient
+    son ouverture. L'unité est le degré, choisi pour qu'un angle droit en
+    contienne 90, et 35 degrés s'écrit 35°. Un angle de moins de 90° est
+    moins ouvert qu'un angle droit et s'appelle aigu. Un angle de plus de
+    90° est plus ouvert et s'appelle obtus. Deux angles droits côte à côte
+    forment une ligne droite, soit 180°.
+examples:
+  en:
+    - A right angle folded exactly in two gives two angles of 45°.
+    - To measure an angle with a protractor, its centre is put on the vertex and its zero line along one side. The number is read where the other side crosses the scale.
+    - An angle that looks less open than a right angle and is read as 130° has been read on the wrong scale. It is 50°.
+    - Two angles of 60° are drawn, one with sides of 3 cm and one with sides of 10 cm. They have the same measure.
+    - The corner of a set square and the corner of a door both measure 90°.
+  fr:
+    - Un angle droit plié exactement en deux donne deux angles de 45°.
+    - Pour mesurer un angle avec un rapporteur, on place son centre sur le sommet et sa ligne du zéro le long d'un côté. On lit le nombre là où l'autre côté croise la graduation.
+    - Un angle qui paraît moins ouvert qu'un angle droit et que l'on lit 130° a été lu sur la mauvaise graduation. Il mesure 50°.
+    - On trace deux angles de 60°, l'un avec des côtés de 3 cm et l'autre avec des côtés de 10 cm. Ils ont la même mesure.
+    - Le coin d'une équerre et le coin d'une porte mesurent tous deux 90°.
+notes:
+  en:
+    - An angle is a quantity of its own kind. It is neither a length nor an area, and it does not depend on how long its sides are drawn, as right-angles already showed.
+    - Length and area were built in three nodes, comparing, measuring with any unit, then the standard unit. Angles are done in one, since right-angles already compares an angle with a right angle and no other unit than the degree is in use.
+    - A protractor has two scales that run opposite ways. Judging first whether the angle is acute or obtuse settles which one to read, as in the third example.
+    - Angles of more than 180°, and why a right angle was given 90 degrees, are not covered.
+  fr:
+    - Un angle est une grandeur d'une nature propre. Ce n'est ni une longueur ni une aire, et il ne dépend pas de la longueur à laquelle on trace ses côtés, comme right-angles l'a déjà montré.
+    - La longueur et l'aire ont été construites en trois nœuds, comparer, mesurer avec une unité quelconque, puis l'unité usuelle. Les angles le sont en un seul, puisque right-angles compare déjà un angle à un angle droit et qu'aucune autre unité que le degré n'est en usage.
+    - Un rapporteur porte deux graduations de sens opposés. Juger d'abord si l'angle est aigu ou obtus décide laquelle lire, comme dans le troisième exemple.
+    - Les angles de plus de 180°, et la raison pour laquelle un angle droit a reçu 90 degrés, ne sont pas traités.
+requires:
+  - right-angles
+  - three-digit-numbers

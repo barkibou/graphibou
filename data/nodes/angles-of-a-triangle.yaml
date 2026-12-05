@@ -1,0 +1,46 @@
+label:
+  en: The angles of a triangle add up to 180°
+  fr: La somme des angles d'un triangle est 180°
+aliases:
+  en:
+    - Angle sum of a triangle
+    - Finding the third angle
+  fr:
+    - Somme des angles d'un triangle
+    - Trouver le troisième angle
+topics:
+  - geometry
+description:
+  en: >
+    Whatever the shape of a triangle, its three angles together make two
+    right angles, which is 180°. So when two angles of a triangle are
+    known, the third is what is left to reach 180°.
+  fr: >
+    Quelle que soit la forme d'un triangle, ses trois angles réunis font
+    deux angles droits, soit 180°. Quand on connaît deux angles d'un
+    triangle, le troisième est donc ce qui manque pour arriver à 180°.
+examples:
+  en:
+    - A paper triangle has its three corners torn off. Put side by side with their points together, the three corners make a straight line.
+    - A triangle has angles of 90°, 60° and 30°. Their sum is 90 + 60 + 30 = 180.
+    - A triangle has angles of 70° and 50°. Together they make 120°, so the third angle is 180 − 120 = 60°.
+    - In a right triangle the right angle takes 90°, so the two other angles make 90° together. If one is 40°, the other is 50°.
+    - A triangle cannot have two obtuse angles, since together they would already be more than 180°.
+  fr:
+    - On déchire les trois coins d'un triangle en papier. Posés côte à côte, pointes réunies, les trois coins forment une ligne droite.
+    - Un triangle a des angles de 90°, 60° et 30°. Leur somme est 90 + 60 + 30 = 180.
+    - Un triangle a des angles de 70° et 50°. Ensemble ils font 120°, donc le troisième angle mesure 180 − 120 = 60°.
+    - Dans un triangle rectangle, l'angle droit prend 90°, donc les deux autres angles font 90° à eux deux. Si l'un mesure 40°, l'autre mesure 50°.
+    - Un triangle ne peut pas avoir deux angles obtus, puisqu'à eux deux ils feraient déjà plus de 180°.
+notes:
+  en:
+    - A fact about every triangle, which no measuring could establish. Tearing the corners shows it for one triangle and convinces. A proof needs parallel lines, which the graph does not have.
+    - Measured with a protractor, the three angles of a drawn triangle rarely add up to exactly 180°. The rule is what is exact, and the measures are close to it.
+  fr:
+    - Un fait sur tout triangle, qu'aucune mesure ne pourrait établir. Déchirer les coins le montre pour un triangle et convainc. Une démonstration demande les droites parallèles, que le graphe n'a pas.
+    - Mesurés au rapporteur, les trois angles d'un triangle tracé font rarement exactement 180°. C'est la règle qui est exacte, et les mesures s'en approchent.
+requires:
+  - measuring-angles
+  - right-triangles
+  - addition-notation
+  - subtraction-notation

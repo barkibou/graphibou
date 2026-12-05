@@ -1,0 +1,45 @@
+label:
+  en: Right triangles
+  fr: Les triangles rectangles
+aliases:
+  en:
+    - Right-angled triangle
+  fr:
+    - Triangle rectangle
+topics:
+  - geometry
+description:
+  en: >
+    A right triangle is a triangle that has a right angle. The two sides
+    that meet at the right angle are the sides of the right angle, and the
+    third side, which faces it, is the longest. A triangle cannot have two
+    right angles, since its sides would never meet.
+  fr: >
+    Un triangle rectangle est un triangle qui a un angle droit. Les deux
+    côtés qui se rejoignent à l'angle droit sont les côtés de l'angle
+    droit, et le troisième côté, qui lui fait face, est le plus long. Un
+    triangle ne peut pas avoir deux angles droits, car ses côtés ne se
+    rejoindraient jamais.
+examples:
+  en:
+    - A set square is a right triangle. So is half of a sheet of paper cut from one corner to the opposite corner.
+    - To check that a triangle is a right triangle, the set square is laid on each of its three vertices in turn. One of them has to fit.
+    - To draw a right triangle, a segment of 4 cm is drawn, then a segment of 3 cm from one of its ends with the set square. The two free ends are joined.
+    - A right triangle drawn with its longest side at the bottom is still a right triangle. The right angle is then at the top.
+  fr:
+    - Une équerre est un triangle rectangle. La moitié d'une feuille de papier coupée d'un coin au coin opposé en est un aussi.
+    - Pour vérifier qu'un triangle est rectangle, on pose l'équerre sur chacun de ses trois sommets tour à tour. L'un d'eux doit convenir.
+    - Pour tracer un triangle rectangle, on trace un segment de 4 cm, puis un segment de 3 cm à partir de l'une de ses extrémités à l'équerre. On joint les deux extrémités libres.
+    - Un triangle rectangle dessiné avec son plus long côté en bas reste un triangle rectangle. L'angle droit est alors en haut.
+notes:
+  en:
+    - Here because the area of a triangle is reached through it. The other kinds of triangle, with two or three equal sides, are vocabulary and are left out.
+    - The longest side has a name, the hypotenuse, which is not needed yet.
+    - Learners look for the right angle at the bottom left, where drawings usually put it. The last example is there for that.
+  fr:
+    - Présent parce que l'aire d'un triangle passe par lui. Les autres sortes de triangles, à deux ou trois côtés égaux, sont du vocabulaire et sont laissées de côté.
+    - Le plus long côté a un nom, l'hypoténuse, qui n'est pas encore nécessaire.
+    - Les élèves cherchent l'angle droit en bas à gauche, là où les dessins le placent d'habitude. Le dernier exemple est là pour cela.
+requires:
+  - polygons
+  - right-angles

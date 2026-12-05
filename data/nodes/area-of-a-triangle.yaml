@@ -1,0 +1,59 @@
+label:
+  en: The area of a triangle
+  fr: L'aire d'un triangle
+aliases:
+  en:
+    - Half base times height
+  fr:
+    - Base fois hauteur divisé par deux
+flags:
+  - milestone
+topics:
+  - measurement
+  - geometry
+description:
+  en: >
+    The height of a triangle cuts it into two right triangles. Each is
+    half of a rectangle that has the height for one side, and the two
+    rectangles side by side make one rectangle as long as the base and as
+    wide as the height. So the area of a triangle is half the area of the
+    rectangle that has its base and its height for sides. It is found by
+    multiplying the base by the height and taking half.
+  fr: >
+    La hauteur d'un triangle le coupe en deux triangles rectangles. Chacun
+    est la moitié d'un rectangle dont un côté est la hauteur, et les deux
+    rectangles côte à côte forment un seul rectangle aussi long que la
+    base et aussi large que la hauteur. L'aire d'un triangle est donc la
+    moitié de l'aire du rectangle qui a pour côtés sa base et sa hauteur.
+    On la trouve en multipliant la base par la hauteur et en prenant la
+    moitié.
+examples:
+  en:
+    - A triangle has a base of 8 cm and a height of 4 cm. The height cuts the base into 6 cm and 2 cm. The two right triangles are halves of rectangles of 24 cm² and 8 cm², so their areas are 12 cm² and 4 cm², and the triangle has an area of 16 cm².
+    - The same triangle in one step. The rectangle on its base and height has an area of 8 × 4 = 32 cm², and half of 32 is 16.
+    - A triangle with a base of 5 cm and a height of 6 cm has an area of half of 30 cm², which is 15 cm².
+    - Two triangles with the same base and the same height have the same area, even when one stands straight and the other leans far to one side.
+    - A right triangle with sides of 6 cm and 4 cm round its right angle has one as base and the other as height. Half of 24 is 12 cm², as before.
+  fr:
+    - Un triangle a une base de 8 cm et une hauteur de 4 cm. La hauteur coupe la base en 6 cm et 2 cm. Les deux triangles rectangles sont les moitiés de rectangles de 24 cm² et 8 cm², donc leurs aires sont 12 cm² et 4 cm², et le triangle a une aire de 16 cm².
+    - Le même triangle en une étape. Le rectangle construit sur sa base et sa hauteur a une aire de 8 × 4 = 32 cm², et la moitié de 32 est 16.
+    - Un triangle de 5 cm de base et de 6 cm de hauteur a pour aire la moitié de 30 cm², soit 15 cm².
+    - Deux triangles de même base et de même hauteur ont la même aire, même quand l'un est bien droit et que l'autre penche fortement d'un côté.
+    - Un triangle rectangle dont les côtés de l'angle droit mesurent 6 cm et 4 cm a l'un pour base et l'autre pour hauteur. La moitié de 24 fait 12 cm², comme avant.
+notes:
+  en:
+    - A milestone, and one of the clearest arguments of school mathematics. Nothing is measured that was not already known, and the result holds for every triangle.
+    - The area does not depend on the sloping sides. A learner who multiplies two sides, as for a rectangle, has not separated the height from a side.
+    - Whichever side is taken as the base, with its own height, the result is the same. This is not obvious and is not shown here.
+    - When the height falls outside the triangle the rule still holds, by taking one right triangle away from another. That case is not covered.
+    - The formula with letters is in triangle-area-formula.
+  fr:
+    - Une étape clé, et l'un des raisonnements les plus clairs des mathématiques scolaires. On ne mesure rien qui ne soit déjà connu, et le résultat vaut pour tout triangle.
+    - L'aire ne dépend pas des côtés en pente. L'élève qui multiplie deux côtés, comme pour un rectangle, n'a pas distingué la hauteur d'un côté.
+    - Quel que soit le côté pris pour base, avec sa propre hauteur, le résultat est le même. Ce n'est pas évident et ce n'est pas montré ici.
+    - Quand la hauteur tombe en dehors du triangle, la règle vaut encore, en retirant un triangle rectangle d'un autre. Ce cas n'est pas traité.
+    - La formule avec des lettres se trouve dans triangle-area-formula.
+requires:
+  - height-of-a-triangle
+  - area-of-a-right-triangle
+  - area-of-a-rectangle-cut-in-two

@@ -40,11 +40,11 @@ examples:
 notes:
   en:
     - An angle is neither a count nor a length. It is an opening, and it does not depend on how long its sides are drawn. The common mistake is to judge an angle larger because its sides are longer, and the fourth example is there for that.
-    - Only the right angle is introduced, with more open and less open. Measuring an angle in degrees is not covered.
+    - Only the right angle is introduced, with more open and less open. Measuring an angle in degrees is in measuring-angles.
     - The eye recognizes a right angle easily when its sides are level and upright, and badly when it is tilted. The set square, not the eye, decides.
   fr:
     - Un angle n'est ni un nombre d'objets ni une longueur. C'est une ouverture, et elle ne dépend pas de la longueur à laquelle on trace ses côtés. L'erreur courante est de juger un angle plus grand parce que ses côtés sont plus longs, et le quatrième exemple est là pour cela.
-    - Seul l'angle droit est introduit, avec plus ouvert et moins ouvert. La mesure d'un angle en degrés n'est pas traitée.
+    - Seul l'angle droit est introduit, avec plus ouvert et moins ouvert. La mesure d'un angle en degrés se trouve dans measuring-angles.
     - L'œil reconnaît facilement un angle droit quand ses côtés sont horizontal et vertical, et mal quand il est penché. C'est l'équerre qui décide, non l'œil.
 requires:
   - segments

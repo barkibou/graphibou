@@ -1,0 +1,48 @@
+label:
+  en: The area of a right triangle
+  fr: L'aire d'un triangle rectangle
+aliases:
+  en:
+    - Half of a rectangle
+  fr:
+    - La moitié d'un rectangle
+topics:
+  - measurement
+  - geometry
+description:
+  en: >
+    A rectangle cut from one corner to the opposite corner gives two
+    right triangles. One of them turned round fits exactly on the other,
+    so they have the same area, and each is half of the rectangle. So the
+    area of a right triangle is half the area of the rectangle built on
+    the two sides of its right angle.
+  fr: >
+    Un rectangle coupé d'un coin au coin opposé donne deux triangles
+    rectangles. L'un d'eux retourné se pose exactement sur l'autre, donc
+    ils ont la même aire, et chacun est la moitié du rectangle. L'aire
+    d'un triangle rectangle est donc la moitié de l'aire du rectangle
+    construit sur les deux côtés de son angle droit.
+examples:
+  en:
+    - A rectangle 6 cm long and 4 cm wide has an area of 24 cm². Cut from corner to corner, it gives two right triangles of 12 cm² each.
+    - A right triangle has sides of 6 cm and 4 cm round its right angle. A second triangle like it, turned round and set against its longest side, completes a rectangle of 24 cm². The triangle has an area of 12 cm².
+    - A right triangle with sides of 5 cm and 2 cm round its right angle is half of a rectangle of 10 cm². Its area is 5 cm².
+    - Drawn on squared paper, the triangle of the last example covers some whole squares and some pieces of squares, which cannot be counted. Half of the rectangle gives the area without counting.
+  fr:
+    - Un rectangle de 6 cm de long et de 4 cm de large a une aire de 24 cm². Coupé d'un coin à l'autre, il donne deux triangles rectangles de 12 cm² chacun.
+    - Un triangle rectangle a des côtés de 6 cm et 4 cm autour de son angle droit. Un second triangle pareil, retourné et placé contre son plus long côté, complète un rectangle de 24 cm². Le triangle a une aire de 12 cm².
+    - Un triangle rectangle dont les côtés de l'angle droit mesurent 5 cm et 2 cm est la moitié d'un rectangle de 10 cm². Son aire est 5 cm².
+    - Tracé sur du papier quadrillé, le triangle du dernier exemple couvre des carreaux entiers et des morceaux de carreaux, que l'on ne peut pas compter. La moitié du rectangle donne l'aire sans compter.
+notes:
+  en:
+    - The first area that cannot be found by counting squares. It is found by a reason, from the fact stated in comparing-areas that cutting and moving pieces keeps the area.
+    - The examples keep to rectangles whose area is an even number, so that the half is a whole number.
+    - The longest side plays no part. The common mistake is to multiply the two longest sides.
+  fr:
+    - La première aire que l'on ne peut pas trouver en comptant des carreaux. On la trouve par un raisonnement, à partir du fait énoncé dans comparing-areas que découper et déplacer des morceaux conserve l'aire.
+    - Les exemples s'en tiennent à des rectangles dont l'aire est un nombre pair, pour que la moitié soit un nombre entier.
+    - Le plus long côté ne joue aucun rôle. L'erreur courante est de multiplier les deux plus longs côtés.
+requires:
+  - right-triangles
+  - area-of-a-rectangle
+  - halves

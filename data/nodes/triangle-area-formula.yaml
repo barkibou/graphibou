@@ -1,0 +1,44 @@
+label:
+  en: The formula for the area of a triangle
+  fr: La formule de l'aire d'un triangle
+aliases:
+  en:
+    - Base times height over two
+  fr:
+    - Base fois hauteur sur deux
+topics:
+  - algebra
+  - geometry
+  - measurement
+description:
+  en: >
+    Writing b for the base of a triangle and h for its height, in the
+    same unit, its area is A = (b × h) ÷ 2. The brackets say that the
+    product is found first and then halved.
+  fr: >
+    En notant b la base d'un triangle et h sa hauteur, dans la même
+    unité, son aire est A = (b × h) ÷ 2. Les parenthèses disent que l'on
+    calcule d'abord le produit, puis que l'on en prend la moitié.
+examples:
+  en:
+    - A triangle has b = 8 cm and h = 4 cm. Its area is A = (8 × 4) ÷ 2, which is 32 ÷ 2 = 16 cm².
+    - A triangle has b = 10 cm and h = 3 cm. Its area is A = (10 × 3) ÷ 2 = 15 cm².
+    - A triangle has an area of 20 cm² and a base of 8 cm. Then 20 = (8 × h) ÷ 2, so 8 × h = 40 and h = 5 cm.
+    - The rectangle with the same two lengths has A = b × h. The triangle has half of it, which is the ÷ 2.
+  fr:
+    - Un triangle a b = 8 cm et h = 4 cm. Son aire est A = (8 × 4) ÷ 2, soit 32 ÷ 2 = 16 cm².
+    - Un triangle a b = 10 cm et h = 3 cm. Son aire est A = (10 × 3) ÷ 2 = 15 cm².
+    - Un triangle a une aire de 20 cm² et une base de 8 cm. Alors 20 = (8 × h) ÷ 2, donc 8 × h = 40 et h = 5 cm.
+    - Le rectangle qui a les deux mêmes longueurs a pour aire A = b × h. Le triangle en a la moitié, d'où le ÷ 2.
+notes:
+  en:
+    - The common mistake is to forget the halving, and to give the area of the rectangle.
+    - The formula is often written with a fraction bar, the product over 2, or as half of b times h. The three are equal, and the first form is used here since it follows the reasoning.
+    - The letters are the same in both languages.
+  fr:
+    - L'erreur courante est d'oublier de prendre la moitié, et de donner l'aire du rectangle.
+    - La formule s'écrit souvent avec un trait de fraction, le produit sur 2, ou comme la moitié de b fois h. Les trois sont égales, et la première forme est employée ici puisqu'elle suit le raisonnement.
+    - Les lettres sont les mêmes dans les deux langues.
+requires:
+  - area-of-a-triangle
+  - perimeter-and-area-formulas
