@@ -36,11 +36,11 @@ examples:
     - Un rectangle long et mince et un carré peuvent avoir le même périmètre. Les deux derniers exemples en montrent une paire.
 notes:
   en:
-    - The perimeter measures the edge of a shape, not the space inside it. The two are confused once area is known, and this node comes first so that area has something to be set against. The pair in the last example has the same perimeter and does not cover the same space.
+    - The perimeter measures the edge of a shape, not the space inside it. The two are confused once area is known, and this node comes first so that area has something to be set against. The pair in the last example has the same perimeter and does not cover the same space, which distinguishing-area-and-perimeter takes up.
     - The common mistake with a rectangle is to add its length and its width only, two sides out of four.
     - The examples add the sides one by one. Writing the perimeter of a rectangle as twice the sum of its length and width, or that of a square as four times its side, needs multiplication and is left out.
   fr:
-    - Le périmètre mesure le bord d'une figure, non l'espace à l'intérieur. Les deux sont confondus une fois l'aire connue, et ce nœud vient d'abord pour que l'aire ait à quoi être opposée. La paire du dernier exemple a le même périmètre et ne couvre pas le même espace.
+    - Le périmètre mesure le bord d'une figure, non l'espace à l'intérieur. Les deux sont confondus une fois l'aire connue, et ce nœud vient d'abord pour que l'aire ait à quoi être opposée. La paire du dernier exemple a le même périmètre et ne couvre pas le même espace, ce que reprend distinguishing-area-and-perimeter.
     - L'erreur courante avec un rectangle est d'additionner seulement sa longueur et sa largeur, deux côtés sur quatre.
     - Les exemples additionnent les côtés un par un. Écrire le périmètre d'un rectangle comme le double de la somme de sa longueur et de sa largeur, ou celui d'un carré comme quatre fois son côté, demande la multiplication et est laissé de côté.
 requires:

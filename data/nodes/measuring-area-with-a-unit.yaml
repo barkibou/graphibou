@@ -1,0 +1,51 @@
+label:
+  en: Measuring an area by counting squares
+  fr: Mesurer une aire en comptant des carreaux
+aliases:
+  en:
+    - Tiling a surface
+    - Area on squared paper
+  fr:
+    - Paver une surface
+    - Aire sur quadrillage
+topics:
+  - measurement
+  - geometry
+description:
+  en: >
+    Finding the area of a shape by covering it with identical squares,
+    with no gap and no overlap, and counting them. The square is called
+    the unit, and the number found is the area of the shape in that unit.
+    Two areas measured with the same unit are compared by comparing the
+    two numbers, without laying one shape on the other.
+  fr: >
+    Trouver l'aire d'une figure en la recouvrant de carrés identiques, sans
+    espace ni chevauchement, et en les comptant. Le carré s'appelle
+    l'unité, et le nombre trouvé est l'aire de la figure dans cette unité.
+    Deux aires mesurées avec la même unité se comparent en comparant les
+    deux nombres, sans poser une figure sur l'autre.
+examples:
+  en:
+    - A shape drawn on squared paper along the lines covers eight squares. Its area is eight squares.
+    - An L-shaped figure covers seven squares and a rectangle covers six. Seven is larger than six, so the L has the larger area, although it does not cover the rectangle.
+    - A table top is covered by nine square tiles laid edge to edge. Its area is nine tiles.
+    - The same table top measured with smaller tiles needs more of them. The number depends on the unit, so the unit is always said.
+    - Tiles that overlap, or that leave gaps, give a wrong count.
+  fr:
+    - Une figure tracée sur du papier quadrillé en suivant les lignes couvre huit carreaux. Son aire est de huit carreaux.
+    - Une figure en forme de L couvre sept carreaux et un rectangle en couvre six. Sept est plus grand que six, donc le L a la plus grande aire, bien qu'il ne recouvre pas le rectangle.
+    - Le dessus d'une table est recouvert par neuf carreaux carrés posés bord à bord. Son aire est de neuf carreaux.
+    - Le même dessus de table mesuré avec des carreaux plus petits en demande davantage. Le nombre dépend de l'unité, donc on dit toujours l'unité.
+    - Des carreaux qui se chevauchent, ou qui laissent des espaces, donnent un compte faux.
+notes:
+  en:
+    - Built as measuring-length-with-a-unit is for length, with any square as unit. The standard unit is in square-centimetres.
+    - The squares are counted one by one. Counting them by rows is the step of area-of-a-rectangle, and is kept out.
+    - The unit is a square because squares cover a surface with no gap. Shapes that cover only part of some squares are not covered.
+  fr:
+    - Construit comme measuring-length-with-a-unit pour la longueur, avec un carré quelconque pour unité. L'unité usuelle se trouve dans square-centimetres.
+    - Les carreaux sont comptés un par un. Les compter par lignes est le pas de area-of-a-rectangle, et n'apparaît pas ici.
+    - L'unité est un carré parce que des carrés recouvrent une surface sans laisser d'espace. Les figures qui ne couvrent qu'une partie de certains carreaux ne sont pas traitées.
+requires:
+  - comparing-areas
+  - squares

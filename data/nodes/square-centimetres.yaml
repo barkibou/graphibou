@@ -1,0 +1,49 @@
+label:
+  en: Square centimetres
+  fr: Les centimètres carrés
+aliases:
+  en:
+    - Square centimeters
+    - cm²
+    - Standard unit of area
+  fr:
+    - cm²
+    - Unité d'aire usuelle
+kind: notation
+topics:
+  - measurement
+description:
+  en: >
+    So that everyone measures areas with the same unit, the unit is a
+    square whose side is 1 cm long. Its area is called one square
+    centimetre, written 1 cm². An area of 8 cm² is that of a shape covered
+    by eight such squares.
+  fr: >
+    Pour que tout le monde mesure les aires avec la même unité, on prend
+    pour unité un carré dont le côté mesure 1 cm. Son aire s'appelle un
+    centimètre carré, noté 1 cm². Une aire de 8 cm² est celle d'une figure
+    recouverte par huit de ces carrés.
+examples:
+  en:
+    - A square with a side of 1 cm is drawn with the ruler and the set square. Its area is 1 cm².
+    - A shape drawn along the lines of paper ruled in squares of 1 cm covers six squares. Its area is 6 cm².
+    - A fingernail covers about 1 cm².
+    - A long strip made of five squares of 1 cm in a row and an L made of five such squares both have an area of 5 cm².
+  fr:
+    - On trace à la règle et à l'équerre un carré de 1 cm de côté. Son aire est 1 cm².
+    - Une figure tracée en suivant les lignes d'un papier quadrillé en carrés de 1 cm couvre six carrés. Son aire est 6 cm².
+    - Un ongle couvre environ 1 cm².
+    - Une longue bande faite de cinq carrés de 1 cm alignés et un L fait de cinq de ces carrés ont tous deux une aire de 5 cm².
+notes:
+  en:
+    - Marked as notation because the idea is already in measuring-area-with-a-unit. What is new is the agreed unit, its name and its writing.
+    - The small 2 is read here as part of the name of the unit. It is an exponent, since a square of side 1 cm has an area of 1 cm × 1 cm, but exponent-notation comes much later and is not needed.
+    - A square centimetre is an amount of area, not a shape. The strip and the L of the last example both measure 5 cm² and neither is a square.
+    - Square metres, and changing the unit of an area, are not covered. A square metre is not a hundred square centimetres, which is a known trap.
+  fr:
+    - Marqué comme notation parce que l'idée est déjà dans measuring-area-with-a-unit. Ce qui est nouveau est l'unité convenue, son nom et son écriture.
+    - Le petit 2 se lit ici comme une partie du nom de l'unité. C'est un exposant, puisqu'un carré de 1 cm de côté a une aire de 1 cm × 1 cm, mais exponent-notation vient bien plus tard et n'est pas nécessaire.
+    - Un centimètre carré est une quantité d'aire, non une forme. La bande et le L du dernier exemple mesurent tous deux 5 cm² et aucun n'est un carré.
+    - Les mètres carrés, et le changement d'unité d'une aire, ne sont pas traités. Un mètre carré ne vaut pas cent centimètres carrés, ce qui est un piège connu.
+requires:
+  - measuring-area-with-a-unit

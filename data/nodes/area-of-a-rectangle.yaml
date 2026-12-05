@@ -1,0 +1,64 @@
+label:
+  en: The area of a rectangle
+  fr: L'aire d'un rectangle
+aliases:
+  en:
+    - Length times width
+    - Area of a square
+  fr:
+    - Longueur fois largeur
+    - Aire d'un carré
+flags:
+  - milestone
+  - leap
+topics:
+  - measurement
+  - geometry
+  - multiplication
+description:
+  en: >
+    A rectangle whose sides measure whole numbers of centimetres is
+    covered by squares of 1 cm set out in rows and columns. There are as
+    many squares in a row as centimetres in the length, and as many rows
+    as centimetres in the width. The squares need not be counted one by
+    one. The area in square centimetres is the product of the two
+    lengths in centimetres.
+  fr: >
+    Un rectangle dont les côtés mesurent des nombres entiers de
+    centimètres est recouvert par des carrés de 1 cm disposés en lignes et
+    en colonnes. Il y a autant de carrés dans une ligne que de centimètres
+    dans la longueur, et autant de lignes que de centimètres dans la
+    largeur. Il n'est pas nécessaire de compter les carrés un par un.
+    L'aire en centimètres carrés est le produit des deux longueurs en
+    centimètres.
+examples:
+  en:
+    - A rectangle is 6 cm long and 4 cm wide. It holds 4 rows of 6 squares, so its area is 4 × 6 = 24 cm².
+    - The same rectangle seen the other way holds 6 columns of 4 squares, and 6 × 4 = 24 as well. Turning the rectangle does not change its area.
+    - A rectangle 5 cm long and 3 cm wide has an area of 3 × 5 = 15 cm².
+    - A square with a side of 3 cm holds 3 rows of 3 squares. Its area is 3 × 3 = 9 cm².
+    - A rectangle has an area of 12 cm² and is 4 cm long. It holds 4 squares in each row, and three rows of 4 make 12, so it is 3 cm wide.
+  fr:
+    - Un rectangle mesure 6 cm de long et 4 cm de large. Il contient 4 lignes de 6 carrés, donc son aire est 4 × 6 = 24 cm².
+    - Le même rectangle vu dans l'autre sens contient 6 colonnes de 4 carrés, et 6 × 4 = 24 aussi. Tourner le rectangle ne change pas son aire.
+    - Un rectangle de 5 cm de long et de 3 cm de large a une aire de 3 × 5 = 15 cm².
+    - Un carré de 3 cm de côté contient 3 lignes de 3 carrés. Son aire est 3 × 3 = 9 cm².
+    - Un rectangle a une aire de 12 cm² et mesure 4 cm de long. Il contient 4 carrés par ligne, et trois lignes de 4 font 12, donc il mesure 3 cm de large.
+notes:
+  en:
+    - What changes is what a product is. Until here one number counted and the other was counted, as in four cars with six seats each, and the product was a number of the same things as one factor. Here both numbers are lengths and play the same role, and the product is neither. Centimetres multiplied by centimetres give square centimetres, a quantity of another kind.
+    - This is the meaning of multiplication that does not rest on groups. It is why the order of the factors plainly does not matter, and it is the meaning that still holds when the sides are not whole numbers, where groups fail.
+    - The rows of squares are an array, so the old meaning carries the learner across. The step is to stop seeing squares and see two lengths.
+    - Only whole numbers of centimetres are covered. Sides that are fractions or decimals, and areas of other shapes, are not.
+    - The common mistakes are to add the two lengths, and to give the answer in centimetres.
+  fr:
+    - Ce qui change est ce qu'est un produit. Jusqu'ici un nombre comptait et l'autre était compté, comme dans quatre voitures de six places, et le produit était un nombre des mêmes choses que l'un des facteurs. Ici les deux nombres sont des longueurs et jouent le même rôle, et le produit n'en est pas une. Des centimètres multipliés par des centimètres donnent des centimètres carrés, une grandeur d'une autre nature.
+    - C'est le sens de la multiplication qui ne repose pas sur des groupes. C'est pourquoi l'ordre des facteurs n'a visiblement pas d'importance, et c'est le sens qui tient encore quand les côtés ne sont pas des nombres entiers, là où les groupes échouent.
+    - Les lignes de carrés forment une disposition en lignes et colonnes, donc l'ancien sens fait passer l'élève. Le pas consiste à ne plus voir des carrés et à voir deux longueurs.
+    - Seuls les nombres entiers de centimètres sont traités. Les côtés fractionnaires ou décimaux, et les aires d'autres figures, ne le sont pas.
+    - Les erreurs courantes sont d'additionner les deux longueurs, et de donner la réponse en centimètres.
+requires:
+  - square-centimetres
+  - arrays
+  - multiplication-notation
+  - two-digit-numbers

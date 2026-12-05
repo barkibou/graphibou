@@ -1,0 +1,50 @@
+label:
+  en: Area and perimeter are different things
+  fr: L'aire et le périmètre sont deux choses différentes
+aliases:
+  en:
+    - Same perimeter, different area
+    - Same area, different perimeter
+  fr:
+    - Même périmètre, aire différente
+    - Même aire, périmètre différent
+topics:
+  - measurement
+  - geometry
+description:
+  en: >
+    The perimeter of a shape is the length of its edge, and its area is
+    the room it covers. They are two quantities of different kinds, given
+    in different units, and neither can be found from the other. Shapes
+    with the same perimeter can have different areas, and shapes with the
+    same area can have different perimeters.
+  fr: >
+    Le périmètre d'une figure est la longueur de son bord, et son aire est
+    la place qu'elle couvre. Ce sont deux grandeurs de natures
+    différentes, données dans des unités différentes, et aucune ne se
+    déduit de l'autre. Des figures de même périmètre peuvent avoir des
+    aires différentes, et des figures de même aire peuvent avoir des
+    périmètres différents.
+examples:
+  en:
+    - A rectangle 3 cm long and 1 cm wide and a square with a side of 2 cm both have a perimeter of 8 cm. The area of the rectangle is 3 cm² and that of the square is 4 cm².
+    - A rectangle 6 cm by 2 cm and a rectangle 4 cm by 3 cm both have an area of 12 cm². Their perimeters are 16 cm and 14 cm.
+    - A loop of string is pulled into a square, then into a long thin rectangle. The perimeter stays the length of the string, and the area shrinks until almost nothing is left inside.
+    - A small square is cut out of the corner of a rectangle. The area is smaller, and the perimeter has not changed, since the two new sides are as long as the two that were removed.
+    - A fence goes along the perimeter of a field, and grass covers its area.
+  fr:
+    - Un rectangle de 3 cm de long et de 1 cm de large et un carré de 2 cm de côté ont tous deux un périmètre de 8 cm. L'aire du rectangle est 3 cm² et celle du carré est 4 cm².
+    - Un rectangle de 6 cm sur 2 cm et un rectangle de 4 cm sur 3 cm ont tous deux une aire de 12 cm². Leurs périmètres sont 16 cm et 14 cm.
+    - Une boucle de ficelle est tendue en carré, puis en long rectangle mince. Le périmètre reste la longueur de la ficelle, et l'aire diminue jusqu'à ce qu'il ne reste presque rien à l'intérieur.
+    - On découpe un petit carré dans le coin d'un rectangle. L'aire est plus petite, et le périmètre n'a pas changé, puisque les deux nouveaux côtés sont aussi longs que les deux qui ont été retirés.
+    - Une clôture suit le périmètre d'un champ, et l'herbe couvre son aire.
+notes:
+  en:
+    - The node adds no new idea. It exists because the confusion is among the most common in measurement, and because each of the two nodes it joins can be learnt without meeting the other. Learners expect a larger perimeter to go with a larger area, and the third and fourth examples are there for that.
+    - The two formulas for a rectangle use the same two numbers, one with an addition and one with a multiplication, which feeds the confusion.
+  fr:
+    - Ce nœud n'ajoute aucune idée nouvelle. Il existe parce que cette confusion est l'une des plus courantes dans les mesures, et parce que chacun des deux nœuds qu'il relie peut s'apprendre sans rencontrer l'autre. Les élèves s'attendent à ce qu'un plus grand périmètre aille avec une plus grande aire, et le troisième et le quatrième exemple sont là pour cela.
+    - Les deux formules pour un rectangle emploient les deux mêmes nombres, l'une avec une addition et l'autre avec une multiplication, ce qui nourrit la confusion.
+requires:
+  - area-of-a-rectangle
+  - perimeter

@@ -37,10 +37,10 @@ notes:
   en:
     - Free of signs. Writing a square with a small raised 2 is in exponent-notation.
     - The squares are the diagonal of the multiplication table, and are known with the tables.
-    - The square as a shape is in squares, and this node does not need it. The word is used here for the picture of rows only. Area is not covered yet.
+    - The square as a shape is in squares, and this node does not need it. The word is used here for the picture of rows only. The area of a square is in area-of-a-rectangle.
   fr:
     - Sans signes. L'écriture d'un carré avec un petit 2 en hauteur se trouve dans exponent-notation.
     - Les carrés sont la diagonale de la table de multiplication, et sont connus avec les tables.
-    - Le carré comme figure se trouve dans squares, et ce nœud n'en a pas besoin. Le mot ne sert ici que pour l'image des lignes. L'aire n'est pas encore traitée.
+    - Le carré comme figure se trouve dans squares, et ce nœud n'en a pas besoin. Le mot ne sert ici que pour l'image des lignes. L'aire d'un carré se trouve dans area-of-a-rectangle.
 requires:
   - times-tables-6-to-9

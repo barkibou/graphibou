@@ -33,8 +33,8 @@ examples:
     - Une tablette de chocolat a trois lignes de quatre carrés, qui sont aussi quatre colonnes de trois carrés.
 notes:
   en:
-    - Kept free of multiplication. It is the picture that commutativity-of-multiplication relies on, and later the area of a rectangle.
+    - Kept free of multiplication. It is the picture that commutativity-of-multiplication relies on, and later area-of-a-rectangle.
   fr:
-    - Ce nœud ne parle pas de multiplication. C'est l'image sur laquelle s'appuie commutativity-of-multiplication, et plus tard l'aire du rectangle.
+    - Ce nœud ne parle pas de multiplication. C'est l'image sur laquelle s'appuient commutativity-of-multiplication, et plus tard area-of-a-rectangle.
 requires:
   - equal-groups

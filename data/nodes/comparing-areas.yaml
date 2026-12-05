@@ -1,0 +1,52 @@
+label:
+  en: Comparing two areas
+  fr: Comparer deux aires
+aliases:
+  en:
+    - Which surface is larger
+    - Covers more, covers less
+  fr:
+    - Quelle surface est la plus grande
+    - Comparer deux surfaces
+topics:
+  - measurement
+  - geometry
+description:
+  en: >
+    The area of a flat shape is how much room it covers. Two shapes are
+    compared by laying one on the other. When one covers the other and
+    some of it still shows, it has the larger area. When neither covers
+    the other, one of them can be cut into pieces and the pieces moved,
+    because cutting a shape and moving its pieces does not change its
+    area.
+  fr: >
+    L'aire d'une figure plane est la place qu'elle couvre. On compare deux
+    figures en posant l'une sur l'autre. Quand l'une recouvre l'autre et
+    dépasse encore, elle a la plus grande aire. Quand aucune ne recouvre
+    l'autre, on peut découper l'une d'elles en morceaux et déplacer les
+    morceaux, parce que découper une figure et déplacer ses morceaux ne
+    change pas son aire.
+examples:
+  en:
+    - A small sheet laid on a large sheet leaves some of the large one showing all round. The large sheet has the larger area.
+    - A square sheet is cut in two along a fold, and the two halves are put end to end to make a long rectangle. The rectangle and the square have the same area, since they are made of the same paper.
+    - A long thin strip and a square are laid one on the other, and each sticks out of the other. The strip is cut into pieces that are laid side by side on the square. If they cover it with paper to spare, the strip has the larger area.
+    - Two shapes that look nothing alike can have the same area. A rectangle cut from corner to corner gives two triangles, which can be put together again as one large triangle of the same area.
+  fr:
+    - Une petite feuille posée sur une grande laisse dépasser la grande tout autour. La grande feuille a la plus grande aire.
+    - On coupe une feuille carrée en deux le long d'un pli, et l'on met les deux moitiés bout à bout pour former un long rectangle. Le rectangle et le carré ont la même aire, puisqu'ils sont faits du même papier.
+    - On pose l'une sur l'autre une longue bande mince et un carré, et chacun dépasse de l'autre. On découpe la bande en morceaux que l'on pose côte à côte sur le carré. S'ils le recouvrent et qu'il reste du papier, la bande a la plus grande aire.
+    - Deux figures qui ne se ressemblent pas peuvent avoir la même aire. Un rectangle coupé d'un coin à l'autre donne deux triangles, que l'on peut réunir en un seul grand triangle de même aire.
+notes:
+  en:
+    - Kept free of numbers, as comparing-lengths is for length. The quantity comes before its measure.
+    - Not flagged as a leap, by the same choice as for length. Area is a new quantity, and learners do judge it by the longest side, so that the long strip looks larger than the square. But nothing known before changes its meaning here.
+    - That area survives cutting and moving is what every later calculation of area relies on. It is stated here as a fact about paper.
+    - The word surface names the shape itself, and area names its size. Both languages mix them in everyday use.
+  fr:
+    - Ce nœud ne contient aucun nombre, comme comparing-lengths pour la longueur. La grandeur vient avant sa mesure.
+    - Non marqué comme saut conceptuel, par le même choix que pour la longueur. L'aire est une grandeur nouvelle, et les élèves la jugent bien d'après le plus long côté, si bien que la longue bande paraît plus grande que le carré. Mais rien de ce qui était connu ne change de sens ici.
+    - Que l'aire se conserve quand on découpe et déplace est ce sur quoi repose tout calcul d'aire ultérieur. C'est énoncé ici comme un fait sur le papier.
+    - Le mot surface désigne la figure elle-même, et le mot aire sa grandeur. Les deux langues les mélangent dans l'usage courant.
+requires:
+  - rectangles
