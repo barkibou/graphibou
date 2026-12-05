@@ -1,0 +1,46 @@
+label:
+  en: The formula for the volume of a box
+  fr: La formule du volume d'un pavé droit
+aliases:
+  en:
+    - Volume formula
+    - Length times width times height
+  fr:
+    - Formule du volume
+    - Longueur fois largeur fois hauteur
+topics:
+  - algebra
+  - geometry
+  - measurement
+description:
+  en: >
+    Writing l, w and h for the length, the width and the height of a box,
+    in the same unit, its volume is V = l × w × h. Since l × w is the
+    area A of the bottom face, it is also V = A × h. For a cube of edge
+    s, the volume is V = s × s × s, written s³.
+  fr: >
+    En notant L, l et h la longueur, la largeur et la hauteur d'un pavé
+    droit, dans la même unité, son volume est V = L × l × h. Comme L × l
+    est l'aire A de la face du fond, c'est aussi V = A × h. Pour un cube
+    d'arête c, le volume est V = c × c × c, noté c³.
+examples:
+  en:
+    - A box has l = 4 cm, w = 3 cm and h = 2 cm. Its volume is V = 4 × 3 × 2 = 24 cm³.
+    - The bottom face of that box has an area of A = 4 × 3 = 12 cm², and V = 12 × 2 = 24 cm³.
+    - A cube has s = 3 cm. Its volume is V = 3³, which is 3 × 3 × 3 = 27 cm³.
+    - A box has a volume of 30 cm³ and a bottom face of 10 cm². In V = A × h this gives 30 = 10h, so h = 3 cm.
+  fr:
+    - Un pavé droit a L = 4 cm, l = 3 cm et h = 2 cm. Son volume est V = 4 × 3 × 2 = 24 cm³.
+    - La face du fond de ce pavé a une aire de A = 4 × 3 = 12 cm², et V = 12 × 2 = 24 cm³.
+    - Un cube a c = 3 cm. Son volume est V = 3³, soit 3 × 3 × 3 = 27 cm³.
+    - Un pavé droit a un volume de 30 cm³ et une face du fond de 10 cm². Dans V = A × h cela donne 30 = 10h, donc h = 3 cm.
+notes:
+  en:
+    - The form V = A × h is the one that lasts. It holds for any solid with the same shape at every height, which the box is the first case of.
+    - The exponents of the formulas match those of the units. A length is in cm, s² is in cm² and s³ is in cm³.
+  fr:
+    - La forme V = A × h est celle qui dure. Elle vaut pour tout solide qui a la même forme à toute hauteur, dont le pavé droit est le premier cas.
+    - Les exposants des formules correspondent à ceux des unités. Une longueur est en cm, c² est en cm² et c³ est en cm³.
+requires:
+  - perimeter-and-area-formulas
+  - volume-of-a-box

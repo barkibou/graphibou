@@ -1,0 +1,63 @@
+label:
+  en: Formulas for the perimeter and the area of a rectangle
+  fr: Les formules du périmètre et de l'aire d'un rectangle
+aliases:
+  en:
+    - Perimeter formula
+    - Area formula
+    - Length times width
+  fr:
+    - Formule du périmètre
+    - Formule de l'aire
+    - Longueur fois largeur
+topics:
+  - algebra
+  - geometry
+  - measurement
+description:
+  en: >
+    Writing l for the length of a rectangle and w for its width, in the
+    same unit, its perimeter is P = 2 × (l + w), which is also 2l + 2w,
+    and its area is A = l × w. For a square of side s, the perimeter is
+    P = 4s and the area is A = s × s, written s². The formulas say in one
+    line what was done by going round the shape and by counting squares.
+  fr: >
+    En notant L la longueur d'un rectangle et l sa largeur, dans la même
+    unité, son périmètre est P = 2 × (L + l), qui est aussi 2L + 2l, et
+    son aire est A = L × l. Pour un carré de côté c, le périmètre est
+    P = 4c et l'aire est A = c × c, notée c². Les formules disent en une
+    ligne ce que l'on faisait en faisant le tour de la figure et en
+    comptant des carrés.
+examples:
+  en:
+    - A rectangle has l = 6 cm and w = 4 cm. Its perimeter is P = 2 × (6 + 4), which is 2 × 10 = 20 cm. Its area is A = 6 × 4 = 24 cm².
+    - Going round the same rectangle gives 6 + 4 + 6 + 4. There are two lengths and two widths, which is 2l + 2w, and one length and one width taken twice, which is 2 × (l + w).
+    - A square has s = 5 cm. Its perimeter is P = 4 × 5 = 20 cm and its area is A = 5² = 25 cm².
+    - The rectangle and the square of these examples have the same perimeter and not the same area.
+    - A rectangle has an area of 24 cm² and a length of 6 cm. In A = l × w this gives 24 = 6w, so w = 4 cm.
+    - A rectangle has a perimeter of 20 cm and a length of 7 cm. In P = 2l + 2w this gives 20 = 14 + 2w. Then 2w = 6, so w = 3 cm.
+  fr:
+    - Un rectangle a L = 6 cm et l = 4 cm. Son périmètre est P = 2 × (6 + 4), soit 2 × 10 = 20 cm. Son aire est A = 6 × 4 = 24 cm².
+    - Faire le tour du même rectangle donne 6 + 4 + 6 + 4. Il y a deux longueurs et deux largeurs, soit 2L + 2l, et une longueur et une largeur prises deux fois, soit 2 × (L + l).
+    - Un carré a c = 5 cm. Son périmètre est P = 4 × 5 = 20 cm et son aire est A = 5² = 25 cm².
+    - Le rectangle et le carré de ces exemples ont le même périmètre et pas la même aire.
+    - Un rectangle a une aire de 24 cm² et une longueur de 6 cm. Dans A = L × l cela donne 24 = 6l, donc l = 4 cm.
+    - Un rectangle a un périmètre de 20 cm et une longueur de 7 cm. Dans P = 2L + 2l cela donne 20 = 14 + 2l. Alors 2l = 6, donc l = 3 cm.
+notes:
+  en:
+    - perimeter added the sides one by one and kept multiplication out. This node is where the perimeter gets its short form.
+    - The two forms of the perimeter are equal by expanding-with-a-letter. Each matches a way of going round the rectangle.
+    - The two formulas use the same two letters, one with an addition and one with a multiplication, and are easily swapped. distinguishing-area-and-perimeter is about the quantities behind them.
+    - The letters differ between the two languages, since each takes the first letter of its own word. French uses a capital L for the length and a small l for the width.
+    - The area formula is the one that still holds when the sides are fractions or decimals, as area-of-a-rectangle-with-fractional-sides shows.
+  fr:
+    - perimeter additionnait les côtés un par un et laissait la multiplication de côté. C'est dans ce nœud que le périmètre reçoit sa forme courte.
+    - Les deux formes du périmètre sont égales d'après expanding-with-a-letter. Chacune correspond à une façon de faire le tour du rectangle.
+    - Les deux formules emploient les deux mêmes lettres, l'une avec une addition et l'autre avec une multiplication, et s'échangent facilement. distinguishing-area-and-perimeter porte sur les grandeurs qu'elles désignent.
+    - Les lettres diffèrent entre les deux langues, chacune prenant la première lettre de son propre mot. Le français emploie un L majuscule pour la longueur et un l minuscule pour la largeur.
+    - La formule de l'aire est celle qui tient encore quand les côtés sont des fractions ou des décimaux, comme le montre area-of-a-rectangle-with-fractional-sides.
+requires:
+  - finding-a-quantity-from-a-formula
+  - distinguishing-area-and-perimeter
+  - expanding-with-a-letter
+  - exponent-notation

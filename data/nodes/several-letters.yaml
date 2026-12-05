@@ -1,0 +1,52 @@
+label:
+  en: Expressions with several letters
+  fr: Les expressions à plusieurs lettres
+aliases:
+  en:
+    - Two variables
+    - Expressions in a and b
+  fr:
+    - Deux variables
+    - Expressions en a et b
+topics:
+  - algebra
+description:
+  en: >
+    An expression can hold several letters. Each letter stands for a
+    number of its own, and the same letter stands for the same number
+    wherever it appears. Two different letters may stand for different
+    numbers or for the same one. Multiples of one letter are collected
+    together, and multiples of different letters cannot be. Between two
+    letters the sign × can be left out, so that a × b is written ab.
+  fr: >
+    Une expression peut contenir plusieurs lettres. Chaque lettre désigne
+    un nombre qui lui est propre, et la même lettre désigne le même nombre
+    partout où elle figure. Deux lettres différentes peuvent désigner des
+    nombres différents ou le même nombre. Les multiples d'une même lettre
+    se regroupent, et les multiples de lettres différentes ne se
+    regroupent pas. Entre deux lettres le signe × peut être omis, de sorte
+    que a × b s'écrit ab.
+examples:
+  en:
+    - For a = 2 and b = 3, the expression 2a + 3b is 2 × 2 + 3 × 3, which is 4 + 9 = 13.
+    - 2a + 3b cannot be written more simply. It is not 5ab, which for a = 2 and b = 3 would be 30.
+    - 2a + 3b + a + 2b = 3a + 5b, the multiples of a together and the multiples of b together.
+    - a + b for a = 3 and b = 3 is 6. Nothing prevents two letters from having the same value.
+    - Two bags hold a marbles each and three boxes hold b marbles each. Together they hold 2a + 3b marbles, which cannot be said in one word until a and b are known.
+  fr:
+    - Pour a = 2 et b = 3, l'expression 2a + 3b vaut 2 × 2 + 3 × 3, soit 4 + 9 = 13.
+    - 2a + 3b ne peut pas s'écrire plus simplement. Ce n'est pas 5ab, qui pour a = 2 et b = 3 vaudrait 30.
+    - 2a + 3b + a + 2b = 3a + 5b, les multiples de a ensemble et les multiples de b ensemble.
+    - a + b pour a = 3 et b = 3 vaut 6. Rien n'empêche deux lettres d'avoir la même valeur.
+    - Deux sacs contiennent a billes chacun et trois boîtes contiennent b billes chacune. Ensemble ils contiennent 2a + 3b billes, ce qui ne se dit pas en un mot tant que a et b ne sont pas connus.
+notes:
+  en:
+    - Until here the only letter was n. This node is where another letter appears, and from here the letter is chosen to recall what it stands for.
+    - A letter stands for a number, never for a thing. Reading 2a + 3b as two apples and three bananas explains why it cannot be collected, and then fails at once, since ab would be an apple times a banana. The last example keeps the letters as numbers of marbles.
+    - Many learners take different letters to stand for different numbers. The fourth example is there for that.
+  fr:
+    - Jusqu'ici la seule lettre était n. C'est dans ce nœud qu'une autre lettre apparaît, et à partir d'ici la lettre est choisie pour rappeler ce qu'elle désigne.
+    - Une lettre désigne un nombre, jamais une chose. Lire 2a + 3b comme deux abricots et trois bananes explique pourquoi on ne peut pas regrouper, puis échoue aussitôt, puisque ab serait un abricot fois une banane. Le dernier exemple garde les lettres comme des nombres de billes.
+    - Beaucoup d'élèves pensent que des lettres différentes désignent des nombres différents. Le quatrième exemple est là pour cela.
+requires:
+  - collecting-like-terms

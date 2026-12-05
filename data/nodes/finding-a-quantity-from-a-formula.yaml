@@ -1,0 +1,49 @@
+label:
+  en: Finding a quantity from a formula
+  fr: Trouver une grandeur à partir d'une formule
+aliases:
+  en:
+    - Using a formula backwards
+    - Solving for a quantity
+  fr:
+    - Utiliser une formule à l'envers
+    - Trouver une grandeur manquante
+topics:
+  - algebra
+description:
+  en: >
+    A formula gives one quantity from the others, and it can also be used
+    to find any one of them when all the rest are known. The known values
+    are put in place of their letters. What is left is an equation with a
+    single letter, which is solved as an equation.
+  fr: >
+    Une formule donne une grandeur à partir des autres, et elle sert aussi
+    à trouver n'importe laquelle d'entre elles quand toutes les autres
+    sont connues. On met les valeurs connues à la place de leurs lettres.
+    Il reste une équation à une seule lettre, que l'on résout comme une
+    équation.
+examples:
+  en:
+    - Cars have w = 4c wheels, for c cars. With 24 wheels, 24 = 4c, so c = 6 cars.
+    - Tables put end to end seat p = 2t + 2 people, for t tables. For 16 people, 16 = 2t + 2, so 2t = 14 and t = 7 tables.
+    - Léa's age is l = t + 3, where t is Tom's age. When Léa is 12, 12 = t + 3, so t = 9.
+    - The same formula serves both ways. For 7 tables it gives p = 2 × 7 + 2 = 16 people at once, and for 16 people it has to be solved.
+  fr:
+    - Des voitures ont r = 4v roues, pour v voitures. Avec 24 roues, 24 = 4v, donc v = 6 voitures.
+    - Des tables mises bout à bout accueillent p = 2t + 2 personnes, pour t tables. Pour 16 personnes, 16 = 2t + 2, donc 2t = 14 et t = 7 tables.
+    - L'âge de Léa est l = t + 3, où t est l'âge de Tom. Quand Léa a 12 ans, 12 = t + 3, donc t = 9.
+    - La même formule sert dans les deux sens. Pour 7 tables elle donne tout de suite p = 2 × 7 + 2 = 16 personnes, et pour 16 personnes il faut la résoudre.
+notes:
+  en:
+    - This is where the two uses of a letter meet. Once the other values are in, the letter that is left stops being a quantity that varies and becomes an unknown.
+    - The values are put in first and the equation is solved with numbers. Rewriting the formula itself so that another letter stands alone, as in c = w ÷ 4, is not covered.
+    - A solution has to make sense for the situation. With 15 people the tables of the second example give t = 6.5, and there is no half table.
+    - The examples use no geometry, so that this node stays on the algebra strand. Missing sides are found in perimeter-and-area-formulas.
+  fr:
+    - C'est ici que les deux emplois d'une lettre se rejoignent. Une fois les autres valeurs mises, la lettre qui reste cesse d'être une grandeur qui varie et devient une inconnue.
+    - On met d'abord les valeurs, et l'on résout l'équation avec des nombres. Réécrire la formule elle-même pour qu'une autre lettre soit seule, comme dans v = r ÷ 4, n'est pas traité.
+    - Une solution doit avoir un sens pour la situation. Avec 15 personnes, les tables du deuxième exemple donnent t = 6,5, et il n'y a pas de demi-table.
+    - Les exemples n'emploient pas de géométrie, afin que ce nœud reste sur le fil de l'algèbre. Les côtés manquants se trouvent dans perimeter-and-area-formulas.
+requires:
+  - formulas
+  - solving-two-step-equations
