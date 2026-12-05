@@ -1,0 +1,44 @@
+label:
+  en: The distance from a point to a line
+  fr: La distance d'un point à une droite
+aliases:
+  en:
+    - Shortest path to a line
+  fr:
+    - Le plus court chemin jusqu'à une droite
+topics:
+  - geometry
+  - measurement
+description:
+  en: >
+    Many segments can be drawn from a point to a line, and they do not
+    all have the same length. The shortest is the one that meets the line
+    at a right angle. Its length is called the distance from the point to
+    the line. It is found by drawing the perpendicular to the line
+    through the point, and measuring from the point to the line.
+  fr: >
+    On peut tracer beaucoup de segments d'un point à une droite, et ils
+    n'ont pas tous la même longueur. Le plus court est celui qui
+    rencontre la droite à angle droit. Sa longueur s'appelle la distance
+    du point à la droite. On la trouve en traçant la perpendiculaire à la
+    droite qui passe par le point, et en mesurant du point à la droite.
+examples:
+  en:
+    - A point is marked above a line. The perpendicular through it meets the line 4 cm from the point. The distance from the point to the line is 4 cm.
+    - From the same point, a slanting segment to the line measures 5 cm, and one that slants more measures 7 cm. None is shorter than 4 cm.
+    - A swimmer who wants the shortest way to the straight edge of a pool swims at a right angle to the edge.
+    - The distance is not measured straight down the page. When the line is tilted, the set square is tilted with it.
+  fr:
+    - On marque un point au-dessus d'une droite. La perpendiculaire qui passe par ce point rencontre la droite à 4 cm du point. La distance du point à la droite est 4 cm.
+    - Du même point, un segment oblique jusqu'à la droite mesure 5 cm, et un autre plus oblique mesure 7 cm. Aucun n'est plus court que 4 cm.
+    - Une nageuse qui veut rejoindre par le plus court chemin le bord droit d'un bassin nage à angle droit vers ce bord.
+    - La distance ne se mesure pas verticalement sur la page. Quand la droite est penchée, on penche l'équerre avec elle.
+notes:
+  en:
+    - The reason is in right-triangles. A slanting segment, the perpendicular and the piece of the line between them make a right triangle, and the slanting segment is its longest side.
+    - This is the idea behind every height. The height of a triangle is the distance from a vertex to the line that carries the facing side.
+  fr:
+    - La raison se trouve dans right-triangles. Un segment oblique, la perpendiculaire et le morceau de droite entre les deux forment un triangle rectangle, et le segment oblique en est le plus long côté.
+    - C'est l'idée qui se trouve derrière toute hauteur. La hauteur d'un triangle est la distance d'un sommet à la droite qui porte le côté opposé.
+requires:
+  - perpendicular-lines

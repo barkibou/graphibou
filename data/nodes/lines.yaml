@@ -1,0 +1,53 @@
+label:
+  en: Lines
+  fr: Les droites
+aliases:
+  en:
+    - Straight line
+    - Points in a line
+    - Collinear points
+  fr:
+    - Droite
+    - Points alignés
+    - Droites sécantes
+topics:
+  - geometry
+description:
+  en: >
+    A segment can be made longer at both ends with the ruler, as far as
+    one likes. A line is what it becomes when it is carried on without
+    end in both directions. Only a part of a line can ever be drawn.
+    Through two points there is one line and only one. Points that are on
+    the same line are said to be in a line, and two lines that cross meet
+    at a single point.
+  fr: >
+    Un segment peut être prolongé à la règle à ses deux extrémités,
+    aussi loin qu'on le veut. Une droite est ce qu'il devient quand on le
+    prolonge sans fin dans les deux sens. On ne peut jamais tracer qu'une
+    partie d'une droite. Par deux points il passe une droite et une
+    seule. Des points situés sur une même droite sont dits alignés, et
+    deux droites qui se croisent se rencontrent en un seul point.
+examples:
+  en:
+    - Two crosses are marked. The ruler is laid against both, and the pencil runs along it past each cross to the edges of the sheet. What is drawn is part of the line through the two points.
+    - To check that three points are in a line, the ruler is laid against two of them. The third has to be against the ruler too.
+    - Two lines are drawn that do not cross on the sheet, though they get closer towards the right. Carried on over the table, they would cross.
+    - A segment has a length and a line has none, since it has no ends.
+    - The line through two points and the segment that joins them are not the same thing. The segment is the part of the line between the two points.
+  fr:
+    - On marque deux croix. On pose la règle contre les deux, et le crayon la longe en dépassant chaque croix jusqu'aux bords de la feuille. Ce que l'on a tracé est une partie de la droite qui passe par les deux points.
+    - Pour vérifier que trois points sont alignés, on pose la règle contre deux d'entre eux. Le troisième doit se trouver contre la règle aussi.
+    - On trace deux droites qui ne se croisent pas sur la feuille, mais qui se rapprochent vers la droite. Prolongées sur la table, elles se croiseraient.
+    - Un segment a une longueur et une droite n'en a pas, puisqu'elle n'a pas d'extrémités.
+    - La droite qui passe par deux points et le segment qui les joint ne sont pas la même chose. Le segment est la partie de la droite située entre les deux points.
+notes:
+  en:
+    - The first object of the graph that cannot be drawn whole. The drawing shows a part, and the learner has to reason about what is not on the sheet, as in the third example.
+    - Learners treat the drawn part as the whole, and say that two lines do not meet because they do not meet on the sheet.
+    - Naming points and lines with letters, and the half-line that has one end only, are not covered.
+  fr:
+    - Le premier objet du graphe que l'on ne peut pas tracer en entier. Le dessin en montre une partie, et l'élève doit raisonner sur ce qui n'est pas sur la feuille, comme dans le troisième exemple.
+    - Les élèves prennent la partie tracée pour le tout, et disent que deux droites ne se rencontrent pas parce qu'elles ne se rencontrent pas sur la feuille.
+    - Nommer les points et les droites par des lettres, et la demi-droite qui n'a qu'une extrémité, ne sont pas traités.
+requires:
+  - segments

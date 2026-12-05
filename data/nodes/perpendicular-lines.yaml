@@ -1,0 +1,53 @@
+label:
+  en: Perpendicular lines
+  fr: Les droites perpendiculaires
+aliases:
+  en:
+    - Perpendicular
+    - Drawing a perpendicular
+  fr:
+    - Perpendiculaire
+    - Tracer une perpendiculaire
+topics:
+  - geometry
+description:
+  en: >
+    Two lines are perpendicular when they cross at a right angle. The
+    four angles round the crossing point are then all right angles. To
+    draw the line perpendicular to a given line through a given point,
+    one edge of the set square is laid along the line and slid until the
+    other edge passes through the point. Through a point there is only
+    one line perpendicular to a given line.
+  fr: >
+    Deux droites sont perpendiculaires quand elles se croisent à angle
+    droit. Les quatre angles autour du point de rencontre sont alors tous
+    des angles droits. Pour tracer la droite perpendiculaire à une droite
+    donnée qui passe par un point donné, on pose un bord de l'équerre le
+    long de la droite et on le fait glisser jusqu'à ce que l'autre bord
+    passe par le point. Par un point il ne passe qu'une seule droite
+    perpendiculaire à une droite donnée.
+examples:
+  en:
+    - The two folds of a sheet folded in four are perpendicular.
+    - The lines that carry two sides of a rectangle that meet are perpendicular.
+    - To check that two lines are perpendicular, the corner of the set square is laid on their crossing point. One angle is enough, since the three others are then right angles too.
+    - A point is marked away from a line. The set square is slid along the line until its other edge reaches the point, and the perpendicular is drawn along that edge.
+    - Two lines that cross like the strokes of a letter X, tilted on the page, can be perpendicular. The set square decides.
+  fr:
+    - Les deux plis d'une feuille pliée en quatre sont perpendiculaires.
+    - Les droites qui portent deux côtés d'un rectangle qui se rejoignent sont perpendiculaires.
+    - Pour vérifier que deux droites sont perpendiculaires, on pose le coin de l'équerre sur leur point de rencontre. Un seul angle suffit, puisque les trois autres sont alors droits aussi.
+    - On marque un point en dehors d'une droite. On fait glisser l'équerre le long de la droite jusqu'à ce que son autre bord atteigne le point, et l'on trace la perpendiculaire le long de ce bord.
+    - Deux droites qui se croisent comme les traits de la lettre X, penchées sur la page, peuvent être perpendiculaires. C'est l'équerre qui décide.
+notes:
+  en:
+    - right-angles is about one corner. Here the right angle becomes a relation between two lines, which holds wherever they are drawn and however the page is turned.
+    - Learners take perpendicular to mean one line level and the other upright. The last example is there for that.
+    - The height of a triangle, in height-of-a-triangle, is drawn in this way.
+  fr:
+    - right-angles porte sur un seul coin. Ici l'angle droit devient une relation entre deux droites, qui vaut où qu'elles soient tracées et quelle que soit la façon dont on tourne la page.
+    - Les élèves croient que perpendiculaire veut dire une droite horizontale et l'autre verticale. Le dernier exemple est là pour cela.
+    - La hauteur d'un triangle, dans height-of-a-triangle, se trace de cette façon.
+requires:
+  - lines
+  - rectangles

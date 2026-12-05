@@ -1,0 +1,57 @@
+label:
+  en: The area of a parallelogram
+  fr: L'aire d'un parallélogramme
+aliases:
+  en:
+    - Base times height
+  fr:
+    - Base fois hauteur
+topics:
+  - measurement
+  - geometry
+description:
+  en: >
+    One side of a parallelogram is chosen as the base. The height is the
+    distance between the base and the facing side, measured at a right
+    angle to them. A cut along a height at one end takes off a right
+    triangle, and that triangle moved to the other end fills the gap
+    there exactly. The parallelogram has become a rectangle with the same
+    base and the same height. So the area of a parallelogram is its base
+    multiplied by its height.
+  fr: >
+    On choisit un côté d'un parallélogramme comme base. La hauteur est la
+    distance entre la base et le côté opposé, mesurée à angle droit. Une
+    coupe le long d'une hauteur à un bout détache un triangle rectangle,
+    et ce triangle déplacé à l'autre bout y comble exactement le vide. Le
+    parallélogramme est devenu un rectangle de même base et de même
+    hauteur. L'aire d'un parallélogramme est donc sa base multipliée par
+    sa hauteur.
+examples:
+  en:
+    - A parallelogram has a base of 7 cm and a height of 4 cm. Cut and put together again, it is a rectangle 7 cm long and 4 cm wide. Its area is 7 × 4 = 28 cm².
+    - The sloping sides of that parallelogram measure 5 cm. They play no part, and 7 × 5 = 35 cm² is not its area.
+    - A frame of four rods is a rectangle with sides of 7 cm and 5 cm, and an area of 35 cm². Pushed sideways until its height is 4 cm, it has an area of 28 cm². Its perimeter has not changed.
+    - Two parallelograms with the same base and the same height have the same area, even when one leans much more than the other.
+  fr:
+    - Un parallélogramme a une base de 7 cm et une hauteur de 4 cm. Découpé et recomposé, c'est un rectangle de 7 cm de long et de 4 cm de large. Son aire est 7 × 4 = 28 cm².
+    - Les côtés en pente de ce parallélogramme mesurent 5 cm. Ils ne jouent aucun rôle, et 7 × 5 = 35 cm² n'est pas son aire.
+    - Un cadre de quatre tiges est un rectangle de côtés 7 cm et 5 cm, d'aire 35 cm². Poussé de côté jusqu'à ce que sa hauteur soit 4 cm, il a une aire de 28 cm². Son périmètre n'a pas changé.
+    - Deux parallélogrammes de même base et de même hauteur ont la même aire, même quand l'un penche beaucoup plus que l'autre.
+notes:
+  en:
+    - The same kind of argument as for the triangle, cutting and moving a piece to reach a rectangle, by the fact stated in comparing-areas.
+    - The common mistake is to multiply the two sides, as for a rectangle. The frame of rods shows why it fails, since the sides stay the same while the area shrinks.
+    - Two triangles alike, one turned round and set against the other, make a parallelogram with the same base and height. This gives the area of a triangle again, and also covers the triangle whose height falls outside it.
+    - When the parallelogram leans so far that a height from one end falls outside the base, the cutting takes more than one step. That case is not covered.
+    - With b for the base and h for the height the formula is A = b × h. It has no node of its own.
+  fr:
+    - Le même genre de raisonnement que pour le triangle, découper et déplacer un morceau pour arriver à un rectangle, par le fait énoncé dans comparing-areas.
+    - L'erreur courante est de multiplier les deux côtés, comme pour un rectangle. Le cadre de tiges montre pourquoi cela échoue, puisque les côtés restent les mêmes alors que l'aire diminue.
+    - Deux triangles pareils, l'un retourné et placé contre l'autre, forment un parallélogramme de même base et de même hauteur. Cela redonne l'aire d'un triangle, et couvre aussi le triangle dont la hauteur tombe en dehors.
+    - Quand le parallélogramme penche au point qu'une hauteur issue d'un bout tombe en dehors de la base, le découpage demande plus d'une étape. Ce cas n'est pas traité.
+    - Avec b pour la base et h pour la hauteur, la formule est A = b × h. Elle n'a pas de nœud à elle.
+requires:
+  - parallelograms
+  - area-of-a-rectangle
+  - right-triangles
+  - perimeter

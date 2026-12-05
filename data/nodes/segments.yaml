@@ -37,10 +37,10 @@ notes:
   en:
     - The first node of geometry. Until here a line was only something to measure. Here it becomes an object with ends, from which shapes are built.
     - The ruler has two uses, and this node separates them. Its marks measure, and its edge draws straight. Only the edge is needed to draw a segment.
-    - Naming points with letters, and the line that goes on without end beyond the two points, are not covered.
+    - The line that goes on without end beyond the two points is in lines. Naming points with letters is not covered.
   fr:
     - Le premier nœud de géométrie. Jusqu'ici un trait n'était qu'une chose à mesurer. Il devient ici un objet avec des extrémités, à partir duquel on construit les figures.
     - La règle a deux usages, que ce nœud sépare. Ses graduations mesurent, et son bord trace droit. Seul le bord est nécessaire pour tracer un segment.
-    - Nommer les points par des lettres, et la droite qui se prolonge sans fin au-delà des deux points, ne sont pas traités.
+    - La droite qui se prolonge sans fin au-delà des deux points se trouve dans lines. Nommer les points par des lettres n'est pas traité.
 requires:
   - drawing-a-line-of-a-given-length

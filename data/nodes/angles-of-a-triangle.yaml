@@ -34,10 +34,10 @@ examples:
     - Un triangle ne peut pas avoir deux angles obtus, puisqu'à eux deux ils feraient déjà plus de 180°.
 notes:
   en:
-    - A fact about every triangle, which no measuring could establish. Tearing the corners shows it for one triangle and convinces. A proof needs parallel lines, which the graph does not have.
+    - A fact about every triangle, which no measuring could establish. Tearing the corners shows it for one triangle and convinces. A proof needs the angles that a line makes with two parallel lines, which parallel-lines leaves out.
     - Measured with a protractor, the three angles of a drawn triangle rarely add up to exactly 180°. The rule is what is exact, and the measures are close to it.
   fr:
-    - Un fait sur tout triangle, qu'aucune mesure ne pourrait établir. Déchirer les coins le montre pour un triangle et convainc. Une démonstration demande les droites parallèles, que le graphe n'a pas.
+    - Un fait sur tout triangle, qu'aucune mesure ne pourrait établir. Déchirer les coins le montre pour un triangle et convainc. Une démonstration demande les angles qu'une droite forme avec deux droites parallèles, que parallel-lines laisse de côté.
     - Mesurés au rapporteur, les trois angles d'un triangle tracé font rarement exactement 180°. C'est la règle qui est exacte, et les mesures s'en approchent.
 requires:
   - measuring-angles

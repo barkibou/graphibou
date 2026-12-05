@@ -1,0 +1,52 @@
+label:
+  en: Parallel lines
+  fr: Les droites parallèles
+aliases:
+  en:
+    - Parallel
+    - Drawing a parallel
+  fr:
+    - Parallèle
+    - Tracer une parallèle
+topics:
+  - geometry
+description:
+  en: >
+    Two lines are parallel when they never meet, however far they are
+    carried on. Parallel lines stay the same distance apart everywhere.
+    Two lines that are both perpendicular to the same line are parallel,
+    and this is how a parallel is drawn with a ruler and a set square.
+    Through a point away from a line there is only one line parallel to
+    it.
+  fr: >
+    Deux droites sont parallèles quand elles ne se rencontrent jamais,
+    aussi loin qu'on les prolonge. Des droites parallèles restent partout
+    à la même distance l'une de l'autre. Deux droites qui sont toutes les
+    deux perpendiculaires à une même droite sont parallèles, et c'est
+    ainsi que l'on trace une parallèle avec une règle et une équerre. Par
+    un point situé en dehors d'une droite il ne passe qu'une seule droite
+    qui lui soit parallèle.
+examples:
+  en:
+    - The two rails of a straight railway track and the lines of a ruled page are parallel.
+    - A pencil run along each of the two long edges of a ruler draws two parallel lines.
+    - To check that two lines are parallel, the distance from one to the other is measured at two places far apart. If both are 3 cm, the lines are parallel. If one is 3 cm and the other a little less, they meet somewhere off the sheet.
+    - To draw the parallel to a line through a point, a perpendicular to the line is drawn first. Then the line through the point that is perpendicular to this new line is drawn.
+    - The lines that carry two facing sides of a rectangle are parallel, since both are perpendicular to a third side.
+  fr:
+    - Les deux rails d'une voie ferrée rectiligne et les lignes d'une page lignée sont parallèles.
+    - Un crayon passé le long de chacun des deux grands bords d'une règle trace deux droites parallèles.
+    - Pour vérifier que deux droites sont parallèles, on mesure la distance de l'une à l'autre en deux endroits éloignés. Si l'on trouve deux fois 3 cm, les droites sont parallèles. Si l'on trouve 3 cm et un peu moins, elles se rencontrent quelque part en dehors de la feuille.
+    - Pour tracer la parallèle à une droite qui passe par un point, on trace d'abord une perpendiculaire à la droite. Puis on trace la droite qui passe par le point et qui est perpendiculaire à cette nouvelle droite.
+    - Les droites qui portent deux côtés opposés d'un rectangle sont parallèles, puisqu'elles sont toutes deux perpendiculaires à un troisième côté.
+notes:
+  en:
+    - Never meeting cannot be checked on a sheet, since only parts of the lines are drawn. The same distance apart, and perpendicular to the same line, are what can be checked. That the three say the same thing is taken as a fact here.
+    - Two segments that do not touch are not for that reason parallel. It is the lines that carry them that matter.
+    - The angles that a line makes when it crosses two parallel lines are not covered. They are what a proof of angles-of-a-triangle needs.
+  fr:
+    - Ne jamais se rencontrer ne peut pas se vérifier sur une feuille, puisqu'on ne trace que des parties des droites. La même distance partout, et la perpendicularité à une même droite, sont ce que l'on peut vérifier. Que les trois disent la même chose est admis ici.
+    - Deux segments qui ne se touchent pas ne sont pas pour autant parallèles. Ce sont les droites qui les portent qui comptent.
+    - Les angles que forme une droite quand elle coupe deux droites parallèles ne sont pas traités. Ce sont eux que demande une démonstration de angles-of-a-triangle.
+requires:
+  - distance-from-a-point-to-a-line
