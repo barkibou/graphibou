@@ -30,6 +30,13 @@ LANGUAGE_SPECIFIC: dict[str, tuple[str, ...]] = {
 ID_PATTERN = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 ASCII_MINUS = re.compile(r"\d\s-\s\d")
 ASCII_TIMES = re.compile(r"\d\s[xX]\s\d")
+# A word written like a node id: lowercase words joined by hyphens.
+ID_LIKE = re.compile(r"(?<![\w-])[a-z0-9]+(?:-[a-z0-9]+)+(?![\w-])")
+# French number words quoted in English notes. They are written like node ids
+# and stand in the notes of both languages, as a reference to a node does.
+QUOTED_WORDS = frozenset({
+    "dix-sept", "dix-huit", "dix-neuf", "trente-cinq", "soixante-quatorze", "quatre-vingts",
+})
 
 # Written signs and digits in `description` or `examples` that imply a notation prerequisite.
 NOTATION_RULES: tuple[tuple[re.Pattern[str], str, str], ...] = (
@@ -97,6 +104,11 @@ def check_fields(data: dict[str, Any], languages: tuple[str, ...], topics: set[s
                     problems.append(f"'examples.{lang}' must be a non-empty list of sentences")
             elif not is_text(entry):
                 problems.append(f"'{field}.{lang}' is missing or empty")
+        # The examples are the same in every language, one for one.
+        if field == "examples" and languages == LANGUAGES:
+            counts = {len(value[lang]) for lang in LANGUAGES if isinstance(value.get(lang), list)}
+            if len(counts) > 1:
+                problems.append("'examples' must have as many entries in each language")
     # Optional fields may cover any subset of the languages.
     for field in OPTIONAL_TEXT_FIELDS:
         value = data.get(field)
@@ -335,6 +347,29 @@ def check_labels(nodes: Nodes) -> list[str]:
     return errors
 
 
+def check_note_references(nodes: Nodes) -> list[str]:
+    """Return the notes that name a node which does not exist.
+
+    A note refers to a node by its id, in every language alike. So a word
+    written like an id that stands in the notes of all the languages of a
+    node, and is not a node, is taken to be a reference that is out of date.
+    A reference misspelt in one language only is not found.
+    """
+    errors: list[str] = []
+    for node_id, data in nodes.items():
+        notes = data.get("notes")
+        if not isinstance(notes, dict) or set(notes) != set(LANGUAGES):
+            continue
+        words = [
+            set(ID_LIKE.findall(" ".join(t for t in notes[lang] if is_text(t))))
+            if isinstance(notes[lang], list) else set()
+            for lang in LANGUAGES
+        ]
+        for word in sorted(set.intersection(*words) - set(nodes) - QUOTED_WORDS):
+            errors.append(f"{node_id}: a note names '{word}', which is not a node")
+    return errors
+
+
 def check_notation(graph: Graph, nodes: Nodes, ancestors: dict[str, set[str]]) -> list[str]:
     """Check that written signs and digits in description/examples have their notation prerequisite."""
     missing = [
@@ -373,6 +408,7 @@ def main() -> int:
         + edge_errors
         + check_strategies(graph, nodes)
         + check_labels(nodes)
+        + check_note_references(nodes)
         + notation_errors
     )
     if errors:

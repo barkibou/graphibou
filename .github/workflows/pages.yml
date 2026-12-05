@@ -23,6 +23,8 @@ jobs:
       - uses: astral-sh/setup-uv@v10.4.0
       - name: Validate the graph
         run: uv run --locked graphibou validate
+      - name: Check the types
+        run: uv run --locked mypy
       - name: Build the viewer
         run: uv run --locked graphibou viewer
       - name: Keep the viewer for publication

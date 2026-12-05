@@ -217,8 +217,9 @@ The tools are a small Python package, `graphibou`, run with
 run.
 
 Check the graph (fields, languages, kinds, topics, flags, sources, duplicate labels,
-operator typography, unknown references, cycles, redundant edges, isolated
-nodes, the strategy rule, and written notation prerequisites):
+examples that match across languages, operator typography, unknown references,
+cycles, redundant edges, isolated nodes, the strategy rule, notes that name a
+node which does not exist, and written notation prerequisites):
 
 ```
 uv run graphibou validate
@@ -237,7 +238,8 @@ Type-check the code:
 uv run mypy
 ```
 
-On GitHub, every pull request and every push to `main` is validated, and every
+On GitHub, every pull request and every push to `main` is validated and
+type-checked, and every
 push to `main` also publishes the viewer (`.github/workflows/pages.yml`).
 
 ## Layout
