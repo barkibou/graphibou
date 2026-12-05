@@ -1,0 +1,55 @@
+label:
+  en: Boxes and cubes
+  fr: Le pavé droit et le cube
+aliases:
+  en:
+    - Cuboid
+    - Rectangular prism
+    - Faces, edges and vertices
+  fr:
+    - Parallélépipède rectangle
+    - Faces, arêtes et sommets
+topics:
+  - geometry
+description:
+  en: >
+    A box is a solid whose six flat sides, called faces, are all
+    rectangles. Two faces meet along a segment called an edge, and edges
+    meet at a vertex. Faces that are opposite each other are the same
+    rectangle, so a box has three lengths to give, its length, its width
+    and its height. A cube is a box whose six faces are squares, and it
+    has only one length, that of its edge.
+  fr: >
+    Un pavé droit est un solide dont les six côtés plats, appelés faces,
+    sont tous des rectangles. Deux faces se rejoignent le long d'un
+    segment appelé arête, et les arêtes se rejoignent en un sommet. Les
+    faces opposées sont le même rectangle, donc un pavé droit a trois
+    longueurs à donner, sa longueur, sa largeur et sa hauteur. Un cube est
+    un pavé droit dont les six faces sont des carrés, et il n'a qu'une
+    seule longueur, celle de son arête.
+examples:
+  en:
+    - A shoe box, a brick and a book are boxes. A die is a cube.
+    - A box has six faces, a top and a bottom, a front and a back, a left and a right. It has eight vertices and twelve edges.
+    - A box is 8 cm long, 5 cm wide and 3 cm high. Four of its edges measure 8 cm, four measure 5 cm and four measure 3 cm.
+    - A cardboard box cut along some edges and laid flat shows its six rectangles joined together.
+    - A ball and a tin can are not boxes, because they have curved sides.
+  fr:
+    - Une boîte à chaussures, une brique et un livre sont des pavés droits. Un dé est un cube.
+    - Un pavé droit a six faces, le dessus et le dessous, le devant et le derrière, la gauche et la droite. Il a huit sommets et douze arêtes.
+    - Un pavé droit mesure 8 cm de long, 5 cm de large et 3 cm de haut. Quatre de ses arêtes mesurent 8 cm, quatre mesurent 5 cm et quatre mesurent 3 cm.
+    - Une boîte en carton découpée le long de certaines arêtes et mise à plat montre ses six rectangles attachés les uns aux autres.
+    - Une balle et une boîte de conserve ne sont pas des pavés droits, parce qu'elles ont des côtés courbes.
+notes:
+  en:
+    - The first solid of the graph, and the only one. It is here because volume needs it, as the rectangle was for area.
+    - A drawing of a box on paper shows at most three faces, and shows rectangles as leaning shapes. The node is better met with a real box in hand.
+    - A cube is a box, as a square is a rectangle, and the same refusal is met.
+    - The English word box is the everyday one. Cuboid is the school word in Britain and rectangular prism in the United States.
+  fr:
+    - Le premier solide du graphe, et le seul. Il est là parce que le volume en a besoin, comme le rectangle pour l'aire.
+    - Un dessin de pavé droit sur le papier montre au plus trois faces, et montre des rectangles comme des figures penchées. Ce nœud se rencontre mieux avec une vraie boîte en main.
+    - Un cube est un pavé droit, comme un carré est un rectangle, et l'on rencontre le même refus.
+    - Le mot anglais box est celui de tous les jours. Le mot scolaire est cuboid en Grande-Bretagne et rectangular prism aux États-Unis.
+requires:
+  - squares

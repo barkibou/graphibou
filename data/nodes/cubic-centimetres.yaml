@@ -1,0 +1,48 @@
+label:
+  en: Cubic centimetres
+  fr: Les centimètres cubes
+aliases:
+  en:
+    - Cubic centimeters
+    - cm³
+    - Standard unit of volume
+  fr:
+    - cm³
+    - Unité de volume usuelle
+kind: notation
+topics:
+  - measurement
+description:
+  en: >
+    So that everyone measures volumes with the same unit, the unit is a
+    cube whose edge is 1 cm long. Its volume is called one cubic
+    centimetre, written 1 cm³. A volume of 8 cm³ is that of a solid made
+    of eight such cubes.
+  fr: >
+    Pour que tout le monde mesure les volumes avec la même unité, on prend
+    pour unité un cube dont l'arête mesure 1 cm. Son volume s'appelle un
+    centimètre cube, noté 1 cm³. Un volume de 8 cm³ est celui d'un solide
+    fait de huit de ces cubes.
+examples:
+  en:
+    - A small die with an edge of 1 cm has a volume of 1 cm³.
+    - A tower of five cubes with an edge of 1 cm has a volume of 5 cm³.
+    - A sugar lump is about 4 cm³.
+    - Each face of the unit cube is a square of 1 cm², and each of its edges measures 1 cm. The same cube shows the three units, of length, of area and of volume.
+  fr:
+    - Un petit dé de 1 cm d'arête a un volume de 1 cm³.
+    - Une tour de cinq cubes de 1 cm d'arête a un volume de 5 cm³.
+    - Un morceau de sucre fait environ 4 cm³.
+    - Chaque face du cube unité est un carré de 1 cm², et chacune de ses arêtes mesure 1 cm. Le même cube montre les trois unités, de longueur, d'aire et de volume.
+notes:
+  en:
+    - Marked as notation, like square-centimetres. The idea is in measuring-volume-with-a-unit, and what is new is the agreed unit, its name and its writing.
+    - The small 3 is read as part of the name of the unit, as the small 2 of cm² is.
+    - Cubic metres, litres and changing the unit of a volume are not covered.
+  fr:
+    - Marqué comme notation, comme square-centimetres. L'idée est dans measuring-volume-with-a-unit, et ce qui est nouveau est l'unité convenue, son nom et son écriture.
+    - Le petit 3 se lit comme une partie du nom de l'unité, comme le petit 2 de cm².
+    - Les mètres cubes, les litres et le changement d'unité d'un volume ne sont pas traités.
+requires:
+  - measuring-volume-with-a-unit
+  - square-centimetres

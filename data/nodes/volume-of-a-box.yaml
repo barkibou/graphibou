@@ -1,0 +1,64 @@
+label:
+  en: The volume of a box
+  fr: Le volume d'un pavé droit
+aliases:
+  en:
+    - Volume of a cuboid
+    - Length times width times height
+    - Volume of a cube
+  fr:
+    - Longueur fois largeur fois hauteur
+    - Volume d'un cube
+flags:
+  - milestone
+topics:
+  - measurement
+  - geometry
+  - multiplication
+description:
+  en: >
+    A box whose edges measure whole numbers of centimetres is filled by
+    cubes of 1 cm set out in layers. The bottom layer holds one cube on
+    each square centimetre of the bottom face, so as many cubes as the
+    area of that face. There are as many layers as centimetres in the
+    height. The volume in cubic centimetres is the area of the bottom
+    face multiplied by the height, which is the product of the three
+    lengths.
+  fr: >
+    Un pavé droit dont les arêtes mesurent des nombres entiers de
+    centimètres est rempli par des cubes de 1 cm disposés en couches. La
+    couche du fond contient un cube sur chaque centimètre carré de la face
+    du fond, donc autant de cubes que l'aire de cette face. Il y a autant
+    de couches que de centimètres dans la hauteur. Le volume en
+    centimètres cubes est l'aire de la face du fond multipliée par la
+    hauteur, c'est-à-dire le produit des trois longueurs.
+examples:
+  en:
+    - A box is 4 cm long, 3 cm wide and 2 cm high. Its bottom face has an area of 3 × 4 = 12 cm², so the bottom layer holds 12 cubes. There are 2 layers, so the volume is 2 × 12 = 24 cm³.
+    - The same volume in one line is 2 × 3 × 4 = 24 cm³.
+    - The same box is stood on its smallest face, which measures 3 cm by 2 cm. It now has 4 layers of 6 cubes, and 4 × 6 = 24 as well. Turning the box does not change its volume.
+    - A cube with an edge of 2 cm holds 2 layers of 2 rows of 2 cubes. Its volume is 2 × 2 × 2 = 8 cm³.
+    - A box 5 cm long, 2 cm wide and 3 cm high has a volume of 3 × 2 × 5 = 30 cm³.
+  fr:
+    - Un pavé droit mesure 4 cm de long, 3 cm de large et 2 cm de haut. Sa face du fond a une aire de 3 × 4 = 12 cm², donc la couche du fond contient 12 cubes. Il y a 2 couches, donc le volume est 2 × 12 = 24 cm³.
+    - Le même volume en une ligne est 2 × 3 × 4 = 24 cm³.
+    - On pose le même pavé sur sa plus petite face, qui mesure 3 cm sur 2 cm. Il a maintenant 4 couches de 6 cubes, et 4 × 6 = 24 aussi. Tourner le pavé ne change pas son volume.
+    - Un cube de 2 cm d'arête contient 2 couches de 2 lignes de 2 cubes. Son volume est 2 × 2 × 2 = 8 cm³.
+    - Un pavé droit de 5 cm de long, 2 cm de large et 3 cm de haut a un volume de 3 × 2 × 5 = 30 cm³.
+notes:
+  en:
+    - A milestone because it gives the product of three numbers a meaning. With groups, three factors are groups of groups, which is hard to picture and has an order. In a box the three lengths play the same role, and any face can be the bottom.
+    - Not flagged as a leap. The change, a product of lengths that is a quantity of another kind, is the one made in area-of-a-rectangle, and is not flagged twice on the same line.
+    - Any of the three ways of grouping the factors is a way of slicing the same box into layers. This is the picture behind multiplying-several-numbers, where the grouping was shown not to matter.
+    - The volume of a cube is why a third power is called a cube, as the area of a square is why a second power is called a square.
+    - Only whole numbers of centimetres are covered.
+  fr:
+    - Une étape clé parce qu'elle donne un sens au produit de trois nombres. Avec des groupes, trois facteurs sont des groupes de groupes, ce qui se représente mal et impose un ordre. Dans un pavé droit les trois longueurs jouent le même rôle, et n'importe quelle face peut être le fond.
+    - Non marqué comme saut conceptuel. Le changement, un produit de longueurs qui est une grandeur d'une autre nature, est celui fait dans area-of-a-rectangle, et n'est pas marqué deux fois sur la même ligne.
+    - Chacune des trois façons de regrouper les facteurs est une façon de découper le même pavé en couches. C'est l'image derrière multiplying-several-numbers, où l'on a montré que le regroupement n'a pas d'importance.
+    - Le volume d'un cube explique pourquoi une puissance troisième s'appelle un cube, comme l'aire d'un carré explique pourquoi une puissance deuxième s'appelle un carré.
+    - Seuls les nombres entiers de centimètres sont traités.
+requires:
+  - cubic-centimetres
+  - area-of-a-rectangle
+  - multiplying-several-numbers

@@ -1,0 +1,50 @@
+label:
+  en: Measuring a volume by counting cubes
+  fr: Mesurer un volume en comptant des cubes
+aliases:
+  en:
+    - Filling a box with cubes
+  fr:
+    - Remplir une boîte avec des cubes
+topics:
+  - measurement
+  - geometry
+description:
+  en: >
+    The volume of a solid is how much room it takes up. It is found by
+    building the solid out of identical cubes, or by filling it with them,
+    with no gap, and counting them. The cube is called the unit, and the
+    number found is the volume of the solid in that unit. Two solids made
+    of the same number of cubes have the same volume, whatever their
+    shapes.
+  fr: >
+    Le volume d'un solide est la place qu'il occupe. On le trouve en
+    construisant le solide avec des cubes identiques, ou en le remplissant
+    de ces cubes, sans espace, et en les comptant. Le cube s'appelle
+    l'unité, et le nombre trouvé est le volume du solide dans cette unité.
+    Deux solides faits du même nombre de cubes ont le même volume, quelles
+    que soient leurs formes.
+examples:
+  en:
+    - A tower is made of five cubes stacked up. Its volume is five cubes.
+    - The five cubes are taken down and laid in a row. The row has the same volume as the tower.
+    - A small box is filled by eight cubes, four at the bottom and four on top of them. Its volume is eight cubes.
+    - A staircase is built with three cubes at the bottom, two above and one on top. Its volume is six cubes.
+    - In a block of cubes some cubes are hidden behind or under the others. They are counted too.
+  fr:
+    - Une tour est faite de cinq cubes empilés. Son volume est de cinq cubes.
+    - On défait la tour et l'on aligne les cinq cubes. La rangée a le même volume que la tour.
+    - Une petite boîte est remplie par huit cubes, quatre au fond et quatre posés dessus. Son volume est de huit cubes.
+    - On construit un escalier avec trois cubes en bas, deux au-dessus et un tout en haut. Son volume est de six cubes.
+    - Dans un bloc de cubes, certains cubes sont cachés derrière ou sous les autres. On les compte aussi.
+notes:
+  en:
+    - Built as measuring-area-with-a-unit is for area, with any cube as unit. There is no separate node for comparing two volumes without numbers. Solids cannot be laid one on the other, and comparing by pouring belongs to capacity, which is not covered.
+    - The common mistake is to count the cubes that can be seen, or the squares on the faces, and so to measure the outside of the solid. The last example is there for that.
+    - The cubes are counted one by one or layer by layer as the learner likes. Counting by layers on purpose is the step of volume-of-a-box.
+  fr:
+    - Construit comme measuring-area-with-a-unit pour l'aire, avec un cube quelconque pour unité. Il n'y a pas de nœud séparé pour comparer deux volumes sans nombres. Des solides ne se posent pas l'un sur l'autre, et comparer en transvasant relève de la contenance, qui n'est pas traitée.
+    - L'erreur courante est de compter les cubes que l'on voit, ou les carrés sur les faces, et donc de mesurer l'extérieur du solide. Le dernier exemple est là pour cela.
+    - Les cubes sont comptés un par un ou couche par couche, au choix de l'élève. Compter par couches à dessein est le pas de volume-of-a-box.
+requires:
+  - boxes-and-cubes
