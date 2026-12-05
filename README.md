@@ -3,10 +3,10 @@
 A map of mathematical concepts, connected by "requires" edges: what a student
 needs to know before a concept can be introduced to them.
 
-It starts at counting and currently reaches first equations and formulas,
-through the four operations, fractions, decimals, negative numbers,
-proportionality and powers, with the shapes, areas and volumes that the numbers
-call for.
+It starts at counting and currently reaches equations, inequalities, formulas,
+factoring, square roots, and Pythagoras' theorem, through the four operations,
+fractions, decimals, negative numbers, proportionality, powers, and elementary
+geometry (angles, areas, volumes, lines, and parallelograms).
 
 The goal is to help students, with or without the help of an LLM, to:
 
@@ -42,25 +42,31 @@ a topic, `?view=milestones` for the milestones, both joined by `&`, and
 
 ## What "requires" means
 
-Each node carries a short introduction: its `description` and its `examples`.
+> **A requires B if a learner needs to be familiar with B before A can be introduced to them.**
 
-> **A requires B if the introduction of A cannot be read without B.**
-
-This is about familiarity, not about logical foundations. Students meet
+This is about pedagogical familiarity, not logical foundations. Students meet
 objects and procedures long before their rigorous definitions or proofs, so
-this graph differs from a formal dependency graph such as mathlib's.
+this graph differs from a formal dependency graph such as mathlib's. Each
+node's `description` and `examples` serve as that introduction: a learner who
+has the node's prerequisites should be able to read them without stumbling.
 
 Rules that follow from it:
 
 - **Introduce a concept the way a learner first meets it**, which is usually
   the way that needs the fewest prerequisites. The exponential function is
   introduced as extending repeated multiplication, not as a power series.
-- **Richer characterizations are separate nodes.** "The exponential equals its
-  power series" requires both the exponential and power series.
+- **Extensions and richer characterizations are separate nodes.** An idea
+  reappears in the graph whenever it extends to new objects or takes on a
+  deeper meaning: addition starts with whole numbers, then returns for
+  fractions, negative numbers, lengths, and later complex numbers, vectors,
+  functions, polynomials, or abelian groups. In the same way, "the exponential
+  equals its power series" requires both the exponential and power series.
 - **Rigor is a separate node too.** The ε–N definition of a limit requires the
   intuitive notion of a limit, not the other way round.
-- **Examples count.** If an example uses fractions, the node requires
-  fractions. Keep to the few examples needed to make the concept workable.
+- **Examples must stay within the prerequisites.** A learner should be able to
+  read every example using only what the node requires — so if an example uses
+  a concept the idea itself does not need, change the example rather than
+  adding an edge.
 - **A written method requires the facts its examples use as known.** When an
   example states `7 + 8 = 15` or `3 × 3 = 9` and moves on without working it
   out, the node requires the corresponding facts node.
@@ -79,9 +85,11 @@ Rules that follow from it:
 
 Each node holds one atomic idea. When in doubt, split: if a node can be
 divided into two things that can be learned, practiced or required
-separately, it should be two nodes. (Repetitive instances of the same idea,
-such as one node per power of ten, are not split.) These rules say where one
-node ends and the next begins.
+separately, it should be two nodes. Do not split purely mechanical repetitions
+of the same idea where nothing new is learned — for instance, ten thousands,
+hundred thousands, and millions stay together in `thousands-and-millions`
+instead of getting one node each. These rules say where one node ends and the
+next begins.
 
 - **Split two ideas that are learned at different times.** Counting a
   collection that is already there and taking five objects out of a box are
@@ -103,8 +111,14 @@ node ends and the next begins.
 - **A thin node is fine, an artificial edge is not.** `equals-sign` says
   little on its own, but without it writing subtractions would require
   writing additions, only to get the sign =.
-- **Say why in the notes.** When a node is cut in a way that is not obvious,
-  a note gives the reason.
+- **Say why in the notes.** When a boundary is a judgment call that could
+  reasonably have been drawn differently, a note explains the choice.
+
+## Contributing
+
+`main` is protected; every change goes through a pull request that passes
+`uv run graphibou validate` (and `uv run mypy` for Python changes). Work in
+small, focused batches so each node can be reviewed closely.
 
 ## Adding a node
 
@@ -204,7 +218,7 @@ Flags help someone find their way through the graph. A node can carry several.
   sequences do not carry it, since reciting them smoothly is already what
   those nodes are.
 
-Flags do not depend on any school programme: what is expected at the end of a
+Flags do not depend on any school program: what is expected at the end of a
 given year is a different question. Like topics and kinds, they never create a
 dependency.
 
@@ -216,16 +230,46 @@ only and declare them in `LANGUAGE_SPECIFIC` in `graphibou/validate.py`, with
 a comment giving the reason. In the other language the node is skipped, and
 whatever required it requires its prerequisites instead.
 
+### Style and conventions
+
+- **Languages**: ids, code, and docs are in English. `label`, `description`,
+  `examples`, `aliases`, and `notes` are in English and French; write natural
+  French rather than translating word for word. `examples` must match 1-for-1
+  across languages.
+- **Spelling & formatting**:
+  - American English with SI metric units (`meter`, `parentheses`, `percent`,
+    `recognize`, `factor`); put British spellings and terms in `aliases`.
+  - Decimals: `2.35` (EN) / `2,35` (FR). Percentages: `30%` (EN) / `30 %` (FR).
+    Large numbers: space separator (`45 300`).
+  - Unicode operators: `−` (U+2212), `×`, `÷`, `≤`, `≥`, `√`, `…`, `°` — never
+    ASCII `-` or `x` between numbers. Quote YAML list items containing `: `.
+- **Math & contexts**:
+  - `a × b` means *a* groups of *b* (number of times first).
+  - Idea nodes use no written signs, and no digits where words suffice; signs
+    belong in their `kind: notation` node.
+  - In algebra, use `n` until `several-letters`; afterwards, pick letters that
+    recall the quantity (they may differ between EN and FR, e.g. `l`/`w` vs
+    `L`/`l`).
+  - Avoid money contexts (currencies vary by country).
+- **Notes & sources**:
+  - Put learner misconceptions in `notes` (*"The common mistake is…"*), never
+    in `description` or `examples`.
+  - Refer to other nodes by their exact `id` in both languages (checked by the
+    validator).
+  - When a node could look like a `leap` and is left unflagged, explain why in
+    `notes` and name where the change is made (*"Not flagged as a leap…"*).
+  - History belongs only in `notes`, and every factual claim needs a `sources`
+    entry (`title` + `https://` `url`). No nodes about math history or culture.
+
 ## Tools
 
 The tools are a small Python package, `graphibou`, run with
 [uv](https://docs.astral.sh/uv/), which installs what is needed on the first
 run.
 
-Check the graph (fields, languages, kinds, topics, flags, sources, duplicate labels,
-examples that match across languages, operator typography, unknown references,
-cycles, redundant edges, disconnected components, the strategy rule, notes that name a
-node which does not exist, and written notation prerequisites):
+Check the graph (schema and bilingual parity, typography and notation
+prerequisites, graph structure — cycles, redundant edges, connectivity —
+strategy rules, and note references):
 
 ```
 uv run graphibou validate
@@ -245,8 +289,8 @@ uv run mypy
 ```
 
 On GitHub, every pull request and every push to `main` is validated and
-type-checked, and every
-push to `main` also publishes the viewer (`.github/workflows/pages.yml`).
+type-checked, and every push to `main` also publishes the viewer
+(`.github/workflows/pages.yml`).
 
 ## Layout
 
