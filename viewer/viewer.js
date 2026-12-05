@@ -425,18 +425,21 @@ function render() {
   );
 }
 
-// Selecting a node records it in the address (#node-id), so that a selection
+// The address of what is shown: ?topic=name for the topic, #node-id for the
+// selection. The focus is not part of it.
+const address = () => (topic ? "?topic=" + encodeURIComponent(topic) : "") + (selected ? "#" + selected : "");
+const addressNow = () => location.search + decodeURIComponent(location.hash);
+
+// Selecting a node records it in the address, with the topic, so that a view
 // can be shared as a link and the back button returns to the previous one.
 function select(id, record = true) {
   const previous = selected;
   selected = id;
-  if (record && decodeURIComponent(location.hash.slice(1)) !== (id ?? "")) {
-    history.pushState(null, "", id ? "#" + id : location.pathname + location.search);
-  }
   // A node that the focused drawing does not hold brings the whole graph back.
   if (focused && (!ids.includes(focused) || (id && !shown.includes(id)))) focused = null;
   // So does a node outside the topic, when the topic is what is drawn.
   if (topic && !focused && id && !inTopic(id)) topic = null;
+  if (record && addressNow() !== address()) history.pushState(null, "", location.pathname + address());
   // A new drawing is brought to a scale that fits, and centred on the node
   // that is selected or was just left.
   const redrawn = draw();
@@ -465,8 +468,14 @@ function showTopic(name) {
 }
 
 function selectFromAddress() {
+  const name = new URLSearchParams(location.search).get("topic");
+  const wanted = name && Object.hasOwn(TOPICS, name) ? name : null;
+  if (wanted !== topic) focused = null;
+  topic = wanted;
   const id = decodeURIComponent(location.hash.slice(1));
   select(ids.includes(id) ? id : null, false);
+  // An address that asks for what cannot be shown is put right.
+  if (addressNow() !== address()) history.replaceState(null, "", location.pathname + address());
 }
 
 // Search by label, alias or id in the current language, ignoring case and accents.
