@@ -286,10 +286,43 @@ def ancestors_of(graph: Graph) -> dict[str, set[str]]:
     return ancestors
 
 
+def check_connected(graph: Graph) -> list[str]:
+    """Return errors if the graph is split into more than one weakly connected component."""
+    neighbours: dict[str, set[str]] = {node_id: set(requires) for node_id, requires in graph.items()}
+    for node_id, requires in graph.items():
+        for req in requires:
+            neighbours[req].add(node_id)
+    seen: set[str] = set()
+    components: list[list[str]] = []
+    for start in sorted(graph):
+        if start in seen:
+            continue
+        comp: list[str] = []
+        stack = [start]
+        while stack:
+            node_id = stack.pop()
+            if node_id in seen:
+                continue
+            seen.add(node_id)
+            comp.append(node_id)
+            stack.extend(neighbours[node_id] - seen)
+        components.append(sorted(comp))
+    if len(components) <= 1:
+        return []
+    # Keep the largest component as the main graph and report the rest.
+    components.sort(key=lambda comp: (-len(comp), comp[0]))
+    return [
+        f"{comp[0]}: isolated node (requires nothing and is required by nothing)"
+        if len(comp) == 1
+        else f"disconnected component ({len(comp)} nodes): {', '.join(comp)}"
+        for comp in components[1:]
+    ]
+
+
 def check_graph(graph: Graph) -> tuple[dict[str, set[str]] | None, list[str]]:
     """Return ancestors (or None if broken/cyclic) and problems with the edges.
 
-    Checks unknown references, cycles, redundant edges, and isolated nodes.
+    Checks unknown references, cycles, redundant edges, and connectivity.
     """
     errors: list[str] = []
     for node_id, requires in graph.items():
@@ -311,11 +344,7 @@ def check_graph(graph: Graph) -> tuple[dict[str, set[str]] | None, list[str]]:
             via = [other for other in requires if other != req and req in ancestors[other]]
             if via:
                 errors.append(f"{node_id}: '{req}' is redundant, already required through '{via[0]}'")
-    required_by = {req for requires in graph.values() for req in requires}
-    for node_id, requires in graph.items():
-        if not requires and node_id not in required_by:
-            errors.append(f"{node_id}: isolated node (requires nothing and is required by nothing)")
-    return ancestors, errors
+    return ancestors, errors + check_connected(graph)
 
 
 def check_strategies(graph: Graph, nodes: Nodes) -> list[str]:

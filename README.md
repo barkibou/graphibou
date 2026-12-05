@@ -66,16 +66,22 @@ Rules that follow from it:
   out, the node requires the corresponding facts node.
 - **Notes do not count.** `notes` are editorial remarks and never create a
   dependency.
-- **List only direct prerequisites.** If A requires B and B requires C, A does
-  not list C.
+- **The graph is a connected DAG.** There are no cycles (a concept cannot
+  require itself, directly or indirectly), and all nodes form a single
+  component — new strands must connect naturally without artificial edges.
+- **List only direct prerequisites.** Requiring is transitive: if A requires B
+  and B requires C, A already requires C and does not list it.
 - **Everyday words create an edge only when they carry the idea.** "The next
   number is the one said right after it" relies on *after*, so it requires
   `before-and-after`. "Pointing at the apples, then answering" does not.
 
 ## Cutting nodes
 
-Each node holds one idea. These rules say where one node ends and the next
-begins.
+Each node holds one atomic idea. When in doubt, split: if a node can be
+divided into two things that can be learned, practiced or required
+separately, it should be two nodes. (Repetitive instances of the same idea,
+such as one node per power of ten, are not split.) These rules say where one
+node ends and the next begins.
 
 - **Split two ideas that are learned at different times.** Counting a
   collection that is already there and taking five objects out of a box are
@@ -218,7 +224,7 @@ run.
 
 Check the graph (fields, languages, kinds, topics, flags, sources, duplicate labels,
 examples that match across languages, operator typography, unknown references,
-cycles, redundant edges, isolated nodes, the strategy rule, notes that name a
+cycles, redundant edges, disconnected components, the strategy rule, notes that name a
 node which does not exist, and written notation prerequisites):
 
 ```
