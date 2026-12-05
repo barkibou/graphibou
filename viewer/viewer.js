@@ -14,8 +14,13 @@ const TEXT = {
     search: "Search a concept", noMatch: "No concept found",
     zoomOut: "Zoom out", zoomIn: "Zoom in", zoomFit: "Fit", zoomFull: "100%", zoomGroup: "Zoom",
     focus: "Focus", focusTitle: "Show only the selected concept, what it requires and what builds on it (or double-click a concept)",
-    focusLeave: "Back to the whole graph", focusLeaveToTopic: "Back to the topic",
+    focusLeave: "Back to the whole graph", focusLeaveToTopic: "Back to the topic", focusLeaveToMilestones: "Back to the milestones",
     topic: "Topic", allTopics: "All topics",
+    milestones: "Milestones", milestonesTitle: "Show only the milestones", milestonesLeave: "Show the other concepts again",
+    milestonesHint: (n) => `Showing the ${n} milestones. A link may pass through concepts that are not drawn.`,
+    topicMilestonesHint: (name, n) => n === 0 ? `The topic “${name}” has no milestone.`
+      : n === 1 ? `Showing the only milestone of the topic “${name}”.`
+      : `Showing the ${n} milestones of the topic “${name}”. A link may pass through concepts that are not drawn.`,
     topicHint: (name, n) => `Showing the ${n} concepts of the topic “${name}”. A link may pass through concepts of other topics, which are not drawn.`,
   },
   fr: {
@@ -31,8 +36,13 @@ const TEXT = {
     search: "Chercher une notion", noMatch: "Aucune notion trouvée",
     zoomOut: "Dézoomer", zoomIn: "Zoomer", zoomFit: "Tout voir", zoomFull: "100 %", zoomGroup: "Zoom",
     focus: "Vue ciblée", focusTitle: "N'afficher que la notion sélectionnée, ce qu'elle requiert et ce qui s'appuie dessus (ou double-cliquer sur une notion)",
-    focusLeave: "Revenir au graphe entier", focusLeaveToTopic: "Revenir au thème",
+    focusLeave: "Revenir au graphe entier", focusLeaveToTopic: "Revenir au thème", focusLeaveToMilestones: "Revenir aux étapes clés",
     topic: "Thème", allTopics: "Tous les thèmes",
+    milestones: "Étapes clés", milestonesTitle: "N'afficher que les étapes clés", milestonesLeave: "Afficher de nouveau les autres notions",
+    milestonesHint: (n) => `Affichage des ${n} étapes clés. Un lien peut passer par des notions qui ne sont pas dessinées.`,
+    topicMilestonesHint: (name, n) => n === 0 ? `Le thème « ${name} » n'a pas d'étape clé.`
+      : n === 1 ? `Affichage de la seule étape clé du thème « ${name} ».`
+      : `Affichage des ${n} étapes clés du thème « ${name} ». Un lien peut passer par des notions qui ne sont pas dessinées.`,
     topicHint: (name, n) => `Affichage des ${n} notions du thème « ${name} ». Un lien peut passer par des notions d'autres thèmes, qui ne sont pas dessinées.`,
   },
 };
@@ -46,9 +56,11 @@ let selected = null;
 // and what builds on it are then drawn. Only the Focus button and a double
 // click set it, so that selecting nodes never moves them.
 let focused = null;
-// The topic the drawing is limited to, if any. The focus, when there is one,
-// is drawn in its place, and leaving the focus comes back to the topic.
+// Two filters limit the drawing, and can be used together: a topic, and the
+// milestones alone. The focus, when there is one, is drawn in their place, and
+// leaving the focus comes back to them.
 let topic = null;
+let milestonesOnly = false;
 // The graph as seen in the current language (see buildView).
 let ids = [], requires = {}, requiredBy = {};
 // The part of it that is drawn (see shownGraph).
@@ -96,19 +108,23 @@ function buildView() {
   for (const id of ids) for (const req of requires[id]) requiredBy[req].push(id);
 }
 
-const inTopic = (id) => (NODES[id].topics ?? []).includes(topic);
+const inTopic = (id) => !topic || (NODES[id].topics ?? []).includes(topic);
+const isMilestone = (id) => (NODES[id].flags ?? []).includes("milestone");
+const filtered = () => topic !== null || milestonesOnly;
+// Whether the filters let a node through.
+const kept = (id) => inTopic(id) && (!milestonesOnly || isMilestone(id));
 
-// The nodes of the topic alone. A node is linked to the nearest nodes of the
-// topic that it needs, directly or through nodes of other topics: requiring is
-// transitive, so both are true links between the nodes that are drawn.
-function topicGraph() {
-  const list = ids.filter(inTopic), memo = {};
-  // The nearest nodes of the topic found by going up from a node.
+// The nodes that the filters keep, alone. A node is linked to the nearest kept
+// nodes that it needs, directly or through nodes that are not kept: requiring
+// is transitive, so both are true links between the nodes that are drawn.
+function filteredGraph() {
+  const list = ids.filter(kept), memo = {};
+  // The nearest kept nodes found by going up from a node.
   const nearest = (id) => {
     if (memo[id]) return memo[id];
     const out = new Set();
     for (const req of requires[id]) {
-      if (inTopic(req)) out.add(req);
+      if (kept(req)) out.add(req);
       else for (const passed of nearest(req)) out.add(passed);
     }
     return (memo[id] = out);
@@ -122,7 +138,7 @@ function topicGraph() {
 }
 
 // The nodes to draw, and for each the nodes it requires among them: the
-// focused node with everything before and after it, the nodes of a topic, or
+// focused node with everything before and after it, the nodes that the filters keep, or
 // the whole graph.
 function shownGraph() {
   if (focused) {
@@ -131,7 +147,7 @@ function shownGraph() {
     const links = Object.fromEntries(list.map((id) => [id, requires[id].filter((req) => family.has(req))]));
     return { list, links };
   }
-  if (topic) return topicGraph();
+  if (filtered()) return filteredGraph();
   return { list: ids, links: requires };
 }
 
@@ -141,6 +157,8 @@ function shownGraph() {
 // Rows are then ordered to reduce crossings, and nodes and waypoints are placed
 // as close as possible to the ones they are linked to.
 function layout(list, links) {
+  // Filters can leave nothing to draw.
+  if (!list.length) return { pos: {}, routes: {}, width: 0, height: 0 };
   const depth = {};
   const depthOf = (id) => {
     if (!(id in depth)) {
@@ -280,7 +298,7 @@ let drawn = null;
 // Draws the graph to show, and says whether it differs from the one in place.
 function draw() {
   const graph = shownGraph();
-  const key = lang + " " + (focused ?? "") + " " + (focused ? "" : topic ?? "");
+  const key = [lang, focused ?? "", focused ? "" : topic ?? "", !focused && milestonesOnly ? "milestones" : ""].join(" ");
   if (key === drawn) return false;
   drawn = key;
   shown = graph.list;
@@ -353,19 +371,24 @@ function render() {
   zoomOutButton.parentElement.setAttribute("aria-label", t.zoomGroup);
   showZoom();
   focusButton.textContent = t.focus;
-  focusButton.title = !focused ? t.focusTitle : topic ? t.focusLeaveToTopic : t.focusLeave;
+  focusButton.title = !focused ? t.focusTitle : topic ? t.focusLeaveToTopic : milestonesOnly ? t.focusLeaveToMilestones : t.focusLeave;
   focusButton.setAttribute("aria-pressed", focused !== null);
   focusButton.disabled = !focused && !selected;
   topicSelect.setAttribute("aria-label", t.topic);
   topicSelect.replaceChildren(
     el("option", { value: "", textContent: t.allTopics }),
     ...Object.keys(TOPICS).map((name) => {
-      const count = ids.filter((id) => (NODES[id].topics ?? []).includes(name)).length;
+      // The count is of what choosing the topic would draw.
+      const only = milestonesOnly && !focused;
+      const count = ids.filter((id) => (NODES[id].topics ?? []).includes(name) && (!only || isMilestone(id))).length;
       return el("option", { value: name, textContent: `${TOPICS[name][lang] ?? name} (${count})` });
     }),
   );
   topicSelect.value = topic ?? "";
   topicSelect.classList.toggle("on", topic !== null && !focused);
+  milestonesButton.textContent = t.milestones;
+  milestonesButton.title = milestonesOnly ? t.milestonesLeave : t.milestonesTitle;
+  milestonesButton.setAttribute("aria-pressed", milestonesOnly && !focused);
 
   const before = selected ? ancestors(selected) : new Set();
   const after = selected ? descendants(selected) : new Set();
@@ -383,7 +406,12 @@ function render() {
 
   panel.replaceChildren();
   if (!selected) {
-    if (topic && !focused) panel.append(el("p", { textContent: t.topicHint(TOPICS[topic][lang] ?? topic, shown.length), style: "margin-bottom: 12px" }));
+    if (filtered() && !focused) {
+      const name = topic && (TOPICS[topic][lang] ?? topic);
+      const hint = !milestonesOnly ? t.topicHint(name, shown.length)
+        : topic ? t.topicMilestonesHint(name, shown.length) : t.milestonesHint(shown.length);
+      panel.append(el("p", { textContent: hint, style: "margin-bottom: 12px" }));
+    }
     panel.append(el("p", { className: "empty", textContent: t.hint }));
     return;
   }
@@ -425,9 +453,13 @@ function render() {
   );
 }
 
-// The address of what is shown: ?topic=name for the topic, #node-id for the
+// The address of what is shown: ?topic=name for the topic, ?view=milestones
+// for the milestones alone (or both, joined by &), and #node-id for the
 // selection. The focus is not part of it.
-const address = () => (topic ? "?topic=" + encodeURIComponent(topic) : "") + (selected ? "#" + selected : "");
+function address() {
+  const asked = [topic ? "topic=" + encodeURIComponent(topic) : "", milestonesOnly ? "view=milestones" : ""].filter(Boolean);
+  return (asked.length ? "?" + asked.join("&") : "") + (selected ? "#" + selected : "");
+}
 const addressNow = () => location.search + decodeURIComponent(location.hash);
 
 // Selecting a node records it in the address, with the topic, so that a view
@@ -437,8 +469,10 @@ function select(id, record = true) {
   selected = id;
   // A node that the focused drawing does not hold brings the whole graph back.
   if (focused && (!ids.includes(focused) || (id && !shown.includes(id)))) focused = null;
-  // So does a node outside the topic, when the topic is what is drawn.
-  if (topic && !focused && id && !inTopic(id)) topic = null;
+  // A node that a filter does not keep removes that filter, when the filters
+  // are what is drawn.
+  if (!focused && id && !inTopic(id)) topic = null;
+  if (!focused && id && milestonesOnly && !isMilestone(id)) milestonesOnly = false;
   if (record && addressNow() !== address()) history.pushState(null, "", location.pathname + address());
   // A new drawing is brought to a scale that fits, and centred on the node
   // that is selected or was just left.
@@ -459,19 +493,23 @@ function focusOn(id) {
   select(id ?? selected, id !== null && id !== selected);
 }
 
-// Limits the drawing to a topic, or goes back to the whole graph (null). The
-// focus is left, and the selection stays if the topic holds it.
-function showTopic(name) {
+// Sets the filters: a topic or none (null), and the milestones alone or not.
+// The focus is left, and the selection stays if the filters keep it.
+function showFiltered(name, milestones) {
   topic = name;
+  milestonesOnly = milestones;
   focused = null;
-  select(selected && (!topic || inTopic(selected)) ? selected : null);
+  select(selected && kept(selected) ? selected : null);
 }
 
 function selectFromAddress() {
-  const name = new URLSearchParams(location.search).get("topic");
+  const asked = new URLSearchParams(location.search);
+  const name = asked.get("topic");
   const wanted = name && Object.hasOwn(TOPICS, name) ? name : null;
-  if (wanted !== topic) focused = null;
+  const milestones = asked.get("view") === "milestones";
+  if (wanted !== topic || milestones !== milestonesOnly) focused = null;
   topic = wanted;
+  milestonesOnly = milestones;
   const id = decodeURIComponent(location.hash.slice(1));
   select(ids.includes(id) ? id : null, false);
   // An address that asks for what cannot be shown is put right.
@@ -562,6 +600,7 @@ const zoomInButton = document.getElementById("zoom-in");
 const zoomFitButton = document.getElementById("zoom-fit");
 const focusButton = document.getElementById("focus");
 const topicSelect = document.getElementById("topic");
+const milestonesButton = document.getElementById("milestones");
 const ZOOM_MAX = 1, ZOOM_STEP = 1.25;
 let zoom = 1;
 // The scale the reader last chose. A drawing that does not fit at that scale,
@@ -580,6 +619,7 @@ function padding() {
 
 // The scale at which the whole graph fits in the window.
 function fitZoom() {
+  if (!size.width || !size.height) return ZOOM_MAX;
   const pad = padding();
   const roomX = scroller.clientWidth - pad.left - pad.right;
   const roomY = scroller.clientHeight - pad.top - pad.bottom;
@@ -632,16 +672,18 @@ document.querySelectorAll(".lang button").forEach((b) => b.addEventListener("cli
   select(selected && ids.includes(selected) ? selected : null);
 }));
 focusButton.addEventListener("click", () => focusOn(focused ? null : selected));
-topicSelect.addEventListener("change", () => showTopic(topicSelect.value || null));
+topicSelect.addEventListener("change", () => showFiltered(topicSelect.value || null, milestonesOnly));
+// While a focus is drawn the button is not pressed, and brings the milestones back.
+milestonesButton.addEventListener("click", () => showFiltered(topic, focused ? true : !milestonesOnly));
 document.getElementById("scroll").addEventListener("click", () => select(null));
 // A double click on the background leaves the focused drawing.
 document.getElementById("scroll").addEventListener("dblclick", () => { if (focused) focusOn(null); });
-// Escape clears the selection, then leaves the focused drawing, then the topic.
+// Escape clears the selection, then leaves the focused drawing, then the filters.
 document.addEventListener("keydown", (event) => {
   if (event.key !== "Escape") return;
   if (selected) select(null);
   else if (focused) focusOn(null);
-  else if (topic) showTopic(null);
+  else if (filtered()) showFiltered(null, false);
 });
 window.addEventListener("popstate", selectFromAddress);
 
