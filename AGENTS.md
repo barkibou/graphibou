@@ -13,9 +13,9 @@ agent workflow and code conventions.
   merge PRs or post on GitHub unless explicitly asked.
 - **Agree on a new topic first**: read *Scope* in `README.md`. A new topic
   (a new entry in `data/topics.yaml`), a new field or a new kind of node is a
-  question of scope, which
-  the maintainers settle. Ask the person directing you before writing it; if
-  they are not a maintainer, the question goes in a GitHub issue first.
+  question of scope, which the maintainers settle. Ask the person directing
+  you before writing it; if they are not a maintainer, the question goes in a
+  GitHub issue first.
 - **Flags are maintainers' calls**: apply the README rules, then list in your
   report every flag you set *and* every flag you considered and left off (with
   the reason) so a maintainer can reverse either easily.
