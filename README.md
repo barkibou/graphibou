@@ -64,15 +64,14 @@ Waiting for their own part of the graph:
 - **Money**, which belongs to economics.
 
 Until those parts exist, a measure has a node only when a number or a shape
-needs it, and examples avoid money, since currencies differ by country.
+needs it, and examples avoid money (see *Style and conventions*).
 
 Not nodes, whatever the field:
 
 - **History, culture and names.** Who found a result, where a sign comes from,
   what a seven-sided polygon is called: these are worth keeping, and they are
   kept in notes, never as nodes. A name has a node only when something else
-  needs the idea it names. A claim of fact from outside mathematics has a
-  source.
+  needs the idea it names.
 - **How to teach.** The graph says what must be known before a concept can be
   introduced, not which lesson or exercise to use.
 
@@ -297,8 +296,8 @@ whatever required it requires its prerequisites instead.
     validator).
   - When a node could look like a `leap` and is left unflagged, explain why in
     `notes` and name where the change is made (*"Not flagged as a leap…"*).
-  - History belongs only in `notes`, and every factual claim needs a `sources`
-    entry (`title` + `https://` `url`). No nodes about math history or culture.
+  - History belongs only in `notes` (see *Scope*), and every factual claim
+    needs a `sources` entry (`title` + `https://` `url`).
 
 ## Tools
 
