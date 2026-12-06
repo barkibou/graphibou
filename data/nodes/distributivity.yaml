@@ -28,11 +28,11 @@ examples:
   en:
     - A chocolate bar has four rows of seven squares. Cut down its length, it gives a piece with four rows of five squares and a piece with four rows of two. That is twenty squares and eight squares, so four times seven is twenty-eight.
     - Two times thirteen. Thirteen is ten and three. Two times ten is twenty and two times three is six, so two times thirteen is twenty-six.
-    - Six plates each hold four biscuits. Five of the plates hold twenty biscuits and the last plate holds four, so six times four is twenty-four.
+    - Six plates each hold four apples. Five of the plates hold twenty apples and the last plate holds four, so six times four is twenty-four.
   fr:
     - Une tablette de chocolat a quatre lignes de sept carrés. Coupée dans sa longueur, elle donne un morceau de quatre lignes de cinq carrés et un morceau de quatre lignes de deux. Cela fait vingt carrés et huit carrés, donc quatre fois sept font vingt-huit.
     - Deux fois treize. Treize, c'est dix et trois. Deux fois dix font vingt et deux fois trois font six, donc deux fois treize font vingt-six.
-    - Six assiettes contiennent chacune quatre biscuits. Cinq des assiettes contiennent vingt biscuits et la dernière en contient quatre, donc six fois quatre font vingt-quatre.
+    - Six assiettes contiennent chacune quatre pommes. Cinq des assiettes contiennent vingt pommes et la dernière en contient quatre, donc six fois quatre font vingt-quatre.
 notes:
   en:
     - This is the idea behind every written multiplication, where a number is split into its hundreds, tens and ones.

@@ -20,15 +20,15 @@ description:
     que l'un de ses deux nombres est zéro.
 examples:
   en:
-    - A single plate holds five biscuits, so one times five is five.
-    - Five plates each hold one biscuit, so five times one is five.
-    - Three empty plates hold no biscuit at all, so three times zero is zero.
-    - With no plate on the table there is no biscuit, so zero times four is zero.
+    - A single plate holds five apples, so one times five is five.
+    - Five plates each hold one apple, so five times one is five.
+    - Three empty plates hold no apple at all, so three times zero is zero.
+    - With no plate on the table there is no apple, so zero times four is zero.
   fr:
-    - Une seule assiette contient cinq biscuits, donc une fois cinq font cinq.
-    - Cinq assiettes contiennent chacune un biscuit, donc cinq fois un font cinq.
-    - Trois assiettes vides ne contiennent aucun biscuit, donc trois fois zéro font zéro.
-    - Sans aucune assiette sur la table il n'y a aucun biscuit, donc zéro fois quatre font zéro.
+    - Une seule assiette contient cinq pommes, donc une fois cinq font cinq.
+    - Cinq assiettes contiennent chacune une pomme, donc cinq fois un font cinq.
+    - Trois assiettes vides ne contiennent aucune pomme, donc trois fois zéro font zéro.
+    - Sans aucune assiette sur la table il n'y a aucune pomme, donc zéro fois quatre font zéro.
 notes:
   en:
     - Kept out of multiplication so that its boundary cases do not make the main node require zero.

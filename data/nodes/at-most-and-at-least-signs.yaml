@@ -31,13 +31,13 @@ examples:
   en:
     - 3 ≤ 5 is true, and 5 ≤ 5 is true as well. 6 ≤ 5 is false.
     - The solutions of n < 7 are the numbers below 7. Those of n ≤ 7 are the same numbers and 7 itself.
-    - A lift carries at most 8 people, and 3 are already in. If n more get in, then n + 3 ≤ 8. Five more can get in, since 5 + 3 = 8 and 8 ≤ 8.
+    - A boat carries at most 8 people, and 3 are already in. If n more get in, then n + 3 ≤ 8. Five more can get in, since 5 + 3 = 8 and 8 ≤ 8.
     - A game is for players who are at least 6 years old. A player aged n can play when n ≥ 6, so a player aged 6 can play.
     - n ≥ 4 says the same as 4 ≤ n.
   fr:
     - 3 ≤ 5 est vrai, et 5 ≤ 5 est vrai aussi. 6 ≤ 5 est faux.
     - Les solutions de n < 7 sont les nombres en dessous de 7. Celles de n ≤ 7 sont les mêmes nombres et 7 lui-même.
-    - Un ascenseur porte au plus 8 personnes, et 3 y sont déjà. Si n personnes de plus montent, alors n + 3 ≤ 8. Cinq personnes de plus peuvent monter, puisque 5 + 3 = 8 et 8 ≤ 8.
+    - Une barque porte au plus 8 personnes, et 3 y sont déjà. Si n personnes de plus montent, alors n + 3 ≤ 8. Cinq personnes de plus peuvent monter, puisque 5 + 3 = 8 et 8 ≤ 8.
     - Un jeu est destiné aux joueurs qui ont au moins 6 ans. Un joueur âgé de n ans peut jouer quand n ≥ 6, donc un joueur de 6 ans peut jouer.
     - n ≥ 4 dit la même chose que 4 ≤ n.
 notes:
