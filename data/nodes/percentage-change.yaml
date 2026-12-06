@@ -1,10 +1,11 @@
 label:
-  en: Rises and falls in per cent
+  en: Rises and falls in percent
   fr: Les hausses et les baisses en pourcentage
 aliases:
   en:
     - Percentage increase and decrease
     - Percentage change
+    - Rises and falls in per cent
   fr:
     - Augmentation et réduction en pourcentage
     - Pourcentage d'évolution
@@ -15,7 +16,7 @@ topics:
   - decimals
 description:
   en: >
-    A rise of so many per cent adds that percentage of a quantity to the
+    A rise of so many percent adds that percentage of a quantity to the
     quantity itself, and a fall takes it away. The percentage is always
     taken of the quantity before the change. A rise or a fall is also one
     multiplication. A rise of 20% leaves 120% of the quantity, which is a

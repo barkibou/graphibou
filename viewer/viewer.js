@@ -191,7 +191,7 @@ function layout(list, links) {
     }
   }
 
-  // Order each row by the average rank of its neighbours in the row above,
+  // Order each row by the average rank of its neighbors in the row above,
   // then below, and keep the ordering with the fewest crossings.
   const rank = () => rows.forEach((row) => row.forEach((it, i) => { it.rank = i; }));
   const crossings = () => {
@@ -224,7 +224,7 @@ function layout(list, links) {
   }
   best.forEach((row, r) => { rows[r] = row; });
 
-  // Horizontal positions (x is the centre of an item). `fit` moves the items
+  // Horizontal positions (x is the center of an item). `fit` moves the items
   // of a row as close as possible to where they want to be, without changing
   // their order or letting them overlap.
   const apart = (a, b) => (a.w + b.w) / 2 + (a.w || b.w ? GAP_X : GAP_EDGES);
@@ -474,7 +474,7 @@ function select(id, record = true) {
   if (!focused && id && !inTopic(id)) topic = null;
   if (!focused && id && milestonesOnly && !isMilestone(id)) milestonesOnly = false;
   if (record && addressNow() !== address()) history.pushState(null, "", location.pathname + address());
-  // A new drawing is brought to a scale that fits, and centred on the node
+  // A new drawing is brought to a scale that fits, and centered on the node
   // that is selected or was just left.
   const redrawn = draw();
   if (redrawn) setZoom(askedZoom, undefined, false);
@@ -636,7 +636,7 @@ function showZoom() {
 }
 
 // Changes the scale while keeping in place the point under `anchor` (a
-// position in the window), or the centre of the view when there is none.
+// position in the window), or the center of the view when there is none.
 // `chosen` says whether the reader asked for this scale.
 function setZoom(value, anchor, chosen = true) {
   const next = Math.min(ZOOM_MAX, Math.max(fitZoom(), value));

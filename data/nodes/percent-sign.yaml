@@ -13,8 +13,8 @@ topics:
   - fractions
 description:
   en: >
-    The sign % is read "per cent" and is written after a number. Thirty per
-    cent is written 30%. Since one per cent is one hundredth, 30% and
+    The sign % is read "percent" and is written after a number. Thirty
+    percent is written 30%. Since one percent is one hundredth, 30% and
     30/100 write the same number.
   fr: >
     Le signe % se lit « pour cent » et s'écrit après un nombre. Trente pour
@@ -22,7 +22,7 @@ description:
     écrivent le même nombre.
 examples:
   en:
-    - Reading 25% aloud as "twenty-five per cent".
+    - Reading 25% aloud as "twenty-five percent".
     - A label that says 100% cotton means that all of the cloth is cotton.
     - 7% and 7/100 are the same number, seven hundredths.
     - A screen shows that a battery is at 80%.

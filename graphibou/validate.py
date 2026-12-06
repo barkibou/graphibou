@@ -50,7 +50,7 @@ NOTATION_RULES: tuple[tuple[re.Pattern[str], str, str], ...] = (
     (re.compile(r"\b\d+/\d+\b"), "fraction-notation", "a written fraction"),
     (re.compile(r"\b\d+[.,]\d+\b"), "decimal-notation", "a decimal number"),
     (re.compile(r"%"), "percent-sign", "'%'"),
-    # Not after "m": cm² and m³ are names of units, learnt long before exponents.
+    # Not after "m": cm² and m³ are names of units, learned long before exponents.
     (re.compile(r"(?<!m)[⁰¹²³⁴-⁹]"), "exponent-notation", "an exponent"),
     (re.compile(r"√"), "square-root-sign", "'√'"),
     (re.compile(r"\d"), "digits", "written digits"),
@@ -288,10 +288,10 @@ def ancestors_of(graph: Graph) -> dict[str, set[str]]:
 
 def check_connected(graph: Graph) -> list[str]:
     """Return errors if the graph is split into more than one weakly connected component."""
-    neighbours: dict[str, set[str]] = {node_id: set(requires) for node_id, requires in graph.items()}
+    neighbors: dict[str, set[str]] = {node_id: set(requires) for node_id, requires in graph.items()}
     for node_id, requires in graph.items():
         for req in requires:
-            neighbours[req].add(node_id)
+            neighbors[req].add(node_id)
     seen: set[str] = set()
     components: list[list[str]] = []
     for start in sorted(graph):
@@ -305,7 +305,7 @@ def check_connected(graph: Graph) -> list[str]:
                 continue
             seen.add(node_id)
             comp.append(node_id)
-            stack.extend(neighbours[node_id] - seen)
+            stack.extend(neighbors[node_id] - seen)
         components.append(sorted(comp))
     if len(components) <= 1:
         return []
@@ -382,7 +382,7 @@ def check_note_references(nodes: Nodes) -> list[str]:
     A note refers to a node by its id, in every language alike. So a word
     written like an id that stands in the notes of all the languages of a
     node, and is not a node, is taken to be a reference that is out of date.
-    A reference misspelt in one language only is not found.
+    A reference misspelled in one language only is not found.
     """
     errors: list[str] = []
     for node_id, data in nodes.items():

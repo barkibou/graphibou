@@ -51,7 +51,7 @@ notes:
   en:
     - The common mistake is to read the exponent as a number to multiply by, and to find 6 for 2³.
     - American schools read 3⁴ as "three to the fourth power". French also says "trois exposant quatre".
-    - Powers take the first place in the order of operations, before the multiplications of multiplication-before-addition. To apply an exponent to a whole product or a sum, brackets are needed.
+    - Powers take the first place in the order of operations, before the multiplications of multiplication-before-addition. To apply an exponent to a whole product or a sum, parentheses are needed.
     - The exponents 1 and 0, and negative exponents, are not covered.
   fr:
     - L'erreur courante est de lire l'exposant comme un nombre par lequel multiplier, et de trouver 6 pour 2³.

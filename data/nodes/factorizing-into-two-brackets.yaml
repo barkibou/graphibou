@@ -1,8 +1,9 @@
 label:
-  en: Factorizing into two brackets
+  en: Factoring into two sets of parentheses
   fr: Factoriser en deux parenthèses
 aliases:
   en:
+    - Factorizing into two brackets
     - Factorising into two brackets
     - Factoring a quadratic
     - Sum and product
@@ -16,10 +17,10 @@ description:
   en: >
     Expanding (n + 2)(n + 3) gives n² + 5n + 6, where 5 is the sum of 2
     and 3 and 6 is their product. Going back from an expression of this
-    kind to two brackets is looking for two numbers from their sum and
-    their product. The pairs of numbers that give the product are tried
-    in turn until one gives the sum. When no pair does, the expression
-    cannot be written in this way with whole numbers.
+    kind to two sets of parentheses is looking for two numbers from their
+    sum and their product. The pairs of numbers that give the product are
+    tried in turn until one gives the sum. When no pair does, the
+    expression cannot be written in this way with whole numbers.
   fr: >
     Développer (n + 2)(n + 3) donne n² + 5n + 6, où 5 est la somme de 2
     et 3 et où 6 est leur produit. Revenir d'une expression de ce genre à
@@ -43,9 +44,9 @@ examples:
     - n² + 3n n'a pas de terme sans la lettre. Les deux termes sont des multiples de n, donc n² + 3n = n(n + 3).
 notes:
   en:
-    - Expanding follows a rule and always succeeds. Factorizing is a search, and it can fail.
+    - Expanding follows a rule and always succeeds. Factoring is a search, and it can fail.
     - Only expressions with sums are covered. With negative terms the two numbers can have different signs, which follows from expanding-with-negative-terms and is not shown. Nor are expressions that begin with a multiple of n², such as 2n² + 9n + 4.
-    - Not in the French lower secondary programme, which keeps to a common factor and to difference-of-two-squares.
+    - Not in the French lower secondary program, which keeps to a common factor and to difference-of-two-squares.
   fr:
     - Développer suit une règle et réussit toujours. Factoriser est une recherche, et elle peut échouer.
     - Seules les expressions formées de sommes sont traitées. Avec des termes négatifs, les deux nombres peuvent avoir des signes différents, ce qui découle de expanding-with-negative-terms et n'est pas montré. Les expressions qui commencent par un multiple de n², comme 2n² + 9n + 4, ne le sont pas non plus.

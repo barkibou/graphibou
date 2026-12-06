@@ -36,7 +36,7 @@ examples:
 notes:
   en:
     - This is the idea behind every written multiplication, where a number is split into its hundreds, tens and ones.
-    - It is also how a forgotten product of the tables is rebuilt from a neighbour, eight times seven being eight times five and eight times two.
+    - It is also how a forgotten product of the tables is rebuilt from a neighbor, eight times seven being eight times five and eight times two.
     - Either number can be split. Splitting the second one, the size of a group, cuts every group in two. Splitting the first one, the number of groups, sets some of the groups aside, as in the third example. Neither needs commutativity-of-multiplication.
   fr:
     - C'est l'idée derrière toute multiplication posée, où un nombre est décomposé en centaines, dizaines et unités.

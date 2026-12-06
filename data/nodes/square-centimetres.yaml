@@ -1,9 +1,9 @@
 label:
-  en: Square centimetres
+  en: Square centimeters
   fr: Les centimètres carrés
 aliases:
   en:
-    - Square centimeters
+    - Square centimetres
     - cm²
     - Standard unit of area
   fr:
@@ -16,7 +16,7 @@ description:
   en: >
     So that everyone measures areas with the same unit, the unit is a
     square whose side is 1 cm long. Its area is called one square
-    centimetre, written 1 cm². An area of 8 cm² is that of a shape covered
+    centimeter, written 1 cm². An area of 8 cm² is that of a shape covered
     by eight such squares.
   fr: >
     Pour que tout le monde mesure les aires avec la même unité, on prend
@@ -38,8 +38,8 @@ notes:
   en:
     - Marked as notation because the idea is already in measuring-area-with-a-unit. What is new is the agreed unit, its name and its writing.
     - The small 2 is read here as part of the name of the unit. It is an exponent, since a square of side 1 cm has an area of 1 cm × 1 cm, but exponent-notation comes much later and is not needed.
-    - A square centimetre is an amount of area, not a shape. The strip and the L of the last example both measure 5 cm² and neither is a square.
-    - Square metres, and changing the unit of an area, are not covered. A square metre is not a hundred square centimetres, which is a known trap.
+    - A square centimeter is an amount of area, not a shape. The strip and the L of the last example both measure 5 cm² and neither is a square.
+    - Square meters, and changing the unit of an area, are not covered. A square meter is not a hundred square centimeters, which is a known trap.
   fr:
     - Marqué comme notation parce que l'idée est déjà dans measuring-area-with-a-unit. Ce qui est nouveau est l'unité convenue, son nom et son écriture.
     - Le petit 2 se lit ici comme une partie du nom de l'unité. C'est un exposant, puisqu'un carré de 1 cm de côté a une aire de 1 cm × 1 cm, mais exponent-notation vient bien plus tard et n'est pas nécessaire.

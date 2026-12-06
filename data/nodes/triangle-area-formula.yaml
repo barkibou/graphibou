@@ -13,7 +13,7 @@ topics:
 description:
   en: >
     Writing b for the base of a triangle and h for its height, in the
-    same unit, its area is A = (b × h) ÷ 2. The brackets say that the
+    same unit, its area is A = (b × h) ÷ 2. The parentheses say that the
     product is found first and then halved.
   fr: >
     En notant b la base d'un triangle et h sa hauteur, dans la même

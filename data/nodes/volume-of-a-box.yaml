@@ -17,11 +17,11 @@ topics:
   - multiplication
 description:
   en: >
-    A box whose edges measure whole numbers of centimetres is filled by
+    A box whose edges measure whole numbers of centimeters is filled by
     cubes of 1 cm set out in layers. The bottom layer holds one cube on
-    each square centimetre of the bottom face, so as many cubes as the
-    area of that face. There are as many layers as centimetres in the
-    height. The volume in cubic centimetres is the area of the bottom
+    each square centimeter of the bottom face, so as many cubes as the
+    area of that face. There are as many layers as centimeters in the
+    height. The volume in cubic centimeters is the area of the bottom
     face multiplied by the height, which is the product of the three
     lengths.
   fr: >
@@ -51,7 +51,7 @@ notes:
     - Not flagged as a leap. The change, a product of lengths that is a quantity of another kind, is the one made in area-of-a-rectangle, and is not flagged twice on the same line.
     - Any of the three ways of grouping the factors is a way of slicing the same box into layers. This is the picture behind multiplying-several-numbers, where the grouping was shown not to matter.
     - The volume of a cube is why a third power is called a cube, as the area of a square is why a second power is called a square.
-    - Only whole numbers of centimetres are covered.
+    - Only whole numbers of centimeters are covered.
   fr:
     - Une étape clé parce qu'elle donne un sens au produit de trois nombres. Avec des groupes, trois facteurs sont des groupes de groupes, ce qui se représente mal et impose un ordre. Dans un pavé droit les trois longueurs jouent le même rôle, et n'importe quelle face peut être le fond.
     - Non marqué comme saut conceptuel. Le changement, un produit de longueurs qui est une grandeur d'une autre nature, est celui fait dans area-of-a-rectangle, et n'est pas marqué deux fois sur la même ligne.

@@ -1,8 +1,9 @@
 label:
-  en: Expanding a bracket that holds a letter
+  en: Expanding parentheses that hold a letter
   fr: Développer une expression avec une lettre
 aliases:
   en:
+    - Expanding parentheses
     - Expanding brackets
     - Multiplying out
   fr:
@@ -12,10 +13,10 @@ topics:
   - algebra
 description:
   en: >
-    A bracket that holds a letter cannot be worked out first, since the
-    letter has no value. The number in front of it is then multiplied by
-    each number of the bracket, as for a sum or a difference of numbers.
-    This gives an equal expression without brackets.
+    Parentheses that hold a letter cannot be worked out first, since the
+    letter has no value. The number in front of them is then multiplied by
+    each number inside the parentheses, as for a sum or a difference of
+    numbers. This gives an equal expression without parentheses.
   fr: >
     Une parenthèse qui contient une lettre ne peut pas être calculée en
     premier, puisque la lettre n'a pas de valeur. On multiplie alors le
@@ -35,9 +36,9 @@ examples:
     - 5(2n + 1) = 10n + 5, puisque cinq fois 2n font 10n.
 notes:
   en:
-    - With numbers the bracket could always be worked out first, and multiplying-a-sum was a second route. With a letter it is the only route, which is where the property becomes necessary.
+    - With numbers the parentheses could always be worked out first, and multiplying-a-sum was a second route. With a letter it is the only route, which is where the property becomes necessary.
     - The common mistake is to multiply only the first number and to write 3n + 2 for 3(n + 2).
-    - Brackets that follow a sign − are removed as in subtracting-a-sum and subtracting-a-difference. No example does it here.
+    - Parentheses that follow a sign − are removed as in subtracting-a-sum and subtracting-a-difference. No example does it here.
   fr:
     - Avec des nombres, la parenthèse pouvait toujours être calculée en premier, et multiplying-a-sum était un second chemin. Avec une lettre, c'est le seul chemin, et c'est là que la propriété devient nécessaire.
     - L'erreur courante est de ne multiplier que le premier nombre et d'écrire 3n + 2 pour 3(n + 2).

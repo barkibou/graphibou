@@ -1,10 +1,10 @@
 label:
-  en: Per cent
+  en: Percent
   fr: Pour cent
 aliases:
   en:
     - Percentages
-    - Percent
+    - Per cent
   fr:
     - Pourcentages
 topics:
@@ -12,10 +12,10 @@ topics:
   - fractions
 description:
   en: >
-    A percentage says how many there are for every hundred. Thirty per cent
+    A percentage says how many there are for every hundred. Thirty percent
     of a whole is thirty for each hundred it holds, whatever its size, so
-    the part is proportional to the whole. One per cent of a whole is one
-    hundredth of it, and a hundred per cent is all of it.
+    the part is proportional to the whole. One percent of a whole is one
+    hundredth of it, and a hundred percent is all of it.
   fr: >
     Un pourcentage dit combien il y en a pour chaque centaine. Trente pour
     cent d'un tout, c'est trente pour chaque centaine qu'il contient,
@@ -24,10 +24,10 @@ description:
     le tout entier.
 examples:
   en:
-    - In a school of one hundred pupils, thirty per cent come on foot. That is thirty pupils.
-    - In a school of two hundred pupils, thirty per cent is thirty for each hundred, sixty pupils. In a school of three hundred pupils it is ninety.
-    - A book has a hundred pages. Reading twenty per cent of it is reading twenty pages.
-    - A battery at a hundred per cent is full, and a battery at zero per cent is empty.
+    - In a school of one hundred pupils, thirty percent come on foot. That is thirty pupils.
+    - In a school of two hundred pupils, thirty percent is thirty for each hundred, sixty pupils. In a school of three hundred pupils it is ninety.
+    - A book has a hundred pages. Reading twenty percent of it is reading twenty pages.
+    - A battery at a hundred percent is full, and a battery at zero percent is empty.
   fr:
     - Dans une école de cent élèves, trente pour cent viennent à pied. Cela fait trente élèves.
     - Dans une école de deux cents élèves, trente pour cent, c'est trente pour chaque centaine, soixante élèves. Dans une école de trois cents élèves, cela fait quatre-vingt-dix.
@@ -37,7 +37,7 @@ notes:
   en:
     - Free of signs. The sign % is in percent-sign.
     - A percentage is a fraction with a fixed denominator, which makes shares of different wholes easy to compare. That use is in finding-a-percentage.
-    - Percentages above a hundred appear in percentage-as-a-multiplier. Rises and falls given in per cent are in percentage-change.
+    - Percentages above a hundred appear in percentage-as-a-multiplier. Rises and falls given in percent are in percentage-change.
   fr:
     - Sans signes. Le signe % se trouve dans percent-sign.
     - Un pourcentage est une fraction dont le dénominateur est fixé, ce qui rend faciles à comparer des parts de touts différents. Cet usage se trouve dans finding-a-percentage.

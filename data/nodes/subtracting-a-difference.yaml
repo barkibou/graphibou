@@ -3,6 +3,7 @@ label:
   fr: Soustraire une différence
 aliases:
   en:
+    - Removing parentheses that hold a subtraction
     - Removing brackets that hold a subtraction
     - Subtracting too much and giving back
   fr:
@@ -37,7 +38,7 @@ examples:
     - Pour trouver 15 − 9, on écrit neuf sous la forme 10 − 1. Alors 15 − (10 − 1) = 15 − 10 + 1, soit 5 + 1 = 6.
 notes:
   en:
-    - Together with subtracting-a-sum, this gives the rule for brackets that follow the sign −. When they are removed, every sign inside is turned into the other one.
+    - Together with subtracting-a-sum, this gives the rule for parentheses that follow the sign −. When they are removed, every sign inside is turned into the other one.
     - The last example is the written form of subtracting nine by subtracting ten and adding one.
   fr:
     - Avec subtracting-a-sum, cela donne la règle des parenthèses précédées du signe −. Quand on les supprime, chaque signe à l'intérieur est changé en l'autre.

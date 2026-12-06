@@ -33,7 +33,7 @@ examples:
     - 1000 × 2,35 = 2350.
 notes:
   en:
-    - This is what changing metres into centimetres does, 2.35 m being 235 cm.
+    - This is what changing meters into centimeters does, 2.35 m being 235 cm.
   fr:
     - C'est ce que fait le passage des mètres aux centimètres, 2,35 m valant 235 cm.
 requires:

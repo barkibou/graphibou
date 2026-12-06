@@ -20,11 +20,11 @@ topics:
   - expressions
 description:
   en: >
-    On a line without brackets that mixes the operations, the
+    On a line without parentheses that mixes the operations, the
     multiplications and divisions are done first, and the additions and
     subtractions after them. A product or a quotient inside a sum therefore
     counts as one number. When an addition or a subtraction has to be done
-    before a multiplication, brackets say so.
+    before a multiplication, parentheses say so.
   fr: >
     Sur une ligne sans parenthèses qui mêle les opérations, on effectue
     d'abord les multiplications et les divisions, et ensuite les additions
@@ -48,7 +48,7 @@ examples:
 notes:
   en:
     - Until here a line of signs was calculated in the order in which it is read. Now the order of calculating is no longer the order of writing, and nothing on the line shows it. A learner who has not made this change finds 20 for 2 + 3 × 4.
-    - A convention, but not an arbitrary one. Sums of products are the most common calculations, as in the bags of apples, and the rule lets them be written without brackets.
+    - A convention, but not an arbitrary one. Sums of products are the most common calculations, as in the bags of apples, and the rule lets them be written without parentheses.
     - The English mnemonics put the letters in a single file, which wrongly suggests that division comes before multiplication, or addition before subtraction. Operations of the same kind are done from left to right.
     - Many simple calculators work from left to right as the keys are pressed, and give 20 for 2 + 3 × 4.
   fr:

@@ -19,7 +19,7 @@ description:
     The square root of a number is written with the sign √ in front of
     it. So √49 = 7, read "the square root of 49 is 7". The sign undoes the
     exponent 2, so √49 = 7 says the same as 7² = 49. When the root is
-    taken of a whole calculation, the calculation is put in brackets and
+    taken of a whole calculation, the calculation is put in parentheses and
     worked out first.
   fr: >
     La racine carrée d'un nombre s'écrit avec le signe √ placé devant
@@ -42,7 +42,7 @@ examples:
     - √(5²) vaut √25 = 5. Élever au carré puis prendre la racine redonne le nombre.
 notes:
   en:
-    - In handwriting and in print the sign has a bar that runs over everything the root is taken of, and the bar does the work of the brackets. Brackets are written here since plain text has no bar.
+    - In handwriting and in print the sign has a bar that runs over everything the root is taken of, and the bar does the work of the parentheses. Parentheses are written here since plain text has no bar.
     - The common mistake is to take the root of each term of a sum, as in the third example. The root of a sum is not the sum of the roots.
     - A calculator has a key with this sign.
   fr:

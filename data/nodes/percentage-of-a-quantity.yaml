@@ -17,8 +17,8 @@ description:
   en: >
     Taking a percentage of a number is taking that many hundredths of it.
     With a common percentage, the fraction it stands for is taken. With
-    another one, the part that goes with each hundred, or with one per
-    cent, is found first.
+    another one, the part that goes with each hundred, or with one percent,
+    is found first.
   fr: >
     Prendre un pourcentage d'un nombre, c'est en prendre ce nombre de
     centièmes. Avec un pourcentage courant, on prend la fraction qu'il
@@ -30,7 +30,7 @@ examples:
     - 25% of 40 is a quarter of 40, which is 10.
     - 10% of 70 is a tenth of 70, which is 7. So 20% of 70 is twice as much, 14.
     - 30% of 200 is thirty for each hundred, so it is 60.
-    - A school has 300 pupils and 4% of them are away. One per cent of 300 is 3, so 4% is four times 3, which is 12 pupils.
+    - A school has 300 pupils and 4% of them are away. One percent of 300 is 3, so 4% is four times 3, which is 12 pupils.
   fr:
     - 50 % de 60, c'est la moitié de 60, soit 30.
     - 25 % de 40, c'est le quart de 40, soit 10.

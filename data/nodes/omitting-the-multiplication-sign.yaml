@@ -14,7 +14,7 @@ topics:
 description:
   en: >
     The sign × is left out between a number and a letter, and between a
-    number and a bracket. So 4 × n is written 4n, and 2 × (n + 1) is
+    number and parentheses. So 4 × n is written 4n, and 2 × (n + 1) is
     written 2(n + 1). The number is always written first. The sign is never
     left out between two numbers, where it would make another number.
   fr: >

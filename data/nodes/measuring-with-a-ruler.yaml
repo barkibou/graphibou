@@ -12,10 +12,10 @@ flags:
   - milestone
 description:
   en: >
-    A ruler is a number line whose unit is the centimetre, so the
-    centimetres no longer have to be laid end to end and counted. The mark
+    A ruler is a number line whose unit is the centimeter, so the
+    centimeters no longer have to be laid end to end and counted. The mark
     0 is placed at one end of the object, with the ruler along it. The
-    number on the mark at the other end is the length in centimetres.
+    number on the mark at the other end is the length in centimeters.
   fr: >
     Une règle est une droite graduée dont l'unité est le centimètre, de
     sorte qu'il n'y a plus besoin de reporter des centimètres bout à bout
@@ -25,8 +25,8 @@ description:
 examples:
   en:
     - A pencil is laid along a ruler with one end at 0. Its other end is at the mark 8, so the pencil is 8 cm long.
-    - A key reaches from 0 to the mark 5. It is 5 cm long, which is five centimetres laid end to end.
-    - On a ruler whose end is broken off, a nail goes from the mark 2 to the mark 7. Counting the centimetres between the two marks gives five, so the nail is 5 cm long and not 7 cm.
+    - A key reaches from 0 to the mark 5. It is 5 cm long, which is five centimeters laid end to end.
+    - On a ruler whose end is broken off, a nail goes from the mark 2 to the mark 7. Counting the centimeters between the two marks gives five, so the nail is 5 cm long and not 7 cm.
   fr:
     - Un crayon est posé le long d'une règle, un bout sur le 0. Son autre bout est sur le repère 8, donc le crayon mesure 8 cm.
     - Une clé va du 0 au repère 5. Elle mesure 5 cm, soit cinq centimètres mis bout à bout.
@@ -34,7 +34,7 @@ examples:
 notes:
   en:
     - Starting from the edge of the ruler or from the mark 1 is the usual mistake. The third example is there for it, since what is measured is the number of units between the two ends, not the number read at one end.
-    - Lengths fall on a whole number of centimetres here. The small marks between them are in millimetres.
+    - Lengths fall on a whole number of centimeters here. The small marks between them are in millimetres.
   fr:
     - Partir du bord de la règle ou du repère 1 est l'erreur habituelle. Le troisième exemple est là pour cela, puisque ce que l'on mesure est le nombre d'unités entre les deux bouts, et non le nombre lu à un bout.
     - Les longueurs tombent ici sur un nombre entier de centimètres. Les petits repères intermédiaires se trouvent dans millimetres.

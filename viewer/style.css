@@ -36,7 +36,7 @@ header h1 { font-size: 16px; margin: 0; }
 .legend .l-before::before { border-color: var(--before); background: var(--before-bg); }
 .legend .l-after::before { border-color: var(--after); background: var(--after-bg); }
 .legend .l-strategy::before { border-style: dashed; border-width: 1.5px; }
-/* The icon of each flag, drawn as an outline in the colour of the text around it. */
+/* The icon of each flag, drawn as an outline in the color of the text around it. */
 .flag-milestone, .l-milestone { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 21.5V3.5'/%3E%3Cpath d='M6 4.5h12l-3 4.25 3 4.25H6'/%3E%3C/svg%3E"); }
 .flag-leap, .l-leap { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9.2 15v-.6c0-1-.5-1.8-1.2-2.5a5.8 5.8 0 1 1 8 0c-.7.7-1.2 1.5-1.2 2.5v.6z'/%3E%3Cpath d='M9.6 18.3h4.8'/%3E%3Cpath d='M10.7 21.3h2.6'/%3E%3C/svg%3E"); }
 .flag-fluency, .l-fluency { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M13.5 2.5 5 13.5h6.5l-1 8 8.500-11H12.500z'/%3E%3C/svg%3E"); }
@@ -64,7 +64,7 @@ header h1 { font-size: 16px; margin: 0; }
 }
 .toggle:disabled { opacity: 0.4; cursor: default; }
 select.toggle { max-width: 220px; }
-/* The list that opens keeps the colours of the page, whatever the closed menu has. */
+/* The list that opens keeps the colors of the page, whatever the closed menu has. */
 select.toggle option { color: var(--text); background: var(--surface); }
 select.toggle.on { color: var(--selected-text); background: var(--selected); border-color: var(--selected); }
 .toggle[aria-pressed="true"] { background: var(--selected); color: var(--selected-text); border-color: var(--selected); }
@@ -106,8 +106,8 @@ main { flex: 1; display: flex; min-height: 0; }
 .node.after { border-color: var(--after); background: var(--after-bg); }
 .node.selected { background: var(--selected); color: var(--selected-text); border-color: var(--selected); }
 .node.dim { opacity: 0.35; }
-/* Flags are small badges on the corner of a node. They carry no colour, since
-   colour already says before, after and selected. */
+/* Flags are small badges on the corner of a node. They carry no color, since
+   color already says before, after and selected. */
 .badges { position: absolute; top: -11px; right: -9px; display: flex; gap: 3px; }
 .badge {
   display: grid; place-items: center; width: 23px; height: 23px; border-radius: 50%;

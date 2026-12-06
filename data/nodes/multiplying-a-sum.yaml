@@ -4,6 +4,7 @@ label:
 aliases:
   en:
     - Distributive law
+    - Expanding parentheses
     - Expanding brackets
   fr:
     - Distributivité de la multiplication sur l'addition
@@ -15,8 +16,8 @@ description:
   en: >
     Multiplying a sum by a number gives the same result as multiplying each
     number of the sum and adding the two products. With signs, 4 × (5 + 2)
-    and 4 × 5 + 4 × 2 are the same number. On one side the brackets say
-    that the whole sum is multiplied. On the other side no brackets are
+    and 4 × 5 + 4 × 2 are the same number. On one side the parentheses say
+    that the whole sum is multiplied. On the other side no parentheses are
     needed, since the products are worked out first. The same is true when
     the sum is written first.
   fr: >
@@ -40,9 +41,9 @@ examples:
     - (5 + 2) × 3 = 5 × 3 + 2 × 3. À gauche, 7 × 3 = 21. À droite, 15 + 6 = 21.
 notes:
   en:
-    - The idea is in distributivity, which is free of signs. This node is the writing of it, which needs both brackets and the rule of multiplying first.
+    - The idea is in distributivity, which is free of signs. This node is the writing of it, which needs both parentheses and the rule of multiplying first.
     - The common mistake is to multiply only the first number of the sum, and to write 4 × 5 + 2 for 4 × (5 + 2).
-    - Read from right to left, the same equality puts a shared number outside a bracket, 7 × 6 + 3 × 6 being (7 + 3) × 6. That use is in factoring-out, and multiplying a difference is in multiplying-a-difference.
+    - Read from right to left, the same equality puts a shared number outside parentheses, 7 × 6 + 3 × 6 being (7 + 3) × 6. That use is in factoring-out, and multiplying a difference is in multiplying-a-difference.
   fr:
     - L'idée se trouve dans distributivity, qui se passe des signes. Ce nœud en est l'écriture, qui demande à la fois les parenthèses et la règle de la multiplication en premier.
     - L'erreur courante est de ne multiplier que le premier nombre de la somme, et d'écrire 4 × 5 + 2 pour 4 × (5 + 2).
