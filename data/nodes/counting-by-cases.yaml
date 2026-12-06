@@ -1,0 +1,48 @@
+label:
+  en: Counting case by case
+  fr: Compter cas par cas
+aliases:
+  en:
+    - Addition principle
+    - Rule of sum
+    - One or the other
+  fr:
+    - Principe additif
+    - L'un ou l'autre
+topics:
+  - combinatorics
+  - addition
+description:
+  en: >
+    When the possibilities to be counted fall into cases that have nothing
+    in common, each case is counted on its own and the counts are added.
+    With well-chosen cases each list is short, where the whole list would
+    be long.
+  fr: >
+    Quand les possibilités que l'on compte se répartissent en cas qui
+    n'ont rien en commun, chaque cas est compté à part et on additionne
+    les nombres trouvés. Avec des cas bien choisis, chaque liste est
+    courte, là où la liste entière serait longue.
+examples:
+  en:
+    - Léa takes two fruits from an apple, a pear, a plum and a fig. Either the apple is one of the two, and the other is the pear, the plum or the fig, which makes three pairs. Or the apple is not taken, and the pairs are pear and plum, pear and fig, plum and fig, three more. Three plus three is six pairs.
+    - From one village to another there are two paths that go straight there. There is also one path from the first village to a lake, and three paths from the lake to the second village, which makes three ways by the lake. Two plus three is five ways in all.
+    - A flag has two stripes, each red, blue or green. Either the two stripes have the same color, which gives three flags. Or they have different colors, and the list is red blue, red green, blue red, blue green, green red, green blue, six flags. Three plus six is nine flags.
+  fr:
+    - Léa prend deux fruits parmi une pomme, une poire, une prune et une figue. Ou bien la pomme est l'un des deux, et l'autre est la poire, la prune ou la figue, ce qui fait trois paires. Ou bien la pomme n'est pas prise, et les paires sont poire et prune, poire et figue, prune et figue, trois de plus. Trois plus trois font six paires.
+    - D'un village à un autre il y a deux chemins directs. Il y a aussi un chemin du premier village à un lac, et trois chemins du lac au second village, ce qui fait trois façons de passer par le lac. Deux plus trois font cinq façons en tout.
+    - Un drapeau a deux bandes, chacune rouge, bleue ou verte. Ou bien les deux bandes ont la même couleur, ce qui donne trois drapeaux. Ou bien elles ont des couleurs différentes, et la liste est rouge bleu, rouge vert, bleu rouge, bleu vert, vert rouge, vert bleu, soit six drapeaux. Trois plus six font neuf drapeaux.
+notes:
+  en:
+    - The examples use no product, so that the node does not require counting-combinations. Each case is counted from a list, as in listing-all-possibilities.
+    - With counting-combinations this gives the two rules for counting. Numbers of choices are multiplied when one choice is made and then another, and added when the choice is one or the other. In counting-combinations adding is the common mistake, and here it is the right rule.
+    - Cases that share some possibilities are not covered. A possibility that is in two cases is counted twice, and the sum is too large.
+    - The common mistake is to choose cases that leave a possibility out or that count one twice, such as counting the pairs with the apple and then the pairs with the pear.
+  fr:
+    - Les exemples n'emploient aucun produit, pour que le nœud ne requière pas counting-combinations. Chaque cas est compté à partir d'une liste, comme dans listing-all-possibilities.
+    - Avec counting-combinations, on a les deux règles pour compter. Les nombres de choix se multiplient quand on fait un choix puis un autre, et s'additionnent quand on choisit l'un ou l'autre. Dans counting-combinations, additionner est l'erreur courante, et ici c'est la bonne règle.
+    - Les cas qui ont des possibilités en commun ne sont pas traités. Une possibilité qui est dans deux cas est comptée deux fois, et la somme est trop grande.
+    - L'erreur courante est de choisir des cas qui oublient une possibilité ou qui en comptent une deux fois, par exemple en comptant les paires avec la pomme puis les paires avec la poire.
+requires:
+  - listing-all-possibilities
+  - addition

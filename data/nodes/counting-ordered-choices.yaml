@@ -1,0 +1,57 @@
+label:
+  en: Counting choices where order matters
+  fr: Compter des choix où l'ordre compte
+aliases:
+  en:
+    - Arrangements
+    - Permutations
+    - Putting things in order
+  fr:
+    - Arrangements
+    - Permutations
+    - Ranger dans un ordre
+topics:
+  - combinatorics
+  - multiplication
+description:
+  en: >
+    When several things are chosen one after the other from the same set,
+    and a thing already chosen cannot be chosen again, each choice has one
+    thing fewer to choose from than the choice before. The number of ways
+    is found as for any choices in a row, with numbers that go down by one
+    each time. Order matters: the same things chosen in another order are
+    another way.
+  fr: >
+    Quand plusieurs choses sont choisies l'une après l'autre dans un même
+    ensemble, et qu'une chose déjà choisie ne peut plus l'être, chaque
+    choix dispose d'une chose de moins que le choix d'avant. Le nombre de
+    façons se trouve comme pour tous les choix successifs, avec des nombres
+    qui diminuent de un à chaque fois. L'ordre compte, et les mêmes choses
+    choisies dans un autre ordre forment une autre façon.
+examples:
+  en:
+    - Five children run a race. Any of the five can come first, and then any of the four others can come second. Five times four is twenty, so the first two places can be taken in twenty ways.
+    - In a table with a row for the child who comes first and a column for the child who comes second, each of the five rows has only four boxes that can be used, since no child comes both first and second.
+    - Three books are put in a row. There are three choices for the first book, then two for the second. Three times two is six ways to choose the first two books, and only one book is left for the third place, so the books can be put in six orders.
+    - With a red book, a blue one and a green one, the six orders are red blue green, red green blue, blue red green, blue green red, green red blue and green blue red.
+  fr:
+    - Cinq enfants font une course. N'importe lequel des cinq peut arriver premier, puis n'importe lequel des quatre autres peut arriver deuxième. Cinq fois quatre font vingt, donc les deux premières places peuvent être prises de vingt façons.
+    - Dans un tableau avec une ligne pour l'enfant qui arrive premier et une colonne pour celui qui arrive deuxième, chacune des cinq lignes n'a que quatre cases utilisables, puisqu'aucun enfant n'arrive à la fois premier et deuxième.
+    - Trois livres sont rangés côte à côte. Il y a trois choix pour le premier livre, puis deux pour le deuxième. Trois fois deux font six façons de choisir les deux premiers livres, et il ne reste qu'un livre pour la troisième place, donc les livres peuvent être rangés dans six ordres.
+    - Avec un livre rouge, un bleu et un vert, les six ordres sont rouge bleu vert, rouge vert bleu, bleu rouge vert, bleu vert rouge, vert rouge bleu et vert bleu rouge.
+notes:
+  en:
+    - Choosing some things in order and putting a whole set in order are one idea, the second being the first carried on down to one. They are called arrangements and permutations. The product of all the numbers from a number down to one is its factorial, a name and a sign that are not covered.
+    - The node requires ordinal-numbers because the place of a thing in the line is what is counted. Two orders of the same books differ only by which book is first, second and third. In counting-several-choices the same words only say in which sequence the choices are made, and no such edge is needed.
+    - When a thing can be chosen again, the count is the one of counting-several-choices, with the same number at every step.
+    - The common mistake is to let a child be chosen twice, and to answer five times five for the race.
+    - Choices where order does not matter are in counting-unordered-pairs.
+  fr:
+    - Choisir quelques choses dans un ordre et ranger tout un ensemble sont une seule idée, la seconde étant la première poursuivie jusqu'à un. On les appelle arrangements et permutations. Le produit de tous les nombres depuis un nombre jusqu'à un est sa factorielle, un nom et un signe qui ne sont pas traités.
+    - Le nœud requiert ordinal-numbers parce que le rang d'une chose dans la file est ce que l'on compte. Deux ordres des mêmes livres ne diffèrent que par le livre qui est premier, deuxième et troisième. Dans counting-several-choices, les mêmes mots disent seulement à quelle étape se fait chaque choix, et aucune arête de ce genre n'est nécessaire.
+    - Quand une chose peut être choisie de nouveau, le compte est celui de counting-several-choices, avec le même nombre à chaque étape.
+    - L'erreur courante est de laisser un enfant être choisi deux fois, et de répondre cinq fois cinq pour la course.
+    - Les choix où l'ordre ne compte pas sont dans counting-unordered-pairs.
+requires:
+  - counting-several-choices
+  - ordinal-numbers

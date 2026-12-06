@@ -58,3 +58,6 @@ algebra:
 geometry:
   en: Shapes
   fr: Les figures
+combinatorics:
+  en: Counting possibilities
+  fr: Compter des possibilités
