@@ -33,11 +33,11 @@ examples:
     - Un triangle rectangle dessiné avec son plus long côté en bas reste un triangle rectangle. L'angle droit est alors en haut.
 notes:
   en:
-    - Here because the area of a triangle is reached through it. The other kinds of triangle, with two or three equal sides, are vocabulary and are left out.
+    - Here because the area of a triangle is reached through it. Other kinds of triangle have names, which no node needs. A triangle with two equal sides is isosceles, and one with three equal sides is equilateral.
     - The longest side has a name, the hypotenuse, which is given in pythagorean-theorem.
     - Learners look for the right angle at the bottom left, where drawings usually put it. The last example is there for that.
   fr:
-    - Présent parce que l'aire d'un triangle passe par lui. Les autres sortes de triangles, à deux ou trois côtés égaux, sont du vocabulaire et sont laissées de côté.
+    - Présent parce que l'aire d'un triangle passe par lui. D'autres sortes de triangles ont des noms, dont aucun nœud n'a besoin. Un triangle qui a deux côtés égaux est isocèle, et un triangle qui a trois côtés égaux est équilatéral.
     - Le plus long côté a un nom, l'hypoténuse, qui est donné dans pythagorean-theorem.
     - Les élèves cherchent l'angle droit en bas à gauche, là où les dessins le placent d'habitude. Le dernier exemple est là pour cela.
 requires:
