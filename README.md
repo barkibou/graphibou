@@ -40,6 +40,42 @@ The address records the view, so that it can be shared: `?topic=fractions` for
 a topic, `?view=milestones` for the milestones, both joined by `&`, and
 `#equal-fractions` for the selected concept. The focus is not recorded.
 
+## Scope
+
+The graph starts with mathematics, as it is learned, from counting upwards.
+Other fields that rest on it, such as physics, may follow, and nothing below
+says they never will.
+
+- **Ideas, not a school program.** A node is there because something else
+  needs it, or because it is a goal in itself. Whether a country teaches it,
+  and in which year, does not decide. A note may say where a node falls
+  outside a given program.
+- **Depth before breadth.** Numbers are the spine: counting, the
+  operations, fractions, decimals, negative numbers, letters, equations. A gap
+  there blocks everything above it, so it is filled first. A topic to the
+  side is opened when the spine calls for it: geometry was, when the number
+  line needed length and the product needed area and volume to have a
+  meaning. Shapes, angles and Pythagoras' theorem followed for their own
+  sake.
+
+Waiting for their own part of the graph:
+
+- **Mass, time and other physical measures**, which belong to physics.
+- **Money**, which belongs to economics.
+
+Until those parts exist, a measure has a node only when a number or a shape
+needs it, and examples avoid money, since currencies differ by country.
+
+Not nodes, whatever the field:
+
+- **History, culture and names.** Who found a result, where a sign comes from,
+  what a seven-sided polygon is called: these are worth keeping, and they are
+  kept in notes, never as nodes. A name has a node only when something else
+  needs the idea it names. A claim of fact from outside mathematics has a
+  source.
+- **How to teach.** The graph says what must be known before a concept can be
+  introduced, not which lesson or exercise to use.
+
 ## What "requires" means
 
 > **A requires B if a learner needs to be familiar with B before A can be introduced to them.**
