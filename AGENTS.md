@@ -33,7 +33,10 @@ agent workflow and code conventions.
 
 Work in small batches on one subject, so that every node can be read closely
 and the batch accepted or changed as a whole. In practice that has meant
-about five nodes; a restructuring may touch more files.
+about five nodes; a restructuring may touch more files. Before writing,
+run `uv run graphibou list --aliases` (or `--topic <id>`) to see what already
+exists and under which names, and `grep -rn "not covered" data/nodes` for the
+gaps that notes name.
 
 A new topic whose first nodes require nothing is the exception to small
 batches. Build it on its own branch, one reviewed batch at a time, and merge
@@ -49,19 +52,24 @@ report.
    rather than bundle (see *Cutting nodes* in `README.md`). If the validator
    asks for a prerequisite edge because of a single example, first ask whether
    the example should change instead.
-3. **Update `NOTATION_RULES`** in `graphibou/validate.py` if the batch adds a
+3. **Check the ideas used in words.** The validator only sees written signs.
+   For each idea a `description` or an example relies on without a sign (a
+   half, a right angle, a perimeter), check that it is available to the node:
+   `uv run graphibou requires <node> <idea> [<idea> ...]`. A "no" means an
+   edge is missing or the example should change.
+4. **Update `NOTATION_RULES`** in `graphibou/validate.py` if the batch adds a
    new `kind: notation` symbol that should be enforced across the graph.
-4. **Fix stale notes** in existing nodes (search for *"not covered"*, *"left
+5. **Fix stale notes** in existing nodes (search for *"not covered"*, *"left
    to"*, *"does not have"*, etc.) and update them in both languages.
-5. **Run all checks** until clean:
+6. **Run all checks** until clean:
    ```
    uv run graphibou validate
    uv run mypy
    ```
-6. **Report**: a table of new nodes (`id`, `requires`, `kind`/`flags`), any
+7. **Report**: a table of new nodes (`id`, `requires`, `kind`/`flags`), any
    borderline calls a maintainer may want to revisit, and a commit message
    (including `Model: <model id>`).
-7. **Commit on the branch**, then push it and open the pull request when
+8. **Commit on the branch**, then push it and open the pull request when
    asked, filling in the template.
 
 ## Reviewing a batch

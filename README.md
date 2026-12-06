@@ -313,6 +313,37 @@ strategy rules, and note references):
 uv run graphibou validate
 ```
 
+List the nodes, one per line, to see what exists before adding to it. Each
+line gives the depth of the node (the longest chain of prerequisites below
+it), its id, its labels, its kind and flags, and `end` when nothing requires
+it yet. `--aliases` adds the other names, which is where a node that already
+exists under another word is found:
+
+```
+uv run graphibou list
+uv run graphibou list --topic geometry --aliases
+```
+
+A note uses the words "not covered" for a gap that could be filled, and other
+words for what is left out on purpose. So a search lists the gaps that the
+notes name:
+
+```
+grep -rn "not covered" data/nodes
+```
+
+Check that the ideas a node relies on are available to it. The validator
+finds a missing prerequisite only when it shows as a written sign, such as ×
+or a decimal point. For an idea used in words, such as a half or a right
+angle, write the node, then ask whether it already has the idea below it:
+
+```
+uv run graphibou requires area-of-a-triangle halves right-angles parallel-lines
+```
+
+Each answer is yes, with the chain of nodes that leads there, or no, in which
+case the node needs an edge or a different example.
+
 Build the viewer, a single HTML page described in "Browsing the graph" above:
 
 ```
