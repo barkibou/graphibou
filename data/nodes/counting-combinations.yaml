@@ -12,6 +12,7 @@ flags:
   - leap
 topics:
   - multiplication
+  - combinatorics
 description:
   en: >
     When one thing is chosen from a first set and one from a second set,
@@ -41,14 +42,17 @@ examples:
 notes:
   en:
     - What changes is what the product counts. In equal groups the product is a number of the things that are in the groups. Here it counts outfits, and an outfit is neither a shirt nor a jacket. There are twelve of them and only seven pieces of clothing. The two numbers also play the same role, as the two sides of a rectangle do.
+    - That a way of choosing can be counted at all comes from listing-all-possibilities, where the pairs are found by listing. The table arranges that list, and what is new here is the product.
     - This is the same change as in area-of-a-rectangle, met without geometry and with things that can be counted. It is flagged on both, since they are on separate paths.
     - The common mistake is to add, and to answer seven. The second example brings the learner back to groups, which is the way in.
-    - Three or more choices in a row, and choices from the same set where order matters, are not covered.
+    - Three or more choices in a row are in counting-several-choices, and choices from the same set where order matters in counting-ordered-choices.
   fr:
     - Ce qui change est ce que compte le produit. Dans des groupes égaux, le produit est un nombre de choses qui sont dans les groupes. Ici il compte des tenues, et une tenue n'est ni une chemise ni une veste. Il y en a douze et seulement sept vêtements. Les deux nombres jouent aussi le même rôle, comme les deux côtés d'un rectangle.
+    - Qu'une façon de choisir puisse se compter vient de listing-all-possibilities, où les couples sont trouvés par une liste. Le tableau range cette liste, et ce qui est nouveau ici est le produit.
     - C'est le même changement que dans area-of-a-rectangle, rencontré sans géométrie et avec des choses que l'on peut compter. Il est marqué sur les deux, puisqu'ils sont sur des chemins séparés.
     - L'erreur courante est d'additionner, et de répondre sept. Le deuxième exemple ramène l'élève aux groupes, qui sont la porte d'entrée.
-    - Trois choix successifs ou plus, et les choix dans un même ensemble où l'ordre compte, ne sont pas traités.
+    - Trois choix successifs ou plus sont dans counting-several-choices, et les choix dans un même ensemble où l'ordre compte dans counting-ordered-choices.
 requires:
   - multiplication
   - arrays
+  - listing-all-possibilities

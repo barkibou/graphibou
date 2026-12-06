@@ -1,0 +1,62 @@
+label:
+  en: Counting several choices in a row
+  fr: Compter plusieurs choix successifs
+aliases:
+  en:
+    - Tree diagram
+    - Multiplication principle
+    - Rule of product
+  fr:
+    - Arbre de choix
+    - Principe multiplicatif
+flags:
+  - milestone
+topics:
+  - combinatorics
+  - multiplication
+description:
+  en: >
+    When three or more choices are made one after the other, the count is
+    built one choice at a time. The first two choices give a number of
+    pairs, as in a table. Each of these pairs can then go with every thing
+    of the third set, so the number of pairs is multiplied by the number of
+    things in the third set, and so on for each further choice. The choices
+    can be drawn as a tree, with a branch for each first choice, then from
+    the end of each branch a branch for each second choice, and so on. Each
+    path from the start to an end of the tree is one way of choosing.
+  fr: >
+    Quand trois choix ou plus se font l'un après l'autre, on compte un
+    choix à la fois. Les deux premiers choix donnent un nombre de couples,
+    comme dans un tableau. Chacun de ces couples peut ensuite aller avec
+    chaque chose du troisième ensemble, donc le nombre de couples est
+    multiplié par le nombre de choses du troisième ensemble, et ainsi de
+    suite pour chaque choix de plus. Les choix se dessinent en arbre, avec
+    une branche pour chaque premier choix, puis, au bout de chaque branche,
+    une branche pour chaque deuxième choix, et ainsi de suite. Chaque
+    chemin du départ jusqu'à un bout de l'arbre est une façon de choisir.
+examples:
+  en:
+    - A meal is one of two soups, one of three dishes and one of two fruits. Two times three is six ways to choose a soup and a dish. Each of the six goes with each of the two fruits, and six times two is twelve, so there are twelve meals.
+    - Drawn as a tree, the meals have two branches for the soups, three branches from each soup for the dishes, and two branches from each dish for the fruits. The tree ends in twelve branches, one for each meal.
+    - A quiz has three questions, each answered by yes or by no. There are two times two, which is four, ways to answer the first two questions, and four times two, which is eight, ways to answer all three.
+  fr:
+    - Un repas se compose d'une soupe parmi deux, d'un plat parmi trois et d'un fruit parmi deux. Deux fois trois font six façons de choisir une soupe et un plat. Chacune des six va avec chacun des deux fruits, et six fois deux font douze, donc il y a douze repas.
+    - Dessinés en arbre, les repas ont deux branches pour les soupes, trois branches partant de chaque soupe pour les plats, et deux branches partant de chaque plat pour les fruits. L'arbre se termine par douze branches, une pour chaque repas.
+    - Un questionnaire a trois questions, auxquelles on répond par oui ou par non. Il y a deux fois deux, soit quatre, façons de répondre aux deux premières questions, et quatre fois deux, soit huit, façons de répondre aux trois.
+notes:
+  en:
+    - The step is to take a pair already chosen as one thing, and to apply counting-combinations again. The count is done two numbers at a time and in words, so the node does not require multiplying-several-numbers, where such a product is written on one line.
+    - The milestone is here and not on counting-combinations, since the rule is complete once it holds for any number of choices.
+    - A table has room for two choices only, which is why the tree comes in here.
+    - The third example chooses three times from the same two answers. The order counts there, and an answer can come again. Choices from one set where nothing can be chosen twice are in counting-ordered-choices.
+    - The common mistake is to count the things and not the paths, and to answer seven for the meals.
+    - Not flagged as a leap. The product already counts pairs and not things in counting-combinations, where the change is made.
+  fr:
+    - Le pas consiste à prendre un couple déjà choisi comme une seule chose, et à appliquer de nouveau counting-combinations. Le compte se fait deux nombres à la fois et en mots, donc le nœud ne requiert pas multiplying-several-numbers, où un tel produit s'écrit sur une ligne.
+    - L'étape clé est ici et non sur counting-combinations, puisque la règle est complète une fois qu'elle vaut pour un nombre quelconque de choix.
+    - Un tableau n'a de place que pour deux choix, c'est pourquoi l'arbre apparaît ici.
+    - Le troisième exemple choisit trois fois parmi les deux mêmes réponses. L'ordre y compte, et une réponse peut revenir. Les choix dans un même ensemble où rien ne peut être choisi deux fois sont dans counting-ordered-choices.
+    - L'erreur courante est de compter les choses et non les chemins, et de répondre sept pour les repas.
+    - Non marqué comme un saut. Le produit compte déjà des couples et non des choses dans counting-combinations, où le changement se fait.
+requires:
+  - counting-combinations
