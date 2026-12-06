@@ -44,7 +44,6 @@ notes:
     - American schools often read −3 as "negative three" and keep "minus" for subtraction.
   fr:
     - Qu'un même signe ait deux rôles est une source connue de difficultés. Dans −3 il appartient au nombre, dans 5 − 3 il est une opération. Certains manuels écrivent le premier plus haut ou plus court pour les distinguer.
-    - Les écoles américaines lisent souvent −3 « negative three » et gardent « minus » pour la soustraction.
 requires:
   - negative-numbers
   - subtraction-notation
