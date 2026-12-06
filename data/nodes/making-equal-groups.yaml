@@ -23,13 +23,13 @@ description:
     objet, et parfois il en reste quelques-uns.
 examples:
   en:
-    - Eight biscuits put into bags of two fill four bags, with none left over.
+    - Eight apples put into bags of two fill four bags, with none left over.
     - Ten children line up in rows of five, which makes two rows.
-    - Seven biscuits put into bags of three fill two bags, with one biscuit left over.
+    - Seven apples put into bags of three fill two bags, with one apple left over.
   fr:
-    - Huit biscuits rangés par sachets de deux remplissent quatre sachets, sans qu'il en reste.
+    - Huit pommes rangées par sachets de deux remplissent quatre sachets, sans qu'il en reste.
     - Dix enfants se rangent par lignes de cinq, ce qui fait deux lignes.
-    - Sept biscuits rangés par sachets de trois remplissent deux sachets, et il reste un biscuit.
+    - Sept pommes rangées par sachets de trois remplissent deux sachets, et il reste une pomme.
 notes:
   en:
     - The counterpart of equal-sharing. There the number of shares is known and the size of a share is sought. Here the size of a group is known and the number of groups is sought. A learner meets them as two different situations, and division is the node that brings them together.

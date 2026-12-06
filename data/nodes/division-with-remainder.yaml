@@ -26,13 +26,13 @@ description:
     de plus, ou un paquet de plus.
 examples:
   en:
-    - Fourteen biscuits are shared among three children. Each gets four and two biscuits are left over, so fourteen divided by three is four, remainder two.
+    - Fourteen apples are shared among three children. Each gets four and two apples are left over, so fourteen divided by three is four, remainder two.
     - Eleven eggs are put into boxes of four. Two boxes are filled and three eggs are left over, so eleven divided by four is two, remainder three.
-    - Sharing fourteen biscuits among three children by giving three to each leaves five. That is enough for another round, so the sharing is not finished.
+    - Sharing fourteen apples among three children by giving three to each leaves five. That is enough for another round, so the sharing is not finished.
   fr:
-    - Quatorze biscuits sont partagés entre trois enfants. Chacun en reçoit quatre et il reste deux biscuits, donc quatorze divisé par trois font quatre, reste deux.
+    - Quatorze pommes sont partagées entre trois enfants. Chacun en reçoit quatre et il reste deux pommes, donc quatorze divisé par trois font quatre, reste deux.
     - Onze œufs sont rangés par boîtes de quatre. Deux boîtes sont remplies et il reste trois œufs, donc onze divisé par quatre font deux, reste trois.
-    - Partager quatorze biscuits entre trois enfants en en donnant trois à chacun en laisse cinq. C'est assez pour un tour de plus, donc le partage n'est pas terminé.
+    - Partager quatorze pommes entre trois enfants en en donnant trois à chacun en laisse cinq. C'est assez pour un tour de plus, donc le partage n'est pas terminé.
 notes:
   en:
     - Kept apart from division so that the main node holds one idea, a single number answering both questions. Here the answer is two numbers.

@@ -288,7 +288,9 @@ whatever required it requires its prerequisites instead.
   - In algebra, use `n` until `several-letters`; afterwards, pick letters that
     recall the quantity (they may differ between EN and FR, e.g. `l`/`w` vs
     `L`/`l`).
-  - Avoid money contexts (currencies vary by country).
+  - Avoid money contexts (currencies vary by country), and prefer everyday
+    contexts whose words are the same in every English (marbles, apples,
+    books rather than biscuits/cookies or lift/elevator).
 - **Notes & sources**:
   - Put learner misconceptions in `notes` (*"The common mistake is…"*), never
     in `description` or `examples`.

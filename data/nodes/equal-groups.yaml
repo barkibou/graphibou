@@ -21,13 +21,13 @@ description:
     groupes de quatre ».
 examples:
   en:
-    - Three plates each hold four biscuits. These are three groups of four.
+    - Three plates each hold four apples. These are three groups of four.
     - Five children each raise two hands. The hands make five groups of two.
-    - Plates holding two, three and five biscuits are not equal groups.
+    - Plates holding two, three and five apples are not equal groups.
   fr:
-    - Trois assiettes contiennent chacune quatre biscuits. Ce sont trois groupes de quatre.
+    - Trois assiettes contiennent chacune quatre pommes. Ce sont trois groupes de quatre.
     - Cinq enfants lèvent chacun deux mains. Les mains forment cinq groupes de deux.
-    - Des assiettes contenant deux, trois et cinq biscuits ne sont pas des groupes égaux.
+    - Des assiettes contenant deux, trois et cinq pommes ne sont pas des groupes égaux.
 notes:
   en:
     - Stops before asking how many objects there are altogether, which is multiplication. This node only sets up the situation and its two numbers.

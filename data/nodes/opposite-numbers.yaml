@@ -24,12 +24,12 @@ examples:
   en:
     - The opposite of 3 is −3. Both are three units from zero, 3 to the right and −3 to the left.
     - The opposite of −5 is 5.
-    - Floor 2 and floor −2 of a building are both two floors from the ground floor, one above it and one below.
+    - Floor 2 and floor −2 of a building are both two floors from floor zero, one above it and one below.
     - Taking the opposite twice comes back to the start. The opposite of 4 is −4, and the opposite of −4 is 4.
   fr:
     - L'opposé de 3 est −3. Tous deux sont à trois unités de zéro, 3 à droite et −3 à gauche.
     - L'opposé de −5 est 5.
-    - L'étage 2 et l'étage −2 d'un immeuble sont tous deux à deux étages du rez-de-chaussée, l'un au-dessus et l'autre en dessous.
+    - L'étage 2 et l'étage −2 d'un immeuble sont tous deux à deux étages de l'étage zéro, l'un au-dessus et l'autre en dessous.
     - Prendre deux fois l'opposé ramène au départ. L'opposé de 4 est −4, et l'opposé de −4 est 4.
 notes:
   en:

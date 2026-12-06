@@ -24,11 +24,11 @@ description:
 examples:
   en:
     - Seventeen divided by five is three, remainder two. Three times five is fifteen, and two more make seventeen, so the division is right.
-    - Fourteen biscuits were shared among three children, four each with two left over. Three shares of four are twelve biscuits, and the two left over make fourteen.
+    - Fourteen apples were shared among three children, four each with two left over. Three shares of four are twelve apples, and the two left over make fourteen.
     - Someone finds that fourteen divided by three is three, remainder five. Three times three is nine, and five more do make fourteen, but five is not smaller than three. The division is not finished.
   fr:
     - Dix-sept divisé par cinq font trois, reste deux. Trois fois cinq font quinze, et encore deux font dix-sept, donc la division est juste.
-    - Quatorze biscuits ont été partagés entre trois enfants, quatre chacun et il en reste deux. Trois parts de quatre font douze biscuits, et les deux qui restent font quatorze.
+    - Quatorze pommes ont été partagées entre trois enfants, quatre chacun et il en reste deux. Trois parts de quatre font douze pommes, et les deux qui restent font quatorze.
     - Quelqu'un trouve que quatorze divisé par trois font trois, reste cinq. Trois fois trois font neuf, et encore cinq font bien quatorze, mais cinq n'est pas plus petit que trois. La division n'est pas terminée.
 notes:
   en:

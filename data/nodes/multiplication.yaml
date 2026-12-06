@@ -33,10 +33,10 @@ description:
     plus quatre plus quatre.
 examples:
   en:
-    - Three plates each hold four biscuits. Four plus four is eight, and eight plus four is twelve, so three times four is twelve.
+    - Three plates each hold four apples. Four plus four is eight, and eight plus four is twelve, so three times four is twelve.
     - Five children each raise two hands. Two plus two plus two plus two plus two is ten, so five times two is ten.
   fr:
-    - Trois assiettes contiennent chacune quatre biscuits. Quatre plus quatre font huit, et huit plus quatre font douze, donc trois fois quatre font douze.
+    - Trois assiettes contiennent chacune quatre pommes. Quatre plus quatre font huit, et huit plus quatre font douze, donc trois fois quatre font douze.
     - Cinq enfants lèvent chacun deux mains. Deux plus deux plus deux plus deux plus deux font dix, donc cinq fois deux font dix.
 notes:
   en:

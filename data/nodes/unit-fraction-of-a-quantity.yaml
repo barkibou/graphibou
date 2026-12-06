@@ -30,11 +30,11 @@ description:
     est ce nombre divisé par cinq.
 examples:
   en:
-    - Twelve biscuits are shared into four equal shares of three biscuits. Each share is a quarter of the biscuits, so a quarter of twelve is three.
+    - Twelve apples are shared into four equal shares of three apples. Each share is a quarter of the apples, so a quarter of twelve is three.
     - A third of twelve is four, because twelve divided by three is four.
     - Ten children line up in five equal rows of two. Each row is a fifth of the children, so a fifth of ten is two.
   fr:
-    - Douze biscuits sont partagés en quatre parts égales de trois biscuits. Chaque part est un quart des biscuits, donc le quart de douze est trois.
+    - Douze pommes sont partagées en quatre parts égales de trois pommes. Chaque part est un quart des pommes, donc le quart de douze est trois.
     - Le tiers de douze est quatre, parce que douze divisé par trois font quatre.
     - Dix enfants se rangent en cinq rangées égales de deux. Chaque rangée est un cinquième des enfants, donc le cinquième de dix est deux.
 notes:

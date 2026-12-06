@@ -34,13 +34,13 @@ examples:
     - The value n = 7 gives 10 < 10, which is false, since 10 is not less than itself. Every number below 7 works and no other, so the solutions are n < 7.
     - 6 is a solution, and so is every number between 6 and 7. There is no largest solution.
     - n > 4 says the same as 4 < n. On a number line the solutions are everything to the right of 4.
-    - A lift carries at most 8 people, and 3 are already in. If n more get in and the lift is not full, then n + 3 < 8, and n is below 5.
+    - A boat carries at most 8 people, and 3 are already in. If n more get in and the boat is not full, then n + 3 < 8, and n is below 5.
   fr:
     - Dans n + 3 < 10, la valeur n = 2 donne 5 < 10, ce qui est vrai. La valeur n = 9 donne 12 < 10, ce qui est faux.
     - La valeur n = 7 donne 10 < 10, ce qui est faux, puisque 10 n'est pas plus petit que lui-même. Tout nombre en dessous de 7 convient et aucun autre, donc les solutions sont n < 7.
     - 6 est une solution, et tout nombre entre 6 et 7 aussi. Il n'y a pas de plus grande solution.
     - n > 4 dit la même chose que 4 < n. Sur une droite graduée, les solutions sont tout ce qui se trouve à droite de 4.
-    - Un ascenseur porte au plus 8 personnes, et 3 y sont déjà. Si n personnes de plus montent sans que l'ascenseur soit plein, alors n + 3 < 8, et n est en dessous de 5.
+    - Une barque porte au plus 8 personnes, et 3 y sont déjà. Si n personnes de plus montent sans que la barque soit pleine, alors n + 3 < 8, et n est en dessous de 5.
 notes:
   en:
     - Not flagged as a leap. That a statement with a letter is a condition, true for some values and false for others, is the change of equations. What is new is that the answer is a whole range of numbers and is itself written as an inequality.
