@@ -11,27 +11,35 @@ agent workflow and code conventions.
   and `git log -n 5 --oneline` before editing.
 - **Branch & PR workflow**: work on a branch (`main` is protected). Do not
   merge PRs or post on GitHub unless explicitly asked.
-- **Agree on a new strand first**: a new area of mathematics or a new kind of
-  node is a question of scope, which the maintainers settle. Ask the person
-  directing you before writing it; if they are not a maintainer, the question
-  goes in a GitHub issue first.
+- **Agree on a new topic first**: read *Scope* in `README.md`. A new topic
+  (a new entry in `data/topics.yaml`), a new field or a new kind of node is a
+  question of scope, which
+  the maintainers settle. Ask the person directing you before writing it; if
+  they are not a maintainer, the question goes in a GitHub issue first.
 - **Flags are maintainers' calls**: apply the README rules, then list in your
   report every flag you set *and* every flag you considered and left off (with
   the reason) so a maintainer can reverse either easily.
 - **Model provenance**: Graphibou aims to capture what strong models know about
   how mathematics is learned in a stable, reviewed graph. Cutting nodes and
   choosing minimal prerequisites rely on subtle judgment, so stronger models
-  make a real difference; record the model used in a commit trailer
-  (`Model: <model id>`) so any part of the graph can be revisited as models
-  improve.
+  make a real difference. Record the model used as `Model: <model id>`, in
+  the pull request description (the template has the line) and as a commit
+  trailer, so any part of the graph can be revisited as models improve.
 - **Independent review**: every batch passes the validator and is reviewed by a
-  maintainer or a different model from the one that wrote it.
+  maintainer or by a model session that did not write it. What matters is a
+  reader without the author's context; the same model in a new session counts.
 
 ## Authoring a batch of nodes
 
 Work in small batches on one subject, so that every node can be read closely
 and the batch accepted or changed as a whole. In practice that has meant
 about five nodes; a restructuring may touch more files.
+
+A new topic whose first nodes require nothing is the exception to small
+batches. Build it on its own branch, one reviewed batch at a time, and merge
+it into `main` once a node ties it to the rest. Until then the validator
+reports a "disconnected component", and that is the only error it should
+report.
 
 1. **Read the files of the nodes your batch `requires`** before writing — do
    not guess what they cover or leave out from their ids alone.
@@ -53,6 +61,8 @@ about five nodes; a restructuring may touch more files.
 6. **Report**: a table of new nodes (`id`, `requires`, `kind`/`flags`), any
    borderline calls a maintainer may want to revisit, and a commit message
    (including `Model: <model id>`).
+7. **Commit on the branch**, then push it and open the pull request when
+   asked, filling in the template.
 
 ## Reviewing a batch
 
