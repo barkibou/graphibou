@@ -17,13 +17,16 @@ description:
     Knowing the sums up to ten by heart means giving the sum of two numbers
     at once, without counting, whenever that sum is ten or less. Since the
     order does not matter, each pair of numbers is learned only once. The
-    pairs that make ten are among them.
+    sums with one are the next number and need no learning, and the pairs
+    that make ten are among the others.
   fr: >
     À force de trouver une somme en comptant, on finit par la retenir.
     Connaître par cœur les sommes jusqu'à dix, c'est donner tout de suite la
     somme de deux nombres, sans compter, chaque fois que cette somme ne
     dépasse pas dix. Comme l'ordre ne compte pas, chaque paire de nombres ne
-    s'apprend qu'une fois. Les compléments à dix en font partie.
+    s'apprend qu'une fois. Les sommes avec un donnent le nombre suivant et
+    n'ont pas à être apprises, et les compléments à dix font partie des
+    autres.
 examples:
   en:
     - Asked five plus three, answering eight straight away.
@@ -37,9 +40,12 @@ notes:
   en:
     - Stated in words. Writing these sums with signs needs addition-notation as well.
     - Sums with zero are left out, so that this node does not depend on zero.
+    - The node requires adding-one, which is how the sums above it reach the counting sequence. Without it a sentence such as "fourteen, and one more makes fifteen" in addition-facts-within-twenty would rest on nothing.
   fr:
     - Formulé avec des mots. Écrire ces sommes avec des signes demande en plus addition-notation.
     - Les sommes avec zéro sont laissées de côté, pour que ce nœud ne dépende pas de zero.
+    - Le nœud requiert adding-one, par lequel les sommes situées au-dessus accèdent à la suite des nombres. Sans lui, une phrase comme « quatorze, et encore un font quinze » dans addition-facts-within-twenty ne reposerait sur rien.
 requires:
   - commutativity-of-addition
   - number-bonds-to-ten
+  - adding-one
