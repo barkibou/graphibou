@@ -59,6 +59,6 @@ notes:
     - Le volume d'un cube explique pourquoi une puissance troisième s'appelle un cube, comme l'aire d'un carré explique pourquoi une puissance deuxième s'appelle un carré.
     - Seuls les nombres entiers de centimètres sont traités.
 requires:
-  - cubic-centimetres
+  - cubic-centimeters
   - area-of-a-rectangle
   - multiplying-several-numbers

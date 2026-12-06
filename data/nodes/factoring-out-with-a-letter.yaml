@@ -43,12 +43,12 @@ notes:
   en:
     - factoring-out did this with numbers, where the result could also be worked out. Here the product is the answer.
     - The common mistake is in the fourth example, where learners write 4(n) or 4(n + 0), losing the term that was equal to the factor.
-    - Collecting like terms is this same step with the letter as the common factor, as collecting-like-terms says. Taking the letter itself out of n² + 3n is shown in factorizing-into-two-brackets.
+    - Collecting like terms is this same step with the letter as the common factor, as collecting-like-terms says. Taking the letter itself out of n² + 3n is shown in factoring-into-two-parentheses.
     - British English writes factorise or factorize, and American English says factor.
   fr:
     - factoring-out le faisait avec des nombres, où le résultat pouvait aussi se calculer. Ici le produit est la réponse.
     - L'erreur courante se trouve dans le quatrième exemple, où les élèves écrivent 4(n) ou 4(n + 0), en perdant le terme qui était égal au facteur.
-    - Regrouper les termes semblables est cette même étape avec la lettre pour facteur commun, comme le dit collecting-like-terms. Mettre en facteur la lettre elle-même dans n² + 3n est montré dans factorizing-into-two-brackets.
+    - Regrouper les termes semblables est cette même étape avec la lettre pour facteur commun, comme le dit collecting-like-terms. Mettre en facteur la lettre elle-même dans n² + 3n est montré dans factoring-into-two-parentheses.
     - L'anglais britannique écrit factorise ou factorize, et l'anglais américain dit factor.
 requires:
   - expanding-with-a-letter

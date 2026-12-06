@@ -46,7 +46,7 @@ notes:
     - Les kilomètres sont laissés de côté pour que ce nœud ne requière pas four-digit-numbers. Ils se convertissent de la même façon, 2 km 500 m = 2500 m.
     - Le troisième exemple est l'erreur habituelle.
 requires:
-  - metres-and-centimetres
-  - millimetres
+  - meters-and-centimeters
+  - millimeters
   - three-digit-numbers
   - equals-sign

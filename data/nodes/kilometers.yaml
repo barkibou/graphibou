@@ -39,5 +39,5 @@ notes:
     - Un kilomètre est un groupe de mille mètres, c'est pourquoi ce nœud requiert grouping-in-thousands.
     - À la différence des autres unités de longueur, on ne le reporte jamais le long de quoi que ce soit. On le lit sur des panneaux et des cartes.
 requires:
-  - metres-and-centimetres
+  - meters-and-centimeters
   - grouping-in-thousands

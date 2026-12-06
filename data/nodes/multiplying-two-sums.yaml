@@ -38,13 +38,13 @@ notes:
   en:
     - The common mistake is to multiply the first numbers together and the second numbers together, and to stop at two products. For 13 × 12 this gives 100 + 6. The floor of the second example shows the two blocks that are forgotten.
     - This is what column-multiplication-by-a-two-digit-number does without saying so, with the four products gathered two by two.
-    - With numbers the parentheses can be worked out first, and the four products are a second route. With a letter they are the only route, which is expanding-two-brackets.
+    - With numbers the parentheses can be worked out first, and the four products are a second route. With a letter they are the only route, which is expanding-two-parentheses.
     - The floor is an array, so the node needs no geometry. Drawn as a rectangle cut both ways, it is the picture of area-of-a-rectangle-cut-in-two taken one step further.
     - Sums of more than two numbers, and differences, are not covered.
   fr:
     - L'erreur courante est de multiplier les premiers nombres entre eux et les seconds entre eux, et de s'arrêter à deux produits. Pour 13 × 12 cela donne 100 + 6. Le sol du deuxième exemple montre les deux blocs oubliés.
     - C'est ce que fait column-multiplication-by-a-two-digit-number sans le dire, avec les quatre produits regroupés deux par deux.
-    - Avec des nombres, on peut calculer d'abord les parenthèses, et les quatre produits sont un second chemin. Avec une lettre ils sont le seul chemin, ce qui est expanding-two-brackets.
+    - Avec des nombres, on peut calculer d'abord les parenthèses, et les quatre produits sont un second chemin. Avec une lettre ils sont le seul chemin, ce qui est expanding-two-parentheses.
     - Le sol est une disposition en lignes et colonnes, donc ce nœud ne demande pas de géométrie. Dessiné comme un rectangle coupé dans les deux sens, c'est l'image de area-of-a-rectangle-cut-in-two poussée un pas plus loin.
     - Les sommes de plus de deux nombres, et les différences, ne sont pas traitées.
 requires:

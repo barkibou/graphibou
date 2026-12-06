@@ -52,5 +52,5 @@ notes:
     - Seules les expressions formées de sommes sont traitées. Avec des termes négatifs, les deux nombres peuvent avoir des signes différents, ce qui découle de expanding-with-negative-terms et n'est pas montré. Les expressions qui commencent par un multiple de n², comme 2n² + 9n + 4, ne le sont pas non plus.
     - Hors du programme du collège français, qui s'en tient au facteur commun et à difference-of-two-squares.
 requires:
-  - expanding-two-brackets
+  - expanding-two-parentheses
   - factoring-out-with-a-letter

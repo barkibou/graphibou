@@ -46,12 +46,12 @@ notes:
     - The common mistake is to write n² + 6 for (n + 2)(n + 3), with only two of the four products. The fourth example is the best-known case, where (n + 1)(n + 1) is taken to be n² + 1. The two blocks of n tiles in the floor are what is forgotten.
     - n² and n cannot be collected, any more than n and a number can. For n = 4 they are 16 and 4.
     - This is the first node where the letter is multiplied by itself, so the expression is no longer a multiple of n and a number.
-    - Parentheses with a sign −, such as (n − 2)(n + 3), need the sign of a product and are in expanding-with-negative-terms. Going back from n² + 5n + 6 to the two sets of parentheses is in factorizing-into-two-brackets.
+    - Parentheses with a sign −, such as (n − 2)(n + 3), need the sign of a product and are in expanding-with-negative-terms. Going back from n² + 5n + 6 to the two sets of parentheses is in factoring-into-two-parentheses.
   fr:
     - L'erreur courante est d'écrire n² + 6 pour (n + 2)(n + 3), avec seulement deux des quatre produits. Le quatrième exemple est le cas le plus connu, où l'on prend (n + 1)(n + 1) pour n² + 1. Les deux blocs de n carreaux du sol sont ce que l'on oublie.
     - n² et n ne se regroupent pas, pas plus que n et un nombre. Pour n = 4 ils valent 16 et 4.
     - C'est le premier nœud où la lettre est multipliée par elle-même, donc l'expression n'est plus un multiple de n et un nombre.
-    - Les parenthèses avec un signe −, comme (n − 2)(n + 3), demandent le signe d'un produit et se trouvent dans expanding-with-negative-terms. Revenir de n² + 5n + 6 aux deux parenthèses se trouve dans factorizing-into-two-brackets.
+    - Les parenthèses avec un signe −, comme (n − 2)(n + 3), demandent le signe d'un produit et se trouvent dans expanding-with-negative-terms. Revenir de n² + 5n + 6 aux deux parenthèses se trouve dans factoring-into-two-parentheses.
 requires:
   - multiplying-two-sums
   - expanding-with-a-letter

@@ -58,7 +58,7 @@ notes:
     - Seuls les nombres entiers de centimètres sont traités. Les côtés fractionnaires se trouvent dans area-of-a-rectangle-with-fractional-sides, et les côtés décimaux dans area-of-a-rectangle-with-decimal-sides. Les aires d'un triangle et d'un parallélogramme se trouvent dans area-of-a-triangle et area-of-a-parallelogram. Les aires d'autres figures ne sont pas traitées.
     - Les erreurs courantes sont d'additionner les deux longueurs, et de donner la réponse en centimètres.
 requires:
-  - square-centimetres
+  - square-centimeters
   - arrays
   - multiplication-notation
   - two-digit-numbers

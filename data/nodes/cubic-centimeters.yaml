@@ -36,13 +36,13 @@ examples:
     - Chaque face du cube unité est un carré de 1 cm², et chacune de ses arêtes mesure 1 cm. Le même cube montre les trois unités, de longueur, d'aire et de volume.
 notes:
   en:
-    - Marked as notation, like square-centimetres. The idea is in measuring-volume-with-a-unit, and what is new is the agreed unit, its name and its writing.
+    - Marked as notation, like square-centimeters. The idea is in measuring-volume-with-a-unit, and what is new is the agreed unit, its name and its writing.
     - The small 3 is read as part of the name of the unit, as the small 2 of cm² is.
     - Cubic meters, liters and changing the unit of a volume are not covered.
   fr:
-    - Marqué comme notation, comme square-centimetres. L'idée est dans measuring-volume-with-a-unit, et ce qui est nouveau est l'unité convenue, son nom et son écriture.
+    - Marqué comme notation, comme square-centimeters. L'idée est dans measuring-volume-with-a-unit, et ce qui est nouveau est l'unité convenue, son nom et son écriture.
     - Le petit 3 se lit comme une partie du nom de l'unité, comme le petit 2 de cm².
     - Les mètres cubes, les litres et le changement d'unité d'un volume ne sont pas traités.
 requires:
   - measuring-volume-with-a-unit
-  - square-centimetres
+  - square-centimeters
