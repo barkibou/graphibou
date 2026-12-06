@@ -14,15 +14,15 @@ topics:
   - order
 description:
   en: >
-    Taking one away from a number gives the previous number, the one said
-    right before it when counting. One object fewer in a collection is one
-    step back in the count, so the difference is known at once, without
-    counting what is left.
+    Taking one away from a number after one gives the previous number, the
+    one said right before it when counting. One fewer object in a
+    collection is one step back in the count, so the difference is known
+    at once, without counting what is left.
   fr: >
-    Enlever un à un nombre donne le nombre précédent, celui que l'on dit
-    juste avant lui en comptant. Un objet de moins dans une collection,
-    c'est un pas en arrière dans la suite des nombres, donc la différence
-    est connue tout de suite, sans dénombrer ce qui reste.
+    Enlever un à un nombre après un donne le nombre précédent, celui que
+    l'on dit juste avant lui en comptant. Un objet de moins dans une
+    collection, c'est un pas en arrière dans la suite des nombres, donc la
+    différence est connue tout de suite, sans dénombrer ce qui reste.
 examples:
   en:
     - Seven minus one is six, because six is the number said right before seven.

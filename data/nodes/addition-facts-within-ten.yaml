@@ -40,11 +40,11 @@ notes:
   en:
     - Stated in words. Writing these sums with signs needs addition-notation as well.
     - Sums with zero are left out, so that this node does not depend on zero.
-    - The node requires adding-one, which is how the sums above it reach the counting sequence. Without it a sentence such as "fourteen, and one more makes fifteen" in addition-facts-within-twenty would rest on nothing.
+    - The node requires adding-one for the sums with one, which are known from the count and not learned. It is also through this node that the sums above reach the counting sequence, as in "fourteen, and one more makes fifteen" in addition-facts-within-twenty.
   fr:
     - Formulé avec des mots. Écrire ces sommes avec des signes demande en plus addition-notation.
     - Les sommes avec zéro sont laissées de côté, pour que ce nœud ne dépende pas de zero.
-    - Le nœud requiert adding-one, par lequel les sommes situées au-dessus accèdent à la suite des nombres. Sans lui, une phrase comme « quatorze, et encore un font quinze » dans addition-facts-within-twenty ne reposerait sur rien.
+    - Le nœud requiert adding-one pour les sommes avec un, qui se connaissent par la suite des nombres et ne s'apprennent pas. C'est aussi par ce nœud que les sommes situées au-dessus accèdent à la suite des nombres, comme dans « quatorze, et encore un font quinze » dans addition-facts-within-twenty.
 requires:
   - commutativity-of-addition
   - number-bonds-to-ten
