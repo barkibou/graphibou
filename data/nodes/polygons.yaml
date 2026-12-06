@@ -39,9 +39,9 @@ examples:
 notes:
   en:
     - A shape is recognized here by what can be counted and checked on it, not by how it looks. Young learners know a triangle as a picture, with one side flat at the bottom, and refuse it when it is turned or stretched. The last example is there for that.
-    - The names of polygons with more than four sides are vocabulary and are left out.
+    - Polygons with more sides have names too, which no node needs. One with five sides is a pentagon, with six a hexagon, and with eight an octagon.
   fr:
     - Une figure se reconnaît ici à ce que l'on peut y compter et y vérifier, non à son allure. Les jeunes élèves connaissent le triangle comme une image, avec un côté à plat en bas, et le refusent quand il est tourné ou étiré. Le dernier exemple est là pour cela.
-    - Les noms des polygones à plus de quatre côtés sont du vocabulaire et sont laissés de côté.
+    - Les polygones qui ont plus de côtés ont aussi des noms, dont aucun nœud n'a besoin. Celui qui a cinq côtés est un pentagone, six un hexagone, et huit un octogone.
 requires:
   - segments
