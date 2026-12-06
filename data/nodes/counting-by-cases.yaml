@@ -14,14 +14,15 @@ topics:
   - addition
 description:
   en: >
-    When the ways to count fall into cases that have nothing in common,
-    each case is counted on its own and the counts are added. Well-chosen
-    cases are each short to list, where the whole list would be long.
+    When the possibilities to be counted fall into cases that have nothing
+    in common, each case is counted on its own and the counts are added.
+    Well-chosen cases are each short to list, where the whole list would
+    be long.
   fr: >
-    Quand les façons à compter se répartissent en cas qui n'ont rien en
-    commun, chaque cas est compté à part et les comptes sont additionnés.
-    Des cas bien choisis sont chacun courts à écrire, là où la liste
-    entière serait longue.
+    Quand les possibilités que l'on compte se répartissent en cas qui
+    n'ont rien en commun, chaque cas est compté à part et les comptes sont
+    additionnés. Des cas bien choisis sont chacun courts à écrire, là où
+    la liste entière serait longue.
 examples:
   en:
     - Léa takes two fruits from an apple, a pear, a plum and a fig. Either the apple is one of the two, and the other is the pear, the plum or the fig, which makes three pairs. Or the apple is not taken, and the pairs are pear and plum, pear and fig, plum and fig, three more. Three plus three is six pairs.
@@ -35,13 +36,13 @@ notes:
   en:
     - The examples use no product, so that the node does not require counting-combinations. Each case is counted from a list, as in listing-all-possibilities.
     - With counting-combinations this gives the two rules for counting. Numbers of choices are multiplied when one choice is made and then another, and added when the choice is one or the other. In counting-combinations adding is the common mistake, and here it is the right rule.
-    - Cases that share some ways are not covered. A way that is in two cases is counted twice, and the sum is too large.
-    - The common mistake is to choose cases that leave a way out or that take one twice, such as counting the pairs with the apple and then the pairs with the pear.
+    - Cases that share some possibilities are not covered. A possibility that is in two cases is counted twice, and the sum is too large.
+    - The common mistake is to choose cases that leave a possibility out or that take one twice, such as counting the pairs with the apple and then the pairs with the pear.
   fr:
     - Les exemples n'emploient aucun produit, pour que le nœud ne requière pas counting-combinations. Chaque cas est compté à partir d'une liste, comme dans listing-all-possibilities.
     - Avec counting-combinations, on a les deux règles pour compter. Les nombres de choix se multiplient quand on fait un choix puis un autre, et s'additionnent quand le choix est l'un ou l'autre. Dans counting-combinations, additionner est l'erreur courante, et ici c'est la bonne règle.
-    - Les cas qui ont des façons en commun ne sont pas traités. Une façon qui est dans deux cas est comptée deux fois, et la somme est trop grande.
-    - L'erreur courante est de choisir des cas qui oublient une façon ou qui en prennent une deux fois, par exemple en comptant les paires avec la pomme puis les paires avec la poire.
+    - Les cas qui ont des possibilités en commun ne sont pas traités. Une possibilité qui est dans deux cas est comptée deux fois, et la somme est trop grande.
+    - L'erreur courante est de choisir des cas qui oublient une possibilité ou qui en prennent une deux fois, par exemple en comptant les paires avec la pomme puis les paires avec la poire.
 requires:
   - listing-all-possibilities
   - addition
