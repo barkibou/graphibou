@@ -48,7 +48,7 @@ notes:
     - Three or more choices in a row are in counting-several-choices, and choices from the same set where order matters in counting-ordered-choices.
   fr:
     - Ce qui change est ce que compte le produit. Dans des groupes égaux, le produit est un nombre de choses qui sont dans les groupes. Ici il compte des tenues, et une tenue n'est ni une chemise ni une veste. Il y en a douze et seulement sept vêtements. Les deux nombres jouent aussi le même rôle, comme les deux côtés d'un rectangle.
-    - Qu'une façon de choisir puisse se compter vient de listing-all-possibilities, où les couples sont trouvés par une liste. Le tableau range cette liste, et ce qui est nouveau ici est le produit.
+    - Qu'une façon de choisir puisse se compter vient de listing-all-possibilities, où les couples sont trouvés en faisant une liste. Le tableau range cette liste, et ce qui est nouveau ici est le produit.
     - C'est le même changement que dans area-of-a-rectangle, rencontré sans géométrie et avec des choses que l'on peut compter. Il est marqué sur les deux, puisqu'ils sont sur des chemins séparés.
     - L'erreur courante est d'additionner, et de répondre sept. Le deuxième exemple ramène l'élève aux groupes, qui sont la porte d'entrée.
     - Trois choix successifs ou plus sont dans counting-several-choices, et les choix dans un même ensemble où l'ordre compte dans counting-ordered-choices.

@@ -19,26 +19,25 @@ description:
   en: >
     A way of choosing things or of arranging them can itself be counted,
     once all the ways are set out in a list. To be sure that no way is
-    missed and that none comes twice, the list is made in an order: one
-    choice is kept while all the others are gone through, then the next
+    missed and that none is listed twice, the list is made in an order: one
+    choice is kept while going through all the others, then the next
     choice is taken, and so on. The number of ways is the number of lines
     in the list.
   fr: >
     Une façon de choisir des choses ou de les ranger peut elle-même se
     compter, une fois que toutes les façons sont écrites dans une liste.
-    Pour être sûr de n'en oublier aucune et de n'en écrire aucune deux
-    fois, on fait la liste dans un ordre. On garde un choix pendant qu'on
-    passe en revue tous les autres, puis on prend le choix suivant, et
-    ainsi de suite. Le nombre de façons est le nombre de lignes de la
-    liste.
+    Pour être sûr de n'en oublier aucune et de n'en écrire aucune deux fois,
+    on fait la liste dans un ordre précis. On garde un choix pendant qu'on
+    passe en revue tous les autres, puis on prend le choix suivant, et ainsi
+    de suite. Le nombre de façons est le nombre de lignes de la liste.
 examples:
   en:
     - A doll has a red hat and a blue hat, and a white scarf, a green one and a yellow one. With the red hat the outfits are red hat and white scarf, red hat and green scarf, red hat and yellow scarf. With the blue hat there are three more, written in the same way. The list has six lines, so there are six outfits.
-    - Ana, Ben and Cléo stand in a line. With Ana in front the lines are Ana Ben Cléo and Ana Cléo Ben. With Ben in front they are Ben Ana Cléo and Ben Cléo Ana, and with Cléo in front Cléo Ana Ben and Cléo Ben Ana. That makes six lines.
-    - Léa takes two fruits from an apple, a pear, a plum and a fig. With the apple she can take the pear, the plum or the fig. With the pear she can take the plum or the fig, the apple and the pear being in the list already. The last pair is the plum and the fig. The list has six pairs.
+    - Ana, Ben and Cléo stand in a line. With Ana in front the orders are Ana Ben Cléo and Ana Cléo Ben. With Ben in front they are Ben Ana Cléo and Ben Cléo Ana, and with Cléo in front Cléo Ana Ben and Cléo Ben Ana. That makes six orders.
+    - Léa takes two fruits from an apple, a pear, a plum and a fig. With the apple she can take the pear, the plum or the fig. With the pear she can take the plum or the fig, since the apple and the pear are already in the list. The last pair is the plum and the fig. The list has six pairs.
   fr:
     - Une poupée a un chapeau rouge et un chapeau bleu, et une écharpe blanche, une verte et une jaune. Avec le chapeau rouge les tenues sont chapeau rouge et écharpe blanche, chapeau rouge et écharpe verte, chapeau rouge et écharpe jaune. Avec le chapeau bleu il y en a trois autres, écrites de la même façon. La liste a six lignes, donc il y a six tenues.
-    - Ana, Ben et Cléo se mettent en file. Avec Ana devant, les files sont Ana Ben Cléo et Ana Cléo Ben. Avec Ben devant, ce sont Ben Ana Cléo et Ben Cléo Ana, et avec Cléo devant, Cléo Ana Ben et Cléo Ben Ana. Cela fait six files.
+    - Ana, Ben et Cléo se mettent en file. Avec Ana devant, les ordres sont Ana Ben Cléo et Ana Cléo Ben. Avec Ben devant, ce sont Ben Ana Cléo et Ben Cléo Ana, et avec Cléo devant, Cléo Ana Ben et Cléo Ben Ana. Cela fait six ordres.
     - Léa prend deux fruits parmi une pomme, une poire, une prune et une figue. Avec la pomme elle peut prendre la poire, la prune ou la figue. Avec la poire elle peut prendre la prune ou la figue, la pomme et la poire étant déjà dans la liste. La dernière paire est la prune et la figue. La liste a six paires.
 notes:
   en:
@@ -49,11 +48,11 @@ notes:
     - The common mistake is to write the ways as they come to mind, which leaves some out or writes some twice, as with the apple and the pear in the third example.
     - The leap is that a way is counted and not an object. counting-combinations, which requires this node, is flagged for another change, in what a product counts.
   fr:
-    - Ce que l'on compte n'est pas sur la table. Une tenue ou une file d'enfants n'existe qu'une fois qu'on y a pensé, et la liste est ce qui fait des façons des choses que l'on peut montrer et compter, comme le fait counting-objects.
+    - Ce que l'on compte n'est pas sur la table. Une tenue ou une file d'enfants n'existe qu'une fois qu'on y a pensé, et la liste est ce qui transforme les façons en choses que l'on peut montrer et compter, comme le fait counting-objects.
     - Chaque façon est associée à une ligne de la liste, comme one-to-one-matching associe des objets. Compter une collection en l'associant à une autre plus facile à compter n'est pas traité.
     - On ne calcule rien. Les trois exemples sont ceux que counting-combinations, counting-ordered-choices et counting-unordered-pairs comptent plus tard par une règle, et la liste est le moyen de vérifier chacune de ces règles.
     - C'est une idée et non une stratégie, puisque des nœuds ultérieurs comptent des choses que seule une liste peut montrer, comme le fait counting-by-cases.
-    - L'erreur courante est d'écrire les façons comme elles viennent à l'esprit, ce qui en oublie ou en écrit deux fois, comme la pomme et la poire dans le troisième exemple.
+    - L'erreur courante est d'écrire les façons comme elles viennent à l'esprit, ce qui fait qu'on en oublie ou qu'on en écrit deux fois, comme la pomme et la poire dans le troisième exemple.
     - Le saut est que l'on compte une façon et non un objet. counting-combinations, qui requiert ce nœud, est marqué pour un autre changement, dans ce que compte un produit.
 requires:
   - counting-objects

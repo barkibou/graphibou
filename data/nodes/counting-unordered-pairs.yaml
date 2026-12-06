@@ -1,5 +1,5 @@
 label:
-  en: Counting pairs where the order does not count
+  en: Counting pairs where order does not matter
   fr: Compter des paires sans tenir compte de l'ordre
 aliases:
   en:
@@ -15,15 +15,15 @@ topics:
   - multiplication
 description:
   en: >
-    When two things are chosen from the same set and the order does not
-    count, choosing one and then the other, or the other and then the one,
+    When two things are chosen from the same set and order does not
+    matter, choosing one and then the other, or the other and then the one,
     gives the same pair. A count that takes the order into account has
     counted every pair twice, so the number of pairs is half of that count.
   fr: >
     Quand deux choses sont choisies dans un même ensemble et que l'ordre ne
     compte pas, choisir l'une puis l'autre, ou l'autre puis l'une, donne la
-    même paire. Un compte qui tient compte de l'ordre a compté chaque paire
-    deux fois, donc le nombre de paires est la moitié de ce compte.
+    même paire. En tenant compte de l'ordre, on compte chaque paire deux
+    fois, donc le nombre de paires est la moitié du nombre trouvé.
 examples:
   en:
     - Four friends each shake hands once with each of the others. Counted with order, there are four choices for one friend and then three for the other, and four times three is twelve. But Ana with Ben and Ben with Ana are one handshake, so each handshake was counted twice. Half of twelve is six handshakes.
@@ -35,14 +35,14 @@ examples:
     - Cinq équipes jouent chacune une partie contre chacune des autres. Cinq fois quatre font vingt, et la moitié de vingt est dix, donc dix parties sont jouées.
 notes:
   en:
-    - The new step is to count too much on purpose and then to put it right. Each pair was counted the same number of times, which is what makes the halving sound.
+    - The new step is to overcount on purpose and then to correct for it. Each pair was counted the same number of times, which is what makes the halving sound.
     - The handshakes can also be counted as three for Ana, two more for Ben and one more for Cléo, which is six as well. That way gives no rule for larger numbers without adding a long list.
     - Choosing three or more things without order is not covered. Each group is then counted as many times as it has orders, six times for three things, as counting-ordered-choices finds.
     - The common mistake is to stop at twelve, or to answer four times four.
     - These pairs are what is called combinations. The node counting-combinations uses that word in its everyday sense, for one thing from each of two sets.
   fr:
-    - Le pas nouveau est de compter trop, exprès, puis de corriger. Chaque paire a été comptée le même nombre de fois, et c'est ce qui rend juste le partage en deux.
-    - Les poignées de main se comptent aussi en trois pour Ana, deux de plus pour Ben et une de plus pour Cléo, ce qui fait six également. Cette façon ne donne pas de règle pour les grands nombres sans additionner une longue liste.
+    - L'idée nouvelle est de compter en trop, exprès, puis de corriger. Chaque paire a été comptée le même nombre de fois, et c'est ce qui justifie de prendre la moitié.
+    - On peut aussi compter les poignées de main en en comptant trois pour Ana, deux de plus pour Ben et une de plus pour Cléo, ce qui fait six également. Cette méthode ne donne pas de règle pour les grands nombres sans additionner une longue liste.
     - Choisir trois choses ou plus sans ordre n'est pas traité. Chaque groupe est alors compté autant de fois qu'il a d'ordres, six fois pour trois choses, comme le trouve counting-ordered-choices.
     - L'erreur courante est de s'arrêter à douze, ou de répondre quatre fois quatre.
     - Ces paires sont ce qu'on appelle des combinaisons. Le nœud counting-combinations emploie ce mot dans son sens courant, pour une chose de chacun de deux ensembles.
