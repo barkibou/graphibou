@@ -46,6 +46,5 @@ notes:
     - Les exemples s'en tiennent, sur chaque ligne, aux additions et soustractions ou aux multiplications et divisions, pour que la seule règle nécessaire hors des parenthèses soit calculating-from-left-to-right. Les lignes qui mêlent les deux sortes sont dans multiplication-before-addition.
     - Une parenthèse peut en contenir une autre, et la plus intérieure est alors effectuée en premier. Aucun exemple ne va jusque-là ici.
     - Que 10 − (4 + 3) soit aussi 10 − 4 − 3 est une propriété de la soustraction, qui se trouve dans subtracting-a-sum.
-    - Appelées brackets en anglais britannique, alors qu'en anglais américain brackets désigne les crochets.
 requires:
   - calculating-from-left-to-right
