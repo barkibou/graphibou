@@ -1,0 +1,51 @@
+label:
+  en: Adding one
+  fr: Ajouter un
+aliases:
+  en:
+    - One more
+    - Plus one
+  fr:
+    - Un de plus
+    - Plus un
+topics:
+  - addition
+  - order
+description:
+  en: >
+    Adding one to a number gives the next number, the one said right after
+    it when counting. One more object in a collection is one step forward
+    in the count, so the sum is known at once, without counting the
+    collection again.
+  fr: >
+    Ajouter un à un nombre donne le nombre suivant, celui que l'on dit juste
+    après lui en comptant. Un objet de plus dans une collection, c'est un
+    pas en avant dans la suite des nombres, donc la somme est connue tout
+    de suite, sans recompter la collection.
+examples:
+  en:
+    - Six plus one is seven, because seven is the number said right after six.
+    - A bowl holds six apples and one more is put in. There are now seven apples, and there is no need to count them again.
+    - Asked nine plus one, answering ten, the number after nine.
+  fr:
+    - Six plus un font sept, parce que sept est le nombre que l'on dit juste après six.
+    - Une corbeille contient six pommes et on en ajoute une. Il y a maintenant sept pommes, et il n'est pas nécessaire de les recompter.
+    - À la question « neuf plus un ? », répondre dix, le nombre qui suit neuf.
+notes:
+  en:
+    - This node is where addition meets the counting sequence. successor already says that one more object gives the next number, and addition says what a sum is. Here the two are put together, and the sums with one are known from the count and not learned one by one.
+    - addition does not require successor, since joining two collections and counting them all needs no next number, and a sum with one is a boundary case that should not set the prerequisites of the whole node. The nodes above, from addition-facts-within-ten on, get the counting sequence through this node.
+    - addition-by-counting-on repeats this step, once for each unit of the second number.
+    - One plus six, with the one said first, is left to commutativity-of-addition.
+    - Not flagged as a leap. That one more object gives the next number is in successor, and here it is only named as a sum.
+    - A learner who counts the seven apples again from one finds the sum, but does not yet have this idea.
+  fr:
+    - Ce nœud est l'endroit où l'addition rencontre la suite des nombres. successor dit déjà qu'un objet de plus donne le nombre suivant, et addition dit ce qu'est une somme. Ici les deux se rejoignent, et les sommes avec un se connaissent par la suite des nombres, sans être apprises une à une.
+    - addition ne requiert pas successor, puisque réunir deux collections et tout dénombrer ne demande aucun nombre suivant, et qu'une somme avec un est un cas limite qui ne doit pas fixer les prérequis de tout le nœud. Les nœuds situés au-dessus, à partir de addition-facts-within-ten, accèdent à la suite des nombres par ce nœud.
+    - addition-by-counting-on répète ce pas, une fois pour chaque unité du second nombre.
+    - Un plus six, avec le un dit en premier, est laissé à commutativity-of-addition.
+    - Non marqué comme un saut. Qu'un objet de plus donne le nombre suivant se trouve dans successor, et ici on le nomme seulement comme une somme.
+    - Un élève qui recompte les sept pommes à partir de un trouve la somme, mais n'a pas encore cette idée.
+requires:
+  - addition
+  - successor

@@ -1,0 +1,48 @@
+label:
+  en: Subtracting one
+  fr: Soustraire un
+aliases:
+  en:
+    - One fewer
+    - One less
+    - Minus one
+  fr:
+    - Un de moins
+    - Moins un
+topics:
+  - subtraction
+  - order
+description:
+  en: >
+    Taking one away from a number after one gives the previous number, the
+    one said right before it when counting. One fewer object in a
+    collection is one step back in the count, so the difference is known
+    at once, without counting what is left.
+  fr: >
+    Enlever un à un nombre après un donne le nombre précédent, celui que
+    l'on dit juste avant lui en comptant. Un objet de moins dans une
+    collection, c'est un pas en arrière dans la suite des nombres, donc la
+    différence est connue tout de suite, sans dénombrer ce qui reste.
+examples:
+  en:
+    - Seven minus one is six, because six is the number said right before seven.
+    - A bowl holds seven apples and one is eaten. Six apples are left, and there is no need to count them.
+    - Asked ten minus one, answering nine, the number before ten.
+  fr:
+    - Sept moins un font six, parce que six est le nombre que l'on dit juste avant sept.
+    - Une corbeille contient sept pommes et une est mangée. Il reste six pommes, et il n'est pas nécessaire de les dénombrer.
+    - À la question « dix moins un ? », répondre neuf, le nombre qui précède dix.
+notes:
+  en:
+    - The mirror of adding-one. predecessor says that taking one object away gives the previous number, and subtraction says what a difference is. Here the two are put together.
+    - subtraction-by-counting-back repeats this step, once for each unit taken away.
+    - One minus one is left out, so that this node does not depend on zero. predecessor stops at the numbers after one for the same reason.
+    - subtraction-facts-within-ten does not require this node. It draws each difference from a sum that is already known.
+  fr:
+    - Le pendant de adding-one. predecessor dit qu'enlever un objet donne le nombre précédent, et subtraction dit ce qu'est une différence. Ici les deux se rejoignent.
+    - subtraction-by-counting-back répète ce pas, une fois pour chaque unité retirée.
+    - Un moins un est laissé de côté, pour que ce nœud ne dépende pas de zero. predecessor s'arrête aux nombres après un pour la même raison.
+    - subtraction-facts-within-ten ne requiert pas ce nœud. Il tire chaque différence d'une somme déjà connue.
+requires:
+  - subtraction
+  - predecessor

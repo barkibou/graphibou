@@ -28,5 +28,5 @@ examples:
     - Pour trouver huit moins trois, dire « sept, six, cinq » en levant un doigt par mot, et s'arrêter quand trois doigts sont levés. Huit moins trois font cinq.
     - Une corbeille contient huit pommes et trois sont mangées. En décomptant à partir de huit, « sept, six, cinq », on trouve qu'il reste cinq pommes sans les dénombrer.
 requires:
-  - subtraction
+  - subtracting-one
   - counting-backwards

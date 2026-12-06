@@ -29,6 +29,5 @@ examples:
     - Pour trouver cinq plus trois, dire « six, sept, huit » en levant un doigt par mot, et s'arrêter quand trois doigts sont levés. Cinq plus trois font huit.
     - Une corbeille contient cinq pommes et on en ajoute trois. En surcomptant à partir de cinq, « six, sept, huit », on trouve huit pommes sans recompter les cinq premières.
 requires:
-  - addition
-  - successor
+  - adding-one
   - counting-on-from-a-number
