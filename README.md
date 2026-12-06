@@ -99,10 +99,9 @@ Rules that follow from it:
   equals its power series" requires both the exponential and power series.
 - **Rigor is a separate node too.** The ε–N definition of a limit requires the
   intuitive notion of a limit, not the other way round.
-- **Examples must stay within the prerequisites.** A learner should be able to
-  read every example using only what the node requires — so if an example uses
-  a concept the idea itself does not need, change the example rather than
-  adding an edge.
+- **Examples count.** A learner should be able to read every example using
+  only what the node requires, so an example that uses fractions makes the
+  node require fractions.
 - **A written method requires the facts its examples use as known.** When an
   example states `7 + 8 = 15` or `3 × 3 = 9` and moves on without working it
   out, the node requires the corresponding facts node.
@@ -110,7 +109,10 @@ Rules that follow from it:
   dependency.
 - **The graph is a connected DAG.** There are no cycles (a concept cannot
   require itself, directly or indirectly), and all nodes form a single
-  component — new strands must connect naturally without artificial edges.
+  component. This is a rule for growing the graph: every change leaves it in
+  one piece. A new topic may begin with nodes that require nothing, but it
+  comes with the node that ties it to the rest, and that tie is never an
+  artificial edge.
 - **List only direct prerequisites.** Requiring is transitive: if A requires B
   and B requires C, A already requires C and does not list it.
 - **Everyday words create an edge only when they carry the idea.** "The next
@@ -153,8 +155,8 @@ next begins.
 ## Contributing
 
 `main` is protected; every change goes through a pull request that passes
-`uv run graphibou validate` (and `uv run mypy` for Python changes). Work in
-small, focused batches so each node can be reviewed closely.
+`uv run graphibou validate` and `uv run mypy`. Work in small, focused batches
+so each node can be reviewed closely.
 
 ## Adding a node
 
@@ -247,7 +249,8 @@ Flags help someone find their way through the graph. A node can carry several.
   relation rather than "the result comes next". A note must say what changes.
   The flag marks a change of meaning, not a difficulty. The same change is not
   flagged twice along one line of nodes, and is flagged on each of two
-  separate paths that make it.
+  separate paths that make it. If the two paths differ only in how the idea
+  is written, the idea is missing a node of its own (see *Cutting nodes*).
 - `fluency`: a node that must become quick and sure, where the answer comes at
   once without being worked out, such as the times tables. Understanding it
   is not enough, because later written methods use it as a step. Counting
