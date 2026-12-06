@@ -160,9 +160,19 @@ so each node can be reviewed closely.
 ## Adding a node
 
 Create `data/nodes/<id>.yaml`. The file name is the node's id: lowercase English
-words joined by hyphens, and it should never change once other nodes refer to
-it. The plain id names the idea itself (`addition`), and longer ids name what
-is built on it (`addition-notation`, `addition-by-counting-on`).
+words joined by hyphens. The plain id names the idea itself (`addition`), and
+longer ids name what is built on it (`addition-notation`,
+`addition-by-counting-on`).
+
+Avoid renaming a node. Its id is what the rest of the world holds on to: the
+`requires` lists and notes of other nodes, the address of the node in the
+viewer, and anything built on the graph, such as a record of what a student
+knows. The first can be fixed in the same change; the others break silently and
+cannot be found from here. So choose the id with care, and rename only for a
+reason that will not come back. A rename is one pull request with nothing else
+in it: the file, every `requires`, and every note in both languages. The
+validator finds a missed `requires` but not always a missed note, so search for
+the old id.
 
 ```yaml
 label:

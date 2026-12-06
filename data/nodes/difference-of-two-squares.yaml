@@ -40,12 +40,12 @@ examples:
     - n² + 9 est une somme de deux carrés, et ne peut pas s'écrire ainsi en deux parenthèses.
 notes:
   en:
-    - A pattern that is recognized, where factorizing-into-two-brackets searches. The whole difficulty is to see a number such as 49 as a square.
+    - A pattern that is recognized, where factoring-into-two-parentheses searches. The whole difficulty is to see a number such as 49 as a square.
     - (n − 3)(n − 3) is not n² − 9. It is n² − 6n + 9, as expanding-with-negative-terms gives.
     - As a picture, a square of side 8 with a square of side 2 cut from one corner can be cut and put together again as a rectangle 10 long and 6 wide.
     - French schools call this an identité remarquable, with the squares of a sum and of a difference.
   fr:
-    - Une forme que l'on reconnaît, là où factorizing-into-two-brackets cherche. Toute la difficulté est de voir un nombre comme 49 comme un carré.
+    - Une forme que l'on reconnaît, là où factoring-into-two-parentheses cherche. Toute la difficulté est de voir un nombre comme 49 comme un carré.
     - (n − 3)(n − 3) n'est pas n² − 9. C'est n² − 6n + 9, comme le donne expanding-with-negative-terms.
     - En image, un carré de côté 8 dont on retire dans un coin un carré de côté 2 peut être découpé et recomposé en un rectangle de 10 de long et de 6 de large.
     - C'est l'une des identités remarquables, avec les carrés d'une somme et d'une différence.

@@ -39,11 +39,11 @@ examples:
     - Des carreaux qui se chevauchent, ou qui laissent des espaces, donnent un compte faux.
 notes:
   en:
-    - Built as measuring-length-with-a-unit is for length, with any square as unit. The standard unit is in square-centimetres.
+    - Built as measuring-length-with-a-unit is for length, with any square as unit. The standard unit is in square-centimeters.
     - The squares are counted one by one. Counting them by rows is the step of area-of-a-rectangle, and is kept out.
     - The unit is a square because squares cover a surface with no gap. Shapes that cover only part of some squares are not covered.
   fr:
-    - Construit comme measuring-length-with-a-unit pour la longueur, avec un carré quelconque pour unité. L'unité usuelle se trouve dans square-centimetres.
+    - Construit comme measuring-length-with-a-unit pour la longueur, avec un carré quelconque pour unité. L'unité usuelle se trouve dans square-centimeters.
     - Les carreaux sont comptés un par un. Les compter par lignes est le pas de area-of-a-rectangle, et n'apparaît pas ici.
     - L'unité est un carré parce que des carrés recouvrent une surface sans laisser d'espace. Les figures qui ne couvrent qu'une partie de certains carreaux ne sont pas traitées.
 requires:

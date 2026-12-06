@@ -52,5 +52,5 @@ notes:
     - Avec une parenthèse qui suit seulement un signe −, comme dans 5 − (n − 3), c'est subtracting-a-difference. Le −2 devant une parenthèse fonctionne de la même façon avec un nombre de fois.
     - Le dernier exemple est une forme utile à connaître, qui a son propre nœud, difference-of-two-squares.
 requires:
-  - expanding-two-brackets
+  - expanding-two-parentheses
   - negative-multiples-of-a-letter

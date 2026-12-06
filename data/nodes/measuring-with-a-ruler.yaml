@@ -34,10 +34,10 @@ examples:
 notes:
   en:
     - Starting from the edge of the ruler or from the mark 1 is the usual mistake. The third example is there for it, since what is measured is the number of units between the two ends, not the number read at one end.
-    - Lengths fall on a whole number of centimeters here. The small marks between them are in millimetres.
+    - Lengths fall on a whole number of centimeters here. The small marks between them are in millimeters.
   fr:
     - Partir du bord de la règle ou du repère 1 est l'erreur habituelle. Le troisième exemple est là pour cela, puisque ce que l'on mesure est le nombre d'unités entre les deux bouts, et non le nombre lu à un bout.
-    - Les longueurs tombent ici sur un nombre entier de centimètres. Les petits repères intermédiaires se trouvent dans millimetres.
+    - Les longueurs tombent ici sur un nombre entier de centimètres. Les petits repères intermédiaires se trouvent dans millimeters.
 requires:
   - standard-units-of-length
   - number-line

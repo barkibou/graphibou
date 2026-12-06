@@ -45,5 +45,5 @@ notes:
     - La soustraction d'une différence se trouve dans subtracting-a-difference. 10 − (4 − 3) vaut 10 − 4 + 3, puisque retirer 4, c'est retirer 3 de trop.
     - C'est la forme écrite de ce que fait de tête la soustraction avec passage par la dizaine, 15 − 7 étant 15 − 5 − 2.
 requires:
-  - brackets
+  - parentheses
   - reading-equalities-both-ways

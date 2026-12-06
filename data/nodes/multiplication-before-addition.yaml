@@ -57,4 +57,4 @@ notes:
     - Les moyens mnémotechniques anglais rangent les lettres en une seule file, ce qui laisse croire à tort que la division passe avant la multiplication, ou l'addition avant la soustraction. Les opérations de même sorte s'effectuent de gauche à droite.
     - Beaucoup de calculatrices simples calculent de gauche à droite à mesure que l'on appuie sur les touches, et donnent 20 pour 2 + 3 × 4.
 requires:
-  - brackets
+  - parentheses

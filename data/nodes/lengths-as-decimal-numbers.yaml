@@ -48,6 +48,6 @@ notes:
     - Le deuxième exemple est l'erreur habituelle.
     - Ne requiert pas converting-lengths. Chaque exemple passe de deux unités à un nombre décimal sans passer par une seule unité plus petite.
 requires:
-  - metres-and-centimetres
-  - millimetres
+  - meters-and-centimeters
+  - millimeters
   - decimal-notation

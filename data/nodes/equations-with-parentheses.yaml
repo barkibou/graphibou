@@ -38,10 +38,10 @@ examples:
 notes:
   en:
     - Nothing new is needed, only two things already known used one after the other. It has a node because the choice between expanding and dividing has to be made, and because expanding is where most mistakes of sign and of forgotten products happen.
-    - Dividing first sees the whole parenthesized expression as one number, which is the reading that brackets gave in the first place.
+    - Dividing first sees the whole parenthesized expression as one number, which is the reading that parentheses gave in the first place.
   fr:
     - Rien de nouveau n'est nécessaire, seulement deux choses déjà connues employées l'une après l'autre. Ce nœud existe parce qu'il faut choisir entre développer et diviser, et parce que c'est en développant que se produisent la plupart des erreurs de signe et de produit oublié.
-    - Diviser d'abord revient à voir toute la parenthèse comme un seul nombre, ce qui est la lecture que brackets a donnée dès le départ.
+    - Diviser d'abord revient à voir toute la parenthèse comme un seul nombre, ce qui est la lecture que parentheses a donnée dès le départ.
 requires:
   - expanding-with-a-letter
   - solving-two-step-equations
