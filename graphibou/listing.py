@@ -2,7 +2,7 @@
 from typing import Any
 
 from graphibou.loader import LANGUAGES, load_nodes, load_topics
-from graphibou.requires import load_graph
+from graphibou.requires import graph_of
 from graphibou.validate import Graph, find_cycle
 
 # Marks a node that no other node requires yet.
@@ -62,7 +62,7 @@ def main(topic: str | None = None, with_aliases: bool = False) -> int:
         print(f"unknown topic '{topic}'; the topics are: {', '.join(topics)}")
         return 1
     nodes = {n: d for n, d in load_nodes().items() if isinstance(d, dict)}
-    graph = load_graph()
+    graph = graph_of(nodes)
     if find_cycle({n: [r for r in reqs if r in graph] for n, reqs in graph.items()}):
         print("the graph has a cycle; run `graphibou validate`")
         return 1
