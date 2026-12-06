@@ -13,10 +13,10 @@ topics:
   - expressions
 description:
   en: >
-    Expanding turns a product into a sum, and factorizing goes back from
+    Expanding turns a product into a sum, and factoring goes back from
     the sum to the product. When the terms of an expression are all
     multiples of the same number, that number is written once in front of
-    a bracket, and each term is divided by it inside the bracket.
+    parentheses, and each term is divided by it inside the parentheses.
     Expanding the result has to give the first expression back.
   fr: >
     Développer transforme un produit en somme, et factoriser revient de

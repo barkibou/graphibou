@@ -1,5 +1,5 @@
 label:
-  en: The millimetre
+  en: The millimeter
   fr: Le millimètre
 aliases:
   en:
@@ -11,10 +11,10 @@ topics:
   - measurement
 description:
   en: >
-    On a ruler, each centimetre is cut into ten equal parts by small marks.
-    Each part is one millimetre, written mm for short, so ten millimetres
-    make one centimetre. Millimetres measure small things and lengths that
-    do not fall on a whole number of centimetres.
+    On a ruler, each centimeter is cut into ten equal parts by small marks.
+    Each part is one millimeter, written mm for short, so ten millimeters
+    make one centimeter. Millimeters measure small things and lengths that
+    do not fall on a whole number of centimeters.
   fr: >
     Sur une règle, chaque centimètre est partagé en dix parts égales par de
     petits repères. Chaque part est un millimètre, que l'on écrit mm en
@@ -23,17 +23,17 @@ description:
     sur un nombre entier de centimètres.
 examples:
   en:
-    - An ant is about five millimetres long.
-    - A paper clip goes from the mark 0 to four small marks past the mark 3. It is three centimetres and four millimetres long.
-    - Three centimetres and four millimetres is three tens of millimetres and four more, which is thirty-four millimetres.
+    - An ant is about five millimeters long.
+    - A paper clip goes from the mark 0 to four small marks past the mark 3. It is three centimeters and four millimeters long.
+    - Three centimeters and four millimeters is three tens of millimeters and four more, which is thirty-four millimeters.
   fr:
     - Une fourmi mesure environ cinq millimètres.
     - Un trombone va du repère 0 jusqu'à quatre petits repères après le repère 3. Il mesure trois centimètres et quatre millimètres.
     - Trois centimètres et quatre millimètres, ce sont trois dizaines de millimètres et quatre de plus, soit trente-quatre millimètres.
 notes:
   en:
-    - A centimetre is a group of ten millimetres, which is why this node requires grouping-in-tens.
-    - A millimetre is also one tenth of a centimetre. That reading needs fractions and is left to lengths-as-decimal-numbers.
+    - A centimeter is a group of ten millimeters, which is why this node requires grouping-in-tens.
+    - A millimeter is also one tenth of a centimeter. That reading needs fractions and is left to lengths-as-decimal-numbers.
   fr:
     - Un centimètre est un groupe de dix millimètres, c'est pourquoi ce nœud requiert grouping-in-tens.
     - Un millimètre est aussi un dixième de centimètre. Cette lecture demande les fractions et est laissée à lengths-as-decimal-numbers.

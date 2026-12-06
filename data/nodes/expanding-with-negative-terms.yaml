@@ -1,9 +1,11 @@
 label:
-  en: Expanding brackets that hold a sign −
+  en: Expanding parentheses that hold a sign −
   fr: Développer des parenthèses qui contiennent un signe −
 aliases:
   en:
+    - Expanding brackets that hold a sign −
     - Expanding with negative terms
+    - Minus signs in double parentheses
     - Minus signs in double brackets
   fr:
     - Développer avec des termes négatifs
@@ -13,7 +15,7 @@ topics:
   - negative-numbers
 description:
   en: >
-    When a bracket holds a subtraction, or is multiplied by a negative
+    When parentheses hold a subtraction, or are multiplied by a negative
     number, each term is taken with its sign. Every product of the
     expansion then gets its sign from the rule for a product, positive
     when the two signs are the same and negative when they differ. The
@@ -40,9 +42,9 @@ examples:
     - (n + 3)(n − 3) = n² − 3n + 3n − 9, soit n² − 9. Les deux produits du milieu s'annulent.
 notes:
   en:
-    - The common mistake is in the last product. For (n − 1)(n − 4) learners write − 4 at the end, taking the sign from one bracket only.
+    - The common mistake is in the last product. For (n − 1)(n − 4) learners write − 4 at the end, taking the sign from one set of parentheses only.
     - Trying a value, as in the third example, catches a wrong sign at once.
-    - With a bracket that only follows a sign −, as in 5 − (n − 3), this is subtracting-a-difference. The −2 in front of a bracket works the same way with a number of times.
+    - With parentheses that only follow a sign −, as in 5 − (n − 3), this is subtracting-a-difference. The −2 in front of parentheses works the same way with a number of times.
     - The last example is a pattern worth knowing, which has its own node, difference-of-two-squares.
   fr:
     - L'erreur courante porte sur le dernier produit. Pour (n − 1)(n − 4), les élèves écrivent − 4 à la fin, en ne prenant le signe que d'une parenthèse.

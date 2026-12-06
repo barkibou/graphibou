@@ -36,7 +36,7 @@ examples:
     - 0,5 est au milieu entre 0 et 1, sur le même repère qu'un demi.
 notes:
   en:
-    - Between 2.3 and 2.4, which look like neighbours, there are still nine numbers with hundredths. Unlike a whole number, a decimal number has no next number.
+    - Between 2.3 and 2.4, which look like neighbors, there are still nine numbers with hundredths. Unlike a whole number, a decimal number has no next number.
     - The line also shows the comparison of comparing-decimals, since the larger number is the one further to the right.
   fr:
     - Entre 2,3 et 2,4, qui semblent voisins, il y a encore neuf nombres avec des centièmes. À la différence d'un nombre entier, un nombre décimal n'a pas de suivant.

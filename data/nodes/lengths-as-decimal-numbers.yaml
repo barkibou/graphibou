@@ -14,12 +14,12 @@ topics:
   - decimals
 description:
   en: >
-    One hundred centimetres make a metre, so a centimetre is one hundredth
-    of a metre and ten centimetres are one tenth of a metre. A length in
-    metres and centimetres can therefore be written with the metre alone,
-    as a decimal number. In the same way a millimetre is one tenth of a
-    centimetre, so a length in centimetres and millimetres is a decimal
-    number of centimetres.
+    One hundred centimeters make a meter, so a centimeter is one hundredth
+    of a meter and ten centimeters are one tenth of a meter. A length in
+    meters and centimeters can therefore be written with the meter alone,
+    as a decimal number. In the same way a millimeter is one tenth of a
+    centimeter, so a length in centimeters and millimeters is a decimal
+    number of centimeters.
   fr: >
     Cent centimètres font un mètre, donc un centimètre est un centième de
     mètre et dix centimètres sont un dixième de mètre. Une longueur en
@@ -29,10 +29,10 @@ description:
     nombre décimal de centimètres.
 examples:
   en:
-    - 3 m 25 cm is 3 metres and 25 hundredths of a metre, so it is written 3.25 m.
-    - 1 m 5 cm is 1 metre and 5 hundredths of a metre, so it is written 1.05 m, and not 1.5 m, which is 1 m 50 cm.
-    - 3 cm 4 mm is 3 centimetres and 4 tenths of a centimetre, so it is written 3.4 cm.
-    - 0.5 m is 5 tenths of a metre, which is 50 cm.
+    - 3 m 25 cm is 3 meters and 25 hundredths of a meter, so it is written 3.25 m.
+    - 1 m 5 cm is 1 meter and 5 hundredths of a meter, so it is written 1.05 m, and not 1.5 m, which is 1 m 50 cm.
+    - 3 cm 4 mm is 3 centimeters and 4 tenths of a centimeter, so it is written 3.4 cm.
+    - 0.5 m is 5 tenths of a meter, which is 50 cm.
   fr:
     - 3 m 25 cm, ce sont 3 mètres et 25 centièmes de mètre, donc on écrit 3,25 m.
     - 1 m 5 cm, c'est 1 mètre et 5 centièmes de mètre, donc on écrit 1,05 m, et non 1,5 m, qui fait 1 m 50 cm.

@@ -36,7 +36,7 @@ examples:
     - Trois boîtes contiennent chacune deux rangées de quatre œufs. Il y a 3 × 2 × 4 œufs, soit 6 × 4 = 24.
 notes:
   en:
-    - Written without brackets, since every way of grouping gives the same product. Brackets come with expressions that mix two operations.
+    - Written without parentheses, since every way of grouping gives the same product. Parentheses come with expressions that mix two operations.
     - Choosing which two numbers to multiply first is a skill of its own, as the third example shows.
   fr:
     - Écrit sans parenthèses, puisque toutes les façons de regrouper donnent le même produit. Les parenthèses viennent avec les expressions qui mêlent deux opérations.

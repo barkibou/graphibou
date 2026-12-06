@@ -17,12 +17,12 @@ topics:
   - multiplication
 description:
   en: >
-    A rectangle whose sides measure whole numbers of centimetres is
+    A rectangle whose sides measure whole numbers of centimeters is
     covered by squares of 1 cm set out in rows and columns. There are as
-    many squares in a row as centimetres in the length, and as many rows
-    as centimetres in the width. The squares need not be counted one by
-    one. The area in square centimetres is the product of the two
-    lengths in centimetres.
+    many squares in a row as centimeters in the length, and as many rows
+    as centimeters in the width. The squares need not be counted one by
+    one. The area in square centimeters is the product of the two
+    lengths in centimeters.
   fr: >
     Un rectangle dont les côtés mesurent des nombres entiers de
     centimètres est recouvert par des carrés de 1 cm disposés en lignes et
@@ -46,11 +46,11 @@ examples:
     - Un rectangle a une aire de 12 cm² et mesure 4 cm de long. Il contient 4 carrés par ligne, et trois lignes de 4 font 12, donc il mesure 3 cm de large.
 notes:
   en:
-    - What changes is what a product is. Until here one number counted and the other was counted, as in four cars with six seats each, and the product was a number of the same things as one factor. Here both numbers are lengths and play the same role, and the product is neither. Centimetres multiplied by centimetres give square centimetres, a quantity of another kind.
+    - What changes is what a product is. Until here one number counted and the other was counted, as in four cars with six seats each, and the product was a number of the same things as one factor. Here both numbers are lengths and play the same role, and the product is neither. Centimeters multiplied by centimeters give square centimeters, a quantity of another kind.
     - This is the meaning of multiplication that does not rest on groups. It is why the order of the factors plainly does not matter, and it is the meaning that still holds when the sides are not whole numbers, where groups fail.
     - The rows of squares are an array, so the old meaning carries the learner across. The step is to stop seeing squares and see two lengths.
-    - Only whole numbers of centimetres are covered. Sides that are fractions are in area-of-a-rectangle-with-fractional-sides, and decimal sides in area-of-a-rectangle-with-decimal-sides. The areas of a triangle and of a parallelogram are in area-of-a-triangle and area-of-a-parallelogram. Areas of other shapes are not covered.
-    - The common mistakes are to add the two lengths, and to give the answer in centimetres.
+    - Only whole numbers of centimeters are covered. Sides that are fractions are in area-of-a-rectangle-with-fractional-sides, and decimal sides in area-of-a-rectangle-with-decimal-sides. The areas of a triangle and of a parallelogram are in area-of-a-triangle and area-of-a-parallelogram. Areas of other shapes are not covered.
+    - The common mistakes are to add the two lengths, and to give the answer in centimeters.
   fr:
     - Ce qui change est ce qu'est un produit. Jusqu'ici un nombre comptait et l'autre était compté, comme dans quatre voitures de six places, et le produit était un nombre des mêmes choses que l'un des facteurs. Ici les deux nombres sont des longueurs et jouent le même rôle, et le produit n'en est pas une. Des centimètres multipliés par des centimètres donnent des centimètres carrés, une grandeur d'une autre nature.
     - C'est le sens de la multiplication qui ne repose pas sur des groupes. C'est pourquoi l'ordre des facteurs n'a visiblement pas d'importance, et c'est le sens qui tient encore quand les côtés ne sont pas des nombres entiers, là où les groupes échouent.

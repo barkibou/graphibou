@@ -3,6 +3,7 @@ label:
   fr: Soustraire une somme
 aliases:
   en:
+    - Removing parentheses after a minus sign
     - Removing brackets after a minus sign
     - Subtracting in two steps
   fr:
@@ -36,7 +37,7 @@ examples:
     - Pour trouver 12 − 3 − 7, les deux nombres retirés font 10, donc c'est 12 − (3 + 7), soit 12 − 10 = 2.
 notes:
   en:
-    - The common mistake is to drop the brackets and keep the sign, writing 10 − 4 + 3, which is 9.
+    - The common mistake is to drop the parentheses and keep the sign, writing 10 − 4 + 3, which is 9.
     - Subtracting a difference is in subtracting-a-difference. 10 − (4 − 3) is 10 − 4 + 3, since taking away 4 takes away 3 too many.
     - It is the written form of what subtracting through ten does in the head, 15 − 7 being 15 − 5 − 2.
   fr:

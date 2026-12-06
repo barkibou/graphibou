@@ -16,7 +16,7 @@ description:
     To multiply a sum of two numbers by a sum of two numbers, each number
     of the first sum is multiplied by each number of the second. This
     gives four products, which are added. It is multiplying a sum done
-    twice, once for each number of the first bracket.
+    twice, once for each number of the first set of parentheses.
   fr: >
     Pour multiplier une somme de deux nombres par une somme de deux
     nombres, on multiplie chaque nombre de la première somme par chaque
@@ -38,7 +38,7 @@ notes:
   en:
     - The common mistake is to multiply the first numbers together and the second numbers together, and to stop at two products. For 13 × 12 this gives 100 + 6. The floor of the second example shows the two blocks that are forgotten.
     - This is what column-multiplication-by-a-two-digit-number does without saying so, with the four products gathered two by two.
-    - With numbers the brackets can be worked out first, and the four products are a second route. With a letter they are the only route, which is expanding-two-brackets.
+    - With numbers the parentheses can be worked out first, and the four products are a second route. With a letter they are the only route, which is expanding-two-brackets.
     - The floor is an array, so the node needs no geometry. Drawn as a rectangle cut both ways, it is the picture of area-of-a-rectangle-cut-in-two taken one step further.
     - Sums of more than two numbers, and differences, are not covered.
   fr:

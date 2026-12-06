@@ -1,5 +1,5 @@
 label:
-  en: The metre
+  en: The meter
   fr: Le mètre
 aliases:
   en:
@@ -12,12 +12,12 @@ topics:
   - measurement
 description:
   en: >
-    The centimetre is too small for long things. The metre is a larger
-    unit, as long as one hundred centimetres laid end to end. It is about
+    The centimeter is too small for long things. The meter is a larger
+    unit, as long as one hundred centimeters laid end to end. It is about
     one very long step, and its name is written m for short. A length is
-    often said with both units, a number of metres and then the
-    centimetres left over. Each unit suits some lengths, metres for a room
-    and centimetres for a pencil.
+    often said with both units, a number of meters and then the
+    centimeters left over. Each unit suits some lengths, meters for a room
+    and centimeters for a pencil.
   fr: >
     Le centimètre est trop petit pour les grandes choses. Le mètre est une
     unité plus grande, aussi longue que cent centimètres mis bout à bout.
@@ -27,16 +27,16 @@ description:
     longueurs, le mètre pour une pièce et le centimètre pour un crayon.
 examples:
   en:
-    - A door is about two metres high, which is two hundred centimetres.
-    - A table is one metre and twenty centimetres long. That is one hundred centimetres and twenty more, one hundred and twenty centimetres.
-    - The length of a classroom is measured in metres and the length of a pencil in centimetres.
+    - A door is about two meters high, which is two hundred centimeters.
+    - A table is one meter and twenty centimeters long. That is one hundred centimeters and twenty more, one hundred and twenty centimeters.
+    - The length of a classroom is measured in meters and the length of a pencil in centimeters.
   fr:
     - Une porte mesure environ deux mètres de haut, soit deux cents centimètres.
     - Une table mesure un mètre et vingt centimètres de long. Cela fait cent centimètres et vingt de plus, soit cent vingt centimètres.
     - La longueur d'une salle de classe se mesure en mètres et celle d'un crayon en centimètres.
 notes:
   en:
-    - A metre is a group of a hundred centimetres, which is why this node requires grouping-in-hundreds.
+    - A meter is a group of a hundred centimeters, which is why this node requires grouping-in-hundreds.
     - Said in words. Writing 1 m 20 cm = 120 cm is in converting-lengths.
   fr:
     - Un mètre est un groupe de cent centimètres, c'est pourquoi ce nœud requiert grouping-in-hundreds.

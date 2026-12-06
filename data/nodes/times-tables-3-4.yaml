@@ -34,7 +34,7 @@ examples:
     - Ne plus se souvenir de trois fois quatre, et le retrouver en additionnant. Quatre plus quatre font huit, et encore quatre font douze.
 notes:
   en:
-    - The larger products are also rebuilt from a neighbour, three times seven being two times seven and seven more. That takes additions beyond twenty, which the examples avoid so as not to put a calculation method on the path to the tables.
+    - The larger products are also rebuilt from a neighbor, three times seven being two times seven and seven more. That takes additions beyond twenty, which the examples avoid so as not to put a calculation method on the path to the tables.
   fr:
     - Les plus grands produits se retrouvent aussi à partir d'un voisin, trois fois sept étant deux fois sept et encore sept. Cela demande des additions au-delà de vingt, que les exemples évitent pour ne pas placer une méthode de calcul sur le chemin des tables.
 requires:

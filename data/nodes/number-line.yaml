@@ -14,7 +14,7 @@ description:
   en: >
     A straight line with marks at equal distances from one another. The
     first mark carries 0, and each mark after it carries the next number.
-    The distance between two neighbouring marks is the unit, so a number
+    The distance between two neighboring marks is the unit, so a number
     says how many units its mark is from 0. Unlike the number strip, where
     each number has a box, the numbers here sit on marks, and the line
     between two marks is a length.

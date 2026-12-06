@@ -37,7 +37,7 @@ examples:
     - Pour p = 12 la nouvelle formule donne t = 10 ÷ 2 = 5, et pour t = 5 l'ancienne donne p = 12.
 notes:
   en:
-    - The steps are those of finding-a-quantity-from-a-formula, done once for all values and not once for each. What is harder is that nothing can be worked out on the way, so p − 2 stays as it is and needs its brackets.
+    - The steps are those of finding-a-quantity-from-a-formula, done once for all values and not once for each. What is harder is that nothing can be worked out on the way, so p − 2 stays as it is and needs its parentheses.
     - The common mistake in the third example is to write t = p − 2 ÷ 2, where only the 2 is divided.
     - The examples use no geometry. For a rectangle the same step turns A = l × w into w = A ÷ l.
   fr:

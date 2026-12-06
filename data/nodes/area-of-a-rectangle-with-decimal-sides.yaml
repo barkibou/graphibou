@@ -17,9 +17,9 @@ description:
     the sides are decimal numbers. A square of 1 cm² cut into ten strips
     one way and ten strips the other way is in a hundred small squares
     with a side of 0.1 cm, each of 0.01 cm². A rectangle whose sides are
-    numbers of tenths of a centimetre covers rows of these small squares,
+    numbers of tenths of a centimeter covers rows of these small squares,
     and its area is their number, counted in hundredths of a square
-    centimetre.
+    centimeter.
   fr: >
     L'aire d'un rectangle reste le produit de ses deux côtés quand les
     côtés sont des nombres décimaux. Un carré de 1 cm² coupé en dix
@@ -31,10 +31,10 @@ description:
 examples:
   en:
     - A small square with a side of 0.1 cm is one of the hundred equal parts of 1 cm². Its area is 0.01 cm², and 0.1 × 0.1 = 0.01.
-    - A rectangle 0.5 cm long and 0.3 cm wide covers 3 rows of 5 small squares, which is 15 hundredths of a square centimetre. Its area is 0.15 cm², and 0.3 × 0.5 = 0.15.
+    - A rectangle 0.5 cm long and 0.3 cm wide covers 3 rows of 5 small squares, which is 15 hundredths of a square centimeter. Its area is 0.15 cm², and 0.3 × 0.5 = 0.15.
     - A rectangle 1.2 cm long and 0.3 cm wide covers 3 rows of 12 small squares, which is 36 hundredths. Its area is 0.36 cm².
     - A rectangle 2.5 cm long and 2 cm wide holds 2 rows of two whole squares and a half square. Each row is 2.5 cm², so its area is 5 cm².
-    - The rectangle of the second example lies inside one square centimetre. Its area is smaller than 1 cm², though both its sides were multiplied.
+    - The rectangle of the second example lies inside one square centimeter. Its area is smaller than 1 cm², though both its sides were multiplied.
   fr:
     - Un petit carré de 0,1 cm de côté est l'une des cent parts égales de 1 cm². Son aire est 0,01 cm², et 0,1 × 0,1 = 0,01.
     - Un rectangle de 0,5 cm de long et de 0,3 cm de large recouvre 3 lignes de 5 petits carrés, soit 15 centièmes de centimètre carré. Son aire est 0,15 cm², et 0,3 × 0,5 = 0,15.
