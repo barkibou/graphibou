@@ -11,6 +11,7 @@ topics:
   - quantities
 flags:
   - milestone
+  - leap
 description:
   en: >
     Finding how many objects are in a collection by matching the number
@@ -33,11 +34,11 @@ examples:
 notes:
   en:
     - The last word said stops being a label on the last object pointed at and becomes the size of the whole collection.
-    - Not flagged as a leap. This node is the method, and reading the answer off the last word is one of its steps. The change in what a number is comes in counting-in-any-order, where the number no longer depends on the count.
+    - counting-in-any-order is flagged as a leap too, for another change. Here a word becomes the size of a collection. There that size stops depending on the count that gave it.
     - That the order of pointing does not matter is left to counting-in-any-order.
   fr:
     - Le dernier mot prononcé cesse d'être une étiquette sur le dernier objet pointé pour devenir la taille de toute la collection.
-    - Non marqué comme un saut. Ce nœud est la méthode, et lire la réponse sur le dernier mot en est une étape. Le changement dans ce qu'est un nombre se fait dans counting-in-any-order, où le nombre ne dépend plus du comptage.
+    - counting-in-any-order est marqué comme un saut aussi, pour un autre changement. Ici un mot devient la taille d'une collection. Là, cette taille cesse de dépendre du comptage qui l'a donnée.
     - Que l'ordre dans lequel on pointe ne compte pas est laissé à counting-in-any-order.
 requires:
   - counting-to-10

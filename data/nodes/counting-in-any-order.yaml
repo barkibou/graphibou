@@ -31,21 +31,21 @@ examples:
     - Five marbles lie scattered on a table. Counted again starting from a different marble, they are still five.
     - Four apples lie in a row. Counted from one end they are four, and counted from the other end they are four as well.
     - Two children count the same seven blocks, each in their own way. Both end on seven.
-    - Eight buttons are counted twice, in two different orders, and the counts end on eight and then on nine. One of the two counts has a mistake, since the number of buttons cannot have changed.
+    - A handful of buttons is counted twice, in two different orders, and the counts end on eight and then on nine. One of the two counts has a mistake, since the number of buttons cannot have changed.
   fr:
     - Cinq billes sont éparpillées sur une table. Recomptées en commençant par une autre bille, elles sont toujours cinq.
     - Quatre pommes sont alignées. Comptées en partant d'un bout, elles sont quatre, et en partant de l'autre bout, elles sont quatre aussi.
     - Deux enfants comptent les mêmes sept cubes, chacun à sa façon. Tous les deux s'arrêtent sur sept.
-    - Huit boutons sont comptés deux fois, dans deux ordres différents, et l'on s'arrête sur huit puis sur neuf. L'un des deux comptages contient une erreur, puisque le nombre de boutons n'a pas pu changer.
+    - Une poignée de boutons est comptée deux fois, dans deux ordres différents, et l'on s'arrête sur huit puis sur neuf. L'un des deux comptages contient une erreur, puisque le nombre de boutons n'a pas pu changer.
 notes:
   en:
-    - The leap is in what a number is. In counting-objects it is what one count ended on. Here it becomes a property of the collection, the same however the count is done, and only then does "the number of objects" mean something by itself.
+    - The leap is in what a number is. In counting-objects it is what one count ended on. Here it becomes a property of the collection, the same however the count is done, and only then does "the number of objects" mean something by itself. counting-objects is flagged for an earlier change, a word becoming a size.
     - Separate from counting-objects, which is the method. A learner can count a collection correctly and still expect another answer when starting from a different object.
     - The common mistake is to take the word said on an object as the name of that object, so that the apple pointed at on "three" is thought to be the three, whichever way the count goes.
     - conservation-of-quantity is the companion idea. There the objects are moved and the number stays. Here the objects stay and the count is done differently.
     - This is what commutativity-of-addition and commutativity-of-multiplication rest on, where one collection is counted in two ways. It is also what lets a count be checked by counting again in another order, as in the last example.
   fr:
-    - Le saut porte sur ce qu'est un nombre. Dans counting-objects, c'est ce sur quoi un comptage s'est arrêté. Ici il devient une propriété de la collection, la même quelle que soit la façon de compter, et c'est seulement alors que « le nombre d'objets » a un sens par lui-même.
+    - Le saut porte sur ce qu'est un nombre. Dans counting-objects, c'est ce sur quoi un comptage s'est arrêté. Ici il devient une propriété de la collection, la même quelle que soit la façon de compter, et c'est seulement alors que « le nombre d'objets » a un sens par lui-même. counting-objects est marqué pour un changement antérieur, un mot qui devient une taille.
     - Séparé de counting-objects, qui est la méthode. Un élève peut dénombrer correctement une collection et s'attendre pourtant à une autre réponse en partant d'un objet différent.
     - L'erreur fréquente est de prendre le mot dit sur un objet pour le nom de cet objet, si bien que la pomme pointée sur « trois » serait le trois, quel que soit le sens du comptage.
     - conservation-of-quantity est l'idée voisine. Là, on déplace les objets et le nombre reste. Ici, les objets restent et l'on compte autrement.
