@@ -23,20 +23,23 @@ description:
     être plus petit que le nombre par lequel on divise.
 examples:
   en:
-    - Seventeen divided by five is three, remainder two. Three times five is fifteen, and two more make seventeen, so the division is right.
-    - Fourteen apples were shared among three children, four each with two left over. Three shares of four are twelve apples, and the two left over make fourteen.
-    - Someone finds that fourteen divided by three is three, remainder five. Three times three is nine, and five more do make fourteen, but five is not smaller than three. The division is not finished.
+    - Forty-three divided by five is eight, remainder three. Eight times five is forty, and three more make forty-three, so the division is right.
+    - Eleven apples were shared between two children, five each with one left over. Two shares of five are ten apples, and the one left over makes eleven.
+    - Someone finds that seventeen divided by five is two, remainder seven. Two times five is ten, and seven more do make seventeen, but seven is not smaller than five. The division is not finished.
   fr:
-    - Dix-sept divisé par cinq font trois, reste deux. Trois fois cinq font quinze, et encore deux font dix-sept, donc la division est juste.
-    - Quatorze pommes ont été partagées entre trois enfants, quatre chacun et il en reste deux. Trois parts de quatre font douze pommes, et les deux qui restent font quatorze.
-    - Quelqu'un trouve que quatorze divisé par trois font trois, reste cinq. Trois fois trois font neuf, et encore cinq font bien quatorze, mais cinq n'est pas plus petit que trois. La division n'est pas terminée.
+    - Quarante-trois divisé par cinq font huit, reste trois. Huit fois cinq font quarante, et encore trois font quarante-trois, donc la division est juste.
+    - Onze pommes ont été partagées entre deux enfants, cinq chacun et il en reste une. Deux parts de cinq font dix pommes, et celle qui reste fait onze.
+    - Quelqu'un trouve que dix-sept divisé par cinq font deux, reste sept. Deux fois cinq font dix, et encore sept font bien dix-sept, mais sept n'est pas plus petit que cinq. La division n'est pas terminée.
 notes:
   en:
     - Extends division-as-missing-factor to divisions that leave a remainder.
     - Stated in words, with no written signs.
+    - The check multiplies, so the node requires a times table, and the examples keep to the tables of two, five and ten. Each sum is a round number and a few more, which the name of the number already says.
   fr:
     - Prolonge division-as-missing-factor aux divisions qui laissent un reste.
     - Énoncé en mots, sans signes écrits.
+    - La vérification multiplie, donc le nœud requiert une table, et les exemples s'en tiennent aux tables de deux, de cinq et de dix. Chaque somme est un nombre rond et quelques unités, ce que le nom du nombre dit déjà.
 requires:
   - division-with-remainder
   - division-as-missing-factor
+  - times-tables-2-5-10

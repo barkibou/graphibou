@@ -19,16 +19,18 @@ description:
     différence ajoutée au nombre enlevé doit redonner le nombre de départ.
 examples:
   en:
-    - Fifteen minus eight is seven. Seven plus eight is fifteen, so the subtraction is right.
+    - Fifty-nine minus twenty-five is thirty-four. Thirty-four plus twenty-five is fifty-nine, so the subtraction is right.
     - Someone finds that sixty-eight minus twenty-three is forty-one. Forty-one plus twenty-three is sixty-four, not sixty-eight, so there is a mistake.
   fr:
-    - Quinze moins huit font sept. Sept plus huit font quinze, donc la soustraction est juste.
+    - Cinquante-neuf moins vingt-cinq font trente-quatre. Trente-quatre plus vingt-cinq font cinquante-neuf, donc la soustraction est juste.
     - Quelqu'un trouve que soixante-huit moins vingt-trois font quarante et un. Quarante et un plus vingt-trois font soixante-quatre, et non soixante-huit, donc il y a une erreur.
 notes:
   en:
     - The counterpart of checking-a-division. Stated in words, with no written signs.
+    - Both examples add tens and ones, which is where a check is worth making, and neither sum takes a ten across.
   fr:
     - C'est le pendant de checking-a-division. Énoncé en mots, sans signes écrits.
+    - Les deux exemples additionnent des dizaines et des unités, là où une vérification est utile, et aucune des deux sommes ne franchit de dizaine.
 requires:
   - subtraction-as-missing-addend
   - adding-tens-and-ones-separately

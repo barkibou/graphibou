@@ -34,17 +34,17 @@ description:
     hauteur, c'est-à-dire le produit des trois longueurs.
 examples:
   en:
-    - A box is 4 cm long, 3 cm wide and 2 cm high. Its bottom face has an area of 3 × 4 = 12 cm², so the bottom layer holds 12 cubes. There are 2 layers, so the volume is 2 × 12 = 24 cm³.
-    - The same volume in one line is 2 × 3 × 4 = 24 cm³.
-    - The same box is stood on its smallest face, which measures 3 cm by 2 cm. It now has 4 layers of 6 cubes, and 4 × 6 = 24 as well. Turning the box does not change its volume.
+    - A box is 5 cm long, 2 cm wide and 3 cm high. Its bottom face has an area of 2 × 5 = 10 cm², so the bottom layer holds 10 cubes. There are 3 layers, so the volume is 3 × 10 = 30 cm³.
+    - The same volume in one line is 3 × 2 × 5 = 30 cm³.
+    - The same box is stood on its smallest face, which measures 2 cm by 3 cm. It now has 5 layers of 6 cubes, and 5 × 6 = 30 as well. Turning the box does not change its volume.
     - A cube with an edge of 2 cm holds 2 layers of 2 rows of 2 cubes. Its volume is 2 × 2 × 2 = 8 cm³.
-    - A box 5 cm long, 2 cm wide and 3 cm high has a volume of 3 × 2 × 5 = 30 cm³.
+    - A box 5 cm long, 4 cm wide and 2 cm high has a volume of 2 × 4 × 5 = 40 cm³.
   fr:
-    - Un pavé droit mesure 4 cm de long, 3 cm de large et 2 cm de haut. Sa face du fond a une aire de 3 × 4 = 12 cm², donc la couche du fond contient 12 cubes. Il y a 2 couches, donc le volume est 2 × 12 = 24 cm³.
-    - Le même volume en une ligne est 2 × 3 × 4 = 24 cm³.
-    - On pose le même pavé sur sa plus petite face, qui mesure 3 cm sur 2 cm. Il a maintenant 4 couches de 6 cubes, et 4 × 6 = 24 aussi. Tourner le pavé ne change pas son volume.
+    - Un pavé droit mesure 5 cm de long, 2 cm de large et 3 cm de haut. Sa face du fond a une aire de 2 × 5 = 10 cm², donc la couche du fond contient 10 cubes. Il y a 3 couches, donc le volume est 3 × 10 = 30 cm³.
+    - Le même volume en une ligne est 3 × 2 × 5 = 30 cm³.
+    - On pose le même pavé sur sa plus petite face, qui mesure 2 cm sur 3 cm. Il a maintenant 5 couches de 6 cubes, et 5 × 6 = 30 aussi. Tourner le pavé ne change pas son volume.
     - Un cube de 2 cm d'arête contient 2 couches de 2 lignes de 2 cubes. Son volume est 2 × 2 × 2 = 8 cm³.
-    - Un pavé droit de 5 cm de long, 2 cm de large et 3 cm de haut a un volume de 3 × 2 × 5 = 30 cm³.
+    - Un pavé droit de 5 cm de long, 4 cm de large et 2 cm de haut a un volume de 2 × 4 × 5 = 40 cm³.
 notes:
   en:
     - A milestone because it gives the product of three numbers a meaning. With groups, three factors are groups of groups, which is hard to picture and has an order. In a box the three lengths play the same role, and any face can be the bottom.

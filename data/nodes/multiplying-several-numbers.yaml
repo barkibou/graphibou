@@ -23,26 +23,28 @@ description:
     lequel les nombres sont écrits, le produit est le même.
 examples:
   en:
-    - To find 2 × 3 × 4, first 2 × 3 = 6, and then 6 × 4 = 24.
-    - Starting with the other two, 3 × 4 = 12, and two twelves are 24 as well.
+    - To find 5 × 2 × 4, first 5 × 2 = 10, and then 10 × 4 = 40.
+    - Starting with the other two, 2 × 4 = 8, and 5 × 8 = 40 as well.
     - To find 2 × 7 × 5, it is easier to start with 2 × 5 = 10, and then 10 × 7 = 70.
-    - Three boxes each hold two rows of four eggs. There are 3 × 2 × 4 eggs, which is 6 × 4 = 24.
+    - Five boxes each hold two rows of four eggs. There are 5 × 2 × 4 eggs, which is 10 × 4 = 40.
   fr:
-    - Pour trouver 2 × 3 × 4, d'abord 2 × 3 = 6, puis 6 × 4 = 24.
-    - En commençant par les deux autres, 3 × 4 = 12, et deux fois douze font aussi 24.
+    - Pour trouver 5 × 2 × 4, d'abord 5 × 2 = 10, puis 10 × 4 = 40.
+    - En commençant par les deux autres, 2 × 4 = 8, et 5 × 8 = 40 aussi.
     - Pour trouver 2 × 7 × 5, il est plus facile de commencer par 2 × 5 = 10, puis 10 × 7 = 70.
-    - Trois boîtes contiennent chacune deux rangées de quatre œufs. Il y a 3 × 2 × 4 œufs, soit 6 × 4 = 24.
+    - Cinq boîtes contiennent chacune deux rangées de quatre œufs. Il y a 5 × 2 × 4 œufs, soit 10 × 4 = 40.
 notes:
   en:
     - Written without parentheses, since every way of grouping gives the same product. Parentheses come with expressions that mix two operations.
     - That the grouping does not matter is associativity-of-multiplication, and that the order does not matter is commutativity-of-multiplication. This node writes down what the two give together.
     - Choosing which two numbers to multiply first is a skill of its own, as the third example shows.
+    - The examples keep to the tables of two, five and ten, so that the node requires no other table.
   fr:
     - Écrit sans parenthèses, puisque toutes les façons de regrouper donnent le même produit. Les parenthèses viennent avec les expressions qui mêlent deux opérations.
     - Que le regroupement ne compte pas est associativity-of-multiplication, et que l'ordre ne compte pas est commutativity-of-multiplication. Ce nœud écrit ce que les deux donnent ensemble.
     - Choisir les deux nombres à multiplier en premier est un savoir-faire à part entière, comme le montre le troisième exemple.
+    - Les exemples s'en tiennent aux tables de deux, de cinq et de dix, pour que le nœud ne requière aucune autre table.
 requires:
   - multiplication-notation
-  - times-tables-3-4
+  - times-tables-2-5-10
   - two-digit-numbers
   - associativity-of-multiplication
