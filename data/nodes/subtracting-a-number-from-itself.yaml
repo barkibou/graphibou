@@ -1,0 +1,44 @@
+label:
+  en: A number minus itself is zero
+  fr: Un nombre moins lui-même fait zéro
+aliases:
+  en:
+    - Taking everything away
+    - A difference of zero
+  fr:
+    - Tout enlever
+    - Une différence nulle
+topics:
+  - subtraction
+description:
+  en: >
+    Taking every object away from a collection leaves none. So when the
+    number taken away is the number one starts from, the difference is
+    zero.
+  fr: >
+    Enlever tous les objets d'une collection n'en laisse aucun. Donc quand
+    le nombre que l'on enlève est le nombre de départ, la différence est
+    zéro.
+examples:
+  en:
+    - A bowl holds six apples and all six are eaten. No apple is left, so six minus six is zero.
+    - Nine pencils are in a box and all nine are taken out. The box is empty, so nine minus nine is zero.
+    - A bowl holds one apple and it is eaten. One minus one is zero.
+  fr:
+    - Une corbeille contient six pommes et les six sont mangées. Il ne reste aucune pomme, donc six moins six font zéro.
+    - Neuf crayons sont dans une boîte et on les sort tous les neuf. La boîte est vide, donc neuf moins neuf font zéro.
+    - Une corbeille contient une pomme et on la mange. Un moins un font zéro.
+notes:
+  en:
+    - zero already says that taking every object away leaves zero objects. Here the same fact is named as a difference, which needs subtraction.
+    - Kept out of subtraction so that a boundary case does not make the main node require zero. subtracting-one leaves one minus one to this node.
+    - column-subtraction needs it whenever a column has the same digit twice, as the ones of 76 − 46. column-division needs it each time a step comes out even, as in 16 − 16 = 0.
+    - Not flagged as a leap. That nothing is a number is the leap of zero.
+  fr:
+    - zero dit déjà qu'enlever tous les objets laisse zéro objet. Ici le même fait est nommé comme une différence, ce qui demande subtraction.
+    - Tenu à l'écart de subtraction pour qu'un cas limite n'oblige pas le nœud principal à requérir zero. subtracting-one laisse un moins un à ce nœud.
+    - column-subtraction en a besoin chaque fois qu'une colonne contient deux fois le même chiffre, comme les unités de 76 − 46. column-division en a besoin chaque fois qu'une étape tombe juste, comme dans 16 − 16 = 0.
+    - Non marqué comme un saut. Que rien soit un nombre est le saut de zero.
+requires:
+  - subtraction
+  - zero

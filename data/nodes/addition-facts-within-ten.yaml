@@ -39,11 +39,11 @@ examples:
 notes:
   en:
     - Stated in words. Writing these sums with signs needs addition-notation as well.
-    - Sums with zero are left out, so that this node does not depend on zero.
+    - Sums with zero are left out, so that this node does not depend on zero. They are in adding-zero.
     - The node requires adding-one for the sums with one, which are known from the count and not learned. It is also through this node that the sums above reach the counting sequence, as in "fourteen, and one more makes fifteen" in addition-facts-within-twenty.
   fr:
     - Formulé avec des mots. Écrire ces sommes avec des signes demande en plus addition-notation.
-    - Les sommes avec zéro sont laissées de côté, pour que ce nœud ne dépende pas de zero.
+    - Les sommes avec zéro sont laissées de côté, pour que ce nœud ne dépende pas de zero. Elles sont dans adding-zero.
     - Le nœud requiert adding-one pour les sommes avec un, qui se connaissent par la suite des nombres et ne s'apprennent pas. C'est aussi par ce nœud que les sommes situées au-dessus accèdent à la suite des nombres, comme dans « quatorze, et encore un font quinze » dans addition-facts-within-twenty.
 requires:
   - commutativity-of-addition

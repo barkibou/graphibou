@@ -36,12 +36,12 @@ notes:
   en:
     - The mirror of adding-one. predecessor says that taking one object away gives the previous number, and subtraction says what a difference is. Here the two are put together.
     - subtraction-by-counting-back repeats this step, once for each unit taken away.
-    - One minus one is left out, so that this node does not depend on zero. predecessor stops at the numbers after one for the same reason.
+    - One minus one is left out, so that this node does not depend on zero. It is in subtracting-a-number-from-itself. predecessor stops at the numbers after one for the same reason.
     - subtraction-facts-within-ten does not require this node. It draws each difference from a sum that is already known.
   fr:
     - Le pendant de adding-one. predecessor dit qu'enlever un objet donne le nombre précédent, et subtraction dit ce qu'est une différence. Ici les deux se rejoignent.
     - subtraction-by-counting-back répète ce pas, une fois pour chaque unité retirée.
-    - Un moins un est laissé de côté, pour que ce nœud ne dépende pas de zero. predecessor s'arrête aux nombres après un pour la même raison.
+    - Un moins un est laissé de côté, pour que ce nœud ne dépende pas de zero. Il se trouve dans subtracting-a-number-from-itself. predecessor s'arrête aux nombres après un pour la même raison.
     - subtraction-facts-within-ten ne requiert pas ce nœud. Il tire chaque différence d'une somme déjà connue.
 requires:
   - subtraction
