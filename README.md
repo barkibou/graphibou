@@ -154,7 +154,9 @@ next begins.
 
 `main` is protected; every change goes through a pull request that passes
 `uv run graphibou validate` and `uv run mypy`. Work in small, focused batches
-so each node can be reviewed closely.
+so each node can be reviewed closely. To see where effort is most useful right
+now, check the
+[current focus](https://github.com/barkibou/graphibou/issues/26) issue.
 
 ## Adding a node
 
