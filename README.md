@@ -98,12 +98,11 @@ Rules that follow from it:
   equals its power series" requires both the exponential and power series.
 - **Rigor is a separate node too.** The ε–N definition of a limit requires the
   intuitive notion of a limit, not the other way round.
-- **Examples count.** A learner should be able to read every example using
-  only what the node requires, so an example that uses fractions makes the
-  node require fractions.
-- **A written method requires the facts its examples use as known.** When an
-  example states `7 + 8 = 15` or `3 × 3 = 9` and moves on without working it
-  out, the node requires the corresponding facts node.
+- **Examples stay inside the prerequisites.** A learner should be able to
+  read every example using only what the node requires. If an example needs
+  more, change the example.
+- **A written method requires the facts its steps use as known**, such as
+  the addition facts for written addition.
 - **Notes do not count.** `notes` are editorial remarks and never create a
   dependency.
 - **The graph is a connected DAG.** There are no cycles (a concept cannot
