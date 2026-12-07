@@ -43,3 +43,4 @@ examples:
 requires:
   - comparing-collections
   - counting-objects
+  - before-and-after

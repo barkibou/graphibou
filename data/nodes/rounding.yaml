@@ -25,12 +25,12 @@ description:
     centaine se fait de la même façon avec des centaines entières.
 examples:
   en:
-    - Forty-seven lies between forty and fifty. It is three away from fifty and seven away from forty, so it rounds to fifty.
+    - Forty-seven lies between forty and fifty, and is closer to fifty. It rounds to fifty.
     - Sixty-two rounds to sixty.
     - Forty-five is as far from forty as from fifty. It rounds to fifty.
     - Three hundred and eighty lies between three hundred and four hundred, and is closer to four hundred. To the nearest hundred it rounds to four hundred.
   fr:
-    - Quarante-sept se trouve entre quarante et cinquante. Il est à trois de cinquante et à sept de quarante, donc il s'arrondit à cinquante.
+    - Quarante-sept se trouve entre quarante et cinquante, et il est plus proche de cinquante. Il s'arrondit à cinquante.
     - Soixante-deux s'arrondit à soixante.
     - Quarante-cinq est aussi loin de quarante que de cinquante. Il s'arrondit à cinquante.
     - Trois cent quatre-vingts se trouve entre trois cents et quatre cents, et il est plus proche de quatre cents. À la centaine, il s'arrondit à quatre cents.
@@ -42,4 +42,3 @@ notes:
 requires:
   - comparing-numbers-by-place-value
   - subtraction-as-missing-addend
-  - number-bonds-to-ten

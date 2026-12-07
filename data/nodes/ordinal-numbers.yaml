@@ -31,3 +31,4 @@ examples:
     - Le quatrième cube d'une rangée est un seul cube, alors que quatre cubes forment une collection de quatre.
 requires:
   - counting-objects
+  - before-and-after
