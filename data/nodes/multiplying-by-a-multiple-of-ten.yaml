@@ -35,3 +35,4 @@ notes:
     - N'utilise aucun chiffre écrit.
 requires:
   - multiplying-by-ten
+  - associativity-of-multiplication

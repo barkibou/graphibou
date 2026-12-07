@@ -1,0 +1,50 @@
+label:
+  en: Adding in any grouping
+  fr: Additionner en regroupant comme on veut
+aliases:
+  en:
+    - Associativity of addition
+  fr:
+    - Associativité de l'addition
+topics:
+  - addition
+description:
+  en: >
+    When three numbers are added, the sum does not depend on which two
+    neighbors are added first. Three collections put together make the same
+    collection whether the first two are joined and then the third, or the
+    last two are joined and then the first. The numbers stay in the same
+    order, and only the grouping changes.
+  fr: >
+    Quand on additionne trois nombres, la somme ne dépend pas des deux
+    voisins que l'on additionne en premier. Trois collections réunies
+    forment la même collection, que l'on réunisse d'abord les deux premières
+    puis la troisième, ou d'abord les deux dernières puis la première. Les
+    nombres restent dans le même ordre, et seul le regroupement change.
+examples:
+  en:
+    - A string holds three red beads, then two blue ones, then four green ones. Taking the red and the blue together and then the green, or the red and then the blue and the green together, there are the same nine beads.
+    - Three bowls in a row hold two, three and four apples. Emptying the first two into one bowl gives five apples, and with the four others that makes nine. Emptying the last two into one bowl gives seven apples, and with the two others that also makes nine.
+    - One plus four plus two. One plus four is five, and five plus two is seven. Or four plus two is six, and one plus six is seven.
+  fr:
+    - Un fil porte trois perles rouges, puis deux bleues, puis quatre vertes. En prenant les rouges et les bleues ensemble puis les vertes, ou les rouges puis les bleues et les vertes ensemble, ce sont les neuf mêmes perles.
+    - Trois corbeilles alignées contiennent deux, trois et quatre pommes. En vidant les deux premières dans une seule on a cinq pommes, et avec les quatre autres cela fait neuf. En vidant les deux dernières dans une seule on a sept pommes, et avec les deux autres cela fait neuf aussi.
+    - Un plus quatre plus deux. Un plus quatre font cinq, et cinq plus deux font sept. Ou bien quatre plus deux font six, et un plus six font sept.
+notes:
+  en:
+    - Nothing is swapped. That a sum of two numbers does not depend on which comes first is commutativity-of-addition, a separate idea, and neither of the two needs the other.
+    - With both, the numbers of a sum can be taken in any order and in any grouping. That is what adding-in-a-convenient-order and reordering-additions-and-subtractions use.
+    - adding-several-numbers only says how a sum of three numbers is found, taking the numbers as they come.
+    - Stated without written signs. Marking a grouping in writing waits for parentheses.
+    - Subtraction does not behave this way. Nine minus four minus two is three, while taking away from nine what is left of four minus two leaves seven.
+    - Not flagged as a leap. adding-several-numbers already adds a number to the result of a sum, and a learner can accept the regrouping while still seeing addition as one thing after another. That view changes with the swap, in commutativity-of-addition. associativity-of-multiplication is flagged, because two different products for the same objects are new there, while two different sums for the same number are already met in decomposing-small-numbers.
+  fr:
+    - Rien n'est échangé. Qu'une somme de deux nombres ne dépende pas de celui qui vient en premier est commutativity-of-addition, une idée séparée, et aucune des deux n'a besoin de l'autre.
+    - Avec les deux, les nombres d'une somme peuvent être pris dans n'importe quel ordre et regroupés comme on veut. C'est ce qu'utilisent adding-in-a-convenient-order et reordering-additions-and-subtractions.
+    - adding-several-numbers dit seulement comment se trouve une somme de trois nombres, en prenant les nombres comme ils viennent.
+    - Énoncé sans signes écrits. Marquer un regroupement par écrit attend parentheses.
+    - La soustraction ne se comporte pas ainsi. Neuf moins quatre moins deux font trois, alors qu'enlever à neuf ce qui reste de quatre moins deux laisse sept.
+    - Non marqué comme un saut. adding-several-numbers ajoute déjà un nombre au résultat d'une somme, et un élève peut accepter le regroupement tout en voyant encore l'addition comme une chose après l'autre. Cette vision change avec l'échange, dans commutativity-of-addition. associativity-of-multiplication est marqué, parce que deux produits différents pour les mêmes objets y sont nouveaux, alors que deux sommes différentes pour le même nombre se rencontrent déjà dans decomposing-small-numbers.
+requires:
+  - adding-several-numbers
+  - counting-in-any-order

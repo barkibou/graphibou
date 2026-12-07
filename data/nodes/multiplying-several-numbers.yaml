@@ -4,10 +4,8 @@ label:
 aliases:
   en:
     - Product of three numbers
-    - Associativity of multiplication
   fr:
     - Produit de trois nombres
-    - Associativité de la multiplication
 topics:
   - multiplication
 description:
@@ -37,11 +35,14 @@ examples:
 notes:
   en:
     - Written without parentheses, since every way of grouping gives the same product. Parentheses come with expressions that mix two operations.
+    - That the grouping does not matter is associativity-of-multiplication, and that the order does not matter is commutativity-of-multiplication. This node writes down what the two give together.
     - Choosing which two numbers to multiply first is a skill of its own, as the third example shows.
   fr:
     - Écrit sans parenthèses, puisque toutes les façons de regrouper donnent le même produit. Les parenthèses viennent avec les expressions qui mêlent deux opérations.
+    - Que le regroupement ne compte pas est associativity-of-multiplication, et que l'ordre ne compte pas est commutativity-of-multiplication. Ce nœud écrit ce que les deux donnent ensemble.
     - Choisir les deux nombres à multiplier en premier est un savoir-faire à part entière, comme le montre le troisième exemple.
 requires:
   - multiplication-notation
   - times-tables-3-4
   - two-digit-numbers
+  - associativity-of-multiplication

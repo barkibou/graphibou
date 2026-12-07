@@ -15,15 +15,16 @@ description:
   en: >
     A hundred times a number is ten times ten times that number, so each
     digit moves two places to the left and two 0s are written on the right.
-    A thousand times a number moves each digit three places. In the same
-    way as for the tens, three hundred times a number is three times that
-    number, and then a hundred times the result.
+    A thousand times a number moves each digit three places. Three hundred
+    groups are a hundred lots of three groups, so three hundred times a
+    number is three times that number, and then a hundred times the result.
   fr: >
     Cent fois un nombre, c'est dix fois dix fois ce nombre, donc chaque
     chiffre se décale de deux rangs vers la gauche et on écrit deux 0 à
     droite. Mille fois un nombre décale chaque chiffre de trois rangs.
-    Comme pour les dizaines, trois cents fois un nombre, c'est trois fois
-    ce nombre, puis cent fois le résultat.
+    Trois cents groupes, ce sont cent lots de trois groupes, donc trois
+    cents fois un nombre, c'est trois fois ce nombre, puis cent fois le
+    résultat.
 examples:
   en:
     - 10 × 23 = 230 and 10 × 230 = 2300, so 100 × 23 = 2300.
