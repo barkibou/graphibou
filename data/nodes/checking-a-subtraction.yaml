@@ -30,7 +30,7 @@ notes:
     - Both examples add tens and ones, which is where a check is worth making, and neither sum takes a ten across.
   fr:
     - C'est le pendant de checking-a-division. Énoncé en mots, sans signes écrits.
-    - Les deux exemples additionnent des dizaines et des unités, là où une vérification est utile, et aucune des deux sommes ne fait passer une dizaine.
+    - Les deux exemples additionnent des dizaines et des unités, là où une vérification est utile, et aucune des deux sommes ne franchit de dizaine.
 requires:
   - subtraction-as-missing-addend
   - adding-tens-and-ones-separately
