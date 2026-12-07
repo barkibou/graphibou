@@ -33,10 +33,10 @@ examples:
 notes:
   en:
     - The leap is that the number stops being tied to how a collection looks. Before it, a row that is longer or a heap that takes up more room is judged to hold more. After it, the number can only change when an object is added or taken away.
-    - The common mistake is to say that the counters are more once they have been spread out, because the row is longer.
+    - The common mistake is to say that there are more counters once they have been spread out, because the row is longer.
     - counting-in-any-order is flagged as a leap too, on a separate path. There the objects stay and the count is done differently. Here the objects move and the count is not done again.
   fr:
-    - Le saut est que le nombre cesse d'être lié à l'aspect d'une collection. Avant, une rangée plus longue ou un tas qui prend plus de place est jugé contenir davantage. Après, le nombre ne peut changer que si l'on ajoute ou si l'on enlève un objet.
+    - Le saut est que le nombre cesse d'être lié à l'aspect d'une collection. Avant, une rangée plus longue ou un tas qui prend plus de place paraît contenir plus d'objets. Après, le nombre ne peut changer que si l'on ajoute ou si l'on enlève un objet.
     - L'erreur fréquente est de dire qu'il y a plus de jetons une fois qu'ils ont été écartés, parce que la rangée est plus longue.
     - counting-in-any-order est marqué comme un saut aussi, sur un chemin séparé. Là, les objets restent et l'on compte autrement. Ici, les objets bougent et l'on ne recompte pas.
 requires:
