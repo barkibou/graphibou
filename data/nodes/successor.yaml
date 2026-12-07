@@ -26,4 +26,3 @@ examples:
     - Une corbeille contient six pommes. En ajoutant une pomme de plus, elle en contient sept.
 requires:
   - counting-objects
-  - before-and-after

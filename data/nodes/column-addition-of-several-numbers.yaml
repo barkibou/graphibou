@@ -23,10 +23,10 @@ description:
     colonne peut faire vingt ou plus.
 examples:
   en:
-    - To find 47 + 38 + 29, write the three numbers one under the other. For the ones, 7 + 8 = 15 and 15 + 9 = 24, which is two tens and four ones. Write 4 and carry 2. For the tens, 4 + 3 = 7 and 7 + 2 = 9, and the carry makes 11. So 47 + 38 + 29 = 114.
+    - To find 47 + 38 + 29, write the three numbers one under the other. For the ones, 7 + 8 = 15, which is one ten and five ones. Then 5 + 9 = 14, which is one more ten and four ones. That makes two tens and four ones. Write 4 and carry 2. For the tens, 4 + 3 = 7 and 7 + 2 = 9, and the carry makes 11. So 47 + 38 + 29 = 114.
     - To find 235 + 148 + 372, the ones give 5 + 8 = 13 and 13 + 2 = 15, so 5 is written and 1 is carried. The tens give 3 + 4 = 7 and 7 + 7 = 14, and the carry makes 15, so 5 is written and 1 is carried. The hundreds give 2 + 1 = 3 and 3 + 3 = 6, and the carry makes 7. So 235 + 148 + 372 = 755.
   fr:
-    - Pour trouver 47 + 38 + 29, écrire les trois nombres les uns sous les autres. Pour les unités, 7 + 8 = 15 et 15 + 9 = 24, soit deux dizaines et quatre unités. On écrit 4 et on retient 2. Pour les dizaines, 4 + 3 = 7 et 7 + 2 = 9, et la retenue fait 11. Donc 47 + 38 + 29 = 114.
+    - Pour trouver 47 + 38 + 29, écrire les trois nombres les uns sous les autres. Pour les unités, 7 + 8 = 15, soit une dizaine et cinq unités. Puis 5 + 9 = 14, soit une dizaine de plus et quatre unités. Cela fait deux dizaines et quatre unités. On écrit 4 et on retient 2. Pour les dizaines, 4 + 3 = 7 et 7 + 2 = 9, et la retenue fait 11. Donc 47 + 38 + 29 = 114.
     - Pour trouver 235 + 148 + 372, les unités donnent 5 + 8 = 13 et 13 + 2 = 15, donc on écrit 5 et on retient 1. Les dizaines donnent 3 + 4 = 7 et 7 + 7 = 14, et la retenue fait 15, donc on écrit 5 et on retient 1. Les centaines donnent 2 + 1 = 3 et 3 + 3 = 6, et la retenue fait 7. Donc 235 + 148 + 372 = 755.
 notes:
   en:

@@ -24,10 +24,9 @@ description:
 examples:
   en:
     - Six counters lie close together in a row. Spread far apart, they take up more room, but there are still six counters.
-    - Two rows have as many counters as each other. One row is spread out and now looks longer, but the two rows still have as many counters as each other.
+    - Five counters are set out in a ring. Pushed together into a heap, they are still five counters, and there is no need to count them again.
   fr:
     - Six jetons sont serrés en ligne. Une fois écartés, ils prennent plus de place, mais il y a toujours six jetons.
-    - Deux rangées ont autant de jetons l'une que l'autre. On écarte les jetons d'une rangée, qui paraît alors plus longue, mais les deux rangées ont toujours autant de jetons l'une que l'autre.
+    - Cinq jetons sont disposés en rond. Une fois rassemblés en tas, ce sont toujours cinq jetons, et il n'est pas nécessaire de les recompter.
 requires:
   - counting-objects
-  - comparing-collections
