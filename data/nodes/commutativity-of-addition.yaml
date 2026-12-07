@@ -38,3 +38,4 @@ notes:
     - C'est ce qui permet de surcompter à partir du plus grand nombre, deux plus sept se trouvant plus vite comme sept plus deux. Cet usage ne figure pas dans les exemples, pour que l'idée ne dépende pas d'une stratégie.
 requires:
   - addition
+  - counting-in-any-order
