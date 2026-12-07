@@ -54,3 +54,4 @@ notes:
     - Une fois la soustraction devenue l'addition de l'opposé, une ligne d'additions et de soustractions peut être réordonnée librement. Cet usage se trouve dans reordering-additions-and-subtractions.
 requires:
   - adding-a-negative-number
+  - subtracting-zero

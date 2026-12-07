@@ -1,0 +1,45 @@
+label:
+  en: Adding zero
+  fr: Ajouter zéro
+aliases:
+  en:
+    - Plus zero
+    - Adding nothing
+  fr:
+    - Plus zéro
+    - Ne rien ajouter
+topics:
+  - addition
+description:
+  en: >
+    Zero can be added like any other number. Putting an empty collection
+    together with a collection brings no object, so adding zero to a number
+    leaves it unchanged, and adding a number to zero gives that number.
+  fr: >
+    Zéro peut s'ajouter comme n'importe quel autre nombre. Réunir une
+    collection vide et une collection n'apporte aucun objet, donc ajouter
+    zéro à un nombre ne le change pas, et ajouter un nombre à zéro donne ce
+    nombre.
+examples:
+  en:
+    - A bowl holds five apples and nothing is put in. There are still five apples, so five plus zero is five.
+    - Four apples are put into an empty bowl. It now holds four apples, so zero plus four is four.
+    - Two empty boxes hold no pencil between them, so zero plus zero is zero.
+  fr:
+    - Une corbeille contient cinq pommes et on n'y met rien. Il y a toujours cinq pommes, donc cinq plus zéro font cinq.
+    - On met quatre pommes dans une corbeille vide. Elle contient maintenant quatre pommes, donc zéro plus quatre font quatre.
+    - Deux boîtes vides ne contiennent aucun crayon à elles deux, donc zéro plus zéro font zéro.
+notes:
+  en:
+    - Kept out of addition so that a boundary case does not make the main node require zero, as multiplying-by-one-and-zero is kept out of multiplication. addition-facts-within-ten leaves the sums with zero out for the same reason.
+    - The written methods need it as soon as a digit is 0. In column-addition, the ones of 42 + 30 are 2 + 0.
+    - Not flagged as a leap. That nothing is a number is the leap of zero, and here that number is only put into a sum.
+    - The common mistake, once products with zero are known, is to answer zero for five plus zero.
+  fr:
+    - Tenu à l'écart de addition pour qu'un cas limite n'oblige pas le nœud principal à requérir zero, comme multiplying-by-one-and-zero est tenu à l'écart de multiplication. addition-facts-within-ten laisse de côté les sommes avec zéro pour la même raison.
+    - Les techniques écrites en ont besoin dès qu'un chiffre est 0. Dans column-addition, les unités de 42 + 30 sont 2 + 0.
+    - Non marqué comme un saut. Que rien soit un nombre est le saut de zero, et ici ce nombre est seulement mis dans une somme.
+    - L'erreur fréquente, une fois connus les produits par zéro, est de répondre zéro pour cinq plus zéro.
+requires:
+  - addition
+  - zero

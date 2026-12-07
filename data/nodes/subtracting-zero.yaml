@@ -1,0 +1,50 @@
+label:
+  en: Zero in a subtraction
+  fr: Zéro dans une soustraction
+aliases:
+  en:
+    - Subtracting zero
+    - Minus zero
+    - A number minus itself
+  fr:
+    - Soustraire zéro
+    - Moins zéro
+    - Un nombre moins lui-même
+topics:
+  - subtraction
+description:
+  en: >
+    Zero can be what is taken away, and it can be what is left. Taking
+    nothing away from a collection leaves every object, so subtracting zero
+    from a number leaves it unchanged. Taking every object away leaves none,
+    so a number minus itself is zero.
+  fr: >
+    Zéro peut être ce que l'on enlève, et il peut être ce qui reste. Ne rien
+    enlever à une collection laisse tous les objets, donc soustraire zéro à
+    un nombre ne le change pas. Enlever tous les objets n'en laisse aucun,
+    donc un nombre moins lui-même fait zéro.
+examples:
+  en:
+    - A bowl holds seven apples and none is eaten. Seven apples are left, so seven minus zero is seven.
+    - A bowl holds six apples and all six are eaten. No apple is left, so six minus six is zero.
+    - Nothing can be taken out of an empty box, and nothing is left in it, so zero minus zero is zero.
+  fr:
+    - Une corbeille contient sept pommes et aucune n'est mangée. Il reste sept pommes, donc sept moins zéro font sept.
+    - Une corbeille contient six pommes et les six sont mangées. Il ne reste aucune pomme, donc six moins six font zéro.
+    - On ne peut rien sortir d'une boîte vide, et il n'y reste rien, donc zéro moins zéro font zéro.
+notes:
+  en:
+    - Two boundary cases of subtraction, kept together as multiplying-by-one-and-zero keeps those of multiplication, and kept out of subtraction so that the main node does not require zero.
+    - zero already says that taking every object away leaves zero objects. Here it is named as a difference, and subtracting-one leaves one minus one to this node.
+    - column-subtraction needs the first case as soon as a digit is 0. column-division needs the second each time a step comes out even, as in 16 − 16 = 0.
+    - Zero minus a number other than zero has no answer here. It waits for negative-numbers.
+    - Not flagged as a leap, for the same reason as adding-zero.
+  fr:
+    - Deux cas limites de la soustraction, réunis comme multiplying-by-one-and-zero réunit ceux de la multiplication, et tenus à l'écart de subtraction pour que le nœud principal ne requière pas zero.
+    - zero dit déjà qu'enlever tous les objets laisse zéro objet. Ici cela est nommé comme une différence, et subtracting-one laisse un moins un à ce nœud.
+    - column-subtraction a besoin du premier cas dès qu'un chiffre est 0. column-division a besoin du second chaque fois qu'une étape tombe juste, comme dans 16 − 16 = 0.
+    - Zéro moins un nombre autre que zéro n'a pas de réponse ici. Cela attend negative-numbers.
+    - Non marqué comme un saut, pour la même raison que adding-zero.
+requires:
+  - subtraction
+  - zero
