@@ -13,7 +13,7 @@ topics:
 description:
   en: >
     Zero can be added like any other number. Putting an empty collection
-    together with a collection brings no object, so adding zero to a number
+    together with a collection adds no objects, so adding zero to a number
     leaves it unchanged, and adding a number to zero gives that number.
   fr: >
     Zéro peut s'ajouter comme n'importe quel autre nombre. Réunir une
@@ -24,7 +24,7 @@ examples:
   en:
     - A bowl holds five apples and nothing is put in. There are still five apples, so five plus zero is five.
     - Four apples are put into an empty bowl. It now holds four apples, so zero plus four is four.
-    - Two empty boxes hold no pencil between them, so zero plus zero is zero.
+    - Two empty boxes hold no pencils between them, so zero plus zero is zero.
   fr:
     - Une corbeille contient cinq pommes et on n'y met rien. Il y a toujours cinq pommes, donc cinq plus zéro font cinq.
     - On met quatre pommes dans une corbeille vide. Elle contient maintenant quatre pommes, donc zéro plus quatre font quatre.

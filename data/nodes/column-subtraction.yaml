@@ -31,9 +31,11 @@ examples:
   en:
     - To find 68 − 23, write 23 under 68. For the ones, 8 − 3 = 5, so 5 is written under the line on the right. For the tens, 6 − 2 = 4, so 4 is written to its left. The line now has 45 under it, and 68 − 23 = 45.
     - To find 57 − 30, write 30 under 57. For the ones, 7 − 0 = 7. For the tens, 5 − 3 = 2. So 57 − 30 = 27.
+    - To find 76 − 46, write 46 under 76. For the ones, 6 − 6 = 0, so 0 is written under the line. For the tens, 7 − 4 = 3. So 76 − 46 = 30.
   fr:
     - Pour trouver 68 − 23, écrire 23 sous 68. Pour les unités, 8 − 3 = 5, donc on écrit 5 sous le trait, à droite. Pour les dizaines, 6 − 2 = 4, donc on écrit 4 à sa gauche. Sous le trait on lit 45, et 68 − 23 = 45.
     - Pour trouver 57 − 30, écrire 30 sous 57. Pour les unités, 7 − 0 = 7. Pour les dizaines, 5 − 3 = 2. Donc 57 − 30 = 27.
+    - Pour trouver 76 − 46, écrire 46 sous 76. Pour les unités, 6 − 6 = 0, donc on écrit 0 sous le trait. Pour les dizaines, 7 − 4 = 3. Donc 76 − 46 = 30.
 notes:
   en:
     - Only covers subtractions where the top number has enough ones. For the other case there are two methods, column-subtraction-by-trading and column-subtraction-by-equal-additions.
@@ -45,3 +47,4 @@ requires:
   - subtracting-tens-and-ones-separately
   - subtraction-facts-within-ten
   - subtracting-zero
+  - subtracting-a-number-from-itself

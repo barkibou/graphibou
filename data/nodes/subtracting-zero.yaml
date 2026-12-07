@@ -1,48 +1,44 @@
 label:
-  en: Zero in a subtraction
-  fr: Zéro dans une soustraction
+  en: Subtracting zero
+  fr: Soustraire zéro
 aliases:
   en:
-    - Subtracting zero
     - Minus zero
-    - A number minus itself
+    - Taking nothing away
   fr:
-    - Soustraire zéro
     - Moins zéro
-    - Un nombre moins lui-même
+    - Ne rien enlever
 topics:
   - subtraction
 description:
   en: >
-    Zero can be what is taken away, and it can be what is left. Taking
-    nothing away from a collection leaves every object, so subtracting zero
-    from a number leaves it unchanged. Taking every object away leaves none,
-    so a number minus itself is zero.
+    Zero can be taken away like any other number. Taking nothing away from
+    a collection leaves every object, so subtracting zero from a number
+    leaves it unchanged.
   fr: >
-    Zéro peut être ce que l'on enlève, et il peut être ce qui reste. Ne rien
-    enlever à une collection laisse tous les objets, donc soustraire zéro à
-    un nombre ne le change pas. Enlever tous les objets n'en laisse aucun,
-    donc un nombre moins lui-même fait zéro.
+    Zéro peut s'enlever comme n'importe quel autre nombre. Ne rien enlever à
+    une collection laisse tous les objets, donc soustraire zéro à un nombre
+    ne le change pas.
 examples:
   en:
     - A bowl holds seven apples and none is eaten. Seven apples are left, so seven minus zero is seven.
-    - A bowl holds six apples and all six are eaten. No apple is left, so six minus six is zero.
+    - Nine pencils are in a box and none is taken out. Nine pencils are left, so nine minus zero is nine.
     - Nothing can be taken out of an empty box, and nothing is left in it, so zero minus zero is zero.
   fr:
     - Une corbeille contient sept pommes et aucune n'est mangée. Il reste sept pommes, donc sept moins zéro font sept.
-    - Une corbeille contient six pommes et les six sont mangées. Il ne reste aucune pomme, donc six moins six font zéro.
+    - Neuf crayons sont dans une boîte et on n'en sort aucun. Il reste neuf crayons, donc neuf moins zéro font neuf.
     - On ne peut rien sortir d'une boîte vide, et il n'y reste rien, donc zéro moins zéro font zéro.
 notes:
   en:
-    - Two boundary cases of subtraction, kept together as multiplying-by-one-and-zero keeps those of multiplication, and kept out of subtraction so that the main node does not require zero.
-    - zero already says that taking every object away leaves zero objects. Here it is named as a difference, and subtracting-one leaves one minus one to this node.
-    - column-subtraction needs the first case as soon as a digit is 0. column-division needs the second each time a step comes out even, as in 16 − 16 = 0.
+    - The mirror of adding-zero, kept out of subtraction so that a boundary case does not make the main node require zero.
+    - column-subtraction needs it as soon as a digit is 0. The ones of 57 − 30 are 7 − 0.
+    - Separate from subtracting-a-number-from-itself. There zero is what is left, here it is what is taken away, and a learner can have one without the other.
     - Zero minus a number other than zero has no answer here. It waits for negative-numbers.
     - Not flagged as a leap, for the same reason as adding-zero.
   fr:
-    - Deux cas limites de la soustraction, réunis comme multiplying-by-one-and-zero réunit ceux de la multiplication, et tenus à l'écart de subtraction pour que le nœud principal ne requière pas zero.
-    - zero dit déjà qu'enlever tous les objets laisse zéro objet. Ici cela est nommé comme une différence, et subtracting-one laisse un moins un à ce nœud.
-    - column-subtraction a besoin du premier cas dès qu'un chiffre est 0. column-division a besoin du second chaque fois qu'une étape tombe juste, comme dans 16 − 16 = 0.
+    - Le pendant de adding-zero, tenu à l'écart de subtraction pour qu'un cas limite n'oblige pas le nœud principal à requérir zero.
+    - column-subtraction en a besoin dès qu'un chiffre est 0. Les unités de 57 − 30 sont 7 − 0.
+    - Séparé de subtracting-a-number-from-itself. Là, zéro est ce qui reste, ici c'est ce que l'on enlève, et un élève peut avoir l'un sans l'autre.
     - Zéro moins un nombre autre que zéro n'a pas de réponse ici. Cela attend negative-numbers.
     - Non marqué comme un saut, pour la même raison que adding-zero.
 requires:
