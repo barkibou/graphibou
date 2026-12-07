@@ -16,29 +16,30 @@ description:
   en: >
     Finding how many objects are in a collection by matching the number
     words, said in order, one to one with the objects, pointing at each
-    object exactly once. The last word said is the number of objects, and it
-    does not depend on the order in which the objects were pointed at. For a
+    object exactly once. The last word said is the number of objects. For a
     small collection it is the number seen at a glance.
   fr: >
     Trouver combien il y a d'objets dans une collection en associant un à un
     les mots-nombres, dits dans l'ordre, aux objets, chaque objet étant
-    pointé une seule fois. Le dernier mot prononcé est le nombre d'objets, et
-    il ne dépend pas de l'ordre dans lequel on a pointé les objets. Pour une
-    petite collection, c'est le nombre que l'on voit d'un coup d'œil.
+    pointé une seule fois. Le dernier mot prononcé est le nombre d'objets.
+    Pour une petite collection, c'est le nombre que l'on voit d'un coup
+    d'œil.
 examples:
   en:
     - Pointing at the apples in a bowl while saying "one, two, three, four", then answering "there are four apples".
-    - Counting the same apples again starting from a different one, and still ending on four.
     - Counting three apples ends on "three", the number seen at a glance.
   fr:
     - Pointer les pommes d'une corbeille en disant « un, deux, trois, quatre », puis répondre « il y a quatre pommes ».
-    - Recompter les mêmes pommes en commençant par une autre, et arriver encore à quatre.
     - En dénombrant trois pommes on s'arrête sur « trois », le nombre que l'on voit d'un coup d'œil.
 notes:
   en:
     - The last word said stops being a label on the last object pointed at and becomes the size of the whole collection.
+    - counting-in-any-order is flagged as a leap too, for another change. Here a word becomes the size of a collection. There that size stops depending on the count that gave it.
+    - That the order of pointing does not matter is left to counting-in-any-order.
   fr:
     - Le dernier mot prononcé cesse d'être une étiquette sur le dernier objet pointé pour devenir la taille de toute la collection.
+    - counting-in-any-order est marqué comme un saut aussi, pour un autre changement. Ici un mot devient la taille d'une collection. Là, cette taille cesse de dépendre du comptage qui l'a donnée.
+    - Que l'ordre dans lequel on pointe ne compte pas est laissé à counting-in-any-order.
 requires:
   - counting-to-10
   - one-to-one-matching
