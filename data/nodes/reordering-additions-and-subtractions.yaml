@@ -15,18 +15,18 @@ description:
   en: >
     Since subtracting a number is adding its opposite, a line of additions
     and subtractions is a sum of positive and negative numbers. The numbers
-    of a sum can be taken in any order, so each number of the line can be
-    moved, as long as the sign in front of it moves with it. The numbers
-    that are added can then be gathered on one side and those that are
-    subtracted on the other.
+    of a sum can be taken in any order and grouped in any way, so each
+    number of the line can be moved, as long as the sign in front of it
+    moves with it. The numbers that are added can then be gathered on one
+    side and those that are subtracted on the other.
   fr: >
     Puisque soustraire un nombre, c'est ajouter son opposé, une ligne
     d'additions et de soustractions est une somme de nombres positifs et
     négatifs. Les nombres d'une somme peuvent être pris dans n'importe quel
-    ordre, donc chaque nombre de la ligne peut être déplacé, à condition
-    que le signe placé devant lui se déplace avec lui. On peut alors
-    regrouper d'un côté les nombres ajoutés et de l'autre les nombres
-    soustraits.
+    ordre et regroupés comme on veut, donc chaque nombre de la ligne peut
+    être déplacé, à condition que le signe placé devant lui se déplace avec
+    lui. On peut alors regrouper d'un côté les nombres ajoutés et de
+    l'autre les nombres soustraits.
 examples:
   en:
     - 5 − 8 + 3 − 2 is the sum 5 + (−8) + 3 + (−2).
@@ -49,3 +49,4 @@ notes:
     - Cela n'annule pas calculating-from-left-to-right. Cette règle donne toujours le résultat, et ce nœud dit quels changements laissent le résultat inchangé.
 requires:
   - subtracting-a-negative-number
+  - associativity-of-addition
