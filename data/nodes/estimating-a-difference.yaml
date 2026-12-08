@@ -10,14 +10,16 @@ topics:
   - subtraction
 description:
   en: >
-    Before or after a subtraction, a rough answer can be found by rounding the
-    two numbers and subtracting the rounded ones. The exact difference must be
-    close to it. An exact result that is far from the estimate shows a
+    Before or after subtracting one number from another of the same size, such
+    as two numbers made of tens and ones, a rough answer can be found by
+    rounding both and subtracting the rounded ones. The exact difference must
+    be close to it. An exact result that is far from the estimate shows a
     mistake.
   fr: >
-    Avant ou après une soustraction, on peut trouver une réponse approchée en
-    arrondissant les deux nombres et en soustrayant les nombres arrondis. La
-    différence exacte doit en être proche. Un résultat exact éloigné de
+    Avant ou après la soustraction de deux nombres de même taille, comme deux
+    nombres faits de dizaines et d'unités, on peut trouver une réponse
+    approchée en arrondissant les deux et en soustrayant les nombres arrondis.
+    La différence exacte doit en être proche. Un résultat exact éloigné de
     l'estimation révèle une erreur.
 examples:
   en:
