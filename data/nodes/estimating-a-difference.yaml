@@ -31,11 +31,11 @@ examples:
 notes:
   en:
     - The estimate says little when the two numbers are close to each other. Forty-one and thirty-nine both round to forty, and the estimate is then nothing at all, while the difference is two. The estimate is not wrong, since it is as close as any other, but a difference that small cannot be seen after rounding to tens.
-    - Larger numbers are estimated in the same way, rounded to hundreds. Numbers of other sizes, and close numbers with hundreds, are for estimating-a-difference-of-any-numbers.
+    - Larger numbers are estimated in the same way, rounded to hundreds. When the number taken away is much smaller than the other, the difference is for estimating-a-sum-or-difference-of-far-apart-numbers. Close numbers that have hundreds are for estimating-a-difference-of-close-numbers.
     - Estimating is a separate node for each operation. The three others are estimating-a-sum, estimating-a-product and estimating-a-quotient. What they share is rounding, and none of them requires another.
   fr:
     - L'estimation dit peu de chose quand les deux nombres sont proches l'un de l'autre. Quarante et un et trente-neuf s'arrondissent tous deux à quarante, et l'estimation ne donne alors rien du tout, alors que la différence est deux. L'estimation n'est pas fausse, puisqu'elle est aussi proche que n'importe quelle autre, mais une différence aussi petite ne se voit plus après un arrondi à la dizaine.
-    - Les nombres plus grands s'estiment de la même façon, arrondis à la centaine. Les nombres d'autres tailles, et les nombres proches qui ont des centaines, relèvent de estimating-a-difference-of-any-numbers.
+    - Les nombres plus grands s'estiment de la même façon, arrondis à la centaine. Quand le nombre enlevé est bien plus petit que l'autre, la différence relève de estimating-a-sum-or-difference-of-far-apart-numbers. Les nombres proches qui ont des centaines relèvent de estimating-a-difference-of-close-numbers.
     - L'estimation est un nœud séparé pour chaque opération, les trois autres étant estimating-a-sum, estimating-a-product et estimating-a-quotient. Ce qu'ils ont en commun est rounding, et aucun ne requiert un autre.
 requires:
   - rounding

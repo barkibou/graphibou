@@ -32,11 +32,11 @@ examples:
 notes:
   en:
     - An estimate catches the mistakes that change the size of a result, such as digits written in the wrong column. It does not catch a small slip.
-    - Larger numbers are estimated in the same way, rounded to hundreds. When one number is much smaller than the other, the sum is for estimating-a-sum-of-any-numbers.
+    - Larger numbers are estimated in the same way, rounded to hundreds. When one number is much smaller than the other, the sum is for estimating-a-sum-or-difference-of-far-apart-numbers.
     - Estimating is a separate node for each operation. The three others are estimating-a-difference, estimating-a-product and estimating-a-quotient. What they share is rounding, and none of them requires another.
   fr:
     - Une estimation repère les erreurs qui changent la taille d'un résultat, comme des chiffres écrits dans la mauvaise colonne. Elle ne repère pas une petite erreur.
-    - Les nombres plus grands s'estiment de la même façon, arrondis à la centaine. Quand un nombre est bien plus petit que l'autre, la somme relève de estimating-a-sum-of-any-numbers.
+    - Les nombres plus grands s'estiment de la même façon, arrondis à la centaine. Quand un nombre est bien plus petit que l'autre, la somme relève de estimating-a-sum-or-difference-of-far-apart-numbers.
     - L'estimation est un nœud séparé pour chaque opération, les trois autres étant estimating-a-difference, estimating-a-product et estimating-a-quotient. Ce qu'ils ont en commun est rounding, et aucun ne requiert un autre.
 requires:
   - rounding

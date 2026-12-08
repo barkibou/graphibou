@@ -1,52 +1,49 @@
 label:
-  en: Estimating a difference of numbers of any size
-  fr: Estimer une différence de nombres de toute taille
+  en: Estimating a difference of close numbers
+  fr: Estimer une différence de nombres proches
 aliases:
   en:
-    - Difference of close numbers
+    - Small difference between large numbers
   fr:
-    - Différence de nombres proches
+    - Petite différence entre grands nombres
 topics:
   - subtraction
 description:
   en: >
-    For a difference, the larger number does not always decide how far to
-    round. When the number taken away is much smaller, it is left out, as in a
-    sum. But when the two numbers are close to each other, rounding both to
-    the hundred gives the same number twice, and the estimate shows nothing.
-    They are then rounded to a smaller place, the ten, so that the two rounded
-    numbers differ.
+    When two numbers are close to each other, rounding both to the hundred
+    gives the same number twice, and the estimate of their difference shows
+    nothing. They are then rounded to a smaller place, the ten, so that the
+    two rounded numbers differ. How far to round for a difference depends on
+    how close the two numbers are, and not only on their size.
   fr: >
-    Pour une différence, ce n'est pas toujours le plus grand nombre qui décide
-    jusqu'où arrondir. Quand le nombre enlevé est bien plus petit, on le
-    laisse de côté, comme dans une somme. Mais quand les deux nombres sont
-    proches l'un de l'autre, les arrondir tous deux à la centaine donne deux
-    fois le même nombre, et l'estimation ne montre rien. On les arrondit alors
-    à un rang plus petit, la dizaine, pour que les deux nombres arrondis
-    diffèrent.
+    Quand deux nombres sont proches l'un de l'autre, les arrondir tous deux à
+    la centaine donne deux fois le même nombre, et l'estimation de leur
+    différence ne montre rien. On les arrondit alors à un rang plus petit, la
+    dizaine, pour que les deux nombres arrondis diffèrent. Le rang auquel
+    arrondir pour une différence dépend de la proximité des deux nombres, et
+    pas seulement de leur taille.
 examples:
   en:
-    - Six hundred and thirty-eight minus twelve. Twelve is much smaller than a hundred, so the difference is about six hundred.
-    - Seven hundred and eighty minus two hundred and ten. The two numbers are far apart, so the hundred is enough. Eight hundred minus two hundred is six hundred, so the difference is about six hundred.
     - Four hundred and twelve minus three hundred and ninety-eight. To the nearest hundred both round to four hundred, which leaves nothing. To the nearest ten they round to four hundred and ten and to four hundred, so the difference is about ten.
+    - Two hundred and thirty-one minus two hundred and eighteen. Both round to two hundred. To the nearest ten they round to two hundred and thirty and to two hundred and twenty, so the difference is about ten.
+    - Seven hundred and eighty minus two hundred and ten. The two numbers are far apart, so the hundred is enough. Eight hundred minus two hundred is six hundred, so the difference is about six hundred.
   fr:
-    - Six cent trente-huit moins douze. Douze est bien plus petit que cent, donc la différence fait à peu près six cents.
-    - Sept cent quatre-vingts moins deux cent dix. Les deux nombres sont éloignés, donc la centaine suffit. Huit cents moins deux cents font six cents, donc la différence fait à peu près six cents.
     - Quatre cent douze moins trois cent quatre-vingt-dix-huit. À la centaine près, les deux s'arrondissent à quatre cents, ce qui ne laisse rien. À la dizaine près, ils s'arrondissent à quatre cent dix et à quatre cents, donc la différence fait à peu près dix.
+    - Deux cent trente et un moins deux cent dix-huit. Les deux s'arrondissent à deux cents. À la dizaine près, ils s'arrondissent à deux cent trente et à deux cent vingt, donc la différence fait à peu près dix.
+    - Sept cent quatre-vingts moins deux cent dix. Les deux nombres sont éloignés, donc la centaine suffit. Huit cents moins deux cents font six cents, donc la différence fait à peu près six cents.
 notes:
   en:
-    - What is new is that how far to round depends on how close the two numbers are, and not only on the larger one. A sum never has this problem, because adding cannot make the numbers cancel.
+    - A sum never has this problem, because adding cannot make the numbers cancel.
     - The common mistake is to read an estimate of nothing as saying that the two numbers are equal. It says only that their difference is too small to be seen at the place rounded to.
     - With two numbers made of tens and ones there is no smaller place to round to, which is the limit noted in estimating-a-difference.
-    - Leaving out a much smaller number is the idea of estimating-a-sum-of-any-numbers, used here for a number taken away.
+    - The opposite case, a number taken away that is much smaller than the other, is estimating-a-sum-or-difference-of-far-apart-numbers.
     - Not flagged as a leap. The estimate stays what it was, and only the choice of the place to round to changes.
   fr:
-    - Ce qui est nouveau, c'est que le rang auquel arrondir dépend de la proximité des deux nombres, et pas seulement du plus grand. Une somme n'a jamais ce problème, parce qu'additionner ne peut pas faire s'annuler les nombres.
+    - Une somme n'a jamais ce problème, parce qu'additionner ne peut pas faire s'annuler les nombres.
     - L'erreur fréquente est de lire une estimation nulle comme si elle disait que les deux nombres sont égaux. Elle dit seulement que leur différence est trop petite pour se voir au rang auquel on a arrondi.
     - Avec deux nombres faits de dizaines et d'unités, il n'y a pas de rang plus petit auquel arrondir, ce qui est la limite notée dans estimating-a-difference.
-    - Laisser de côté un nombre bien plus petit est l'idée de estimating-a-sum-of-any-numbers, utilisée ici pour un nombre enlevé.
+    - Le cas opposé, un nombre enlevé bien plus petit que l'autre, est estimating-a-sum-or-difference-of-far-apart-numbers.
     - Non marqué comme saut conceptuel. L'estimation reste ce qu'elle était, et seul le choix du rang auquel arrondir change.
 requires:
   - estimating-a-difference
-  - estimating-a-sum-of-any-numbers
   - subtracting-hundreds-tens-and-ones-separately
