@@ -1,0 +1,42 @@
+label:
+  en: Estimating a product
+  fr: Estimer un produit
+aliases:
+  en:
+    - Rough product
+  fr:
+    - Produit approché
+topics:
+  - multiplication
+description:
+  en: >
+    Before or after a multiplication, a rough answer can be found by rounding
+    the larger number to tens or to hundreds and multiplying the rounded
+    number. The exact product must be close to it. An exact result that is far
+    from the estimate shows a mistake.
+  fr: >
+    Avant ou après une multiplication, on peut trouver une réponse approchée
+    en arrondissant le plus grand nombre à la dizaine ou à la centaine et en
+    multipliant le nombre arrondi. Le produit exact doit en être proche. Un
+    résultat exact éloigné de l'estimation révèle une erreur.
+examples:
+  en:
+    - Three times nineteen is about three times twenty, so about sixty.
+    - Two times three hundred and ninety-six is about two times four hundred, so about eight hundred.
+    - Someone multiplies nineteen by three and finds five hundred and seventy. The estimate was about sixty, so there is a mistake.
+  fr:
+    - Trois fois dix-neuf font à peu près trois fois vingt, donc à peu près soixante.
+    - Deux fois trois cent quatre-vingt-seize font à peu près deux fois quatre cents, donc à peu près huit cents.
+    - Quelqu'un multiplie dix-neuf par trois et trouve cinq cent soixante-dix. L'estimation donnait à peu près soixante, donc il y a une erreur.
+notes:
+  en:
+    - The estimate of a product is looser than that of a sum, because what the rounding adds is multiplied too. Rounding nineteen up by one moves three times nineteen up by three.
+    - Only one number is rounded, and the other has a single digit. Rounding both numbers of a product, as in thirty times twenty, is not covered.
+    - Estimating is a separate node for each operation, estimating-a-sum, estimating-a-difference and estimating-a-quotient are the three others. What they share is rounding, and none of them requires another.
+  fr:
+    - L'estimation d'un produit est moins serrée que celle d'une somme, parce que ce que l'arrondi ajoute est multiplié lui aussi. Arrondir dix-neuf à l'unité supérieure déplace trois fois dix-neuf de trois.
+    - Un seul nombre est arrondi, et l'autre n'a qu'un chiffre. Arrondir les deux nombres d'un produit, comme dans trente fois vingt, n'est pas couvert.
+    - L'estimation est un nœud séparé pour chaque opération, les trois autres étant estimating-a-sum, estimating-a-difference et estimating-a-quotient. Ce qu'ils ont en commun est rounding, et aucun ne requiert un autre.
+requires:
+  - rounding
+  - multiplying-tens

@@ -1,6 +1,6 @@
 label:
-  en: Estimating a result
-  fr: Estimer un résultat
+  en: Estimating a sum
+  fr: Estimer une somme
 aliases:
   en:
     - Rough answer
@@ -10,35 +10,33 @@ aliases:
     - Calcul approché
 topics:
   - addition
-  - multiplication
 description:
   en: >
-    Before or after a calculation, a rough answer can be found by rounding
-    the numbers and calculating with the rounded ones, which is quick. The
-    exact result must be close to it. An exact result that is far from the
-    estimate shows a mistake.
+    Before or after an addition, a rough answer can be found by rounding the
+    numbers and adding the rounded ones, which is quick. The exact sum must be
+    close to it. An exact result that is far from the estimate shows a
+    mistake.
   fr: >
-    Avant ou après un calcul, on peut trouver une réponse approchée en
-    arrondissant les nombres et en calculant avec les nombres arrondis, ce
-    qui va vite. Le résultat exact doit en être proche. Un résultat exact
-    éloigné de l'estimation révèle une erreur.
+    Avant ou après une addition, on peut trouver une réponse approchée en
+    arrondissant les nombres et en additionnant les nombres arrondis, ce qui
+    va vite. La somme exacte doit en être proche. Un résultat exact éloigné de
+    l'estimation révèle une erreur.
 examples:
   en:
     - Three hundred and ninety-eight plus two hundred and five is about four hundred plus two hundred, so about six hundred.
-    - Three times twenty-nine is about three times thirty, so about ninety.
+    - Forty-eight plus thirty-one is about fifty plus thirty, so about eighty.
     - Someone adds three hundred and ninety-eight and two hundred and five and finds nine hundred and three. The estimate was about six hundred, so there is a mistake.
   fr:
     - Trois cent quatre-vingt-dix-huit plus deux cent cinq font à peu près quatre cents plus deux cents, donc à peu près six cents.
-    - Trois fois vingt-neuf font à peu près trois fois trente, donc à peu près quatre-vingt-dix.
+    - Quarante-huit plus trente et un font à peu près cinquante plus trente, donc à peu près quatre-vingts.
     - Quelqu'un additionne trois cent quatre-vingt-dix-huit et deux cent cinq et trouve neuf cent trois. L'estimation donnait à peu près six cents, donc il y a une erreur.
 notes:
   en:
     - An estimate catches the mistakes that change the size of a result, such as digits written in the wrong column. It does not catch a small slip.
-    - It is also how each digit of the quotient is found in column-division-by-a-two-digit-number.
+    - Estimating is a separate node for each operation, estimating-a-difference, estimating-a-product and estimating-a-quotient are the three others. What they share is rounding, and none of them requires another.
   fr:
     - Une estimation repère les erreurs qui changent la taille d'un résultat, comme des chiffres écrits dans la mauvaise colonne. Elle ne repère pas une petite erreur.
-    - C'est aussi ainsi que l'on trouve chaque chiffre du quotient dans column-division-by-a-two-digit-number.
+    - L'estimation est un nœud séparé pour chaque opération, les trois autres étant estimating-a-difference, estimating-a-product et estimating-a-quotient. Ce qu'ils ont en commun est rounding, et aucun ne requiert un autre.
 requires:
   - rounding
   - adding-hundreds-tens-and-ones-separately
-  - multiplying-tens
