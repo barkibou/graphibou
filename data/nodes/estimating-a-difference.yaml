@@ -1,0 +1,44 @@
+label:
+  en: Estimating a difference
+  fr: Estimer une différence
+aliases:
+  en:
+    - Rough difference
+  fr:
+    - Différence approchée
+topics:
+  - subtraction
+description:
+  en: >
+    Before or after subtracting one number from another of the same size, such
+    as two numbers made of tens and ones, a rough answer can be found by
+    rounding both and subtracting the rounded ones. The exact difference must
+    be close to it. An exact result that is far from the estimate shows a
+    mistake.
+  fr: >
+    Avant ou après la soustraction de deux nombres de même taille, comme deux
+    nombres faits de dizaines et d'unités, on peut trouver une réponse
+    approchée en arrondissant les deux et en soustrayant les nombres arrondis.
+    La différence exacte doit en être proche. Un résultat exact éloigné de
+    l'estimation révèle une erreur.
+examples:
+  en:
+    - Eighty-one minus thirty-nine is about eighty minus forty, so about forty.
+    - Sixty-two minus nineteen is about sixty minus twenty, so about forty.
+    - Someone subtracts thirty-nine from eighty-one and finds sixty-two. The estimate was about forty, so there is a mistake.
+  fr:
+    - Quatre-vingt-un moins trente-neuf font à peu près quatre-vingts moins quarante, donc à peu près quarante.
+    - Soixante-deux moins dix-neuf font à peu près soixante moins vingt, donc à peu près quarante.
+    - Quelqu'un soustrait trente-neuf de quatre-vingt-un et trouve soixante-deux. L'estimation donnait à peu près quarante, donc il y a une erreur.
+notes:
+  en:
+    - The estimate says little when the two numbers are close to each other. Forty-one and thirty-nine both round to forty, and the estimate is then nothing at all, while the difference is two. The estimate is not wrong, since it is as close as any other, but a difference that small cannot be seen after rounding to tens.
+    - Larger numbers are estimated in the same way, rounded to hundreds. When the number taken away is much smaller than the other, the difference is for estimating-a-sum-or-difference-of-far-apart-numbers. Close numbers that have hundreds are for estimating-a-difference-of-close-numbers.
+    - Estimating is a separate node for each operation. The three others are estimating-a-sum, estimating-a-product and estimating-a-quotient. What they share is rounding, and none of them requires another.
+  fr:
+    - L'estimation dit peu de chose quand les deux nombres sont proches l'un de l'autre. Quarante et un et trente-neuf s'arrondissent tous deux à quarante, et l'estimation ne donne alors rien du tout, alors que la différence est deux. L'estimation n'est pas fausse, puisqu'elle est aussi proche que n'importe quelle autre, mais une différence aussi petite ne se voit plus après un arrondi à la dizaine.
+    - Les nombres plus grands s'estiment de la même façon, arrondis à la centaine. Quand le nombre enlevé est bien plus petit que l'autre, la différence relève de estimating-a-sum-or-difference-of-far-apart-numbers. Les nombres proches qui ont des centaines relèvent de estimating-a-difference-of-close-numbers.
+    - L'estimation est un nœud séparé pour chaque opération, les trois autres étant estimating-a-sum, estimating-a-product et estimating-a-quotient. Ce qu'ils ont en commun est rounding, et aucun ne requiert un autre.
+requires:
+  - rounding
+  - subtracting-tens

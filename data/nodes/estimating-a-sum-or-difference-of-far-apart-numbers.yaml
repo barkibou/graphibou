@@ -1,0 +1,55 @@
+label:
+  en: Estimating a sum or a difference of numbers far apart in size
+  fr: Estimer une somme ou une différence de nombres de tailles éloignées
+aliases:
+  en:
+    - Order of magnitude
+    - Leaving out a small number
+  fr:
+    - Ordre de grandeur
+    - Négliger un petit nombre
+topics:
+  - addition
+  - subtraction
+description:
+  en: >
+    When one number is much larger than the other, the larger one decides how
+    far to round, whether the other is added to it or taken away from it. Both
+    numbers are rounded to the same place, the hundred if the larger number
+    has hundreds. A number much smaller than a hundred then counts for
+    nothing, and the estimate is the larger number rounded. Rounding the
+    larger number has already moved it by more than the smaller one is worth.
+  fr: >
+    Quand un nombre est bien plus grand que l'autre, c'est le plus grand qui
+    décide jusqu'où arrondir, que l'autre lui soit ajouté ou lui soit enlevé.
+    On arrondit les deux nombres au même rang, la centaine si le plus grand
+    nombre a des centaines. Un nombre bien plus petit que cent ne compte alors
+    pour rien, et l'estimation est le plus grand nombre arrondi. Arrondir le
+    plus grand nombre l'a déjà déplacé de plus que ce que vaut le plus petit.
+examples:
+  en:
+    - Four hundred and twelve minus nine. To the nearest hundred, four hundred and twelve rounds to four hundred. Nine is much smaller than a hundred, so the difference is about four hundred.
+    - Six hundred and thirty-eight plus twelve. Rounding to six hundred takes away thirty-eight, which is more than the whole of twelve. So twelve is left out, and the sum is about six hundred.
+    - Sixty-eight plus twelve. Neither number has hundreds, so both are rounded to the nearest ten, and the sum is about seventy plus ten, so about eighty. Here twelve counts.
+  fr:
+    - Quatre cent douze moins neuf. À la centaine près, quatre cent douze s'arrondit à quatre cents. Neuf est bien plus petit que cent, donc la différence fait à peu près quatre cents.
+    - Six cent trente-huit plus douze. Arrondir à six cents enlève trente-huit, ce qui est plus que douze tout entier. On laisse donc douze de côté, et la somme fait à peu près six cents.
+    - Soixante-huit plus douze. Aucun des deux nombres n'a de centaines, donc on arrondit les deux à la dizaine, et la somme fait à peu près soixante-dix plus dix, donc à peu près quatre-vingts. Ici douze compte.
+notes:
+  en:
+    - What is new is that the two numbers are no longer rounded each on its own. The same number, twelve, counts in one sum and not in another.
+    - The common mistake is to round each number to its own place, six hundred plus ten, and to take six hundred and ten for a finer estimate than six hundred. The ten cannot be trusted, since the six hundred may already be off by fifty.
+    - Adding the small number or taking it away makes no difference to the estimate, which is why one node covers both. A difference has a case of its own, two numbers close to each other, which is estimating-a-difference-of-close-numbers.
+    - It does not hold for a product. In three times four hundred and twelve, the three cannot be left out.
+    - With thousands the larger number can be rounded to the thousand or to the hundred, and the choice sets what the estimate can show. That choice is not covered.
+    - Not flagged as a leap. A number that counts for nothing is new, but no earlier idea changes meaning.
+  fr:
+    - Ce qui est nouveau, c'est que les deux nombres ne sont plus arrondis chacun de son côté. Le même nombre, douze, compte dans une somme et pas dans une autre.
+    - L'erreur fréquente est d'arrondir chaque nombre à son propre rang, six cents plus dix, et de prendre six cent dix pour une estimation plus fine que six cents. On ne peut pas se fier au dix, puisque les six cents peuvent déjà s'écarter de cinquante.
+    - Ajouter le petit nombre ou l'enlever ne change rien à l'estimation, et c'est pourquoi un seul nœud couvre les deux. Une différence a un cas qui lui est propre, deux nombres proches l'un de l'autre, qui est estimating-a-difference-of-close-numbers.
+    - Cela ne vaut pas pour un produit. Dans trois fois quatre cent douze, on ne peut pas laisser le trois de côté.
+    - Avec des milliers, le plus grand nombre peut être arrondi au millier ou à la centaine, et ce choix fixe ce que l'estimation peut montrer. Ce choix n'est pas traité.
+    - Non marqué comme saut conceptuel. Un nombre qui ne compte pour rien est nouveau, mais aucune idée antérieure ne change de sens.
+requires:
+  - estimating-a-sum
+  - estimating-a-difference

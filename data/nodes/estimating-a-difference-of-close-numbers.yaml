@@ -1,0 +1,49 @@
+label:
+  en: Estimating a difference of close numbers
+  fr: Estimer une différence de nombres proches
+aliases:
+  en:
+    - Small difference between large numbers
+  fr:
+    - Petite différence entre grands nombres
+topics:
+  - subtraction
+description:
+  en: >
+    When two numbers are close to each other, rounding both to the hundred
+    gives the same number twice, and the estimate of their difference shows
+    nothing. They are then rounded to a smaller place, the ten, so that the
+    two rounded numbers differ. How far to round for a difference depends on
+    how close the two numbers are, and not only on their size.
+  fr: >
+    Quand deux nombres sont proches l'un de l'autre, les arrondir tous deux à
+    la centaine donne deux fois le même nombre, et l'estimation de leur
+    différence ne montre rien. On les arrondit alors à un rang plus petit, la
+    dizaine, pour que les deux nombres arrondis diffèrent. Le rang auquel
+    arrondir pour une différence dépend de la proximité des deux nombres, et
+    pas seulement de leur taille.
+examples:
+  en:
+    - Four hundred and twelve minus three hundred and ninety-eight. To the nearest hundred both round to four hundred, which leaves nothing. To the nearest ten they round to four hundred and ten and to four hundred, so the difference is about ten.
+    - Two hundred and thirty-one minus two hundred and eighteen. Both round to two hundred. To the nearest ten they round to two hundred and thirty and to two hundred and twenty, so the difference is about ten.
+    - Seven hundred and eighty minus two hundred and ten. The two numbers are not close, so the hundred is enough. Eight hundred minus two hundred is six hundred, so the difference is about six hundred.
+  fr:
+    - Quatre cent douze moins trois cent quatre-vingt-dix-huit. À la centaine près, les deux s'arrondissent à quatre cents, ce qui ne laisse rien. À la dizaine près, ils s'arrondissent à quatre cent dix et à quatre cents, donc la différence fait à peu près dix.
+    - Deux cent trente et un moins deux cent dix-huit. Les deux s'arrondissent à deux cents. À la dizaine près, ils s'arrondissent à deux cent trente et à deux cent vingt, donc la différence fait à peu près dix.
+    - Sept cent quatre-vingts moins deux cent dix. Les deux nombres ne sont pas proches, donc la centaine suffit. Huit cents moins deux cents font six cents, donc la différence fait à peu près six cents.
+notes:
+  en:
+    - A sum never has this problem, because adding cannot make the numbers cancel.
+    - The common mistake is to read an estimate of nothing as saying that the two numbers are equal. It says only that their difference is too small to be seen at the place rounded to.
+    - With two numbers made of tens and ones there is no smaller place to round to, which is the limit noted in estimating-a-difference.
+    - The opposite case, a number taken away that is much smaller than the other, is estimating-a-sum-or-difference-of-far-apart-numbers.
+    - Not flagged as a leap. The estimate stays what it was, and only the choice of the place to round to changes.
+  fr:
+    - Une somme n'a jamais ce problème, parce qu'additionner ne peut pas faire s'annuler les nombres.
+    - L'erreur fréquente est de lire une estimation nulle comme si elle disait que les deux nombres sont égaux. Elle dit seulement que leur différence est trop petite pour se voir au rang auquel on a arrondi.
+    - Avec deux nombres faits de dizaines et d'unités, il n'y a pas de rang plus petit auquel arrondir, ce qui est la limite notée dans estimating-a-difference.
+    - Le cas opposé, un nombre enlevé bien plus petit que l'autre, est estimating-a-sum-or-difference-of-far-apart-numbers.
+    - Non marqué comme saut conceptuel. L'estimation reste ce qu'elle était, et seul le choix du rang auquel arrondir change.
+requires:
+  - estimating-a-difference
+  - subtracting-hundreds-tens-and-ones-separately
