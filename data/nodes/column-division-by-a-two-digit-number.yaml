@@ -48,5 +48,5 @@ notes:
     - Les produits par le diviseur sont des multiplications posées par un nombre à un chiffre, faites à côté.
 requires:
   - column-division
-  - estimating-a-result
+  - estimating-a-sum
   - column-multiplication-with-carrying
