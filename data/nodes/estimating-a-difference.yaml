@@ -21,20 +21,22 @@ description:
     l'estimation révèle une erreur.
 examples:
   en:
-    - Six hundred and four minus two hundred and ninety-eight is about six hundred minus three hundred, so about three hundred.
     - Eighty-one minus thirty-nine is about eighty minus forty, so about forty.
-    - Someone subtracts two hundred and ninety-eight from six hundred and four and finds five hundred and six. The estimate was about three hundred, so there is a mistake.
+    - Sixty-two minus nineteen is about sixty minus twenty, so about forty.
+    - Someone subtracts thirty-nine from eighty-one and finds sixty-two. The estimate was about forty, so there is a mistake.
   fr:
-    - Six cent quatre moins deux cent quatre-vingt-dix-huit font à peu près six cents moins trois cents, donc à peu près trois cents.
     - Quatre-vingt-un moins trente-neuf font à peu près quatre-vingts moins quarante, donc à peu près quarante.
-    - Quelqu'un soustrait deux cent quatre-vingt-dix-huit de six cent quatre et trouve cinq cent six. L'estimation donnait à peu près trois cents, donc il y a une erreur.
+    - Soixante-deux moins dix-neuf font à peu près soixante moins vingt, donc à peu près quarante.
+    - Quelqu'un soustrait trente-neuf de quatre-vingt-un et trouve soixante-deux. L'estimation donnait à peu près quarante, donc il y a une erreur.
 notes:
   en:
-    - The estimate says little when the two numbers are close to each other. Four hundred and two and three hundred and ninety-eight both round to four hundred, and the estimate is then nothing at all, while the difference is four.
+    - The estimate says little when the two numbers are close to each other. Forty-one and thirty-nine both round to forty, and the estimate is then nothing at all, while the difference is two. The estimate is not wrong, since it is as close as any other, but a difference that small cannot be seen after rounding to tens.
+    - Larger numbers are estimated in the same way, rounded to hundreds. Numbers of other sizes, and close numbers with hundreds, are for estimating-a-difference-of-any-numbers.
     - Estimating is a separate node for each operation. The three others are estimating-a-sum, estimating-a-product and estimating-a-quotient. What they share is rounding, and none of them requires another.
   fr:
-    - L'estimation dit peu de chose quand les deux nombres sont proches l'un de l'autre. Quatre cent deux et trois cent quatre-vingt-dix-huit s'arrondissent tous deux à quatre cents, et l'estimation ne donne alors rien du tout, alors que la différence est quatre.
+    - L'estimation dit peu de chose quand les deux nombres sont proches l'un de l'autre. Quarante et un et trente-neuf s'arrondissent tous deux à quarante, et l'estimation ne donne alors rien du tout, alors que la différence est deux. L'estimation n'est pas fausse, puisqu'elle est aussi proche que n'importe quelle autre, mais une différence aussi petite ne se voit plus après un arrondi à la dizaine.
+    - Les nombres plus grands s'estiment de la même façon, arrondis à la centaine. Les nombres d'autres tailles, et les nombres proches qui ont des centaines, relèvent de estimating-a-difference-of-any-numbers.
     - L'estimation est un nœud séparé pour chaque opération, les trois autres étant estimating-a-sum, estimating-a-product et estimating-a-quotient. Ce qu'ils ont en commun est rounding, et aucun ne requiert un autre.
 requires:
   - rounding
-  - subtracting-hundreds-tens-and-ones-separately
+  - subtracting-tens
