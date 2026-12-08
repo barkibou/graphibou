@@ -31,7 +31,7 @@ examples:
 notes:
   en:
     - The estimate says little when the two numbers are close to each other. Four hundred and two and three hundred and ninety-eight both round to four hundred, and the estimate is then nothing at all, while the difference is four.
-    - Estimating is a separate node for each operation, estimating-a-sum, estimating-a-product and estimating-a-quotient are the three others. What they share is rounding, and none of them requires another.
+    - Estimating is a separate node for each operation. The three others are estimating-a-sum, estimating-a-product and estimating-a-quotient. What they share is rounding, and none of them requires another.
   fr:
     - L'estimation dit peu de chose quand les deux nombres sont proches l'un de l'autre. Quatre cent deux et trois cent quatre-vingt-dix-huit s'arrondissent tous deux à quatre cents, et l'estimation ne donne alors rien du tout, alors que la différence est quatre.
     - L'estimation est un nœud séparé pour chaque opération, les trois autres étant estimating-a-sum, estimating-a-product et estimating-a-quotient. Ce qu'ils ont en commun est rounding, et aucun ne requiert un autre.

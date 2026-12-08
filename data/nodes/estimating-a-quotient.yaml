@@ -35,11 +35,11 @@ notes:
     - Only the number divided by is rounded, unlike in the three other estimates. This is how each digit of the quotient is found in column-division-by-a-two-digit-number.
     - The estimate can be one too large when the number divided by was rounded down. column-division-by-a-two-digit-number tries it, and corrects it when the product is too large.
     - Choosing instead a nearby number that divides evenly, such as two hundred and forty for two hundred and fifty divided by six, is not covered.
-    - Estimating is a separate node for each operation, estimating-a-sum, estimating-a-difference and estimating-a-product are the three others. What they share is rounding, and none of them requires another.
+    - Estimating is a separate node for each operation. The three others are estimating-a-sum, estimating-a-difference and estimating-a-product. What they share is rounding, and none of them requires another.
   fr:
     - Seul le nombre par lequel on divise est arrondi, contrairement aux trois autres estimations. C'est ainsi que l'on trouve chaque chiffre du quotient dans column-division-by-a-two-digit-number.
     - L'estimation peut être trop grande de un quand le nombre par lequel on divise a été arrondi vers le bas. column-division-by-a-two-digit-number l'essaie, et la corrige quand le produit est trop grand.
-    - Choisir plutôt un nombre voisin qui se divise exactement, comme deux cent quarante pour deux cent cinquante divisé par six, n'est pas couvert.
+    - Choisir plutôt un nombre voisin qui se divise exactement, comme deux cent quarante pour deux cent cinquante divisé par six, n'est pas traité.
     - L'estimation est un nœud séparé pour chaque opération, les trois autres étant estimating-a-sum, estimating-a-difference et estimating-a-product. Ce qu'ils ont en commun est rounding, et aucun ne requiert un autre.
 requires:
   - rounding

@@ -33,7 +33,7 @@ examples:
 notes:
   en:
     - An estimate catches the mistakes that change the size of a result, such as digits written in the wrong column. It does not catch a small slip.
-    - Estimating is a separate node for each operation, estimating-a-difference, estimating-a-product and estimating-a-quotient are the three others. What they share is rounding, and none of them requires another.
+    - Estimating is a separate node for each operation. The three others are estimating-a-difference, estimating-a-product and estimating-a-quotient. What they share is rounding, and none of them requires another.
   fr:
     - Une estimation repère les erreurs qui changent la taille d'un résultat, comme des chiffres écrits dans la mauvaise colonne. Elle ne repère pas une petite erreur.
     - L'estimation est un nœud séparé pour chaque opération, les trois autres étant estimating-a-difference, estimating-a-product et estimating-a-quotient. Ce qu'ils ont en commun est rounding, et aucun ne requiert un autre.
