@@ -46,6 +46,6 @@ notes:
     - Diviser par mille demande les millièmes et se fait de la même façon.
     - La règle « enlever un zéro » échoue dès que le nombre ne se termine pas par 0.
 requires:
-  - multiplying-a-decimal-by-ten
+  - multiplying-a-decimal-by-10
   - division-as-missing-factor
   - division-notation

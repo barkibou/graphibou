@@ -36,9 +36,9 @@ examples:
     - Ne plus se souvenir de sept plus huit, et le retrouver vite à partir de sept plus sept. Cela fait quatorze, et encore un font quinze.
 notes:
   en:
-    - Does not require adding-through-ten. A strategy is one way among others, and these sums can also be rebuilt from the doubles or by counting on, so no single strategy sits on the path to this node.
+    - Does not require adding-through-10. A strategy is one way among others, and these sums can also be rebuilt from the doubles or by counting on, so no single strategy sits on the path to this node.
   fr:
-    - Ne requiert pas adding-through-ten. Une stratégie est une façon de faire parmi d'autres, et ces sommes se retrouvent aussi à partir des doubles ou en surcomptant. Aucune stratégie particulière n'est donc un passage obligé vers ce nœud.
+    - Ne requiert pas adding-through-10. Une stratégie est une façon de faire parmi d'autres, et ces sommes se retrouvent aussi à partir des doubles ou en surcomptant. Aucune stratégie particulière n'est donc un passage obligé vers ce nœud.
 requires:
-  - addition-facts-within-ten
+  - addition-facts-within-10
   - doubles

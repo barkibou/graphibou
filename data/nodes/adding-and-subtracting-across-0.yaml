@@ -50,4 +50,4 @@ notes:
     - Passer par zéro en deux étapes est le même geste que le passage par dix dans l'addition et la soustraction jusqu'à vingt.
 requires:
   - negative-number-notation
-  - subtraction-facts-within-ten
+  - subtraction-facts-within-10

@@ -35,14 +35,14 @@ examples:
 notes:
   en:
     - Adding the numerators together and the denominators together is the usual mistake. It would make 1/2 + 1/2 equal to 2/4, which is one half again.
-    - The sums of the numerators are given as known, which is why this node requires addition-facts-within-twenty.
+    - The sums of the numerators are given as known, which is why this node requires addition-facts-within-20.
     - The result is not simplified here. That is a separate step, in simplifying-fractions.
   fr:
     - Additionner les numérateurs entre eux et les dénominateurs entre eux est l'erreur habituelle. Elle donnerait 2/4 pour 1/2 + 1/2, c'est-à-dire encore un demi.
-    - Les sommes des numérateurs sont données comme connues, c'est pourquoi ce nœud requiert addition-facts-within-twenty.
+    - Les sommes des numérateurs sont données comme connues, c'est pourquoi ce nœud requiert addition-facts-within-20.
     - Le résultat n'est pas simplifié ici. C'est une étape à part, dans simplifying-fractions.
 requires:
   - common-denominator
   - adding-fractions-with-the-same-denominator
   - addition-notation
-  - addition-facts-within-twenty
+  - addition-facts-within-20

@@ -30,4 +30,4 @@ examples:
     - Une boîte contient deux rangées de six œufs. Six plus six font douze, donc le double de six est douze.
 requires:
   - addition
-  - counting-to-20
+  - counting-to-twenty

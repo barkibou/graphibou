@@ -52,4 +52,4 @@ notes:
     - Le produit peut se voir comme l'aire d'un rectangle dans area-of-a-rectangle-with-decimal-sides, qui demande de la géométrie et reste hors de ce nœud.
 requires:
   - multiplying-by-a-fraction
-  - dividing-by-ten
+  - dividing-by-10

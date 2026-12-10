@@ -49,7 +49,7 @@ notes:
     - Une règle d'écriture, la même que le sens de la lecture. Une ligne qui n'a que des additions, ou que des multiplications, n'a pas besoin de règle, puisque tout ordre donne le même nombre, comme le disent adding-several-numbers et multiplying-several-numbers.
     - Un seul nœud pour les deux paires d'opérations, puisque la règle est la même. Les lignes qui mêlent une addition et une multiplication sont laissées à multiplication-before-addition.
 requires:
-  - subtraction-facts-within-twenty
+  - subtraction-facts-within-20
   - division-facts
   - addition-notation
   - subtraction-notation

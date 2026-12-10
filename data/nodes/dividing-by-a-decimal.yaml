@@ -52,7 +52,7 @@ notes:
     - Les exemples s'en tiennent à des quotients entiers. Quand le quotient n'est pas entier, on change les deux nombres de la même façon et l'on pose ensuite la division, comme dans column-division-with-a-decimal-quotient.
 requires:
   - dividing-by-a-unit-fraction
-  - dividing-by-ten
-  - multiplying-a-decimal-by-a-hundred
+  - dividing-by-10
+  - multiplying-a-decimal-by-100
   - division-facts
   - simple-fractions-as-decimals

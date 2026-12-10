@@ -26,11 +26,11 @@ examples:
     - Deux mains montrent dix doigts et un camarade en montre encore quatre. Cela fait quatorze doigts.
 notes:
   en:
-    - A first step towards grouping-in-tens, kept separate because it only needs counting to twenty, and adding-through-ten relies on it.
+    - A first step towards grouping-in-tens, kept separate because it only needs counting to twenty, and adding-through-10 relies on it.
     - The English words from thirteen to nineteen let the smaller part be heard. In French only dix-sept, dix-huit and dix-neuf do, and onze to seize hide it.
   fr:
-    - Un premier pas vers grouping-in-tens, séparé parce qu'il suffit de savoir compter jusqu'à vingt, et parce que adding-through-ten s'appuie dessus.
+    - Un premier pas vers grouping-in-tens, séparé parce qu'il suffit de savoir compter jusqu'à vingt, et parce que adding-through-10 s'appuie dessus.
     - En français seuls dix-sept, dix-huit et dix-neuf laissent entendre le dix, alors que onze à seize le cachent. En anglais la petite partie s'entend de thirteen à nineteen.
 requires:
   - counting-objects
-  - counting-to-20
+  - counting-to-twenty

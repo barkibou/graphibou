@@ -23,9 +23,9 @@ FLAGS = ("milestone", "leap", "fluency")
 # is skipped and its dependents require its prerequisites instead.
 LANGUAGE_SPECIFIC: dict[str, tuple[str, ...]] = {
     # French tens are regular up to soixante-neuf, then irregular.
-    "counting-to-69": ("fr",),
+    "counting-to-sixty-nine": ("fr",),
     # Soixante-dix has no word of its own in the French of France.
-    "counting-to-79": ("fr",),
+    "counting-to-seventy-nine": ("fr",),
 }
 ID_PATTERN = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 ASCII_MINUS = re.compile(r"\d\s-\s\d")
@@ -38,7 +38,9 @@ QUOTED_WORDS = frozenset({
     "dix-sept", "dix-huit", "dix-neuf", "trente-cinq", "soixante-quatorze", "quatre-vingts",
 })
 
-# Written signs and digits in `description` or `examples` that imply a notation prerequisite.
+# Written signs in `description` or `examples` that imply a notation prerequisite.
+# Digits are not among them: numbers are written in digits everywhere, and
+# whether a node needs written numbers is said by its `requires`.
 NOTATION_RULES: tuple[tuple[re.Pattern[str], str, str], ...] = (
     (re.compile(r"\+"), "addition-notation", "'+'"),
     (re.compile(r"−"), "subtraction-notation", "'−'"),
@@ -53,11 +55,6 @@ NOTATION_RULES: tuple[tuple[re.Pattern[str], str, str], ...] = (
     # Not after "m": cm² and m³ are names of units, learned long before exponents.
     (re.compile(r"(?<!m)[⁰¹²³⁴-⁹]"), "exponent-notation", "an exponent"),
     (re.compile(r"√"), "square-root-sign", "'√'"),
-    (re.compile(r"\d"), "digits", "written digits"),
-    (re.compile(r"(?<![.,])\b\d{2}\b"), "two-digit-numbers", "a two-digit number"),
-    (re.compile(r"(?<![.,])\b\d{3}\b"), "three-digit-numbers", "a three-digit number"),
-    (re.compile(r"(?<![.,])\b\d{4}\b"), "four-digit-numbers", "a four-digit number"),
-    (re.compile(r"\b\d{1,3}\s\d{3}\b"), "writing-large-numbers", "a large number written with spaces"),
 )
 
 # Node id -> ids of the nodes it requires.
@@ -400,7 +397,7 @@ def check_note_references(nodes: Nodes) -> list[str]:
 
 
 def check_notation(graph: Graph, nodes: Nodes, ancestors: dict[str, set[str]]) -> list[str]:
-    """Check that written signs and digits in description/examples have their notation prerequisite."""
+    """Check that written signs in description/examples have their notation prerequisite."""
     missing = [
         f"NOTATION_RULES lists '{req_node}', which has no node file"
         for _, req_node, _ in NOTATION_RULES

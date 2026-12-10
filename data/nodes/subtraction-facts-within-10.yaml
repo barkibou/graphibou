@@ -30,4 +30,4 @@ examples:
     - Dix moins sept font trois, puisque sept et trois font dix.
 requires:
   - subtraction-as-missing-addend
-  - addition-facts-within-ten
+  - addition-facts-within-10

@@ -27,7 +27,7 @@ examples:
     - Reconnaître les trois points sur la face d'un dé.
 notes:
   en:
-    - The words one, two, three are met here as names of quantities, independently of the counting sequence learned in counting-to-10.
+    - The words one, two, three are met here as names of quantities, independently of the counting sequence learned in counting-to-ten.
   fr:
-    - Les mots un, deux, trois sont rencontrés ici comme noms de quantités, indépendamment de la comptine numérique apprise dans counting-to-10.
+    - Les mots un, deux, trois sont rencontrés ici comme noms de quantités, indépendamment de la comptine numérique apprise dans counting-to-ten.
 requires: []

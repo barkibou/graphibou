@@ -43,6 +43,6 @@ notes:
     - S'appuie sur le sens de groupement de la division, celui de making-equal-groups. Partager entre un quart de personne ne veut rien dire.
     - N'utilise aucun signe écrit.
 requires:
-  - fractions-greater-than-one
+  - fractions-greater-than-1
   - division
   - multiplication

@@ -18,4 +18,4 @@ notes:
   fr:
     - Nœud propre au français de France, où soixante-dix n'a pas de mot propre. En Belgique et en Suisse on dit « septante » et la suite reste régulière.
 requires:
-  - counting-to-69
+  - counting-to-sixty-nine

@@ -38,4 +38,4 @@ notes:
     - Ce nœud n'utilise aucun chiffre écrit. L'écriture de ces nombres se trouve dans three-digit-numbers.
 requires:
   - grouping-in-tens
-  - counting-to-1000
+  - counting-to-a-thousand

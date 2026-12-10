@@ -33,10 +33,10 @@ examples:
     - Dix fois soixante font six cents, puisque dix fois six dizaines font six centaines.
 notes:
   en:
-    - Uses no written digits. What this does to the writing of a number is multiplying-by-ten-in-writing.
+    - Uses no written digits. What this does to the writing of a number is multiplying-by-10-in-writing.
     - Requires commutativity-of-multiplication because ten times three ones is read as three times ten ones, three tens.
   fr:
-    - N'utilise aucun chiffre écrit. Ce que cela fait à l'écriture d'un nombre se trouve dans multiplying-by-ten-in-writing.
+    - N'utilise aucun chiffre écrit. Ce que cela fait à l'écriture d'un nombre se trouve dans multiplying-by-10-in-writing.
     - Requiert commutativity-of-multiplication parce que dix fois trois unités se lit comme trois fois dix unités, soit trois dizaines.
 requires:
   - commutativity-of-multiplication

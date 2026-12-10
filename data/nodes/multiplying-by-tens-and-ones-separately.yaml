@@ -33,5 +33,5 @@ notes:
     - Dans tous les exemples les deux produits s'additionnent sans aucun échange, pour que ce nœud ne dépende pas d'une façon d'additionner de plus grands nombres.
     - N'utilise aucun chiffre écrit. C'est l'idée que column-multiplication-by-a-two-digit-number met par écrit.
 requires:
-  - multiplying-by-a-multiple-of-ten
+  - multiplying-by-a-multiple-of-10
   - adding-hundreds-tens-and-ones-separately

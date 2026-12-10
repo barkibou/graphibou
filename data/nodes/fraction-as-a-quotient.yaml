@@ -45,5 +45,5 @@ notes:
     - Jusqu'ici trois ne pouvait pas être divisé par quatre, et cinq divisé par quatre laissait un reste. Ici toute division a une réponse, et une fraction cesse de n'être que des parts d'une unité pour devenir la réponse à une division. Les mêmes trois quarts sont maintenant trois parts d'un gâteau coupé en quatre et une part de trois gâteaux coupés en quatre.
     - N'utilise aucun signe écrit. Une fois les deux écritures connues, cela s'écrit 3 ÷ 4 = 3/4, et c'est pourquoi la barre de fraction se lit plus tard comme une division.
 requires:
-  - fractions-greater-than-one
+  - fractions-greater-than-1
   - division

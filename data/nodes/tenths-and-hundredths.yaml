@@ -45,5 +45,5 @@ notes:
     - Fait le lien entre les fractions et le groupement par dix, et sert de base directe à l'écriture décimale.
     - N'utilise aucun signe écrit, comme grouping-in-tens et grouping-in-hundreds.
 requires:
-  - fractions-greater-than-one
+  - fractions-greater-than-1
   - grouping-in-hundreds

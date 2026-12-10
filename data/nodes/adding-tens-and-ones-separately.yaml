@@ -28,10 +28,10 @@ examples:
     - Quarante-deux plus trente et un. Quatre dizaines et trois dizaines font sept dizaines, et deux unités et encore une font trois unités. La somme est soixante-treize.
 notes:
   en:
-    - The ones add up to less than ten in every example. What to do when they reach ten is exchanging-ten-ones-for-a-ten.
+    - The ones add up to less than ten in every example. What to do when they reach ten is exchanging-10-ones-for-a-ten.
     - Uses no written digits. This is the idea that column-addition writes down.
   fr:
-    - Dans tous les exemples les unités font moins de dix. Ce qu'il faut faire quand elles atteignent dix se trouve dans exchanging-ten-ones-for-a-ten.
+    - Dans tous les exemples les unités font moins de dix. Ce qu'il faut faire quand elles atteignent dix se trouve dans exchanging-10-ones-for-a-ten.
     - N'utilise aucun chiffre écrit. C'est l'idée que column-addition met par écrit.
 requires:
   - adding-tens

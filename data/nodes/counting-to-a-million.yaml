@@ -34,4 +34,4 @@ notes:
   fr:
     - C'est le dernier nœud pour la suite des nombres. Au-delà du million le même schéma se répète avec un nouveau mot, ce qui se trouve dans thousands-and-millions.
 requires:
-  - counting-to-10000
+  - counting-to-ten-thousand

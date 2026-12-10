@@ -40,4 +40,4 @@ notes:
     - C'est une façon de réciter, sans aucune opération ni collection à dénombrer, qui ne requiert donc que la suite des nombres. S'en servir pour dénombrer des objets par paires ou par mains ne figure pas dans les exemples.
     - Elle devient une façon de trouver des produits dans les premières tables de multiplication.
 requires:
-  - counting-to-100
+  - counting-to-a-hundred

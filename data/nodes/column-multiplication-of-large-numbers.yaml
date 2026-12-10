@@ -40,5 +40,5 @@ notes:
     - Oublier les deux 0 quand un chiffre du nombre de fois est 0, comme dans le deuxième exemple, est l'erreur habituelle.
 requires:
   - column-multiplication-by-a-two-digit-number
-  - multiplying-by-a-hundred
+  - multiplying-by-100
   - column-addition-of-several-numbers

@@ -25,9 +25,9 @@ examples:
     - Entendre « quatre » et continuer avec « cinq, six, sept ».
 notes:
   en:
-    - Separate from counting-to-10 because reciting from one comes first. For a long time the sequence can only be said as a whole, starting from one.
+    - Separate from counting-to-ten because reciting from one comes first. For a long time the sequence can only be said as a whole, starting from one.
   fr:
-    - Séparé de counting-to-10 parce que la récitation à partir de un vient d'abord. Pendant longtemps, la suite ne peut être dite qu'en entier, en partant de un.
+    - Séparé de counting-to-ten parce que la récitation à partir de un vient d'abord. Pendant longtemps, la suite ne peut être dite qu'en entier, en partant de un.
 requires:
-  - counting-to-10
+  - counting-to-ten
   - before-and-after
