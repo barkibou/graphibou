@@ -37,10 +37,10 @@ examples:
     - 2⁵ ÷ 2⁴ is 2, since 2⁵ is 2⁴ multiplied once more by 2.
   fr:
     - 2⁵ ÷ 2² est le nombre qui donne 2⁵ quand on le multiplie par 2². Comme 2³ × 2² = 2⁵, c'est 2³.
-    - 2⁵ vaut 32 et 2² vaut 4, et 32 ÷ 4 = 8. C'est 2³, comme le disent les exposants, puisque 5 moins 2 font 3.
+    - 2⁵ vaut 32 et 2² vaut 4, et 32 ÷ 4 = 8. C'est 2³, comme le disent les exposants, puisque 5 moins 2 égale 3.
     - 3⁴ ÷ 3² = 3². En effet 81 ÷ 9 = 9.
-    - 5⁷ ÷ 5³ = 5⁴, puisque 5⁴ × 5³ = 5⁷. Il n'y a besoin de calculer aucune des trois puissances.
-    - 2⁵ ÷ 2⁴ vaut 2, puisque 2⁵ est 2⁴ multiplié une fois de plus par 2.
+    - 5⁷ ÷ 5³ = 5⁴, puisque 5⁴ × 5³ = 5⁷. Il n'est pas nécessaire de calculer les trois puissances.
+    - 2⁵ ÷ 2⁴ vaut 2, puisque 2⁵, c'est 2⁴ multiplié encore une fois par 2.
 notes:
   en:
     - The common mistake is to divide the exponents and to write 2³ for 2⁶ ÷ 2². It is 2⁴, since 64 ÷ 4 = 16.
@@ -48,7 +48,7 @@ notes:
     - Introduced as a missing factor, from multiplying-powers-of-the-same-number, so that the node needs no fractions. Many textbooks write the quotient as a fraction and cross out the numbers that appear above and below, which is simplifying-fractions.
   fr:
     - L'erreur courante est de diviser les exposants et d'écrire 2³ pour 2⁶ ÷ 2². C'est 2⁴, puisque 64 ÷ 4 = 16.
-    - Seulement une puissance divisée par une plus petite. Deux puissances égales se trouvent dans exponents-1-and-0. Une puissance divisée par une plus grande est une fraction, et son écriture avec un exposant négatif n'est pas traitée.
-    - Introduit comme un facteur manquant, à partir de multiplying-powers-of-the-same-number, pour que le nœud n'ait pas besoin des fractions. Beaucoup de manuels écrivent le quotient sous forme de fraction et barrent les nombres qui figurent en haut et en bas, ce qui est simplifying-fractions.
+    - Le nœud ne traite qu'une puissance divisée par une plus petite. Deux puissances égales se trouvent dans exponents-1-and-0. Une puissance divisée par une plus grande est une fraction, et son écriture avec un exposant négatif n'est pas traitée.
+    - La division est introduite comme la recherche d'un facteur manquant, à partir de multiplying-powers-of-the-same-number, pour que le nœud n'ait pas besoin des fractions. Beaucoup de manuels écrivent le quotient sous forme de fraction et barrent les nombres qui figurent à la fois en haut et en bas, ce qui est simplifying-fractions.
 requires:
   - multiplying-powers-of-the-same-number

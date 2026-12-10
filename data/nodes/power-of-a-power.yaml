@@ -23,10 +23,10 @@ description:
   fr: >
     Une puissance peut elle-même être élevée à une puissance. Des
     parenthèses autour d'elle disent que le second exposant porte sur
-    toute la puissance. Le résultat est un produit de puissances égales, où
-    le nombre est écrit autant de fois qu'il y a de puissances, fois
-    l'exposant de chacune. C'est donc une puissance du même nombre, et son
-    exposant est le produit des deux exposants.
+    toute la puissance. Le résultat est un produit de puissances égales, et
+    chacune y apporte le nombre autant de fois que l'indique son exposant.
+    C'est donc une puissance du même nombre, et son exposant est le produit
+    des deux exposants.
 examples:
   en:
     - (2³)² is 2³ × 2³. The 2 is written 2 times 3, which is 6 times, so (2³)² = 2⁶.
@@ -47,9 +47,9 @@ notes:
     - Read the other way, a power with an even exponent is a square. 2⁶ is the square of 2³.
     - No leap. The exponent still counts how many times the number is written.
   fr:
-    - L'erreur courante est d'additionner les exposants et d'écrire 2⁵ pour (2³)². Additionner, c'est pour deux puissances multipliées entre elles, dans multiplying-powers-of-the-same-number. Ici une seule puissance est répétée.
+    - L'erreur courante est d'additionner les exposants et d'écrire 2⁵ pour (2³)². On additionne les exposants quand deux puissances sont multipliées entre elles, comme dans multiplying-powers-of-the-same-number. Ici une seule puissance est répétée.
     - Ce sont des groupes de groupes, comme dans associativity-of-multiplication. 2 groupes de 3 nombres font 6 nombres.
     - Dans l'autre sens, une puissance dont l'exposant est pair est un carré. 2⁶ est le carré de 2³.
-    - Pas de saut. L'exposant compte toujours combien de fois le nombre est écrit.
+    - Ce n'est pas un saut. L'exposant compte toujours combien de fois le nombre est écrit.
 requires:
   - multiplying-powers-of-the-same-number

@@ -23,8 +23,8 @@ description:
     Un produit peut être élevé à une puissance. Des parenthèses autour du
     produit disent que l'exposant porte sur le produit entier, qui est donc
     répété tout entier. Les nombres d'un produit peuvent être multipliés
-    dans n'importe quel ordre, donc chaque nombre peut être regroupé avec
-    ses propres copies. La puissance d'un produit est donc le produit des
+    dans n'importe quel ordre, ce qui permet de regrouper les exemplaires
+    de chaque nombre. La puissance d'un produit est donc le produit des
     puissances de ses nombres, chacune avec le même exposant.
 examples:
   en:
@@ -36,7 +36,7 @@ examples:
   fr:
     - (2 × 3)², c'est 2 × 3 × 2 × 3. Dans un autre ordre, c'est 2 × 2 × 3 × 3, donc (2 × 3)² = 2² × 3².
     - 2 × 3 font 6, et 6² vaut 36. De l'autre côté, 2² × 3², c'est 4 × 9, soit 36 aussi.
-    - (2 × 5)³, c'est 2 × 5 × 2 × 5 × 2 × 5. Le 2 et le 5 sont chacun écrits 3 fois, donc (2 × 5)³ = 2³ × 5³.
+    - (2 × 5)³, c'est 2 × 5 × 2 × 5 × 2 × 5. Le 2 et le 5 sont écrits 3 fois chacun, donc (2 × 5)³ = 2³ × 5³.
     - Dans l'autre sens, 2² × 5², c'est (2 × 5)², soit 10² = 100.
     - Sans parenthèses, l'exposant ne porte que sur un seul nombre. 2 × 3² vaut 2 × 9 = 18, et (2 × 3)² vaut 36.
 notes:
@@ -46,7 +46,7 @@ notes:
     - The two numbers are different here, where multiplying-powers-of-the-same-number has one number and two exponents. Neither node needs the other.
     - A product with a letter, such as the square of 3 times n, and the power of a quotient or of a fraction, are not covered.
   fr:
-    - L'erreur courante est de faire de même avec une somme, et d'écrire 2² + 3² pour (2 + 3)². Le premier vaut 4 + 9 = 13 et le second vaut 5² = 25. Un exposant traverse un produit, pas une somme. Le carré d'une somme est un produit de deux sommes, comme dans multiplying-two-sums.
+    - L'erreur courante est de faire de même avec une somme, et d'écrire 2² + 3² pour (2 + 3)². Le premier vaut 4 + 9 = 13 et le second vaut 5² = 25. Un exposant se distribue sur un produit, pas sur une somme. Le carré d'une somme est un produit de deux sommes, comme dans multiplying-two-sums.
     - L'autre erreur courante est de ne donner l'exposant qu'à un seul nombre, et d'écrire 2 × 3² pour (2 × 3)².
     - Les deux nombres sont différents ici, alors que multiplying-powers-of-the-same-number a un seul nombre et deux exposants. Aucun des deux nœuds n'a besoin de l'autre.
     - Un produit avec une lettre, comme le carré de 3 fois n, et la puissance d'un quotient ou d'une fraction, ne sont pas traités.
