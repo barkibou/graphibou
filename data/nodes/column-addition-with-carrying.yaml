@@ -38,5 +38,5 @@ notes:
     - Les sommes restent en dessous de cent. Une retenue qui sort des dizaines demande les nombres à trois chiffres.
 requires:
   - column-addition
-  - exchanging-ten-ones-for-a-ten
-  - addition-facts-within-twenty
+  - exchanging-10-ones-for-a-ten
+  - addition-facts-within-20

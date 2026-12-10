@@ -44,5 +44,5 @@ requires:
   - two-digit-numbers
   - addition-notation
   - adding-tens-and-ones-separately
-  - addition-facts-within-ten
-  - adding-zero
+  - addition-facts-within-10
+  - adding-0

@@ -29,5 +29,5 @@ examples:
     - À la question « quinze moins sept ? », répondre huit tout de suite, parce que sept plus huit font quinze.
     - Seize moins huit font huit, puisque le double de huit est seize.
 requires:
-  - subtraction-facts-within-ten
-  - addition-facts-within-twenty
+  - subtraction-facts-within-10
+  - addition-facts-within-20

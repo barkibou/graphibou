@@ -38,5 +38,5 @@ notes:
     - Les deux sens sont dans un seul nœud, parce que l'idée de l'échange dans chaque sens est déjà connue pour les dizaines et les unités et que seul le rang change.
     - Le troisième exemple, deux échanges à la suite, est ce dont la soustraction posée a besoin quand le nombre du haut a un zéro aux dizaines.
 requires:
-  - exchanging-a-ten-for-ten-ones
+  - exchanging-a-ten-for-10-ones
   - grouping-in-hundreds

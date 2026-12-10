@@ -31,12 +31,12 @@ examples:
 notes:
   en:
     - zero already says that taking every object away leaves zero objects. Here the same fact is named as a difference, which needs subtraction.
-    - Kept out of subtraction so that a boundary case does not make the main node require zero. subtracting-one leaves one minus one to this node.
+    - Kept out of subtraction so that a boundary case does not make the main node require zero. subtracting-1 leaves one minus one to this node.
     - column-subtraction needs it whenever a column has the same digit twice, as the ones of 76 − 46. column-division needs it each time a step comes out even, as in 16 − 16 = 0.
     - Not flagged as a leap. That nothing is a number is the leap of zero.
   fr:
     - zero dit déjà qu'enlever tous les objets laisse zéro objet. Ici le même fait est nommé comme une différence, ce qui demande subtraction.
-    - Tenu à l'écart de subtraction pour qu'un cas limite n'oblige pas le nœud principal à requérir zero. subtracting-one laisse un moins un à ce nœud.
+    - Tenu à l'écart de subtraction pour qu'un cas limite n'oblige pas le nœud principal à requérir zero. subtracting-1 laisse un moins un à ce nœud.
     - column-subtraction en a besoin chaque fois qu'une colonne contient deux fois le même chiffre, comme les unités de 76 − 46. column-division en a besoin chaque fois qu'une étape tombe juste, comme dans 16 − 16 = 0.
     - Non marqué comme un saut. Que rien soit un nombre est le saut de zero.
 requires:

@@ -39,12 +39,12 @@ examples:
 notes:
   en:
     - A fraction takes its place on the same line as the whole numbers, and there turn out to be numbers between two whole numbers that follow each other.
-    - Not flagged as a leap. That a fraction is no longer a share of some object but a number like the others is the change of fractions-greater-than-one. The line is where it can be seen.
+    - Not flagged as a leap. That a fraction is no longer a share of some object but a number like the others is the change of fractions-greater-than-1. The line is where it can be seen.
     - The fractions are said in words and only whole numbers are written on the line, so this node does not require fraction-notation.
   fr:
     - Une fraction prend place sur la même droite que les nombres entiers, et l'on découvre qu'il existe des nombres entre deux nombres entiers qui se suivent.
-    - Non marqué comme saut conceptuel. Qu'une fraction ne soit plus une part d'un objet mais un nombre comme les autres est le changement de fractions-greater-than-one. La droite est l'endroit où cela se voit.
+    - Non marqué comme saut conceptuel. Qu'une fraction ne soit plus une part d'un objet mais un nombre comme les autres est le changement de fractions-greater-than-1. La droite est l'endroit où cela se voit.
     - Les fractions sont dites en mots et seuls des nombres entiers sont écrits sur la droite, donc ce nœud ne requiert pas fraction-notation.
 requires:
   - number-line
-  - fractions-greater-than-one
+  - fractions-greater-than-1

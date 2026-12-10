@@ -42,5 +42,5 @@ notes:
     - La méthode habituelle dans les écoles anglophones, aujourd'hui enseignée aussi en France. L'autre méthode est column-subtraction-by-equal-additions.
 requires:
   - column-subtraction
-  - exchanging-a-ten-for-ten-ones
-  - subtraction-facts-within-twenty
+  - exchanging-a-ten-for-10-ones
+  - subtraction-facts-within-20

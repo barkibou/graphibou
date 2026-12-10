@@ -37,13 +37,13 @@ notes:
   en:
     - Nothing is swapped. In each example the three numbers keep their order, and only the grouping changes. That the number of groups and the size of a group can be exchanged is commutativity-of-multiplication, a separate idea, and neither of the two needs the other.
     - Stated in words and with objects, so that it can sit low. The written product of three numbers is multiplying-several-numbers, which requires this node.
-    - This is what multiplying-by-a-multiple-of-ten uses when twenty groups are seen as two lots of ten groups.
+    - This is what multiplying-by-a-multiple-of-10 uses when twenty groups are seen as two lots of ten groups.
     - The leap is that a product stops being tied to one way of grouping. Four rows of three and two boxes of six are different situations, and nothing in repeated addition says that the two products should agree. They agree because the objects are the same.
     - commutativity-of-multiplication is flagged for the same change, made on a separate path. That a group can itself be counted is another change, the leap of multiplication, and it is only applied a second time here, as grouping-in-hundreds applies grouping-in-tens a second time.
   fr:
     - Rien n'est échangé. Dans chaque exemple les trois nombres gardent leur ordre, et seul le regroupement change. Que le nombre de groupes et la taille d'un groupe puissent s'échanger est commutativity-of-multiplication, une idée séparée, et aucune des deux n'a besoin de l'autre.
     - Énoncé en mots et avec des objets, pour pouvoir se placer bas. Le produit écrit de trois nombres est multiplying-several-numbers, qui requiert ce nœud.
-    - C'est ce qu'utilise multiplying-by-a-multiple-of-ten quand vingt groupes sont vus comme deux lots de dix groupes.
+    - C'est ce qu'utilise multiplying-by-a-multiple-of-10 quand vingt groupes sont vus comme deux lots de dix groupes.
     - Le saut est qu'un produit cesse d'être lié à une seule façon de grouper. Quatre rangées de trois et deux boîtes de six sont des situations différentes, et rien dans l'addition répétée ne dit que les deux produits doivent être égaux. Ils le sont parce que les objets sont les mêmes.
     - commutativity-of-multiplication est marqué pour le même changement, fait sur un chemin séparé. Qu'un groupe puisse lui-même être compté est un autre changement, le saut de multiplication, et il est seulement appliqué une seconde fois ici, comme grouping-in-hundreds applique une seconde fois grouping-in-tens.
 requires:

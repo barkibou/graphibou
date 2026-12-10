@@ -34,4 +34,4 @@ notes:
     - « Cent » prend un s quand il est multiplié et termine le nombre (deux cents), mais pas quand un autre mot le suit (deux cent un).
     - Contrairement à la suite jusqu'à cent, cette étape est régulière dans les deux langues. Un seul nœud sert donc pour les deux.
 requires:
-  - counting-to-100
+  - counting-to-a-hundred

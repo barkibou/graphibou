@@ -14,8 +14,8 @@ examples:
     - Réciter « quarante-six, quarante-sept, quarante-huit, quarante-neuf, cinquante, cinquante et un ».
 notes:
   en:
-    - French only. The regular pattern of French tens ends at sixty-nine, so French students stop here before the irregular numbers (see counting-to-79 and counting-to-100). English has no such step, and in the English graph counting-to-100 follows counting-to-20 directly.
+    - French only. The regular pattern of French tens ends at sixty-nine, so French students stop here before the irregular numbers (see counting-to-seventy-nine and counting-to-a-hundred). English has no such step, and in the English graph counting-to-a-hundred follows counting-to-twenty directly.
   fr:
-    - Nœud propre au français. La suite régulière des dizaines s'arrête à soixante-neuf en français de France (voir counting-to-79 et counting-to-100).
+    - Nœud propre au français. La suite régulière des dizaines s'arrête à soixante-neuf en français de France (voir counting-to-seventy-nine et counting-to-a-hundred).
 requires:
-  - counting-to-20
+  - counting-to-twenty

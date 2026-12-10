@@ -39,5 +39,5 @@ notes:
     - Énoncé sans signes écrits, donc le mot dénominateur n'est qu'un alias.
     - Additionner des fractions dont les parts n'ont pas la même taille demande d'abord les fractions égales et vient bien plus tard.
 requires:
-  - fractions-greater-than-one
+  - fractions-greater-than-1
   - addition

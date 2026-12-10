@@ -27,9 +27,9 @@ examples:
     - Réciter « quatre-vingt-huit, quatre-vingt-neuf, quatre-vingt-dix, quatre-vingt-onze ».
 notes:
   en:
-    - The two languages describe different steps. In English this node covers everything after twenty, because the French-only nodes counting-to-69 and counting-to-79 are skipped. In French it covers only eighty to one hundred.
+    - The two languages describe different steps. In English this node covers everything after twenty, because the French-only nodes counting-to-sixty-nine and counting-to-seventy-nine are skipped. In French it covers only eighty to one hundred.
     - The French description follows the usage of France, where eighty is "four twenties" and ninety is "four-twenty-ten". Belgium keeps "quatre-vingts" but says "nonante" for ninety. Switzerland says "nonante" too, and parts of it say "huitante" for eighty.
   fr:
     - La description suit l'usage de la France. La Belgique garde « quatre-vingts » mais dit « nonante ». La Suisse dit aussi « nonante », et une partie de la Suisse dit « huitante » pour quatre-vingts.
 requires:
-  - counting-to-79
+  - counting-to-seventy-nine

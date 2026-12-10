@@ -28,5 +28,5 @@ examples:
     - Pour trouver neuf plus six, il manque un à neuf pour faire dix. Six, c'est un et cinq. Dix et cinq font quinze, donc neuf plus six font quinze.
 requires:
   - addition
-  - number-bonds-to-ten
-  - teens-as-ten-and-some
+  - number-bonds-to-10
+  - teens-as-10-and-some

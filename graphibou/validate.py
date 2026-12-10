@@ -23,9 +23,9 @@ FLAGS = ("milestone", "leap", "fluency")
 # is skipped and its dependents require its prerequisites instead.
 LANGUAGE_SPECIFIC: dict[str, tuple[str, ...]] = {
     # French tens are regular up to soixante-neuf, then irregular.
-    "counting-to-69": ("fr",),
+    "counting-to-sixty-nine": ("fr",),
     # Soixante-dix has no word of its own in the French of France.
-    "counting-to-79": ("fr",),
+    "counting-to-seventy-nine": ("fr",),
 }
 ID_PATTERN = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 ASCII_MINUS = re.compile(r"\d\s-\s\d")

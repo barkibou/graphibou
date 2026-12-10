@@ -42,6 +42,6 @@ notes:
     - Décrit comme un décalage des chiffres, dont le 0 est une conséquence. « Ajouter un zéro » appris comme la règle elle-même échoue plus tard avec les nombres décimaux.
     - Ce nœud n'a pas de nature. Ce n'est ni une façon d'écrire la multiplication ni une méthode parmi d'autres, mais ce que devient la multiplication par dix sur des nombres écrits.
 requires:
-  - multiplying-by-ten
+  - multiplying-by-10
   - four-digit-numbers
   - multiplication-notation

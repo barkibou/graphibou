@@ -41,6 +41,6 @@ notes:
     - counting-in-any-order est marqué comme un saut aussi, pour un autre changement. Ici un mot devient la taille d'une collection. Là, cette taille cesse de dépendre du comptage qui l'a donnée.
     - Que l'ordre dans lequel on pointe ne compte pas est laissé à counting-in-any-order.
 requires:
-  - counting-to-10
+  - counting-to-ten
   - one-to-one-matching
   - recognizing-small-quantities

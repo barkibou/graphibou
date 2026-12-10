@@ -42,6 +42,6 @@ notes:
     - Les deux langues n'écrivent pas cela de la même façon. À l'école en France on garde le signe +, 1 + 1/4, et cette écriture sert surtout à encadrer une fraction entre deux entiers. Les écoles anglophones écrivent l'entier et la fraction côte à côte, 1 1/4, et utilisent beaucoup cette forme.
     - La forme sans le signe + est abandonnée plus tard, quand deux écritures placées côte à côte en viennent à désigner un produit.
 requires:
-  - fractions-greater-than-one
+  - fractions-greater-than-1
   - fraction-notation
   - addition-notation

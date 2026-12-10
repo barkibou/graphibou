@@ -38,10 +38,10 @@ examples:
     - Pour trouver 200 × 32, d'abord 2 × 32 = 64, puis 100 × 64 = 6400.
 notes:
   en:
-    - One node for words and writing together, unlike multiplying-by-ten and multiplying-by-ten-in-writing, because the idea is already there and only repeats.
+    - One node for words and writing together, unlike multiplying-by-10 and multiplying-by-10-in-writing, because the idea is already there and only repeats.
   fr:
-    - Un seul nœud pour les mots et l'écriture, contrairement à multiplying-by-ten et multiplying-by-ten-in-writing, parce que l'idée est déjà là et ne fait que se répéter.
+    - Un seul nœud pour les mots et l'écriture, contrairement à multiplying-by-10 et multiplying-by-10-in-writing, parce que l'idée est déjà là et ne fait que se répéter.
 requires:
-  - multiplying-by-ten-in-writing
-  - multiplying-by-a-multiple-of-ten
+  - multiplying-by-10-in-writing
+  - multiplying-by-a-multiple-of-10
   - writing-large-numbers

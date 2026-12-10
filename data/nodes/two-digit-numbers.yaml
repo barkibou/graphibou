@@ -29,11 +29,11 @@ notes:
   en:
     - 'A digit no longer stands only for itself: its position decides whether it counts tens or ones. Until that shift is made, 34 is read as "a three and a four", or thirty-four is written 304.'
     - Writing numbers by position is not an obvious idea. Roman numerals have none of it, and the writing used today, which came from India, spread in Europe from around 1200.
-    - Covers all two-digit numbers (10 to 99) at once, so it sits after grouping-in-tens, which itself sits after counting-to-100. In French classrooms two-digit notation is often introduced earlier (up to 69) and used to explain 70–99, but keeping a single node avoids splitting place value by language.
+    - Covers all two-digit numbers (10 to 99) at once, so it sits after grouping-in-tens, which itself sits after counting-to-a-hundred. In French classrooms two-digit notation is often introduced earlier (up to 69) and used to explain 70–99, but keeping a single node avoids splitting place value by language.
   fr:
     - "Un chiffre ne vaut plus seulement par lui-même : c'est sa position qui dit s'il compte des dizaines ou des unités. Tant que ce pas n'est pas franchi, 34 est lu comme « un trois et un quatre », ou trente-quatre est écrit 304."
     - Écrire les nombres par position n'est pas une idée évidente. Les chiffres romains ne le font pas, et l'écriture employée aujourd'hui, venue d'Inde, s'est répandue en Europe à partir de 1200 environ.
-    - Couvre tous les nombres à deux chiffres (de 10 à 99) d'un seul coup, et se place donc après grouping-in-tens, lui-même placé après counting-to-100. En classe on introduit souvent l'écriture à deux chiffres plus tôt (jusqu'à 69) pour éclairer 70 à 99, mais un nœud unique évite de découper la numération de position selon la langue.
+    - Couvre tous les nombres à deux chiffres (de 10 à 99) d'un seul coup, et se place donc après grouping-in-tens, lui-même placé après counting-to-a-hundred. En classe on introduit souvent l'écriture à deux chiffres plus tôt (jusqu'à 69) pour éclairer 70 à 99, mais un nœud unique évite de découper la numération de position selon la langue.
 sources:
   - title: Arabic numerals (MacTutor, University of St Andrews)
     url: https://mathshistory.st-andrews.ac.uk/HistTopics/Arabic_numerals/

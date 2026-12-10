@@ -48,7 +48,7 @@ notes:
     - Les manuels français donnent cela comme une règle en deux cas, même signe ou signes différents, où l'on ajoute ou soustrait les distances à zéro. La règle donnée ici est la même chose dite une seule fois.
     - L'ordre des deux nombres ne compte pas, comme avant. (−3) + 5 et 5 + (−3) valent tous deux 2.
 requires:
-  - adding-and-subtracting-across-zero
+  - adding-and-subtracting-across-0
   - opposite-numbers
   - parentheses
-  - adding-zero
+  - adding-0

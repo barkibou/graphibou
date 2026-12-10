@@ -34,5 +34,5 @@ notes:
     - Les deux étapes peuvent se faire dans l'autre ordre, trois fois le nombre d'abord puis dix fois le résultat. C'est l'ordre que suit la méthode posée, et il donne le même nombre.
     - N'utilise aucun chiffre écrit.
 requires:
-  - multiplying-by-ten
+  - multiplying-by-10
   - associativity-of-multiplication

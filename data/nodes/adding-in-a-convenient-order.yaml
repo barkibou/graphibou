@@ -42,5 +42,5 @@ notes:
 requires:
   - associativity-of-addition
   - commutativity-of-addition
-  - number-bonds-to-ten
-  - teens-as-ten-and-some
+  - number-bonds-to-10
+  - teens-as-10-and-some

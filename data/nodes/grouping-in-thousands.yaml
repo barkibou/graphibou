@@ -40,4 +40,4 @@ notes:
     - Ce nœud n'utilise aucun chiffre écrit. L'écriture de ces nombres se trouve dans four-digit-numbers.
 requires:
   - grouping-in-hundreds
-  - counting-to-10000
+  - counting-to-ten-thousand

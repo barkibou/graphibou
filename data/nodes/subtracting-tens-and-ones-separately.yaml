@@ -27,10 +27,10 @@ examples:
     - Cinquante-sept moins trente-quatre. Cinq dizaines moins trois dizaines font deux dizaines, et sept unités moins quatre unités font trois unités. La différence est vingt-trois.
 notes:
   en:
-    - There are enough ones to take from in every example. What to do when there are not is exchanging-a-ten-for-ten-ones.
+    - There are enough ones to take from in every example. What to do when there are not is exchanging-a-ten-for-10-ones.
     - Uses no written digits. This is the idea that column-subtraction writes down.
   fr:
-    - Dans tous les exemples il y a assez d'unités pour enlever. Ce qu'il faut faire quand il n'y en a pas assez se trouve dans exchanging-a-ten-for-ten-ones.
+    - Dans tous les exemples il y a assez d'unités pour enlever. Ce qu'il faut faire quand il n'y en a pas assez se trouve dans exchanging-a-ten-for-10-ones.
     - N'utilise aucun chiffre écrit. C'est l'idée que column-subtraction met par écrit.
 requires:
   - subtracting-tens

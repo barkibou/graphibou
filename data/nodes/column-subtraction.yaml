@@ -45,6 +45,6 @@ requires:
   - two-digit-numbers
   - subtraction-notation
   - subtracting-tens-and-ones-separately
-  - subtraction-facts-within-ten
-  - subtracting-zero
+  - subtraction-facts-within-10
+  - subtracting-0
   - subtracting-a-number-from-itself

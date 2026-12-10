@@ -30,12 +30,12 @@ examples:
 notes:
   en:
     - The third example shows how close two fractions can be. Three quarters and two thirds differ by one twelfth only.
-    - The differences of the numerators are given as known, which is why this node requires subtraction-facts-within-ten.
+    - The differences of the numerators are given as known, which is why this node requires subtraction-facts-within-10.
   fr:
     - Le troisième exemple montre à quel point deux fractions peuvent être proches. Trois quarts et deux tiers ne diffèrent que d'un douzième.
-    - Les différences des numérateurs sont données comme connues, c'est pourquoi ce nœud requiert subtraction-facts-within-ten.
+    - Les différences des numérateurs sont données comme connues, c'est pourquoi ce nœud requiert subtraction-facts-within-10.
 requires:
   - common-denominator
   - subtracting-fractions-with-the-same-denominator
   - subtraction-notation
-  - subtraction-facts-within-ten
+  - subtraction-facts-within-10

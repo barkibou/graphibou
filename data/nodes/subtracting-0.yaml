@@ -30,17 +30,17 @@ examples:
     - On ne peut rien sortir d'une boîte vide, et il n'y reste rien, donc zéro moins zéro font zéro.
 notes:
   en:
-    - The mirror of adding-zero, kept out of subtraction so that a boundary case does not make the main node require zero.
+    - The mirror of adding-0, kept out of subtraction so that a boundary case does not make the main node require zero.
     - column-subtraction needs it as soon as a digit is 0. The ones of 57 − 30 are 7 − 0.
     - Separate from subtracting-a-number-from-itself. There zero is what is left, here it is what is taken away, and a learner can have one without the other.
     - Zero minus a number other than zero has no answer here. It waits for negative-numbers.
-    - Not flagged as a leap, for the same reason as adding-zero.
+    - Not flagged as a leap, for the same reason as adding-0.
   fr:
-    - Le pendant de adding-zero, tenu à l'écart de subtraction pour qu'un cas limite n'oblige pas le nœud principal à requérir zero.
+    - Le pendant de adding-0, tenu à l'écart de subtraction pour qu'un cas limite n'oblige pas le nœud principal à requérir zero.
     - column-subtraction en a besoin dès qu'un chiffre est 0. Les unités de 57 − 30 sont 7 − 0.
     - Séparé de subtracting-a-number-from-itself. Là, zéro est ce qui reste, ici c'est ce que l'on enlève, et un élève peut avoir l'un sans l'autre.
     - Zéro moins un nombre autre que zéro n'a pas de réponse ici. Cela attend negative-numbers.
-    - Non marqué comme un saut, pour la même raison que adding-zero.
+    - Non marqué comme un saut, pour la même raison que adding-0.
 requires:
   - subtraction
   - zero

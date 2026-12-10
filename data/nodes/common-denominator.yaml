@@ -37,10 +37,10 @@ examples:
 notes:
   en:
     - A step of its own, used alike for comparing, adding and subtracting fractions whose denominators differ.
-    - The examples avoid multiplying by one, so this node does not require multiplying-by-one-and-zero.
+    - The examples avoid multiplying by one, so this node does not require multiplying-by-1-and-0.
   fr:
     - C'est une étape à part entière, qui sert de la même façon pour comparer, additionner et soustraire des fractions de dénominateurs différents.
-    - Les exemples évitent de multiplier par un, donc ce nœud ne requiert pas multiplying-by-one-and-zero.
+    - Les exemples évitent de multiplier par un, donc ce nœud ne requiert pas multiplying-by-1-and-0.
 requires:
   - equal-fractions-in-writing
   - common-multiples

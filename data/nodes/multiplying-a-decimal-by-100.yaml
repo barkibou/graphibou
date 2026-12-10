@@ -37,5 +37,5 @@ notes:
   fr:
     - C'est ce que fait le passage des mètres aux centimètres, 2,35 m valant 235 cm.
 requires:
-  - multiplying-a-decimal-by-ten
-  - multiplying-by-a-hundred
+  - multiplying-a-decimal-by-10
+  - multiplying-by-100
