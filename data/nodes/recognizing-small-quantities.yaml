@@ -11,20 +11,20 @@ topics:
   - quantities
 description:
   en: >
-    Seeing at a glance, without counting, that a collection has one, two or
-    three objects, and saying so with the words one, two, three.
+    Seeing at a glance, without counting, that a collection has 1, 2 or 3
+    objects, and saying so with the words one, two, three.
   fr: >
-    Voir d'un coup d'œil, sans compter, qu'une collection contient un, deux
-    ou trois objets, et le dire avec les mots un, deux, trois.
+    Voir d'un coup d'œil, sans compter, qu'une collection contient 1, 2 ou 3
+    objets, et le dire avec les mots un, deux, trois.
 examples:
   en:
-    - Seeing two birds on a branch and saying "two birds" straight away.
-    - Showing three fingers when asked for three.
-    - Recognizing the three dots on the face of a die.
+    - Seeing 2 birds on a branch and saying "two birds" straight away.
+    - Showing 3 fingers when asked for three.
+    - Recognizing the 3 dots on the face of a die.
   fr:
-    - Voir deux oiseaux sur une branche et dire tout de suite « deux oiseaux ».
-    - Montrer trois doigts quand on demande trois.
-    - Reconnaître les trois points sur la face d'un dé.
+    - Voir 2 oiseaux sur une branche et dire tout de suite « deux oiseaux ».
+    - Montrer 3 doigts quand on demande trois.
+    - Reconnaître les 3 points sur la face d'un dé.
 notes:
   en:
     - The words one, two, three are met here as names of quantities, independently of the counting sequence learned in counting-to-ten.

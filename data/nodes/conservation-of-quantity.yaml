@@ -25,11 +25,11 @@ description:
     déplacée n'a donc pas besoin d'être dénombrée à nouveau.
 examples:
   en:
-    - Six counters lie close together in a row. Spread far apart, they take up more room, but there are still six counters.
-    - Five counters are set out in a ring. Pushed together into a heap, they are still five counters, and there is no need to count them again.
+    - 6 counters lie close together in a row. Spread far apart, they take up more room, but there are still 6 counters.
+    - 5 counters are set out in a ring. Pushed together into a heap, they are still 5 counters, and there is no need to count them again.
   fr:
-    - Six jetons sont serrés en ligne. Une fois écartés, ils prennent plus de place, mais il y a toujours six jetons.
-    - Cinq jetons sont disposés en rond. Une fois rassemblés en tas, ce sont toujours cinq jetons, et il n'est pas nécessaire de les recompter.
+    - 6 jetons sont serrés en ligne. Une fois écartés, ils prennent plus de place, mais il y a toujours 6 jetons.
+    - 5 jetons sont disposés en rond. Une fois rassemblés en tas, ce sont toujours 5 jetons, et il n'est pas nécessaire de les recompter.
 notes:
   en:
     - The leap is that the number stops being tied to how a collection looks. Before it, a row that is longer or a heap that takes up more room is judged to hold more. After it, the number can only change when an object is added or taken away.

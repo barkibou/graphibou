@@ -1,6 +1,6 @@
 label:
-  en: Trading ten ones for a ten
-  fr: Échanger dix unités contre une dizaine
+  en: Trading 10 ones for a ten
+  fr: Échanger 10 unités contre une dizaine
 aliases:
   en:
     - Regrouping
@@ -11,33 +11,32 @@ topics:
   - quantities
 description:
   en: >
-    When there are ten or more loose ones, ten of them can be bundled into a
-    new ten. The number of objects does not change, only the way it is
-    arranged. So three tens and fourteen ones are the same number as four
-    tens and four ones.
+    When there are 10 or more loose ones, 10 of them can be bundled into a new
+    ten. The number of objects does not change, only the way it is arranged.
+    So 3 tens and 14 ones are the same number as 4 tens and 4 ones.
   fr: >
-    Quand il y a dix unités isolées ou plus, on peut en regrouper dix pour
+    Quand il y a 10 unités isolées ou plus, on peut en regrouper 10 pour
     former une nouvelle dizaine. Le nombre d'objets ne change pas, seule
-    change la façon de les ranger. Ainsi trois dizaines et quatorze unités
-    sont le même nombre que quatre dizaines et quatre unités.
+    change la façon de les ranger. Ainsi 3 dizaines et 14 unités sont le même
+    nombre que 4 dizaines et 4 unités.
 examples:
   en:
-    - There are three bundles of ten pencils and fourteen loose pencils. Ten of the loose pencils are tied into a new bundle. Now there are four bundles and four loose pencils, and still forty-four pencils.
-    - Two tens and ten ones are three tens, with no ones left over. That is thirty.
+    - There are 3 bundles of 10 pencils and 14 loose pencils. Of the loose pencils, 10 are tied into a new bundle. Now there are 4 bundles and 4 loose pencils, and still 44 pencils.
+    - 2 tens and 10 ones are 3 tens, with no ones left over. That is 30.
   fr:
-    - Il y a trois paquets de dix crayons et quatorze crayons seuls. On attache dix des crayons seuls pour faire un nouveau paquet. Il y a maintenant quatre paquets et quatre crayons seuls, et toujours quarante-quatre crayons.
-    - Deux dizaines et dix unités font trois dizaines, sans unité restante. C'est trente.
+    - Il y a 3 paquets de 10 crayons et 14 crayons seuls. On attache 10 des crayons seuls pour faire un nouveau paquet. Il y a maintenant 4 paquets et 4 crayons seuls, et toujours 44 crayons.
+    - 2 dizaines et 10 unités font 3 dizaines, sans unité restante. C'est 30.
 notes:
   en:
-    - Until here a number had a single form in tens and ones. Now the same number takes several forms, and the learner has to hold three tens and fourteen ones and four tens and four ones as one number.
-    - Not flagged as a leap. That ten ones are one ten is the change of grouping-in-tens, and this node is the same fact put to use on loose ones.
-    - Kept free of written digits. Carrying in column-addition-with-carrying is this idea written down.
-    - The node requires conservation-of-quantity, since it says that tying ten loose ones into a bundle does not change the number of objects. exchanging-a-ten-for-10-ones and exchanging-tens-and-hundreds say the same and get it through this node.
+    - Until here a number had a single form in tens and ones. Now the same number takes several forms, and the learner has to hold 3 tens and 14 ones and 4 tens and 4 ones as one number.
+    - Not flagged as a leap. That 10 ones make a ten is the change of grouping-in-tens, and this node is the same fact put to use on loose ones.
+    - Says nothing of how the numbers are written. Carrying in column-addition-with-carrying is this idea written down.
+    - The node requires conservation-of-quantity, since it says that tying 10 loose ones into a bundle does not change the number of objects. exchanging-a-ten-for-10-ones and exchanging-tens-and-hundreds say the same and get it through this node.
   fr:
-    - Jusqu'ici un nombre n'avait qu'une seule forme en dizaines et unités. Le même nombre en prend maintenant plusieurs, et l'élève doit tenir trois dizaines et quatorze unités et quatre dizaines et quatre unités pour un seul nombre.
-    - Non marqué comme saut conceptuel. Que dix unités fassent une dizaine est le changement de grouping-in-tens, et ce nœud est le même fait appliqué à des unités isolées.
-    - Ce nœud n'utilise aucun chiffre écrit. La retenue de column-addition-with-carrying est cette idée mise par écrit.
-    - Le nœud requiert conservation-of-quantity, puisqu'il dit qu'attacher dix unités isolées en un paquet ne change pas le nombre d'objets. exchanging-a-ten-for-10-ones et exchanging-tens-and-hundreds le disent aussi et l'obtiennent par ce nœud.
+    - Jusqu'ici un nombre n'avait qu'une seule forme en dizaines et unités. Le même nombre en prend maintenant plusieurs, et l'élève doit tenir 3 dizaines et 14 unités et 4 dizaines et 4 unités pour un seul nombre.
+    - Non marqué comme saut conceptuel. Que 10 unités fassent une dizaine est le changement de grouping-in-tens, et ce nœud est le même fait appliqué à des unités isolées.
+    - Ce nœud ne dit rien de l'écriture des nombres. La retenue de column-addition-with-carrying est cette idée mise par écrit.
+    - Le nœud requiert conservation-of-quantity, puisqu'il dit qu'attacher 10 unités isolées en un paquet ne change pas le nombre d'objets. exchanging-a-ten-for-10-ones et exchanging-tens-and-hundreds le disent aussi et l'obtiennent par ce nœud.
 requires:
   - grouping-in-tens
   - conservation-of-quantity

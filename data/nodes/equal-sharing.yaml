@@ -23,11 +23,11 @@ description:
     Parfois il ne reste aucun objet, et parfois il en reste quelques-uns.
 examples:
   en:
-    - Dealing six cards one by one to two players gives three cards to each, with none left over.
-    - Sharing seven strawberries equally among three children gives two strawberries to each, with one strawberry left over.
+    - Dealing 6 cards one by one to 2 players gives 3 cards to each, with none left over.
+    - Sharing 7 strawberries equally among 3 children gives 2 strawberries to each, with 1 strawberry left over.
   fr:
-    - Distribuer six cartes une par une à deux joueurs donne trois cartes à chacun, sans qu'il en reste.
-    - Partager sept fraises équitablement entre trois enfants donne deux fraises à chacun, et il reste une fraise.
+    - Distribuer 6 cartes une par une à 2 joueurs donne 3 cartes à chacun, sans qu'il en reste.
+    - Partager 7 fraises équitablement entre 3 enfants donne 2 fraises à chacun, et il reste 1 fraise.
 requires:
   - comparing-collections
   - counting-objects
