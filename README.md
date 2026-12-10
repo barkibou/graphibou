@@ -296,10 +296,14 @@ whatever required it requires its prerequisites instead.
   - `a × b` means *a* groups of *b* (number of times first).
   - In the text of a node, a number is written in words when it is at most
     twenty, or round with a single significant digit (forty, three hundred,
-    two thousand), and in digits otherwise (23, 305, 5435). Next to a written
-    sign or a unit symbol it is always in digits (47 + 38, 4 cm). Where the
-    word itself is the subject, as in the counting nodes, it stays in words
+    two thousand), and in digits otherwise (23, 305, 5435). Where the word
+    itself is the subject, as in the counting nodes, it stays in words
     whatever its size.
+  - A number that goes with written notation is always in digits: next to a
+    sign, a letter or a unit symbol (47 + 38, n = 3, 4 cm), as the value of a
+    written expression (n + 3 is 5 + 3, which is 8), and where the written
+    number, a digit or a mark on a line is what is spoken of (it is written
+    10, 70 ends in 0, the mark 3).
   - The text is written for a teacher, not for the learner, so a digit does
     not create an edge: whether a node needs written numbers is said by its
     `requires`.
