@@ -299,6 +299,10 @@ whatever required it requires its prerequisites instead.
     two thousand), and in digits otherwise (23, 305, 5435). Where the word
     itself is the subject, as in the counting nodes, it stays in words
     whatever its size.
+  - In a list or a range of numbers that play the same role, if one is in
+    digits, all are (between 24 and 30, the multiples 70, 77 and 84). Numbers
+    in different roles keep their own form (34 pencils make three bundles of
+    ten).
   - A number that goes with written notation is always in digits: next to a
     sign, a letter or a unit symbol (47 + 38, n = 3, 4 cm), as the value of a
     written expression (n + 3 is 5 + 3, which is 8), and where the written
