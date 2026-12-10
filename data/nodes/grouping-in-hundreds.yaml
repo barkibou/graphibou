@@ -23,19 +23,19 @@ description:
 examples:
   en:
     - Ten bundles of ten pencils fill a box, which holds one hundred pencils.
-    - Two hundred and thirty-four pencils make two boxes of a hundred, three bundles of ten and four loose pencils.
-    - Three boxes of a hundred pencils and five loose pencils, with no bundle, are three hundred and five pencils.
+    - 234 pencils make two boxes of a hundred, three bundles of ten and four loose pencils.
+    - Three boxes of a hundred pencils and five loose pencils, with no bundle, are 305 pencils.
   fr:
     - Dix paquets de dix crayons remplissent une boîte, qui contient cent crayons.
-    - Deux cent trente-quatre crayons forment deux boîtes de cent, trois paquets de dix et quatre crayons seuls.
-    - Trois boîtes de cent crayons et cinq crayons seuls, sans aucun paquet, font trois cent cinq crayons.
+    - 234 crayons forment deux boîtes de cent, trois paquets de dix et quatre crayons seuls.
+    - Trois boîtes de cent crayons et cinq crayons seuls, sans aucun paquet, font 305 crayons.
 notes:
   en:
     - The grouping that made tens out of ones is applied a second time, to the tens. Not flagged as a leap because the new sort of unit was already met in grouping-in-tens, but it is the step where base ten shows itself as a rule that repeats.
-    - Kept free of written digits. Writing these numbers is three-digit-numbers.
+    - Says nothing of how these numbers are written, which is three-digit-numbers.
   fr:
     - Le groupement qui a fait des dizaines avec des unités s'applique une seconde fois, aux dizaines. Ce nœud n'est pas marqué comme saut conceptuel parce que la nouvelle sorte d'unité a déjà été rencontrée dans grouping-in-tens, mais c'est l'étape où la base dix apparaît comme une règle qui se répète.
-    - Ce nœud n'utilise aucun chiffre écrit. L'écriture de ces nombres se trouve dans three-digit-numbers.
+    - Ce nœud ne dit rien de l'écriture de ces nombres, qui se trouve dans three-digit-numbers.
 requires:
   - grouping-in-tens
   - counting-to-a-thousand

@@ -21,10 +21,10 @@ description:
     unités.
 examples:
   en:
-    - There are five bundles of ten pencils and two loose pencils. One bundle is untied. Now there are four bundles and twelve loose pencils, and still fifty-two pencils.
+    - There are five bundles of ten pencils and two loose pencils. One bundle is untied. Now there are four bundles and twelve loose pencils, and still 52 pencils.
     - Three tens with no ones are the same number as two tens and ten ones.
   fr:
-    - Il y a cinq paquets de dix crayons et deux crayons seuls. On détache un paquet. Il y a maintenant quatre paquets et douze crayons seuls, et toujours cinquante-deux crayons.
+    - Il y a cinq paquets de dix crayons et deux crayons seuls. On détache un paquet. Il y a maintenant quatre paquets et douze crayons seuls, et toujours 52 crayons.
     - Trois dizaines sans unité sont le même nombre que deux dizaines et dix unités.
 notes:
   en:

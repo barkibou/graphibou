@@ -40,11 +40,11 @@ notes:
   en:
     - One node for every unit beyond the thousand, in place of one node per power of ten. The grouping in tens no longer changes. What is new is that the names go by threes.
     - A thousand millions is called a billion in English and "un milliard" in French, where "un billion" is a million millions. The node stops at millions to stay clear of this.
-    - Kept free of written digits. Writing these numbers is writing-large-numbers.
+    - Written in words whatever the size of the numbers, because its subject is the units in which a large number is said, as forty-five thousand is forty-five thousands. Writing these numbers is writing-large-numbers.
   fr:
     - Un seul nœud pour toutes les unités au-delà du millier, au lieu d'un nœud par puissance de dix. Le groupement par dix ne change plus. Ce qui est nouveau, c'est que les noms vont trois par trois.
     - Mille millions s'appellent un milliard en français et « a billion » en anglais, alors qu'un billion français vaut un million de millions. Le nœud s'arrête aux millions pour rester à l'écart de cette différence.
-    - Ce nœud n'utilise aucun chiffre écrit. L'écriture de ces nombres se trouve dans writing-large-numbers.
+    - Écrit en mots quelle que soit la taille des nombres, parce qu'il porte sur les unités dans lesquelles un grand nombre se dit, comme quarante-cinq mille, qui sont quarante-cinq milliers. L'écriture de ces nombres se trouve dans writing-large-numbers.
 requires:
   - grouping-in-thousands
   - counting-to-a-million

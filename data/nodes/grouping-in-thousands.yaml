@@ -25,19 +25,19 @@ description:
 examples:
   en:
     - Ten boxes of a hundred pencils fill a crate, which holds one thousand pencils.
-    - Two thousand three hundred and forty-five pencils make two crates of a thousand, three boxes of a hundred, four bundles of ten and five loose pencils.
-    - Three crates and four bundles, with no box and no loose pencil, are three thousand and forty pencils.
+    - 2345 pencils make two crates of a thousand, three boxes of a hundred, four bundles of ten and five loose pencils.
+    - Three crates and four bundles, with no box and no loose pencil, are 3040 pencils.
   fr:
     - Dix boîtes de cent crayons remplissent une caisse, qui contient mille crayons.
-    - Deux mille trois cent quarante-cinq crayons forment deux caisses de mille, trois boîtes de cent, quatre paquets de dix et cinq crayons seuls.
-    - Trois caisses et quatre paquets, sans aucune boîte ni crayon seul, font trois mille quarante crayons.
+    - 2345 crayons forment deux caisses de mille, trois boîtes de cent, quatre paquets de dix et cinq crayons seuls.
+    - Trois caisses et quatre paquets, sans aucune boîte ni crayon seul, font 3040 crayons.
 notes:
   en:
     - The third time the same grouping is applied. From here on the rule can be seen to go on without end, which is what the larger numbers rely on.
-    - Kept free of written digits. Writing these numbers is four-digit-numbers.
+    - Says nothing of how these numbers are written, which is four-digit-numbers.
   fr:
     - C'est la troisième fois que le même groupement s'applique. À partir d'ici on voit que la règle se poursuit sans fin, et c'est sur elle que reposent les nombres plus grands.
-    - Ce nœud n'utilise aucun chiffre écrit. L'écriture de ces nombres se trouve dans four-digit-numbers.
+    - Ce nœud ne dit rien de l'écriture de ces nombres, qui se trouve dans four-digit-numbers.
 requires:
   - grouping-in-hundreds
   - counting-to-ten-thousand
