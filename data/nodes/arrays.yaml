@@ -26,11 +26,11 @@ description:
     colonne.
 examples:
   en:
-    - A box of eggs has 2 rows of 6 eggs. Looked at the other way, it has 6 columns of 2 eggs.
-    - A chocolate bar has 3 rows of 4 squares, which are also 4 columns of 3 squares.
+    - A box of eggs has two rows of six eggs. Looked at the other way, it has six columns of two eggs.
+    - A chocolate bar has three rows of four squares, which are also four columns of three squares.
   fr:
-    - Une boîte d'œufs contient 2 lignes de 6 œufs. Vue dans l'autre sens, elle contient 6 colonnes de 2 œufs.
-    - Une tablette de chocolat a 3 lignes de 4 carrés, qui sont aussi 4 colonnes de 3 carrés.
+    - Une boîte d'œufs contient deux lignes de six œufs. Vue dans l'autre sens, elle contient six colonnes de deux œufs.
+    - Une tablette de chocolat a trois lignes de quatre carrés, qui sont aussi quatre colonnes de trois carrés.
 notes:
   en:
     - Kept free of multiplication. It is the picture that commutativity-of-multiplication relies on, and later area-of-a-rectangle.

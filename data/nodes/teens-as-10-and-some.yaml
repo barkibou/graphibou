@@ -1,6 +1,6 @@
 label:
-  en: 11 to 19 as 10 and some more
-  fr: De 11 à 19, c'est 10 et encore quelques-uns
+  en: Eleven to nineteen as ten and some more
+  fr: De onze à dix-neuf, c'est dix et encore quelques-uns
 aliases:
   en:
     - Teen numbers
@@ -10,26 +10,26 @@ topics:
   - quantities
 description:
   en: >
-    A collection of 11 to 19 objects can be seen as 10 objects and a few more.
-    13 is 10 and 3, and 17 is 10 and 7. Going the other way, 10 and 3 more
-    make 13.
+    A collection of eleven to nineteen objects can be seen as ten objects and
+    a few more. Thirteen is ten and three, and seventeen is ten and seven.
+    Going the other way, ten and three more make thirteen.
   fr: >
-    Une collection de 11 à 19 objets peut être vue comme 10 objets et encore
-    quelques-uns. 13, c'est 10 et 3, et 17, c'est 10 et 7. Dans l'autre sens,
-    10 et encore 3 font 13.
+    Une collection de onze à dix-neuf objets peut être vue comme dix objets
+    et encore quelques-uns. Treize, c'est dix et trois, et dix-sept, c'est
+    dix et sept. Dans l'autre sens, dix et encore trois font treize.
 examples:
   en:
-    - There are 13 pencils. 10 are put in a pot, and 3 are left on the table.
-    - 2 hands show 10 fingers and a friend shows 4 more. That makes 14 fingers.
+    - There are thirteen pencils. Ten are put in a pot, and three are left on the table.
+    - Two hands show ten fingers and a friend shows four more. That makes fourteen fingers.
   fr:
-    - Il y a 13 crayons. On en met 10 dans un pot, et il en reste 3 sur la table.
-    - 2 mains montrent 10 doigts et un camarade en montre encore 4. Cela fait 14 doigts.
+    - Il y a treize crayons. On en met dix dans un pot, et il en reste trois sur la table.
+    - Deux mains montrent dix doigts et un camarade en montre encore quatre. Cela fait quatorze doigts.
 notes:
   en:
-    - A first step towards grouping-in-tens, kept separate because it only needs counting to 20, and adding-through-10 relies on it.
+    - A first step towards grouping-in-tens, kept separate because it only needs counting to twenty, and adding-through-10 relies on it.
     - The English words from thirteen to nineteen let the smaller part be heard. In French only dix-sept, dix-huit and dix-neuf do, and onze to seize hide it.
   fr:
-    - Un premier pas vers grouping-in-tens, séparé parce qu'il suffit de savoir compter jusqu'à 20, et parce que adding-through-10 s'appuie dessus.
+    - Un premier pas vers grouping-in-tens, séparé parce qu'il suffit de savoir compter jusqu'à vingt, et parce que adding-through-10 s'appuie dessus.
     - En français seuls dix-sept, dix-huit et dix-neuf laissent entendre le dix, alors que onze à seize le cachent. En anglais la petite partie s'entend de thirteen à nineteen.
 requires:
   - counting-objects

@@ -1,6 +1,6 @@
 label:
-  en: Trading a ten for 10 ones
-  fr: Échanger une dizaine contre 10 unités
+  en: Trading a ten for ten ones
+  fr: Échanger une dizaine contre dix unités
 aliases:
   en:
     - Unbundling
@@ -11,20 +11,21 @@ topics:
   - quantities
 description:
   en: >
-    Trading also works the other way round. A ten can be undone into 10 loose
-    ones, and the number of objects does not change. So 5 tens and 2 ones are
-    the same number as 4 tens and 12 ones.
+    Trading also works the other way round. A ten can be undone into ten
+    loose ones, and the number of objects does not change. So five tens and
+    two ones are the same number as four tens and twelve ones.
   fr: >
-    L'échange marche aussi dans l'autre sens. Une dizaine peut être défaite en
-    10 unités isolées, et le nombre d'objets ne change pas. Ainsi 5 dizaines
-    et 2 unités sont le même nombre que 4 dizaines et 12 unités.
+    L'échange marche aussi dans l'autre sens. Une dizaine peut être défaite
+    en dix unités isolées, et le nombre d'objets ne change pas. Ainsi cinq
+    dizaines et deux unités sont le même nombre que quatre dizaines et douze
+    unités.
 examples:
   en:
-    - There are 5 bundles of 10 pencils and 2 loose pencils. One bundle is untied. Now there are 4 bundles and 12 loose pencils, and still 52 pencils.
-    - 3 tens with no ones are the same number as 2 tens and 10 ones.
+    - There are five bundles of ten pencils and two loose pencils. One bundle is untied. Now there are four bundles and twelve loose pencils, and still 52 pencils.
+    - Three tens with no ones are the same number as two tens and ten ones.
   fr:
-    - Il y a 5 paquets de 10 crayons et 2 crayons seuls. On détache un paquet. Il y a maintenant 4 paquets et 12 crayons seuls, et toujours 52 crayons.
-    - 3 dizaines sans unité sont le même nombre que 2 dizaines et 10 unités.
+    - Il y a cinq paquets de dix crayons et deux crayons seuls. On détache un paquet. Il y a maintenant quatre paquets et douze crayons seuls, et toujours 52 crayons.
+    - Trois dizaines sans unité sont le même nombre que deux dizaines et dix unités.
 notes:
   en:
     - Requires exchanging-10-ones-for-a-ten because it is the same idea read backwards, and that node is where a number first takes several forms in tens and ones.

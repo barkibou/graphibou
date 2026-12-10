@@ -1,6 +1,6 @@
 label:
-  en: The pairs that make 10
-  fr: Les compléments à 10
+  en: The pairs that make ten
+  fr: Les compléments à dix
 aliases:
   en:
     - Number bonds to ten
@@ -15,25 +15,26 @@ flags:
   - fluency
 description:
   en: >
-    10 can be split into two parts in a few ways: 1 and 9, 2 and 8, 3 and 7, 4
-    and 6, 5 and 5. Knowing these pairs by heart means that for any number
-    below 10, the number that goes with it to make 10 comes at once.
+    Ten can be split into two parts in a few ways: one and nine, two and
+    eight, three and seven, four and six, five and five. Knowing these pairs
+    by heart means that for any number below ten, the number that goes with
+    it to make ten comes at once.
   fr: >
-    10 peut se partager en deux parties de quelques façons : 1 et 9, 2 et 8, 3
-    et 7, 4 et 6, 5 et 5. Connaître ces paires par cœur, c'est trouver tout de
-    suite, pour un nombre plus petit que 10, celui qui va avec lui pour faire
-    10.
+    Dix peut se partager en deux parties de quelques façons : un et neuf,
+    deux et huit, trois et sept, quatre et six, cinq et cinq. Connaître ces
+    paires par cœur, c'est trouver tout de suite, pour un nombre plus petit
+    que dix, celui qui va avec lui pour faire dix.
 examples:
   en:
-    - 7 fingers are up, so 3 are down. 7 and 3 make 10.
-    - Asked what goes with 4 to make 10, answering 6 without counting.
+    - Seven fingers are up, so three are down. Seven and three make ten.
+    - Asked what goes with four to make ten, answering six without counting.
   fr:
-    - 7 doigts sont levés, donc 3 sont baissés. 7 et 3 font 10.
-    - À la question « qu'est-ce qui va avec 4 pour faire 10 ? », répondre 6 sans compter.
+    - Sept doigts sont levés, donc trois sont baissés. Sept et trois font dix.
+    - À la question « qu'est-ce qui va avec quatre pour faire dix ? », répondre six sans compter.
 notes:
   en:
-    - Stated as ways of splitting 10, so that it only needs decomposing-small-numbers and not addition.
+    - Stated as ways of splitting ten, so that it only needs decomposing-small-numbers and not addition.
   fr:
-    - Formulé comme des façons de partager 10, pour ne dépendre que de decomposing-small-numbers et pas de l'addition.
+    - Formulé comme des façons de partager dix, pour ne dépendre que de decomposing-small-numbers et pas de l'addition.
 requires:
   - decomposing-small-numbers

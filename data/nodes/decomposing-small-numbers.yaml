@@ -13,20 +13,20 @@ description:
   en: >
     A collection can be split into two smaller collections, and putting the
     two parts back together gives the whole collection again. So a number up
-    to 10 can be seen as made of two smaller numbers, often in several ways.
+    to ten can be seen as made of two smaller numbers, often in several ways.
   fr: >
     Une collection peut être partagée en deux collections plus petites, et en
     réunissant les deux parties on retrouve la collection entière. Un nombre
-    jusqu'à 10 peut donc être vu comme formé de deux nombres plus petits,
+    jusqu'à dix peut donc être vu comme formé de deux nombres plus petits,
     souvent de plusieurs façons.
 examples:
   en:
-    - 5 blocks are split into 3 blocks and 2 blocks. Put back together, they are 5 blocks again.
-    - 5 is 3 and 2, and 5 is also 4 and 1.
-    - Showing 5 with one whole hand, or with 3 fingers on one hand and 2 on the other.
+    - Five blocks are split into three blocks and two blocks. Put back together, they are five blocks again.
+    - Five is three and two, and five is also four and one.
+    - Showing five with one whole hand, or with three fingers on one hand and two on the other.
   fr:
-    - 5 cubes sont partagés en 3 cubes et 2 cubes. Une fois réunis, ils sont de nouveau 5.
-    - 5, c'est 3 et 2, et c'est aussi 4 et 1.
-    - Montrer 5 avec une main entière, ou avec 3 doigts d'une main et 2 de l'autre.
+    - Cinq cubes sont partagés en trois cubes et deux cubes. Une fois réunis, ils sont de nouveau cinq.
+    - Cinq, c'est trois et deux, et c'est aussi quatre et un.
+    - Montrer cinq avec une main entière, ou avec trois doigts d'une main et deux de l'autre.
 requires:
   - counting-objects

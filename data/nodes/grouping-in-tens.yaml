@@ -13,32 +13,32 @@ flags:
 description:
   en: >
     A large collection is easier to handle once its objects are put into
-    groups of 10. The number of groups of 10, together with the number of
-    objects left over, tells how many objects there are. A group of 10 is
+    groups of ten. The number of groups of ten, together with the number of
+    objects left over, tells how many objects there are. A group of ten is
     called a ten, and the objects left over are called ones.
   fr: >
     Une grande collection est plus facile à manier quand on range ses objets
-    par groupes de 10. Le nombre de groupes de 10 et le nombre d'objets
-    restants disent ensemble combien il y a d'objets. Un groupe de 10
+    par groupes de dix. Le nombre de groupes de dix et le nombre d'objets
+    restants disent ensemble combien il y a d'objets. Un groupe de dix
     s'appelle une dizaine, et les objets restants s'appellent des unités.
 examples:
   en:
-    - 34 pencils make 3 bundles of 10, with 4 pencils left over.
-    - 7 bundles of 10 pencils and 4 more pencils are 74 pencils.
-    - 20 pencils make 2 bundles of 10, with no pencil left over.
+    - 34 pencils make three bundles of ten, with four pencils left over.
+    - Seven bundles of ten pencils and four more pencils are 74 pencils.
+    - Twenty pencils make two bundles of ten, with no pencil left over.
   fr:
-    - 34 crayons forment 3 paquets de 10, et il reste 4 crayons.
-    - 7 paquets de 10 crayons et 4 crayons de plus font 74 crayons.
-    - 20 crayons forment 2 paquets de 10, et il ne reste aucun crayon.
+    - 34 crayons forment trois paquets de dix, et il reste quatre crayons.
+    - Sept paquets de dix crayons et quatre crayons de plus font 74 crayons.
+    - Vingt crayons forment deux paquets de dix, et il ne reste aucun crayon.
 notes:
   en:
-    - A group of 10 objects becomes a single new unit (a ten) that can itself be counted.
+    - A group of ten objects becomes a single new unit (a ten) that can itself be counted.
     - Says nothing of how these numbers are written, so the idea of tens and ones is separate from the notation that relies on it (two-digit-numbers). The digits here are for the reader.
-    - In French the number words hide the tens from 70 on (soixante-quatorze is 7 tens, not 6), so this node matters even more there.
+    - In French the number words hide the tens from seventy on (soixante-quatorze is seven tens, not six), so this node matters even more there.
   fr:
-    - Un groupe de 10 objets devient une nouvelle unité (une dizaine) qui se compte à son tour.
+    - Un groupe de dix objets devient une nouvelle unité (une dizaine) qui se compte à son tour.
     - Ce nœud ne dit rien de l'écriture de ces nombres, pour séparer l'idée de dizaines et d'unités de l'écriture qui s'appuie dessus (two-digit-numbers). Les chiffres sont ici pour le lecteur.
-    - À partir de 70, les mots-nombres français cachent les dizaines (soixante-quatorze, c'est 7 dizaines et non 6), ce qui rend ce nœud d'autant plus utile.
+    - À partir de soixante-dix, les mots-nombres français cachent les dizaines (soixante-quatorze, c'est sept dizaines et non six), ce qui rend ce nœud d'autant plus utile.
 requires:
   - counting-objects
   - counting-to-a-hundred

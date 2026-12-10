@@ -12,22 +12,22 @@ topics:
 description:
   en: >
     Groups are equal when each of them holds as many objects as the others.
-    Such a collection is described with two numbers, the number of groups and
-    the number of objects in each group, as in "3 groups of 4".
+    Such a collection is described with two numbers, the number of groups
+    and the number of objects in each group, as in "three groups of four".
   fr: >
     Des groupes sont égaux quand chacun contient autant d'objets que les
     autres. Une telle collection se décrit avec deux nombres, le nombre de
-    groupes et le nombre d'objets dans chaque groupe, comme dans « 3 groupes
-    de 4 ».
+    groupes et le nombre d'objets dans chaque groupe, comme dans « trois
+    groupes de quatre ».
 examples:
   en:
-    - 3 plates each hold 4 apples. These are 3 groups of 4.
-    - 5 children each raise 2 hands. The hands make 5 groups of 2.
-    - Plates holding 2, 3 and 5 apples are not equal groups.
+    - Three plates each hold four apples. These are three groups of four.
+    - Five children each raise two hands. The hands make five groups of two.
+    - Plates holding two, three and five apples are not equal groups.
   fr:
-    - 3 assiettes contiennent chacune 4 pommes. Ce sont 3 groupes de 4.
-    - 5 enfants lèvent chacun 2 mains. Les mains forment 5 groupes de 2.
-    - Des assiettes contenant 2, 3 et 5 pommes ne sont pas des groupes égaux.
+    - Trois assiettes contiennent chacune quatre pommes. Ce sont trois groupes de quatre.
+    - Cinq enfants lèvent chacun deux mains. Les mains forment cinq groupes de deux.
+    - Des assiettes contenant deux, trois et cinq pommes ne sont pas des groupes égaux.
 notes:
   en:
     - Stops before asking how many objects there are altogether, which is multiplication. This node only sets up the situation and its two numbers.

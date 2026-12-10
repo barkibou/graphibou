@@ -10,26 +10,27 @@ topics:
   - quantities
 description:
   en: >
-    10 hundreds make 1000, and a group of 1000 objects is called a thousand.
-    The hundreds of a very large collection are put into groups of 10 in their
-    turn. The numbers of thousands, of hundreds left over, of tens left over
-    and of ones left over tell together how many objects there are. Each new
-    unit is 10 of the one before.
+    Ten hundreds make one thousand, and a group of a thousand objects is
+    called a thousand. The hundreds of a very large collection are put into
+    groups of ten in their turn. The numbers of thousands, of hundreds left
+    over, of tens left over and of ones left over tell together how many
+    objects there are. Each new unit is ten of the one before.
   fr: >
-    10 centaines font 1000, et un groupe de 1000 objets s'appelle un millier.
-    Les centaines d'une très grande collection sont à leur tour rangées par
-    groupes de 10. Les nombres de milliers, de centaines restantes, de
-    dizaines restantes et d'unités restantes disent ensemble combien il y a
-    d'objets. Chaque nouvelle unité vaut 10 fois la précédente.
+    Dix centaines font mille, et un groupe de mille objets s'appelle un
+    millier. Les centaines d'une très grande collection sont à leur tour
+    rangées par groupes de dix. Les nombres de milliers, de centaines
+    restantes, de dizaines restantes et d'unités restantes disent ensemble
+    combien il y a d'objets. Chaque nouvelle unité vaut dix fois la
+    précédente.
 examples:
   en:
-    - 10 boxes of 100 pencils fill a crate, which holds 1000 pencils.
-    - 2345 pencils make 2 crates of 1000, 3 boxes of 100, 4 bundles of 10 and 5 loose pencils.
-    - 3 crates and 4 bundles, with no box and no loose pencil, are 3040 pencils.
+    - Ten boxes of a hundred pencils fill a crate, which holds one thousand pencils.
+    - 2345 pencils make two crates of a thousand, three boxes of a hundred, four bundles of ten and five loose pencils.
+    - Three crates and four bundles, with no box and no loose pencil, are 3040 pencils.
   fr:
-    - 10 boîtes de 100 crayons remplissent une caisse, qui contient 1000 crayons.
-    - 2345 crayons forment 2 caisses de 1000, 3 boîtes de 100, 4 paquets de 10 et 5 crayons seuls.
-    - 3 caisses et 4 paquets, sans aucune boîte ni crayon seul, font 3040 crayons.
+    - Dix boîtes de cent crayons remplissent une caisse, qui contient mille crayons.
+    - 2345 crayons forment deux caisses de mille, trois boîtes de cent, quatre paquets de dix et cinq crayons seuls.
+    - Trois caisses et quatre paquets, sans aucune boîte ni crayon seul, font 3040 crayons.
 notes:
   en:
     - The third time the same grouping is applied. From here on the rule can be seen to go on without end, which is what the larger numbers rely on.
