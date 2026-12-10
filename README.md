@@ -294,12 +294,17 @@ whatever required it requires its prerequisites instead.
     ASCII `-` or `x` between numbers. Quote YAML list items containing `: `.
 - **Math & contexts**:
   - `a × b` means *a* groups of *b* (number of times first).
-  - Numbers are written in digits, in the text of a node and in its id
-    (`adding-1`), since the reader is a teacher and not the learner. A number
-    is written in words only where the word itself is the subject, as in the
-    counting nodes (`counting-to-a-thousand`) and in `zero`. A digit does not
-    create an edge: whether a node needs written numbers is said by its
+  - In the text of a node, a number is written in words when it is at most
+    twenty, or round with a single significant digit (forty, three hundred,
+    two thousand), and in digits otherwise (23, 305, 5435). Next to a written
+    sign or a unit symbol it is always in digits (47 + 38, 4 cm). Where the
+    word itself is the subject, as in the counting nodes, it stays in words
+    whatever its size.
+  - The text is written for a teacher, not for the learner, so a digit does
+    not create an edge: whether a node needs written numbers is said by its
     `requires`.
+  - In an id, a number is written in digits (`adding-1`), except in the
+    counting nodes (`counting-to-a-thousand`) and in `zero`.
   - Idea nodes use no written signs: signs belong in their `kind: notation`
     node, and a node that does not require a sign writes "plus" or "times".
   - In algebra, use `n` until `several-letters`; afterwards, pick letters that
