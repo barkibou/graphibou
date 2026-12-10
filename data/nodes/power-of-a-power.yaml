@@ -29,16 +29,16 @@ description:
     exposant est le produit des deux exposants.
 examples:
   en:
-    - (2³)² is 2³ × 2³. The 2 is written 2 times 3 times, which is 6 times, so (2³)² = 2⁶.
+    - (2³)² is 2³ × 2³. The 2 is written 2 times 3, which is 6 times, so (2³)² = 2⁶.
     - 2³ is 8, and 8² is 64. That is 2⁶.
     - (3²)² is 3² × 3², which is 3⁴. Indeed 9² is 81.
-    - (5²)³ is 5² × 5² × 5². The 5 is written 3 times 2 times, so (5²)³ = 5⁶.
+    - (5²)³ is 5² × 5² × 5². The 5 is written 3 times 2, which is 6 times, so (5²)³ = 5⁶.
     - (2²)³ and (2³)² are both 2⁶. Indeed 4³ is 4 × 4 × 4 = 64, and 8² is 64.
   fr:
-    - (2³)², c'est 2³ × 2³. Le 2 est écrit 2 fois 3 fois, soit 6 fois, donc (2³)² = 2⁶.
+    - (2³)², c'est 2³ × 2³. Le 2 est écrit 2 fois 3, soit 6 fois, donc (2³)² = 2⁶.
     - 2³ vaut 8, et 8² vaut 64. C'est 2⁶.
     - (3²)², c'est 3² × 3², soit 3⁴. En effet 9² vaut 81.
-    - (5²)³, c'est 5² × 5² × 5². Le 5 est écrit 3 fois 2 fois, donc (5²)³ = 5⁶.
+    - (5²)³, c'est 5² × 5² × 5². Le 5 est écrit 3 fois 2, soit 6 fois, donc (5²)³ = 5⁶.
     - (2²)³ et (2³)² valent tous les deux 2⁶. En effet 4³ vaut 4 × 4 × 4 = 64, et 8² vaut 64.
 notes:
   en:
