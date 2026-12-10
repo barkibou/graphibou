@@ -99,7 +99,7 @@ Rules that follow from it:
 - **Rigor is a separate node too.** The ε–N definition of a limit requires the
   intuitive notion of a limit, not the other way round.
 - **Examples stay inside the prerequisites.** A learner should be able to
-  read every example using only what the node requires. If an example needs
+  follow every example using only what the node requires. If an example needs
   more, change the example.
 - **A written method requires the facts its steps use as known**, such as
   the addition facts for written addition.
@@ -294,8 +294,14 @@ whatever required it requires its prerequisites instead.
     ASCII `-` or `x` between numbers. Quote YAML list items containing `: `.
 - **Math & contexts**:
   - `a × b` means *a* groups of *b* (number of times first).
-  - Idea nodes use no written signs, and no digits where words suffice; signs
-    belong in their `kind: notation` node.
+  - Numbers are written in digits, in the text of a node and in its id
+    (`adding-1`), since the reader is a teacher and not the learner. A number
+    is written in words only where the word itself is the subject, as in the
+    counting nodes (`counting-to-a-thousand`) and in `zero`. A digit does not
+    create an edge: whether a node needs written numbers is said by its
+    `requires`.
+  - Idea nodes use no written signs: signs belong in their `kind: notation`
+    node, and a node that does not require a sign writes "plus" or "times".
   - In algebra, use `n` until `several-letters`; afterwards, pick letters that
     recall the quantity (they may differ between EN and FR, e.g. `l`/`w` vs
     `L`/`l`).
