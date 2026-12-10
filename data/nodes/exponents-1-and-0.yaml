@@ -1,0 +1,64 @@
+label:
+  en: The exponents 1 and 0
+  fr: Les exposants 1 et 0
+aliases:
+  en:
+    - Zero exponent
+    - Power of zero
+    - Power of one
+    - Anything to the power zero
+  fr:
+    - Exposant nul
+    - Puissance zéro
+    - Puissance 1
+topics:
+  - powers
+flags:
+  - leap
+description:
+  en: >
+    Going down the powers of a number, each one is the one before divided
+    by that number, while the exponent goes down by 1. Carrying on below
+    the exponent 2 gives a meaning to the exponents 1 and 0. A number with
+    the exponent 1 is the number itself, and a number with the exponent 0
+    is 1. With these values, the rules for multiplying and for dividing
+    powers of the same number stay true.
+  fr: >
+    En descendant les puissances d'un nombre, chacune est la précédente
+    divisée par ce nombre, pendant que l'exposant baisse de 1. Continuer
+    en dessous de l'exposant 2 donne un sens aux exposants 1 et 0. Un
+    nombre avec l'exposant 1 est le nombre lui-même, et un nombre avec
+    l'exposant 0 vaut 1. Avec ces valeurs, les règles pour multiplier et
+    pour diviser des puissances d'un même nombre restent vraies.
+examples:
+  en:
+    - 2³ is 8 and 2² is 4. Each step down divides by 2, so 2¹ is 4 ÷ 2 = 2, and 2⁰ is 2 ÷ 2 = 1.
+    - 5² is 25, 5¹ is 5 and 5⁰ is 1.
+    - In 2 × 2³, the 2 alone is 2¹. The exponents 1 and 3 add up to 4, and 2 × 2³ is 2⁴. Indeed 2 × 8 = 16.
+    - 2³ ÷ 2³ is 8 ÷ 8, which is 1. The rule for dividing gives the exponent 3 minus 3, which is 0, and 2⁰ is 1.
+    - 7¹ is 7 and 7⁰ is 1. So are 3⁰ and 10⁰.
+  fr:
+    - 2³ vaut 8 et 2² vaut 4. Chaque pas vers le bas divise par 2, donc 2¹ vaut 4 ÷ 2 = 2, et 2⁰ vaut 2 ÷ 2 = 1.
+    - 5² vaut 25, 5¹ vaut 5 et 5⁰ vaut 1.
+    - Dans 2 × 2³, le 2 seul est 2¹. Les exposants 1 et 3 font 4 en tout, et 2 × 2³ vaut 2⁴. En effet 2 × 8 = 16.
+    - 2³ ÷ 2³, c'est 8 ÷ 8, soit 1. La règle pour diviser donne l'exposant 3 moins 3, soit 0, et 2⁰ vaut 1.
+    - 7¹ vaut 7 et 7⁰ vaut 1. De même 3⁰ et 10⁰.
+notes:
+  en:
+    - The leap is that the exponent stops being a count. Until here it said how many times the number is written in a product. A number written 1 time is not a product, and a number written 0 times is nothing at all. The two exponents get their meaning from the rules, which are kept true, and no longer from a product that can be written out.
+    - The common mistake is to say that 2⁰ is 0, since nothing is multiplied. Another is to say that 2¹ is 1.
+    - One node for both exponents, since they are the same step down taken twice. The exponent 1 alone changes little, and it is the exponent 0 that carries the leap.
+    - The exponent 1 is rarely written. prime-factors-with-exponents writes a prime that appears once without an exponent.
+    - 0⁰ is left aside on purpose. The way down divides by the number each time, which cannot be done with 0.
+    - With 10, these are the last two places of a whole number, since 10¹ is ten and 10⁰ is one. powers-of-10 stops at 10² and does not need this node.
+    - Going down further, below the exponent 0, gives the negative exponents, which are not covered.
+  fr:
+    - Le saut est que l'exposant cesse d'être un compte. Jusqu'ici il disait combien de fois le nombre est écrit dans un produit. Un nombre écrit 1 fois n'est pas un produit, et un nombre écrit 0 fois n'est rien du tout. Les deux exposants tirent leur sens des règles, que l'on garde vraies, et non plus d'un produit que l'on peut écrire en entier.
+    - L'erreur courante est de dire que 2⁰ vaut 0, puisque rien n'est multiplié. Une autre est de dire que 2¹ vaut 1.
+    - Un seul nœud pour les deux exposants, car c'est le même pas vers le bas fait deux fois. L'exposant 1 seul change peu de chose, et c'est l'exposant 0 qui porte le saut.
+    - L'exposant 1 s'écrit rarement. prime-factors-with-exponents écrit sans exposant un nombre premier qui ne figure qu'une fois.
+    - 0⁰ est laissé de côté exprès. La descente divise chaque fois par le nombre, ce qui ne peut pas se faire avec 0.
+    - Avec 10, ce sont les deux derniers rangs d'un nombre entier, puisque 10¹ vaut dix et 10⁰ vaut un. powers-of-10 s'arrête à 10² et n'a pas besoin de ce nœud.
+    - En descendant encore, en dessous de l'exposant 0, on obtient les exposants négatifs, qui ne sont pas traités.
+requires:
+  - dividing-powers-of-the-same-number

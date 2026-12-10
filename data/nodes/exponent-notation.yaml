@@ -52,12 +52,12 @@ notes:
     - The common mistake is to read the exponent as a number to multiply by, and to find 6 for 2³.
     - American schools read 3⁴ as "three to the fourth power".
     - Powers take the first place in the order of operations, before the multiplications of multiplication-before-addition. To apply an exponent to a whole product or a sum, parentheses are needed.
-    - The exponents 1 and 0, and negative exponents, are not covered.
+    - The exponents 1 and 0 are in exponents-1-and-0. Negative exponents are not covered.
   fr:
     - L'erreur courante est de lire l'exposant comme un nombre par lequel multiplier, et de trouver 6 pour 2³.
     - 3⁴ se lit aussi « trois exposant quatre ».
     - Les puissances occupent la première place dans l'ordre des opérations, avant les multiplications de multiplication-before-addition. Pour appliquer un exposant à tout un produit ou à une somme, il faut des parenthèses.
-    - Les exposants 1 et 0, et les exposants négatifs, ne sont pas traités.
+    - Les exposants 1 et 0 se trouvent dans exponents-1-and-0. Les exposants négatifs ne sont pas traités.
 requires:
   - powers
   - multiplication-before-addition

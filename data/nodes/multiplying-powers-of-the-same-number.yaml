@@ -1,0 +1,52 @@
+label:
+  en: Multiplying two powers of the same number
+  fr: Multiplier deux puissances d'un même nombre
+aliases:
+  en:
+    - Product rule for exponents
+    - Adding exponents
+    - Product of powers
+    - First index law
+  fr:
+    - Produit de deux puissances d'un même nombre
+    - Additionner les exposants
+topics:
+  - powers
+  - multiplication
+description:
+  en: >
+    Two powers of the same number, multiplied together, make one long
+    product in which that number alone is repeated. It is written as many
+    times as the first exponent says, then as many times as the second one
+    says. The product is therefore again a power of that number, and its
+    exponent is the sum of the two exponents.
+  fr: >
+    Deux puissances d'un même nombre, multipliées entre elles, forment un
+    seul long produit où ce nombre est le seul à être répété. Il y est
+    écrit autant de fois que le dit le premier exposant, puis autant de
+    fois que le dit le second. Le produit est donc encore une puissance de
+    ce nombre, et son exposant est la somme des deux exposants.
+examples:
+  en:
+    - 2³ × 2⁴ is 2 × 2 × 2 times 2 × 2 × 2 × 2. The 2 is written 3 times and then 4 times, which is 7 times in all, so 2³ × 2⁴ = 2⁷.
+    - 2² is 4 and 2³ is 8, and 4 × 8 = 32. That is 2 × 2 × 2 × 2 × 2, so 2² × 2³ = 2⁵.
+    - 3² × 3² is 3 × 3 times 3 × 3, so it is 3⁴. Indeed 9 × 9 = 81, and 3⁴ is 81.
+    - 5⁴ × 5² = 5⁶, and none of the three powers has to be worked out to know it.
+  fr:
+    - 2³ × 2⁴, c'est 2 × 2 × 2 fois 2 × 2 × 2 × 2. Le 2 est écrit 3 fois puis 4 fois, soit 7 fois en tout, donc 2³ × 2⁴ = 2⁷.
+    - 2² vaut 4 et 2³ vaut 8, et 4 × 8 = 32. C'est 2 × 2 × 2 × 2 × 2, donc 2² × 2³ = 2⁵.
+    - 3² × 3², c'est 3 × 3 fois 3 × 3, donc 3⁴. En effet 9 × 9 = 81, et 3⁴ vaut 81.
+    - 5⁴ × 5² = 5⁶, et il n'y a besoin de calculer aucune des trois puissances pour le savoir.
+notes:
+  en:
+    - The common mistake is to multiply the exponents and to write 2¹² for 2³ × 2⁴. Multiplying the exponents is what power-of-a-power does. Another is to multiply the two numbers as well, and to write 4⁷.
+    - The rule needs the same number in both powers. 2³ × 5² cannot be written as one power. It also needs a product. 2³ + 2⁴ is 8 + 16 = 24, which is not a power of 2.
+    - The rule is read off the long product, so it is no leap. The exponent still counts how many times the number is written.
+    - A number written without an exponent, as in 2 × 2³, is in exponents-1-and-0.
+  fr:
+    - L'erreur courante est de multiplier les exposants et d'écrire 2¹² pour 2³ × 2⁴. Multiplier les exposants, c'est ce que fait power-of-a-power. Une autre est de multiplier aussi les deux nombres, et d'écrire 4⁷.
+    - La règle demande le même nombre dans les deux puissances. 2³ × 5² ne s'écrit pas comme une seule puissance. Elle demande aussi un produit. 2³ + 2⁴ vaut 8 + 16 = 24, qui n'est pas une puissance de 2.
+    - La règle se lit sur le long produit, ce n'est donc pas un saut. L'exposant compte toujours combien de fois le nombre est écrit.
+    - Un nombre écrit sans exposant, comme dans 2 × 2³, se trouve dans exponents-1-and-0.
+requires:
+  - exponent-notation

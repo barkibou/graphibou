@@ -1,0 +1,54 @@
+label:
+  en: The power of a product
+  fr: La puissance d'un produit
+aliases:
+  en:
+    - Power of a product rule
+    - Distributing an exponent over a product
+  fr:
+    - Puissance d'un produit de deux nombres
+    - Distribuer un exposant sur un produit
+topics:
+  - powers
+  - multiplication
+description:
+  en: >
+    A product can be raised to a power. Parentheses around the product say
+    that the exponent applies to all of it, so the whole product is
+    repeated. The numbers of a product can be multiplied in any order, so
+    each number can be gathered with its own copies. The power of a
+    product is therefore the product of the powers of its numbers, each
+    with the same exponent.
+  fr: >
+    Un produit peut être élevé à une puissance. Des parenthèses autour du
+    produit disent que l'exposant porte sur le produit entier, qui est donc
+    répété tout entier. Les nombres d'un produit peuvent être multipliés
+    dans n'importe quel ordre, donc chaque nombre peut être regroupé avec
+    ses propres copies. La puissance d'un produit est donc le produit des
+    puissances de ses nombres, chacune avec le même exposant.
+examples:
+  en:
+    - (2 × 3)² is 2 × 3 × 2 × 3. In another order it is 2 × 2 × 3 × 3, so (2 × 3)² = 2² × 3².
+    - 2 × 3 is 6, and 6² is 36. On the other side 2² × 3² is 4 × 9, which is 36 too.
+    - (2 × 5)³ is 2 × 5 × 2 × 5 × 2 × 5. The 2 and the 5 are each written 3 times, so (2 × 5)³ = 2³ × 5³.
+    - Read the other way, 2² × 5² is (2 × 5)², which is 10² = 100.
+    - Without parentheses the exponent belongs to one number only. 2 × 3² is 2 × 9 = 18, and (2 × 3)² is 36.
+  fr:
+    - (2 × 3)², c'est 2 × 3 × 2 × 3. Dans un autre ordre, c'est 2 × 2 × 3 × 3, donc (2 × 3)² = 2² × 3².
+    - 2 × 3 font 6, et 6² vaut 36. De l'autre côté, 2² × 3², c'est 4 × 9, soit 36 aussi.
+    - (2 × 5)³, c'est 2 × 5 × 2 × 5 × 2 × 5. Le 2 et le 5 sont chacun écrits 3 fois, donc (2 × 5)³ = 2³ × 5³.
+    - Dans l'autre sens, 2² × 5², c'est (2 × 5)², soit 10² = 100.
+    - Sans parenthèses, l'exposant ne porte que sur un seul nombre. 2 × 3² vaut 2 × 9 = 18, et (2 × 3)² vaut 36.
+notes:
+  en:
+    - The common mistake is to do the same with a sum, and to write 2² + 3² for (2 + 3)². The first is 4 + 9 = 13 and the second is 5² = 25. An exponent goes through a product and not through a sum. The square of a sum is a product of two sums, as in multiplying-two-sums.
+    - The other common mistake is to give the exponent to one number only, and to write 2 × 3² for (2 × 3)².
+    - The two numbers are different here, where multiplying-powers-of-the-same-number has one number and two exponents. Neither node needs the other.
+    - A product with a letter, such as the square of 3 times n, and the power of a quotient or of a fraction, are not covered.
+  fr:
+    - L'erreur courante est de faire de même avec une somme, et d'écrire 2² + 3² pour (2 + 3)². Le premier vaut 4 + 9 = 13 et le second vaut 5² = 25. Un exposant traverse un produit, pas une somme. Le carré d'une somme est un produit de deux sommes, comme dans multiplying-two-sums.
+    - L'autre erreur courante est de ne donner l'exposant qu'à un seul nombre, et d'écrire 2 × 3² pour (2 × 3)².
+    - Les deux nombres sont différents ici, alors que multiplying-powers-of-the-same-number a un seul nombre et deux exposants. Aucun des deux nœuds n'a besoin de l'autre.
+    - Un produit avec une lettre, comme le carré de 3 fois n, et la puissance d'un quotient ou d'une fraction, ne sont pas traités.
+requires:
+  - exponent-notation
