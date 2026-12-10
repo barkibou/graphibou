@@ -83,7 +83,7 @@ This is about pedagogical familiarity, not logical foundations. Students meet
 objects and procedures long before their rigorous definitions or proofs, so
 this graph differs from a formal dependency graph such as mathlib's. Each
 node's `description` and `examples` serve as that introduction: a learner who
-has the node's prerequisites should be able to read them without stumbling.
+has the node's prerequisites should be able to follow them without stumbling.
 
 Rules that follow from it:
 
