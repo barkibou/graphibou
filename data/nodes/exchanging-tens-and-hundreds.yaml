@@ -23,13 +23,13 @@ description:
     nombre que trois centaines et trois dizaines.
 examples:
   en:
-    - There are two boxes of a hundred pencils and thirteen bundles of ten. Ten of the bundles are put into a new box. Now there are three boxes and three bundles, and still three hundred and thirty pencils.
-    - Four boxes and two bundles are four hundred and twenty pencils. One box is opened. Now there are three boxes and twelve bundles, and still four hundred and twenty pencils.
-    - Three boxes and two loose pencils have no bundle. One box is opened, which gives two boxes, ten bundles and two loose pencils. Then one bundle is untied, which gives two boxes, nine bundles and twelve loose pencils. There are still three hundred and two pencils.
+    - There are two boxes of a hundred pencils and thirteen bundles of ten. Ten of the bundles are put into a new box. Now there are three boxes and three bundles, and still 330 pencils.
+    - Four boxes and two bundles are 420 pencils. One box is opened. Now there are three boxes and twelve bundles, and still 420 pencils.
+    - Three boxes and two loose pencils have no bundle. One box is opened, which gives two boxes, ten bundles and two loose pencils. Then one bundle is untied, which gives two boxes, nine bundles and twelve loose pencils. There are still 302 pencils.
   fr:
-    - Il y a deux boîtes de cent crayons et treize paquets de dix. On range dix des paquets dans une nouvelle boîte. Il y a maintenant trois boîtes et trois paquets, et toujours trois cent trente crayons.
-    - Quatre boîtes et deux paquets font quatre cent vingt crayons. On ouvre une boîte. Il y a maintenant trois boîtes et douze paquets, et toujours quatre cent vingt crayons.
-    - Trois boîtes et deux crayons seuls ne comportent aucun paquet. On ouvre une boîte, ce qui donne deux boîtes, dix paquets et deux crayons seuls. Puis on détache un paquet, ce qui donne deux boîtes, neuf paquets et douze crayons seuls. Il y a toujours trois cent deux crayons.
+    - Il y a deux boîtes de cent crayons et treize paquets de dix. On range dix des paquets dans une nouvelle boîte. Il y a maintenant trois boîtes et trois paquets, et toujours 330 crayons.
+    - Quatre boîtes et deux paquets font 420 crayons. On ouvre une boîte. Il y a maintenant trois boîtes et douze paquets, et toujours 420 crayons.
+    - Trois boîtes et deux crayons seuls ne comportent aucun paquet. On ouvre une boîte, ce qui donne deux boîtes, dix paquets et deux crayons seuls. Puis on détache un paquet, ce qui donne deux boîtes, neuf paquets et douze crayons seuls. Il y a toujours 302 crayons.
 notes:
   en:
     - Both directions are in one node, because the idea of trading in each direction is already known for tens and ones and only the rank changes.

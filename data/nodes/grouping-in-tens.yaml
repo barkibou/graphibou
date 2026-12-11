@@ -23,21 +23,21 @@ description:
     s'appelle une dizaine, et les objets restants s'appellent des unités.
 examples:
   en:
-    - Thirty-four pencils make three bundles of ten, with four pencils left over.
-    - Seven bundles of ten pencils and four more pencils are seventy-four pencils.
+    - 34 pencils make three bundles of ten, with four pencils left over.
+    - Seven bundles of ten pencils and four more pencils are 74 pencils.
     - Twenty pencils make two bundles of ten, with no pencil left over.
   fr:
-    - Trente-quatre crayons forment trois paquets de dix, et il reste quatre crayons.
-    - Sept paquets de dix crayons et quatre crayons de plus font soixante-quatorze crayons.
+    - 34 crayons forment trois paquets de dix, et il reste quatre crayons.
+    - Sept paquets de dix crayons et quatre crayons de plus font 74 crayons.
     - Vingt crayons forment deux paquets de dix, et il ne reste aucun crayon.
 notes:
   en:
     - A group of ten objects becomes a single new unit (a ten) that can itself be counted.
-    - Kept free of written digits, so the idea of tens and ones is separate from the notation that relies on it (two-digit-numbers).
+    - Says nothing of how these numbers are written, so the idea of tens and ones is separate from the notation that relies on it (two-digit-numbers). The digits here are for the reader.
     - In French the number words hide the tens from seventy on (soixante-quatorze is seven tens, not six), so this node matters even more there.
   fr:
     - Un groupe de dix objets devient une nouvelle unité (une dizaine) qui se compte à son tour.
-    - Ce nœud n'utilise aucun chiffre écrit, pour séparer l'idée de dizaines et d'unités de l'écriture qui s'appuie dessus (two-digit-numbers).
+    - Ce nœud ne dit rien de l'écriture de ces nombres, pour séparer l'idée de dizaines et d'unités de l'écriture qui s'appuie dessus (two-digit-numbers). Les chiffres sont ici pour le lecteur.
     - À partir de soixante-dix, les mots-nombres français cachent les dizaines (soixante-quatorze, c'est sept dizaines et non six), ce qui rend ce nœud d'autant plus utile.
 requires:
   - counting-objects
