@@ -42,11 +42,11 @@ notes:
     - The common mistake is to multiply the exponents and to write 2¹² for 2³ × 2⁴. Multiplying the exponents is what power-of-a-power does. Another mistake is to multiply the two numbers as well, and to write 4⁷.
     - The rule needs the same number in both powers. 2³ × 5² cannot be written as one power. It also holds only for a product. 2³ + 2⁴ is 8 + 16 = 24, which is not a power of 2.
     - The rule is read off the product written out in full, so it is not a leap. The exponent still counts how many times the number is written.
-    - A number written without an exponent, as in 2 × 2³, is in exponents-1-and-0.
+    - A number written without an exponent, as in 2 × 2³, is in exponent-1.
   fr:
     - L'erreur courante est de multiplier les exposants et d'écrire 2¹² pour 2³ × 2⁴. Multiplier les exposants, c'est ce que fait power-of-a-power. Une autre erreur est de multiplier aussi les deux nombres, et d'écrire 4⁷.
     - La règle exige le même nombre dans les deux puissances. 2³ × 5² ne s'écrit pas comme une seule puissance. Elle ne vaut aussi que pour un produit. 2³ + 2⁴ vaut 8 + 16 = 24, qui n'est pas une puissance de 2.
     - La règle se lit sur le produit écrit en entier, ce n'est donc pas un saut. L'exposant compte toujours combien de fois le nombre est écrit.
-    - Un nombre écrit sans exposant, comme dans 2 × 2³, se trouve dans exponents-1-and-0.
+    - Un nombre écrit sans exposant, comme dans 2 × 2³, se trouve dans exponent-1.
 requires:
   - exponent-notation

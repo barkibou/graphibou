@@ -1,0 +1,47 @@
+label:
+  en: The exponent 1
+  fr: L'exposant 1
+aliases:
+  en:
+    - Power of 1
+    - Power of one
+  fr:
+    - Puissance 1
+topics:
+  - powers
+description:
+  en: >
+    A number with the exponent 1 is the number itself. Going down the powers
+    of a number divides by that number at each step while the exponent goes
+    down by 1, so one step below the square gives the number itself.
+    Treating a bare number as having the exponent 1 lets the rule for
+    multiplying powers of the same number apply to it.
+  fr: >
+    Un nombre avec l'exposant 1 est le nombre lui-même. En descendant les
+    puissances d'un nombre, on divise par ce nombre à chaque étape pendant
+    que l'exposant baisse de 1, donc une étape en dessous du carré redonne
+    le nombre lui-même. Considérer un nombre seul comme ayant l'exposant 1
+    permet de lui appliquer la règle pour multiplier des puissances d'un
+    même nombre.
+examples:
+  en:
+    - 2³ is 8 and 2² is 4. Dividing by 2 once more gives 2¹ = 4 ÷ 2 = 2.
+    - 5² is 25, so 5¹ is 5. In the same way, 7¹ is 7 and 10¹ is 10.
+    - In 2 × 2³, the 2 alone is 2¹. The exponents 1 and 3 add up to 4, so 2 × 2³ = 2⁴. Indeed 2 × 8 = 16.
+  fr:
+    - 2³ vaut 8 et 2² vaut 4. Diviser encore une fois par 2 donne 2¹ = 4 ÷ 2 = 2.
+    - 5² vaut 25, donc 5¹ vaut 5. De même, 7¹ vaut 7 et 10¹ vaut 10.
+    - Dans 2 × 2³, le 2 seul est 2¹. Les exposants 1 et 3 font 4 en tout, donc 2 × 2³ = 2⁴. En effet 2 × 8 = 16.
+notes:
+  en:
+    - The common mistake is to say that 2¹ is 1, confusing the exponent with the result.
+    - The exponent 1 is rarely written. prime-factors-with-exponents writes a prime that appears once without an exponent.
+    - With 10, 10¹ is 10, the tens place of a whole number. powers-of-10 stops at 10² and does not need this node.
+    - Not flagged as a leap. A number written 1 time is not a product, yet the value is simply the number itself. Going one step further down gives exponent-0, where the leap sits.
+  fr:
+    - L'erreur courante est de dire que 2¹ vaut 1, en confondant l'exposant et le résultat.
+    - L'exposant 1 s'écrit rarement. prime-factors-with-exponents écrit sans exposant un nombre premier qui ne figure qu'une fois.
+    - Avec 10, 10¹ vaut 10, le rang des dizaines d'un nombre entier. powers-of-10 s'arrête à 10² et n'a pas besoin de ce nœud.
+    - Non marqué comme un saut. Un nombre écrit 1 fois n'est pas un produit, mais sa valeur est simplement le nombre lui-même. Descendre d'une étape de plus donne exponent-0, où se situe le saut.
+requires:
+  - multiplying-powers-of-the-same-number
