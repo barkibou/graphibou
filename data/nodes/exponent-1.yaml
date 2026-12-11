@@ -11,18 +11,18 @@ topics:
   - powers
 description:
   en: >
-    A number with the exponent 1 is the number itself. Going down the powers
-    of a number divides by that number at each step while the exponent goes
-    down by 1, so one step below the square gives the number itself.
-    Treating a bare number as having the exponent 1 lets the rule for
-    multiplying powers of the same number apply to it.
+    A number raised to the power 1 is the number itself. Going down the
+    powers of a number divides by that number each time, and the exponent
+    goes down by 1. One step below the square therefore gives back the
+    number itself. Treating a number written alone as having the exponent 1
+    lets the rule for multiplying powers of the same number apply to it.
   fr: >
-    Un nombre avec l'exposant 1 est le nombre lui-même. En descendant les
-    puissances d'un nombre, on divise par ce nombre à chaque étape pendant
-    que l'exposant baisse de 1, donc une étape en dessous du carré redonne
-    le nombre lui-même. Considérer un nombre seul comme ayant l'exposant 1
-    permet de lui appliquer la règle pour multiplier des puissances d'un
-    même nombre.
+    Un nombre élevé à la puissance 1 est ce nombre lui-même. Quand on
+    descend la suite des puissances d'un nombre, on divise chaque fois par
+    ce nombre, et l'exposant diminue de 1. Une étape en dessous du carré,
+    on retrouve donc le nombre lui-même. Considérer qu'un nombre écrit seul
+    a l'exposant 1 permet de lui appliquer la règle pour multiplier des
+    puissances d'un même nombre.
 examples:
   en:
     - 2³ is 8 and 2² is 4. Dividing by 2 once more gives 2¹ = 4 ÷ 2 = 2.

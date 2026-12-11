@@ -17,17 +17,17 @@ flags:
   - leap
 description:
   en: >
-    Any number other than 0 with the exponent 0 is 1. Going down one more
-    step below the exponent 1 divides the number by itself, which gives 1
-    while the exponent goes down from 1 to 0. With this value, the rules for
+    Any number other than 0 raised to the power 0 is 1. One more step down,
+    below the exponent 1, divides the number by itself, which gives 1, and
+    the exponent goes down from 1 to 0. With this value, the rules for
     multiplying and for dividing powers of the same number stay true even
     when two equal powers are divided.
   fr: >
-    Tout nombre autre que 0 avec l'exposant 0 vaut 1. Descendre d'une étape
-    de plus en dessous de l'exposant 1 divise le nombre par lui-même, ce qui
-    donne 1 pendant que l'exposant passe de 1 à 0. Avec cette valeur, les
-    règles pour multiplier et pour diviser des puissances d'un même nombre
-    restent vraies même quand on divise deux puissances égales.
+    Tout nombre autre que 0 élevé à la puissance 0 vaut 1. Une étape de
+    plus dans la descente, en dessous de l'exposant 1, divise le nombre par
+    lui-même, ce qui donne 1, et l'exposant passe de 1 à 0. Avec cette
+    valeur, les règles pour multiplier et pour diviser des puissances d'un
+    même nombre restent vraies même quand on divise deux puissances égales.
 examples:
   en:
     - 2³ is 8, 2² is 4 and 2¹ is 2. Dividing by 2 once more gives 2⁰ = 2 ÷ 2 = 1.
@@ -39,15 +39,15 @@ examples:
     - 5⁰ vaut 1, 7⁰ vaut 1, et 10⁰ vaut 1.
 notes:
   en:
-    - The leap is that the exponent stops being a count. Until here it said how many times the number is written in a product, and a number written 0 times is nothing at all. The exponent 0 gets its value from keeping the rules for powers true, not from a product that can be written out.
+    - The leap is that the exponent stops counting anything. Until here it said how many times the number is written in a product, and a number written 0 times is nothing at all. The exponent 0 gets its value from keeping the rules for powers true, not from a product that can be written out.
     - The common mistake is to say that 2⁰ is 0, since nothing is multiplied.
     - 0⁰ is left aside on purpose, which is why the description says any number other than 0. The way down divides by the number each time, which cannot be done with 0.
     - With 10, 10⁰ is 1, the ones place of a whole number. powers-of-10 stops at 10² and does not need this node.
     - Going down further, below the exponent 0, gives the negative exponents, which are not covered.
   fr:
-    - Le saut est que l'exposant cesse d'être un compte. Jusqu'ici il disait combien de fois le nombre est écrit dans un produit, et un nombre écrit 0 fois n'est rien du tout. L'exposant 0 tire sa valeur du fait que les règles sur les puissances restent vraies, et non d'un produit que l'on peut écrire en entier.
+    - Le saut est que l'exposant cesse de compter quelque chose. Jusqu'ici il disait combien de fois le nombre est écrit dans un produit, et un nombre écrit 0 fois n'est rien du tout. L'exposant 0 tire sa valeur du fait que les règles sur les puissances restent vraies, et non d'un produit que l'on peut écrire en entier.
     - L'erreur courante est de dire que 2⁰ vaut 0, puisque rien n'est multiplié.
-    - 0⁰ est laissé de côté exprès, d'où le « autre que 0 » de la description. La descente divise chaque fois par le nombre, ce qui ne peut pas se faire avec 0.
+    - 0⁰ est volontairement laissé de côté, d'où le « autre que 0 » de la description. La descente divise chaque fois par le nombre, ce qui est impossible avec 0.
     - Avec 10, 10⁰ vaut 1, le rang des unités d'un nombre entier. powers-of-10 s'arrête à 10² et n'a pas besoin de ce nœud.
     - En descendant encore, en dessous de l'exposant 0, on obtient les exposants négatifs, qui ne sont pas traités.
 requires:
