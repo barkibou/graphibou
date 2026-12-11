@@ -1,0 +1,47 @@
+label:
+  en: Multiplying by 0
+  fr: Multiplier par 0
+aliases:
+  en:
+    - Times 0
+    - Times zero
+    - Multiplying by zero
+  fr:
+    - Fois 0
+    - Fois zéro
+    - Multiplier par zéro
+topics:
+  - multiplication
+description:
+  en: >
+    0 can count groups, or objects in a group, like any other number. Groups
+    that hold nothing hold nothing altogether, and no group at all holds
+    nothing either, so a product is 0 as soon as one of its two numbers is 0.
+  fr: >
+    0 peut compter des groupes, ou les objets d'un groupe, comme n'importe
+    quel autre nombre. Des groupes qui ne contiennent rien ne contiennent
+    rien en tout, et aucun groupe ne contient rien non plus, donc un produit
+    vaut 0 dès que l'un de ses deux nombres est 0.
+examples:
+  en:
+    - 3 empty plates hold no apples at all, so 3 times 0 is 0.
+    - With no plates on the table there are no apples, so 0 times 4 is 0.
+    - With 0 empty boxes there are no pencils, so 0 times 0 is 0.
+  fr:
+    - 3 assiettes vides ne contiennent aucune pomme, donc 3 fois 0 font 0.
+    - Sans aucune assiette sur la table il n'y a aucune pomme, donc 0 fois 4 font 0.
+    - Avec 0 boîte vide il n'y a aucun crayon, donc 0 fois 0 font 0.
+notes:
+  en:
+    - Kept out of multiplication so that a boundary case does not make the main node require zero, and because no group at all is hard to see as "several equal groups".
+    - Separate from multiplying-by-1. Multiplying by 1 leaves a number unchanged, whereas multiplying by 0 always gives 0.
+    - Not flagged as a leap. That nothing is a number is the leap of zero, and here that number is put into a product.
+    - The common mistake is to confuse multiplying by 0 with adding 0, and to answer 4 for 0 times 4.
+  fr:
+    - Tenu à l'écart de multiplication pour qu'un cas limite n'oblige pas le nœud principal à requérir zero, et parce qu'aucun groupe se voit mal comme « plusieurs groupes égaux ».
+    - Séparé de multiplying-by-1. Multiplier par 1 laisse un nombre inchangé, alors que multiplier par 0 donne toujours 0.
+    - Non marqué comme un saut. Que rien soit un nombre est le saut de zero, et ici ce nombre est mis dans un produit.
+    - L'erreur courante est de confondre multiplier par 0 avec ajouter 0, et de répondre 4 pour 0 fois 4.
+requires:
+  - multiplication
+  - zero

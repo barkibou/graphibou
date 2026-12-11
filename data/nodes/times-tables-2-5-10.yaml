@@ -42,11 +42,11 @@ examples:
 notes:
   en:
     - Stated in words, with no sign ×, so that knowing the tables does not depend on a notation.
-    - The products by one and by zero are left out. They are multiplying-by-1-and-0.
+    - The products by one and by zero are left out. They are in multiplying-by-1 and multiplying-by-0.
     - The tables are cut into three nodes by when they are learned, not one node per table.
   fr:
     - Énoncé en mots, sans le signe ×, pour que la connaissance des tables ne dépende pas d'une écriture.
-    - Les produits par un et par zéro sont laissés de côté. Ils se trouvent dans multiplying-by-1-and-0.
+    - Les produits par un et par zéro sont laissés de côté. Ils se trouvent dans multiplying-by-1 et multiplying-by-0.
     - Les tables sont découpées en trois nœuds selon le moment où on les apprend, et non en un nœud par table.
 requires:
   - commutativity-of-multiplication

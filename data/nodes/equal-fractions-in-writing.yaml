@@ -33,12 +33,12 @@ examples:
     - On coupe en deux chaque quart de 2/4. Comme 2 × 2 = 4 et 2 × 4 = 8, 2/4 = 4/8.
 notes:
   en:
-    - The examples keep to one-digit numbers and avoid multiplying by one, so this node requires neither two-digit-numbers nor multiplying-by-1-and-0.
+    - The examples keep to one-digit numbers and avoid multiplying by one, so this node requires neither two-digit-numbers nor multiplying-by-1.
     - Only the multiplying direction. Dividing both numbers to get a simpler fraction comes later.
     - Has no kind. It is not a way of writing something nor one method among others, but what cutting the parts again looks like on written fractions.
     - Adding the same number to both, instead of multiplying, is the usual mistake.
   fr:
-    - Les exemples s'en tiennent aux nombres à un chiffre et évitent de multiplier par un, donc ce nœud ne requiert ni two-digit-numbers ni multiplying-by-1-and-0.
+    - Les exemples s'en tiennent aux nombres à un chiffre et évitent de multiplier par un, donc ce nœud ne requiert ni two-digit-numbers ni multiplying-by-1.
     - Seulement dans le sens de la multiplication. Diviser les deux nombres pour obtenir une fraction plus simple vient plus tard.
     - Ce nœud n'a pas de nature. Ce n'est ni une façon d'écrire ni une méthode parmi d'autres, mais ce que devient le fait de recouper les parts sur des fractions écrites.
     - Ajouter un même nombre aux deux, au lieu de multiplier, est l'erreur habituelle.

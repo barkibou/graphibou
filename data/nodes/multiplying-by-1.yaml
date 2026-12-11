@@ -1,0 +1,43 @@
+label:
+  en: Multiplying by 1
+  fr: Multiplier par 1
+aliases:
+  en:
+    - Times 1
+    - Times one
+    - Multiplying by one
+  fr:
+    - Fois 1
+    - Fois un
+    - Multiplier par un
+topics:
+  - multiplication
+description:
+  en: >
+    1 can count groups, or objects in a group, like any other number. 1 group
+    of 5 is 5 objects, and 5 groups of 1 are 5 objects too, so multiplying a
+    number by 1 leaves it unchanged.
+  fr: >
+    1 peut compter des groupes, ou les objets d'un groupe, comme n'importe
+    quel autre nombre. 1 groupe de 5, ce sont 5 objets, et 5 groupes de 1
+    aussi, donc multiplier un nombre par 1 ne le change pas.
+examples:
+  en:
+    - A single plate holds 5 apples, so 1 times 5 is 5.
+    - 5 plates each hold 1 apple, so 5 times 1 is 5.
+    - 1 plate holds 1 apple, so 1 times 1 is 1.
+  fr:
+    - Une seule assiette contient 5 pommes, donc 1 fois 5 font 5.
+    - 5 assiettes contiennent chacune 1 pomme, donc 5 fois 1 font 5.
+    - 1 assiette contient 1 pomme, donc 1 fois 1 font 1.
+notes:
+  en:
+    - Kept out of multiplication because a single group is hard to see as "several equal groups", so this case comes after the meaning is settled.
+    - Separate from multiplying-by-0, which needs zero. Nodes such as divisors and simple-fractions-as-decimals need products by 1 without needing 0.
+    - The common mistake is to confuse multiplying by 1 with adding 1, and to answer 6 for 5 times 1.
+  fr:
+    - Séparé de multiplication parce qu'un seul groupe se voit mal comme « plusieurs groupes égaux », ce cas vient donc une fois le sens installé.
+    - Séparé de multiplying-by-0, qui a besoin de zero. Des nœuds comme divisors et simple-fractions-as-decimals ont besoin des produits par 1 sans avoir besoin de 0.
+    - L'erreur courante est de confondre multiplier par 1 avec ajouter 1, et de répondre 6 pour 5 fois 1.
+requires:
+  - multiplication
