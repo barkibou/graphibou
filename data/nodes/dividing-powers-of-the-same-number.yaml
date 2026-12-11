@@ -44,8 +44,8 @@ examples:
 notes:
   en:
     - The common mistake is to divide the exponents and to write 2³ for 2⁶ ÷ 2². It is 2⁴, since 64 ÷ 4 = 16.
-    - Only a larger power divided by a smaller one. Two equal powers are in exponents-1-and-0. A smaller power divided by a larger one is a fraction, and writing it with a negative exponent is not covered.
-    - Introduced as a missing factor, from multiplying-powers-of-the-same-number, so that the node needs no fractions. Many textbooks write the quotient as a fraction and cross out the numbers that appear above and below, which is simplifying-fractions.
+    - The node covers only a larger power divided by a smaller one. Two equal powers are in exponents-1-and-0. A smaller power divided by a larger one is a fraction, and writing it with a negative exponent is not covered.
+    - The division is introduced as the search for a missing factor, from multiplying-powers-of-the-same-number, so that the node needs no fractions. Many textbooks write the quotient as a fraction and cross out the numbers that appear both above and below, which is simplifying-fractions.
   fr:
     - L'erreur courante est de diviser les exposants et d'écrire 2³ pour 2⁶ ÷ 2². C'est 2⁴, puisque 64 ÷ 4 = 16.
     - Le nœud ne traite qu'une puissance divisée par une plus petite. Deux puissances égales se trouvent dans exponents-1-and-0. Une puissance divisée par une plus grande est une fraction, et son écriture avec un exposant négatif n'est pas traitée.

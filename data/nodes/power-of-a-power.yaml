@@ -16,10 +16,9 @@ description:
   en: >
     A power can itself be raised to a power. Parentheses around it say
     that the second exponent applies to the whole power. The result is a
-    product of equal powers, in which the number is written as many times
-    as there are powers, times the exponent of each. It is therefore a
-    power of the same number, and its exponent is the product of the two
-    exponents.
+    product of equal powers, and each of them brings the number as many
+    times as its exponent says. It is therefore a power of the same number,
+    and its exponent is the product of the two exponents.
   fr: >
     Une puissance peut elle-même être élevée à une puissance. Des
     parenthèses autour d'elle disent que le second exposant porte sur
@@ -42,10 +41,10 @@ examples:
     - (2²)³ et (2³)² valent tous les deux 2⁶. En effet 4³ vaut 4 × 4 × 4 = 64, et 8² vaut 64.
 notes:
   en:
-    - The common mistake is to add the exponents and to write 2⁵ for (2³)². Adding is for two powers multiplied together, in multiplying-powers-of-the-same-number. Here one power is repeated.
+    - The common mistake is to add the exponents and to write 2⁵ for (2³)². The exponents are added when two powers are multiplied together, as in multiplying-powers-of-the-same-number. Here one power is repeated.
     - These are groups of groups, as in associativity-of-multiplication. 2 groups of 3 numbers are 6 numbers.
     - Read the other way, a power with an even exponent is a square. 2⁶ is the square of 2³.
-    - No leap. The exponent still counts how many times the number is written.
+    - This is not a leap. The exponent still counts how many times the number is written.
   fr:
     - L'erreur courante est d'additionner les exposants et d'écrire 2⁵ pour (2³)². On additionne les exposants quand deux puissances sont multipliées entre elles, comme dans multiplying-powers-of-the-same-number. Ici une seule puissance est répétée.
     - Ce sont des groupes de groupes, comme dans associativity-of-multiplication. 2 groupes de 3 nombres font 6 nombres.

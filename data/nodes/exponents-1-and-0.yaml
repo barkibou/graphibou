@@ -17,12 +17,12 @@ flags:
   - leap
 description:
   en: >
-    Going down the powers of a number, each one is the one before divided
-    by that number, while the exponent goes down by 1. Carrying on below
-    the exponent 2 gives a meaning to the exponents 1 and 0. A number with
-    the exponent 1 is the number itself, and a number other than 0 with
-    the exponent 0 is 1. With these values, the rules for multiplying and for dividing
-    powers of the same number stay true.
+    Going down the powers of a number divides by that number each time,
+    and the exponent goes down by 1. Carrying on below the exponent 2 gives
+    a meaning to the exponents 1 and 0. A number raised to the power 1 is
+    the number itself, and a number other than 0 raised to the power 0 is
+    1. With these values, the rules for multiplying and for dividing powers
+    of the same number stay true.
   fr: >
     Quand on descend la suite des puissances d'un nombre, on divise chaque
     fois par ce nombre, et l'exposant diminue de 1. En continuant en
@@ -46,8 +46,8 @@ examples:
     - 7¹ vaut 7 et 7⁰ vaut 1. De même, 3⁰ et 10⁰ valent 1.
 notes:
   en:
-    - The leap is that the exponent stops being a count. Until here it said how many times the number is written in a product. A number written 1 time is not a product, and a number written 0 times is nothing at all. The two exponents get their meaning from the rules, which are kept true, and no longer from a product that can be written out.
-    - The common mistake is to say that 2⁰ is 0, since nothing is multiplied. Another is to say that 2¹ is 1.
+    - The leap is that the exponent stops counting anything. Until here it said how many times the number is written in a product. A number written 1 time is not a product, and a number written 0 times is nothing at all. The two exponents get their meaning from the rules, which are to be kept true, and no longer from a product that can be written out.
+    - The common mistake is to say that 2⁰ is 0, since nothing is multiplied. Another mistake is to say that 2¹ is 1.
     - One node for both exponents, since they are the same step down taken twice. The exponent 1 alone changes little, and it is the exponent 0 that carries the leap.
     - The exponent 1 is rarely written. prime-factors-with-exponents writes a prime that appears once without an exponent.
     - 0⁰ is left aside on purpose, which is why the description says a number other than 0. The way down divides by the number each time, which cannot be done with 0.

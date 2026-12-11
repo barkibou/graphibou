@@ -16,7 +16,7 @@ description:
     A product can be raised to a power. Parentheses around the product say
     that the exponent applies to all of it, so the whole product is
     repeated. The numbers of a product can be multiplied in any order, so
-    each number can be gathered with its own copies. The power of a
+    the copies of each number can be gathered. The power of a
     product is therefore the product of the powers of its numbers, each
     with the same exponent.
   fr: >
@@ -41,7 +41,7 @@ examples:
     - Sans parenthèses, l'exposant ne porte que sur un seul nombre. 2 × 3² vaut 2 × 9 = 18, et (2 × 3)² vaut 36.
 notes:
   en:
-    - The common mistake is to do the same with a sum, and to write 2² + 3² for (2 + 3)². The first is 4 + 9 = 13 and the second is 5² = 25. An exponent goes through a product and not through a sum. The square of a sum is a product of two sums, as in multiplying-two-sums.
+    - The common mistake is to do the same with a sum, and to write 2² + 3² for (2 + 3)². The first is 4 + 9 = 13 and the second is 5² = 25. An exponent is distributed over a product, not over a sum. The square of a sum is a product of two sums, as in multiplying-two-sums.
     - The other common mistake is to give the exponent to one number only, and to write 2 × 3² for (2 × 3)².
     - The two numbers are different here, where multiplying-powers-of-the-same-number has one number and two exponents. Neither node needs the other.
     - A product with a letter, such as the square of 3 times n, and the power of a quotient or of a fraction, are not covered.
