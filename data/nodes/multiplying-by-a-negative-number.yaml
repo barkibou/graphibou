@@ -52,4 +52,5 @@ notes:
     - Multiplier par −1 donne l'opposé d'un nombre.
 requires:
   - multiplying-a-negative-number
-  - multiplying-by-1-and-0
+  - multiplying-by-1
+  - multiplying-by-0

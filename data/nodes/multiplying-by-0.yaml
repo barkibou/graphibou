@@ -1,0 +1,45 @@
+label:
+  en: Multiplying by zero
+  fr: Multiplier par zéro
+aliases:
+  en:
+    - Times zero
+  fr:
+    - Fois zéro
+topics:
+  - multiplication
+description:
+  en: >
+    Zero can count groups, or objects in a group, like any other number.
+    Groups that hold nothing hold nothing altogether, and having zero groups
+    gives nothing either, so a product is zero as soon as one of its two
+    numbers is zero.
+  fr: >
+    Zéro peut compter des groupes, ou les objets d'un groupe, comme
+    n'importe quel autre nombre. Des groupes qui ne contiennent rien ne
+    contiennent rien en tout, et n'avoir aucun groupe ne donne rien non
+    plus, donc un produit vaut zéro dès que l'un de ses deux nombres est
+    zéro.
+examples:
+  en:
+    - Three empty plates hold no apples at all, so three times zero is zero.
+    - With no plates on the table there are no apples, so zero times four is zero.
+    - Each box is empty, and no box is taken, so zero times zero is zero.
+  fr:
+    - Trois assiettes vides ne contiennent aucune pomme, donc trois fois zéro font zéro.
+    - Sans aucune assiette sur la table il n'y a aucune pomme, donc zéro fois quatre font zéro.
+    - Chaque boîte est vide et on n'en prend aucune, donc zéro fois zéro font zéro.
+notes:
+  en:
+    - Kept out of multiplication so that a boundary case does not make the main node require zero, and because having zero groups is hard to see as "several equal groups".
+    - Separate from multiplying-by-1. Multiplying by one leaves a number unchanged, whereas multiplying by zero always gives zero.
+    - Not flagged as a leap. That nothing is a number is the leap of zero, and here that number is put into a product.
+    - The common mistake is to confuse multiplying by zero with adding zero, and to answer four for zero times four.
+  fr:
+    - Tenu à l'écart de multiplication pour qu'un cas limite n'oblige pas le nœud principal à requérir zero, et parce qu'il est difficile de voir zéro groupe comme « plusieurs groupes égaux ».
+    - Séparé de multiplying-by-1. Multiplier par un laisse un nombre inchangé, alors que multiplier par zéro donne toujours zéro.
+    - Non marqué comme un saut. Que rien soit un nombre est le saut de zero, et ici ce nombre est mis dans un produit.
+    - L'erreur courante est de confondre multiplier par zéro avec ajouter zéro, et de répondre quatre pour zéro fois quatre.
+requires:
+  - multiplication
+  - zero

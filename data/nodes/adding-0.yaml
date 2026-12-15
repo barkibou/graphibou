@@ -31,12 +31,12 @@ examples:
     - Deux boîtes vides ne contiennent aucun crayon à elles deux, donc zéro plus zéro font zéro.
 notes:
   en:
-    - Kept out of addition so that a boundary case does not make the main node require zero, as multiplying-by-1-and-0 is kept out of multiplication. addition-facts-within-10 leaves the sums with zero out for the same reason.
+    - Kept out of addition so that a boundary case does not make the main node require zero, as multiplying-by-0 is kept out of multiplication. addition-facts-within-10 leaves the sums with zero out for the same reason.
     - The written methods need it as soon as a digit is 0. In column-addition, the ones of 42 + 30 are 2 + 0.
     - Not flagged as a leap. That nothing is a number is the leap of zero, and here that number is only put into a sum.
     - The common mistake, once products with zero are known, is to answer zero for five plus zero.
   fr:
-    - Tenu à l'écart de addition pour qu'un cas limite n'oblige pas le nœud principal à requérir zero, comme multiplying-by-1-and-0 est tenu à l'écart de multiplication. addition-facts-within-10 laisse de côté les sommes avec zéro pour la même raison.
+    - Tenu à l'écart de addition pour qu'un cas limite n'oblige pas le nœud principal à requérir zero, comme multiplying-by-0 est tenu à l'écart de multiplication. addition-facts-within-10 laisse de côté les sommes avec zéro pour la même raison.
     - Les techniques écrites en ont besoin dès qu'un chiffre est 0. Dans column-addition, les unités de 42 + 30 sont 2 + 0.
     - Non marqué comme un saut. Que rien soit un nombre est le saut de zero, et ici ce nombre est seulement mis dans une somme.
     - L'erreur fréquente, une fois connus les produits par zéro, est de répondre zéro pour cinq plus zéro.

@@ -52,4 +52,4 @@ requires:
   - multiples
   - division-with-remainder
   - division-as-missing-factor
-  - multiplying-by-1-and-0
+  - multiplying-by-1
