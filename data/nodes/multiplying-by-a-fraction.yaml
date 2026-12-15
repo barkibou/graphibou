@@ -30,16 +30,14 @@ description:
     non un dénombrement. Quand le nombre de fois est plus petit que un, le
     produit est plus petit que le nombre de départ.
 examples:
-  en:
-    - Three times twelve is thirty-six, twice twelve is twenty-four and once twelve is twelve. Going on the same way, half a time twelve is half of twelve, which is six.
-    - Two thirds times twelve is two thirds of twelve. A third of twelve is four, so two thirds times twelve is eight, less than twelve.
-    - A recipe for twelve pancakes is made three quarters of a time. It gives three quarters of twelve pancakes, which is nine.
-    - Two and a half times twelve is twice twelve and half of twelve, which is twenty-four and six, thirty.
-  fr:
-    - Trois fois douze font trente-six, deux fois douze font vingt-quatre et une fois douze fait douze. En continuant de la même façon, une demi-fois douze est la moitié de douze, soit six.
-    - Deux tiers fois douze, ce sont les deux tiers de douze. Le tiers de douze est quatre, donc deux tiers fois douze font huit, moins que douze.
-    - On fait les trois quarts d'une recette prévue pour douze crêpes. Elle donne les trois quarts de douze crêpes, soit neuf.
-    - Deux fois et demie douze, c'est deux fois douze et la moitié de douze, soit vingt-quatre et six, trente.
+  - en: Three times twelve is thirty-six, twice twelve is twenty-four and once twelve is twelve. Going on the same way, half a time twelve is half of twelve, which is six.
+    fr: Trois fois douze font trente-six, deux fois douze font vingt-quatre et une fois douze fait douze. En continuant de la même façon, une demi-fois douze est la moitié de douze, soit six.
+  - en: Two thirds times twelve is two thirds of twelve. A third of twelve is four, so two thirds times twelve is eight, less than twelve.
+    fr: Deux tiers fois douze, ce sont les deux tiers de douze. Le tiers de douze est quatre, donc deux tiers fois douze font huit, moins que douze.
+  - en: A recipe for twelve pancakes is made three quarters of a time. It gives three quarters of twelve pancakes, which is nine.
+    fr: On fait les trois quarts d'une recette prévue pour douze crêpes. Elle donne les trois quarts de douze crêpes, soit neuf.
+  - en: Two and a half times twelve is twice twelve and half of twelve, which is twenty-four and six, thirty.
+    fr: Deux fois et demie douze, c'est deux fois douze et la moitié de douze, soit vingt-quatre et six, trente.
 notes:
   en:
     - What changes is what multiplying means. Until here it was taking a number several whole times, and the product was never smaller than the number. Here the number of times stops being a count, and the product can be smaller. A learner who keeps "multiplying makes bigger" rejects two thirds times twelve being eight.

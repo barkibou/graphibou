@@ -23,16 +23,14 @@ description:
     somme de trois nombres égaux à −2. Le résultat est négatif. C'est
     l'opposé du produit des mêmes nombres sans le signe.
 examples:
-  en:
-    - In a game, a player draws three cards that each say "lose 2 points". Their score changes by 3 × (−2), which is (−2) + (−2) + (−2) = −6.
-    - The temperature goes down 2 degrees every hour. After four hours it has changed by 4 × (−2) = −8 degrees.
-    - 2 × (−5) = −10, the opposite of 2 × 5.
-    - 3 × (−4) = −12, the opposite of 3 × 4.
-  fr:
-    - Dans un jeu, une joueuse tire trois cartes qui disent chacune « perds 2 points ». Son score change de 3 × (−2), soit (−2) + (−2) + (−2) = −6.
-    - La température baisse de 2 degrés toutes les heures. Au bout de quatre heures, elle a changé de 4 × (−2) = −8 degrés.
-    - 2 × (−5) = −10, l'opposé de 2 × 5.
-    - 3 × (−4) = −12, l'opposé de 3 × 4.
+  - en: In a game, a player draws three cards that each say "lose 2 points". Their score changes by 3 × (−2), which is (−2) + (−2) + (−2) = −6.
+    fr: Dans un jeu, une joueuse tire trois cartes qui disent chacune « perds 2 points ». Son score change de 3 × (−2), soit (−2) + (−2) + (−2) = −6.
+  - en: The temperature goes down 2 degrees every hour. After four hours it has changed by 4 × (−2) = −8 degrees.
+    fr: La température baisse de 2 degrés toutes les heures. Au bout de quatre heures, elle a changé de 4 × (−2) = −8 degrés.
+  - en: 2 × (−5) = −10, the opposite of 2 × 5.
+    fr: 2 × (−5) = −10, l'opposé de 2 × 5.
+  - en: 3 × (−4) = −12, the opposite of 3 × 4.
+    fr: 3 × (−4) = −12, l'opposé de 3 × 4.
 notes:
   en:
     - Nothing changes here in what a multiplication is. The first number still counts how many times the second is taken, as in every written product of the graph, and only the second is negative.

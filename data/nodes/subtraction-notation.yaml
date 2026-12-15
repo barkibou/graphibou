@@ -23,12 +23,10 @@ description:
     huit et trois. Comme cette différence est cinq, 8 − 3 et 5 sont le même
     nombre, ce que l'on écrit 8 − 3 = 5.
 examples:
-  en:
-    - The sentence "eight minus three equals five" is written 8 − 3 = 5.
-    - Reading 6 − 2 = 4 aloud as "six minus two equals four".
-  fr:
-    - La phrase « huit moins trois égale cinq » s'écrit 8 − 3 = 5.
-    - Lire 6 − 2 = 4 à voix haute en disant « six moins deux égale quatre ».
+  - en: The sentence "eight minus three equals five" is written 8 − 3 = 5.
+    fr: La phrase « huit moins trois égale cinq » s'écrit 8 − 3 = 5.
+  - en: Reading 6 − 2 = 4 aloud as "six minus two equals four".
+    fr: Lire 6 − 2 = 4 à voix haute en disant « six moins deux égale quatre ».
 requires:
   - subtraction
   - equals-sign

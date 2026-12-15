@@ -17,11 +17,9 @@ description:
     Dire les mots-nombres dans l'ordre inverse, en passant chaque fois au
     nombre précédent, jusqu'à un.
 examples:
-  en:
-    - Reciting "five, four, three, two, one" when counting down from five.
-    - Counting down from ten, "ten, nine, eight, …, three, two, one".
-  fr:
-    - Réciter « cinq, quatre, trois, deux, un » en comptant à rebours à partir de cinq.
-    - Compter à rebours à partir de dix, « dix, neuf, huit, …, trois, deux, un ».
+  - en: Reciting "five, four, three, two, one" when counting down from five.
+    fr: Réciter « cinq, quatre, trois, deux, un » en comptant à rebours à partir de cinq.
+  - en: Counting down from ten, "ten, nine, eight, …, three, two, one".
+    fr: Compter à rebours à partir de dix, « dix, neuf, huit, …, trois, deux, un ».
 requires:
   - predecessor

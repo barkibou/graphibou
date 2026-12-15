@@ -73,15 +73,37 @@ def intro_text(data: dict[str, Any], lang: str) -> str:
     if isinstance(desc, dict) and is_text(desc.get(lang)):
         texts.append(desc[lang])
     exs = data.get("examples")
-    if isinstance(exs, dict) and isinstance(exs.get(lang), list):
-        texts.extend(e for e in exs[lang] if is_text(e))
+    if isinstance(exs, list):
+        texts.extend(e[lang] for e in exs if isinstance(e, dict) and is_text(e.get(lang)))
     return " ".join(texts)
+
+
+def check_examples(value: object, languages: tuple[str, ...]) -> list[str]:
+    """Check the examples of one node: a list, each example written in `languages`."""
+    if value is None:
+        return []
+    if not isinstance(value, list) or not value:
+        return [f"'examples' must be a non-empty list of examples, each with entries by language ({', '.join(LANGUAGES)})"]
+    problems: list[str] = []
+    for number, example in enumerate(value, start=1):
+        if not isinstance(example, dict):
+            problems.append(f"example {number} must have entries by language ({', '.join(LANGUAGES)})")
+            continue
+        for key in sorted(str(k) for k in set(example) - set(LANGUAGES)):
+            problems.append(f"example {number} has unknown language '{key}'")
+        for lang in LANGUAGES:
+            if lang not in languages:
+                if lang in example:
+                    problems.append(f"example {number} is given in '{lang}', but LANGUAGE_SPECIFIC in validate.py lists this node as {'/'.join(languages)} only")
+            elif not is_text(example.get(lang)):
+                problems.append(f"example {number} is missing or empty in '{lang}'")
+    return problems
 
 
 def check_fields(data: dict[str, Any], languages: tuple[str, ...], topics: set[str]) -> list[str]:
     """Check the fields of one node, which must be written in `languages`."""
     problems = [f"missing field '{f}'" for f in FIELDS if f not in data]
-    for field in ("label", "description", "examples"):
+    for field in ("label", "description"):
         value = data.get(field)
         if value is None:
             continue
@@ -95,17 +117,9 @@ def check_fields(data: dict[str, Any], languages: tuple[str, ...], topics: set[s
                 if lang in value:
                     problems.append(f"'{field}.{lang}' is given, but LANGUAGE_SPECIFIC in validate.py lists this node as {'/'.join(languages)} only")
                 continue
-            entry = value.get(lang)
-            if field == "examples":
-                if not isinstance(entry, list) or not entry or not all(is_text(e) for e in entry):
-                    problems.append(f"'examples.{lang}' must be a non-empty list of sentences")
-            elif not is_text(entry):
+            if not is_text(value.get(lang)):
                 problems.append(f"'{field}.{lang}' is missing or empty")
-        # The examples are the same in every language, one for one.
-        if field == "examples" and languages == LANGUAGES:
-            counts = {len(value[lang]) for lang in LANGUAGES if isinstance(value.get(lang), list)}
-            if len(counts) > 1:
-                problems.append("'examples' must have as many entries in each language")
+    problems += check_examples(data.get("examples"), languages)
     # Optional fields may cover any subset of the languages.
     for field in OPTIONAL_TEXT_FIELDS:
         value = data.get(field)

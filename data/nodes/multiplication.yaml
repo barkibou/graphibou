@@ -32,12 +32,10 @@ description:
     le produit en additionnant plusieurs fois le même nombre, ici quatre
     plus quatre plus quatre.
 examples:
-  en:
-    - Three plates each hold four apples. Four plus four is eight, and eight plus four is twelve, so three times four is twelve.
-    - Five children each raise two hands. Two plus two plus two plus two plus two is ten, so five times two is ten.
-  fr:
-    - Trois assiettes contiennent chacune quatre pommes. Quatre plus quatre font huit, et huit plus quatre font douze, donc trois fois quatre font douze.
-    - Cinq enfants lèvent chacun deux mains. Deux plus deux plus deux plus deux plus deux font dix, donc cinq fois deux font dix.
+  - en: Three plates each hold four apples. Four plus four is eight, and eight plus four is twelve, so three times four is twelve.
+    fr: Trois assiettes contiennent chacune quatre pommes. Quatre plus quatre font huit, et huit plus quatre font douze, donc trois fois quatre font douze.
+  - en: Five children each raise two hands. Two plus two plus two plus two plus two is ten, so five times two is ten.
+    fr: Cinq enfants lèvent chacun deux mains. Deux plus deux plus deux plus deux plus deux font dix, donc cinq fois deux font dix.
 notes:
   en:
     - The two numbers stop playing the same role. In an addition both numbers count objects. In three times four, the four counts objects and the three counts groups, so a number now counts things that are themselves collections.

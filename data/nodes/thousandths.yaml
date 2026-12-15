@@ -23,16 +23,14 @@ description:
     virgule. Le même partage peut se poursuivre, chaque nouveau rang valant
     un dixième du rang situé à sa gauche, et rien de nouveau ne se produit.
 examples:
-  en:
-    - One tenth, two hundredths and five thousandths is written 0.125.
-    - One thousandth is written 0.001, with a 0 in the place of the tenths and of the hundredths.
-    - 2.305 is two wholes, three tenths, no hundredths and five thousandths.
-    - 0.125 is smaller than 0.2, since it has one tenth against two.
-  fr:
-    - Un dixième, deux centièmes et cinq millièmes s'écrit 0,125.
-    - Un millième s'écrit 0,001, avec un 0 à la place des dixièmes et des centièmes.
-    - 2,305, c'est deux unités, trois dixièmes, aucun centième et cinq millièmes.
-    - 0,125 est plus petit que 0,2, puisqu'il a un dixième contre deux.
+  - en: One tenth, two hundredths and five thousandths is written 0.125.
+    fr: Un dixième, deux centièmes et cinq millièmes s'écrit 0,125.
+  - en: One thousandth is written 0.001, with a 0 in the place of the tenths and of the hundredths.
+    fr: Un millième s'écrit 0,001, avec un 0 à la place des dixièmes et des centièmes.
+  - en: 2.305 is two wholes, three tenths, no hundredths and five thousandths.
+    fr: 2,305, c'est deux unités, trois dixièmes, aucun centième et cinq millièmes.
+  - en: 0.125 is smaller than 0.2, since it has one tenth against two.
+    fr: 0,125 est plus petit que 0,2, puisqu'il a un dixième contre deux.
 notes:
   en:
     - One node for all the further places, as for large numbers. It holds both the idea and its writing, since neither brings anything new after tenths-and-hundredths and decimal-notation.

@@ -29,18 +29,16 @@ description:
     soustraction peut ainsi être changée en addition, puisque soustraire un
     nombre, c'est ajouter son opposé.
 examples:
-  en:
-    - It is 3 degrees at noon and it was −2 degrees in the morning. From −2 up to 3 there are five degrees, so 3 − (−2) = 5, which is 3 + 2.
-    - The differences 3 − 2 = 1, 3 − 1 = 2 and 3 − 0 = 3 go up by one each time. Going on in the same way, 3 − (−1) = 4 and 3 − (−2) = 5.
-    - In a game, a player has 4 points and a card that says "lose 3 points" is taken back. Their score is 4 − (−3), which is 4 + 3 = 7.
-    - To find (−5) − (−2), add the opposite of −2, so it is −5 + 2 = −3.
-    - To find 2 − 6, the opposite of 6 can be added. 2 + (−6) is −4 as well.
-  fr:
-    - Il fait 3 degrés à midi et il faisait −2 degrés le matin. De −2 jusqu'à 3 il y a cinq degrés, donc 3 − (−2) = 5, soit 3 + 2.
-    - Les différences 3 − 2 = 1, 3 − 1 = 2 et 3 − 0 = 3 montent de un à chaque fois. En continuant de la même façon, 3 − (−1) = 4 et 3 − (−2) = 5.
-    - Dans un jeu, un joueur a 4 points et l'on annule une carte qui disait « perds 3 points ». Son score est 4 − (−3), soit 4 + 3 = 7.
-    - Pour trouver (−5) − (−2), on ajoute l'opposé de −2, ce qui donne −5 + 2 = −3.
-    - Pour trouver 2 − 6, on peut ajouter l'opposé de 6. 2 + (−6) vaut aussi −4.
+  - en: It is 3 degrees at noon and it was −2 degrees in the morning. From −2 up to 3 there are five degrees, so 3 − (−2) = 5, which is 3 + 2.
+    fr: Il fait 3 degrés à midi et il faisait −2 degrés le matin. De −2 jusqu'à 3 il y a cinq degrés, donc 3 − (−2) = 5, soit 3 + 2.
+  - en: The differences 3 − 2 = 1, 3 − 1 = 2 and 3 − 0 = 3 go up by one each time. Going on in the same way, 3 − (−1) = 4 and 3 − (−2) = 5.
+    fr: Les différences 3 − 2 = 1, 3 − 1 = 2 et 3 − 0 = 3 montent de un à chaque fois. En continuant de la même façon, 3 − (−1) = 4 et 3 − (−2) = 5.
+  - en: In a game, a player has 4 points and a card that says "lose 3 points" is taken back. Their score is 4 − (−3), which is 4 + 3 = 7.
+    fr: Dans un jeu, un joueur a 4 points et l'on annule une carte qui disait « perds 3 points ». Son score est 4 − (−3), soit 4 + 3 = 7.
+  - en: To find (−5) − (−2), add the opposite of −2, so it is −5 + 2 = −3.
+    fr: Pour trouver (−5) − (−2), on ajoute l'opposé de −2, ce qui donne −5 + 2 = −3.
+  - en: To find 2 − 6, the opposite of 6 can be added. 2 + (−6) is −4 as well.
+    fr: Pour trouver 2 − 6, on peut ajouter l'opposé de 6. 2 + (−6) vaut aussi −4.
 notes:
   en:
     - Until here subtracting meant taking away, and a loss cannot be taken out of a score that does not hold it. Subtraction stops being an action of its own and becomes the addition of the opposite, so subtracting can now give more. A learner who has not made this change finds 1 for 3 − (−2), or says that it cannot be done.

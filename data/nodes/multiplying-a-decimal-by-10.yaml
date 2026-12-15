@@ -26,16 +26,14 @@ description:
     dizaines. Les chiffres sont les mêmes et dans le même ordre, et la
     virgule se trouve maintenant un rang plus à droite parmi eux.
 examples:
-  en:
-    - In 2.35 the digit 2 counts ones, the 3 tenths and the 5 hundredths. In 10 × 2.35 the 2 counts tens, the 3 ones and the 5 tenths, so 10 × 2.35 = 23.5.
-    - 10 × 0.4 = 4. Ten times four tenths is four wholes, and no point is needed.
-    - 10 × 3.07 = 30.7. The 0 of 3.07 moves like the other digits.
-    - 10 × 2.5 = 25, and not 2.50, which is the same number as 2.5.
-  fr:
-    - Dans 2,35 le chiffre 2 compte des unités, le 3 des dixièmes et le 5 des centièmes. Dans 10 × 2,35 le 2 compte des dizaines, le 3 des unités et le 5 des dixièmes, donc 10 × 2,35 = 23,5.
-    - 10 × 0,4 = 4. Dix fois quatre dixièmes font quatre unités, et il n'y a plus besoin de virgule.
-    - 10 × 3,07 = 30,7. Le 0 de 3,07 se décale comme les autres chiffres.
-    - 10 × 2,5 = 25, et non 2,50, qui est le même nombre que 2,5.
+  - en: In 2.35 the digit 2 counts ones, the 3 tenths and the 5 hundredths. In 10 × 2.35 the 2 counts tens, the 3 ones and the 5 tenths, so 10 × 2.35 = 23.5.
+    fr: Dans 2,35 le chiffre 2 compte des unités, le 3 des dixièmes et le 5 des centièmes. Dans 10 × 2,35 le 2 compte des dizaines, le 3 des unités et le 5 des dixièmes, donc 10 × 2,35 = 23,5.
+  - en: 10 × 0.4 = 4. Ten times four tenths is four wholes, and no point is needed.
+    fr: 10 × 0,4 = 4. Dix fois quatre dixièmes font quatre unités, et il n'y a plus besoin de virgule.
+  - en: 10 × 3.07 = 30.7. The 0 of 3.07 moves like the other digits.
+    fr: 10 × 3,07 = 30,7. Le 0 de 3,07 se décale comme les autres chiffres.
+  - en: 10 × 2.5 = 25, and not 2.50, which is the same number as 2.5.
+    fr: 10 × 2,5 = 25, et non 2,50, qui est le même nombre que 2,5.
 notes:
   en:
     - This is where "add a zero" learned as a rule gives a wrong answer, as the last example shows.

@@ -24,14 +24,12 @@ description:
     quinze, vingt, vingt-cinq et ainsi de suite. Compter de dix en dix donne
     dix, vingt, trente, jusqu'à cent.
 examples:
-  en:
-    - Counting in twos up to twenty, "two, four, six, eight, ten, twelve, fourteen, sixteen, eighteen, twenty".
-    - Counting in fives, after thirty-five comes forty, and then forty-five.
-    - Reciting "ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred".
-  fr:
-    - Compter de deux en deux jusqu'à vingt, « deux, quatre, six, huit, dix, douze, quatorze, seize, dix-huit, vingt ».
-    - En comptant de cinq en cinq, après trente-cinq vient quarante, puis quarante-cinq.
-    - Réciter « dix, vingt, trente, quarante, cinquante, soixante, soixante-dix, quatre-vingts, quatre-vingt-dix, cent ».
+  - en: Counting in twos up to twenty, "two, four, six, eight, ten, twelve, fourteen, sixteen, eighteen, twenty".
+    fr: Compter de deux en deux jusqu'à vingt, « deux, quatre, six, huit, dix, douze, quatorze, seize, dix-huit, vingt ».
+  - en: Counting in fives, after thirty-five comes forty, and then forty-five.
+    fr: En comptant de cinq en cinq, après trente-cinq vient quarante, puis quarante-cinq.
+  - en: Reciting "ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred".
+    fr: Réciter « dix, vingt, trente, quarante, cinquante, soixante, soixante-dix, quatre-vingts, quatre-vingt-dix, cent ».
 notes:
   en:
     - A way of reciting, with no operation in it and no collection to count, so it requires only the count itself. Using it to count objects by pairs or by hands is left out of the examples.

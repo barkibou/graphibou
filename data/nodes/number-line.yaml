@@ -27,14 +27,12 @@ description:
     nombres sont ici sur des repères, et la ligne entre deux repères est
     une longueur.
 examples:
-  en:
-    - The mark 3 is three units from 0, because the unit laid end to end from 0 fits three times before reaching it.
-    - The mark 5 is to the right of the mark 3, further from 0, and 5 is the larger number.
-    - On a ruler, the marks with numbers form a number line, and the end of a pencil laid from 0 falls on the mark that says its length.
-  fr:
-    - Le repère 3 est à trois unités de 0, parce que l'unité reportée bout à bout depuis 0 tient trois fois avant de l'atteindre.
-    - Le repère 5 est à droite du repère 3, plus loin de 0, et 5 est le plus grand nombre.
-    - Sur une règle, les repères qui portent des nombres forment une droite graduée, et le bout d'un crayon posé à partir de 0 tombe sur le repère qui dit sa longueur.
+  - en: The mark 3 is three units from 0, because the unit laid end to end from 0 fits three times before reaching it.
+    fr: Le repère 3 est à trois unités de 0, parce que l'unité reportée bout à bout depuis 0 tient trois fois avant de l'atteindre.
+  - en: The mark 5 is to the right of the mark 3, further from 0, and 5 is the larger number.
+    fr: Le repère 5 est à droite du repère 3, plus loin de 0, et 5 est le plus grand nombre.
+  - en: On a ruler, the marks with numbers form a number line, and the end of a pencil laid from 0 falls on the mark that says its length.
+    fr: Sur une règle, les repères qui portent des nombres forment une droite graduée, et le bout d'un crayon posé à partir de 0 tombe sur le repère qui dit sa longueur.
 notes:
   en:
     - On the strip a number is a box, and on the line it is a point at a distance from 0. This is what later leaves room for numbers between two whole numbers.

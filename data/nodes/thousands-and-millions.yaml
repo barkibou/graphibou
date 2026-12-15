@@ -28,14 +28,12 @@ description:
     et centaines. Un grand nombre est ainsi fait de tant de millions, tant
     de milliers et tant d'unités, chacun étant un nombre inférieur à mille.
 examples:
-  en:
-    - Forty-five thousand three hundred is forty-five thousands and three hundred ones. The forty-five thousands are four ten thousands and five thousands.
-    - Ten crates of a thousand pencils fill a pallet of ten thousand pencils, and ten pallets fill a container of one hundred thousand pencils.
-    - Two million four hundred and six thousand and fifteen is two millions, four hundred and six thousands and fifteen ones.
-  fr:
-    - Quarante-cinq mille trois cents, ce sont quarante-cinq milliers et trois cents unités. Les quarante-cinq milliers sont quatre dizaines de mille et cinq milliers.
-    - Dix caisses de mille crayons remplissent une palette de dix mille crayons, et dix palettes remplissent un conteneur de cent mille crayons.
-    - Deux millions quatre cent six mille quinze, ce sont deux millions, quatre cent six milliers et quinze unités.
+  - en: Forty-five thousand three hundred is forty-five thousands and three hundred ones. The forty-five thousands are four ten thousands and five thousands.
+    fr: Quarante-cinq mille trois cents, ce sont quarante-cinq milliers et trois cents unités. Les quarante-cinq milliers sont quatre dizaines de mille et cinq milliers.
+  - en: Ten crates of a thousand pencils fill a pallet of ten thousand pencils, and ten pallets fill a container of one hundred thousand pencils.
+    fr: Dix caisses de mille crayons remplissent une palette de dix mille crayons, et dix palettes remplissent un conteneur de cent mille crayons.
+  - en: Two million four hundred and six thousand and fifteen is two millions, four hundred and six thousands and fifteen ones.
+    fr: Deux millions quatre cent six mille quinze, ce sont deux millions, quatre cent six milliers et quinze unités.
 notes:
   en:
     - One node for every unit beyond the thousand, in place of one node per power of ten. The grouping in tens no longer changes. What is new is that the names go by threes.

@@ -24,14 +24,12 @@ description:
     a l'exposant 1 permet de lui appliquer la règle pour multiplier des
     puissances d'un même nombre.
 examples:
-  en:
-    - 2³ is 8 and 2² is 4. Dividing by 2 once more gives 2¹ = 4 ÷ 2 = 2.
-    - 5² is 25, so 5¹ is 5. In the same way, 7¹ is 7 and 10¹ is 10.
-    - In 2 × 2³, the 2 written alone is 2¹. The exponents 1 and 3 add up to 4, so 2 × 2³ = 2⁴. Indeed 2 × 8 = 16.
-  fr:
-    - 2³ vaut 8 et 2² vaut 4. En divisant encore une fois par 2, on obtient 2¹ = 4 ÷ 2 = 2.
-    - 5² vaut 25, donc 5¹ vaut 5. De même, 7¹ vaut 7 et 10¹ vaut 10.
-    - Dans 2 × 2³, le 2 écrit seul est 2¹. Les exposants 1 et 3 font 4 en tout, donc 2 × 2³ = 2⁴. En effet 2 × 8 = 16.
+  - en: 2³ is 8 and 2² is 4. Dividing by 2 once more gives 2¹ = 4 ÷ 2 = 2.
+    fr: 2³ vaut 8 et 2² vaut 4. En divisant encore une fois par 2, on obtient 2¹ = 4 ÷ 2 = 2.
+  - en: 5² is 25, so 5¹ is 5. In the same way, 7¹ is 7 and 10¹ is 10.
+    fr: 5² vaut 25, donc 5¹ vaut 5. De même, 7¹ vaut 7 et 10¹ vaut 10.
+  - en: In 2 × 2³, the 2 written alone is 2¹. The exponents 1 and 3 add up to 4, so 2 × 2³ = 2⁴. Indeed 2 × 8 = 16.
+    fr: Dans 2 × 2³, le 2 écrit seul est 2¹. Les exposants 1 et 3 font 4 en tout, donc 2 × 2³ = 2⁴. En effet 2 × 8 = 16.
 notes:
   en:
     - The common mistake is to say that 2¹ is 1, confusing the exponent with the result.

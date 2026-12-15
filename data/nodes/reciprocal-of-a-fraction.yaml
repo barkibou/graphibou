@@ -27,14 +27,12 @@ description:
     en dessous de la barre fait une unité. L'inverse d'un nombre entier
     est une part de ce nombre de parts.
 examples:
-  en:
-    - The reciprocal of 3/4 is 4/3, because 3/4 × 4/3 = 12/12, which is 1.
-    - The reciprocal of 2/5 is 5/2, because 2/5 × 5/2 = 10/10, which is 1.
-    - The reciprocal of 5 is one fifth, because five times one fifth is five fifths, which is one whole.
-  fr:
-    - L'inverse de 3/4 est 4/3, parce que 3/4 × 4/3 = 12/12, soit 1.
-    - L'inverse de 2/5 est 5/2, parce que 2/5 × 5/2 = 10/10, soit 1.
-    - L'inverse de 5 est un cinquième, parce que cinq fois un cinquième font cinq cinquièmes, soit une unité.
+  - en: The reciprocal of 3/4 is 4/3, because 3/4 × 4/3 = 12/12, which is 1.
+    fr: L'inverse de 3/4 est 4/3, parce que 3/4 × 4/3 = 12/12, soit 1.
+  - en: The reciprocal of 2/5 is 5/2, because 2/5 × 5/2 = 10/10, which is 1.
+    fr: L'inverse de 2/5 est 5/2, parce que 2/5 × 5/2 = 10/10, soit 1.
+  - en: The reciprocal of 5 is one fifth, because five times one fifth is five fifths, which is one whole.
+    fr: L'inverse de 5 est un cinquième, parce que cinq fois un cinquième font cinq cinquièmes, soit une unité.
 notes:
   en:
     - A thin node, kept apart because dividing by a fraction needs it as a known thing.

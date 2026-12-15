@@ -27,16 +27,14 @@ description:
     plus petit que un donne des valeurs plus petites que celles qu'il
     multiplie.
 examples:
-  en:
-    - A recipe uses 3 spoons of flour for 2 spoons of sugar. The constant from sugar to flour is 3 ÷ 2 = 1.5, which is also 3/2.
-    - With 4 spoons of sugar, the flour is 1.5 × 4, once 4 and half of 4, which is 6 spoons. With 20 spoons of sugar it is 1.5 × 20 = 30 spoons.
-    - The other way, from flour to sugar, the constant is 2 ÷ 3, which is 2/3. With 6 spoons of flour, the sugar is two thirds of 6, which is 4 spoons.
-    - One step of a child is half as long as one step of a giant. The constant from the child's steps to the giant's is 0.5, so 10 steps of the child are as long as 0.5 × 10 = 5 steps of the giant.
-  fr:
-    - Une recette demande 3 cuillères de farine pour 2 cuillères de sucre. Le coefficient qui fait passer du sucre à la farine est 3 ÷ 2 = 1,5, qui est aussi 3/2.
-    - Avec 4 cuillères de sucre, la farine est 1,5 × 4, une fois 4 et la moitié de 4, soit 6 cuillères. Avec 20 cuillères de sucre, c'est 1,5 × 20 = 30 cuillères.
-    - Dans l'autre sens, de la farine au sucre, le coefficient est 2 ÷ 3, soit 2/3. Avec 6 cuillères de farine, le sucre est les deux tiers de 6, soit 4 cuillères.
-    - Un pas d'enfant est deux fois moins long qu'un pas de géant. Le coefficient qui fait passer des pas de l'enfant à ceux du géant est 0,5, donc 10 pas de l'enfant sont aussi longs que 0,5 × 10 = 5 pas du géant.
+  - en: A recipe uses 3 spoons of flour for 2 spoons of sugar. The constant from sugar to flour is 3 ÷ 2 = 1.5, which is also 3/2.
+    fr: Une recette demande 3 cuillères de farine pour 2 cuillères de sucre. Le coefficient qui fait passer du sucre à la farine est 3 ÷ 2 = 1,5, qui est aussi 3/2.
+  - en: With 4 spoons of sugar, the flour is 1.5 × 4, once 4 and half of 4, which is 6 spoons. With 20 spoons of sugar it is 1.5 × 20 = 30 spoons.
+    fr: Avec 4 cuillères de sucre, la farine est 1,5 × 4, une fois 4 et la moitié de 4, soit 6 cuillères. Avec 20 cuillères de sucre, c'est 1,5 × 20 = 30 cuillères.
+  - en: The other way, from flour to sugar, the constant is 2 ÷ 3, which is 2/3. With 6 spoons of flour, the sugar is two thirds of 6, which is 4 spoons.
+    fr: Dans l'autre sens, de la farine au sucre, le coefficient est 2 ÷ 3, soit 2/3. Avec 6 cuillères de farine, le sucre est les deux tiers de 6, soit 4 cuillères.
+  - en: One step of a child is half as long as one step of a giant. The constant from the child's steps to the giant's is 0.5, so 10 steps of the child are as long as 0.5 × 10 = 5 steps of the giant.
+    fr: Un pas d'enfant est deux fois moins long qu'un pas de géant. Le coefficient qui fait passer des pas de l'enfant à ceux du géant est 0,5, donc 10 pas de l'enfant sont aussi longs que 0,5 × 10 = 5 pas du géant.
 notes:
   en:
     - The constant is written first here, as the number of times, following the order of the graph and of multiplying-by-a-decimal.

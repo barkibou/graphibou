@@ -27,14 +27,12 @@ description:
     connus par les tables précédentes. Seuls dix sont nouveaux, de six fois
     six à neuf fois neuf.
 examples:
-  en:
-    - Asked seven times eight, answering fifty-six straight away.
-    - Six times four is already known. It is four times six, from the table of four.
-    - Eight times eight is sixty-four, and nine times nine is eighty-one.
-  fr:
-    - À la question « sept fois huit ? », répondre cinquante-six tout de suite.
-    - Six fois quatre est déjà connu. C'est quatre fois six, dans la table de quatre.
-    - Huit fois huit font soixante-quatre, et neuf fois neuf font quatre-vingt-un.
+  - en: Asked seven times eight, answering fifty-six straight away.
+    fr: À la question « sept fois huit ? », répondre cinquante-six tout de suite.
+  - en: Six times four is already known. It is four times six, from the table of four.
+    fr: Six fois quatre est déjà connu. C'est quatre fois six, dans la table de quatre.
+  - en: Eight times eight is sixty-four, and nine times nine is eighty-one.
+    fr: Huit fois huit font soixante-quatre, et neuf fois neuf font quatre-vingt-un.
 notes:
   en:
     - Carries the milestone for the whole of the times tables, since it is the node that completes them.

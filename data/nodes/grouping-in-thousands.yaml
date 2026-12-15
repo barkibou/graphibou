@@ -23,14 +23,12 @@ description:
     combien il y a d'objets. Chaque nouvelle unité vaut dix fois la
     précédente.
 examples:
-  en:
-    - Ten boxes of a hundred pencils fill a crate, which holds one thousand pencils.
-    - 2345 pencils make two crates of a thousand, three boxes of a hundred, four bundles of ten and five loose pencils.
-    - Three crates and four bundles, with no box and no loose pencil, are 3040 pencils.
-  fr:
-    - Dix boîtes de cent crayons remplissent une caisse, qui contient mille crayons.
-    - 2345 crayons forment deux caisses de mille, trois boîtes de cent, quatre paquets de dix et cinq crayons seuls.
-    - Trois caisses et quatre paquets, sans aucune boîte ni crayon seul, font 3040 crayons.
+  - en: Ten boxes of a hundred pencils fill a crate, which holds one thousand pencils.
+    fr: Dix boîtes de cent crayons remplissent une caisse, qui contient mille crayons.
+  - en: 2345 pencils make two crates of a thousand, three boxes of a hundred, four bundles of ten and five loose pencils.
+    fr: 2345 crayons forment deux caisses de mille, trois boîtes de cent, quatre paquets de dix et cinq crayons seuls.
+  - en: Three crates and four bundles, with no box and no loose pencil, are 3040 pencils.
+    fr: Trois caisses et quatre paquets, sans aucune boîte ni crayon seul, font 3040 crayons.
 notes:
   en:
     - The third time the same grouping is applied. From here on the rule can be seen to go on without end, which is what the larger numbers rely on.

@@ -26,18 +26,16 @@ description:
     facteur. Un nombre premier qui ne figure qu'une fois s'écrit sans
     exposant.
 examples:
-  en:
-    - 12 = 2 × 2 × 3, which is written 12 = 2² × 3.
-    - 24 = 2 × 2 × 2 × 3, which is written 24 = 2³ × 3.
-    - 36 = 2 × 2 × 3 × 3, which is written 36 = 2² × 3².
-    - 30 = 2 × 3 × 5 has no repeated factor, so its writing does not change.
-    - Read the other way, 2² × 5 is 4 × 5, which is 20.
-  fr:
-    - 12 = 2 × 2 × 3, ce qui s'écrit 12 = 2² × 3.
-    - 24 = 2 × 2 × 2 × 3, ce qui s'écrit 24 = 2³ × 3.
-    - 36 = 2 × 2 × 3 × 3, ce qui s'écrit 36 = 2² × 3².
-    - 30 = 2 × 3 × 5 n'a aucun facteur répété, donc son écriture ne change pas.
-    - Dans l'autre sens, 2² × 5, c'est 4 × 5, soit 20.
+  - en: 12 = 2 × 2 × 3, which is written 12 = 2² × 3.
+    fr: 12 = 2 × 2 × 3, ce qui s'écrit 12 = 2² × 3.
+  - en: 24 = 2 × 2 × 2 × 3, which is written 24 = 2³ × 3.
+    fr: 24 = 2 × 2 × 2 × 3, ce qui s'écrit 24 = 2³ × 3.
+  - en: 36 = 2 × 2 × 3 × 3, which is written 36 = 2² × 3².
+    fr: 36 = 2 × 2 × 3 × 3, ce qui s'écrit 36 = 2² × 3².
+  - en: 30 = 2 × 3 × 5 has no repeated factor, so its writing does not change.
+    fr: 30 = 2 × 3 × 5 n'a aucun facteur répété, donc son écriture ne change pas.
+  - en: Read the other way, 2² × 5 is 4 × 5, which is 20.
+    fr: Dans l'autre sens, 2² × 5, c'est 4 × 5, soit 20.
 notes:
   en:
     - A shorter writing and nothing more. It pays off with larger numbers, and it makes the two methods with prime factors easier to state. The greatest common divisor takes each shared prime with the smaller exponent, the smallest common multiple takes each prime with the larger one.

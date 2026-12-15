@@ -29,14 +29,12 @@ description:
     moins. Cela revient à multiplier par 4 et à diviser par 3, c'est-à-dire
     à multiplier par 4/3.
 examples:
-  en:
-    - To find 3 ÷ 3/4, multiply 3 by 4/3. Three times four thirds is twelve thirds, which is four wholes. So 3 ÷ 3/4 = 4, and four portions of three quarters of a cake do use up three cakes.
-    - To find 2/3 ÷ 4/5, multiply 2/3 by 5/4. So 2/3 ÷ 4/5 = 2/3 × 5/4 = 10/12.
-    - To find 3/4 ÷ 2/3, multiply 3/4 by 3/2. So 3/4 ÷ 2/3 = 3/4 × 3/2 = 9/8, which is a little more than one.
-  fr:
-    - Pour trouver 3 ÷ 3/4, multiplier 3 par 4/3. Trois fois quatre tiers font douze tiers, soit quatre unités. Donc 3 ÷ 3/4 = 4, et quatre portions de trois quarts de gâteau utilisent bien trois gâteaux.
-    - Pour trouver 2/3 ÷ 4/5, multiplier 2/3 par 5/4. Donc 2/3 ÷ 4/5 = 2/3 × 5/4 = 10/12.
-    - Pour trouver 3/4 ÷ 2/3, multiplier 3/4 par 3/2. Donc 3/4 ÷ 2/3 = 3/4 × 3/2 = 9/8, soit un peu plus que un.
+  - en: To find 3 ÷ 3/4, multiply 3 by 4/3. Three times four thirds is twelve thirds, which is four wholes. So 3 ÷ 3/4 = 4, and four portions of three quarters of a cake do use up three cakes.
+    fr: Pour trouver 3 ÷ 3/4, multiplier 3 par 4/3. Trois fois quatre tiers font douze tiers, soit quatre unités. Donc 3 ÷ 3/4 = 4, et quatre portions de trois quarts de gâteau utilisent bien trois gâteaux.
+  - en: To find 2/3 ÷ 4/5, multiply 2/3 by 5/4. So 2/3 ÷ 4/5 = 2/3 × 5/4 = 10/12.
+    fr: Pour trouver 2/3 ÷ 4/5, multiplier 2/3 par 5/4. Donc 2/3 ÷ 4/5 = 2/3 × 5/4 = 10/12.
+  - en: To find 3/4 ÷ 2/3, multiply 3/4 by 3/2. So 3/4 ÷ 2/3 = 3/4 × 3/2 = 9/8, which is a little more than one.
+    fr: Pour trouver 3/4 ÷ 2/3, multiplier 3/4 par 3/2. Donc 3/4 ÷ 2/3 = 3/4 × 3/2 = 9/8, soit un peu plus que un.
 notes:
   en:
     - The rule is easy to apply and hard to justify, which is why the description gives the reason before the examples.

@@ -30,14 +30,12 @@ description:
     l'unité est partagée, et le produit des numérateurs dit combien on en
     prend.
 examples:
-  en:
-    - 2/3 × 4/5 is two thirds of four fifths. Since 2 × 4 = 8 and 3 × 5 = 15, 2/3 × 4/5 = 8/15.
-    - 3/4 × 3/5 = 9/20, since 3 × 3 = 9 and 4 × 5 = 20.
-    - 2/3 × 3/4 = 6/12, since 2 × 3 = 6 and 3 × 4 = 12.
-  fr:
-    - 2/3 × 4/5, ce sont les deux tiers de quatre cinquièmes. Comme 2 × 4 = 8 et 3 × 5 = 15, 2/3 × 4/5 = 8/15.
-    - 3/4 × 3/5 = 9/20, puisque 3 × 3 = 9 et 4 × 5 = 20.
-    - 2/3 × 3/4 = 6/12, puisque 2 × 3 = 6 et 3 × 4 = 12.
+  - en: 2/3 × 4/5 is two thirds of four fifths. Since 2 × 4 = 8 and 3 × 5 = 15, 2/3 × 4/5 = 8/15.
+    fr: 2/3 × 4/5, ce sont les deux tiers de quatre cinquièmes. Comme 2 × 4 = 8 et 3 × 5 = 15, 2/3 × 4/5 = 8/15.
+  - en: 3/4 × 3/5 = 9/20, since 3 × 3 = 9 and 4 × 5 = 20.
+    fr: 3/4 × 3/5 = 9/20, puisque 3 × 3 = 9 et 4 × 5 = 20.
+  - en: 2/3 × 3/4 = 6/12, since 2 × 3 = 6 and 3 × 4 = 12.
+    fr: 2/3 × 3/4 = 6/12, puisque 2 × 3 = 6 et 3 × 4 = 12.
 notes:
   en:
     - Not flagged as a leap. That the number of times can be a part, so that a product can be smaller, is the change of multiplying-by-a-fraction. It shows here again, since 8/15 is smaller than 2/3 and than 4/5, and a learner who kept "multiplying makes bigger" rejects it.

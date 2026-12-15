@@ -29,14 +29,12 @@ description:
     divisé par quatre font trois quarts, et de la même façon tout nombre
     divisé par quatre fait ce nombre de quarts.
 examples:
-  en:
-    - Three cakes are shared among four children. Each cake is cut into four quarters and each child takes one quarter from each cake, three quarters in all.
-    - Two strips of paper shared among three children give two thirds of a strip to each.
-    - Five cakes shared among four children give five quarters to each, which is one whole cake and one quarter more.
-  fr:
-    - Trois gâteaux sont partagés entre quatre enfants. On coupe chaque gâteau en quatre quarts et chaque enfant prend un quart de chaque gâteau, soit trois quarts en tout.
-    - Deux bandes de papier partagées entre trois enfants donnent deux tiers de bande à chacun.
-    - Cinq gâteaux partagés entre quatre enfants donnent cinq quarts à chacun, soit un gâteau entier et encore un quart.
+  - en: Three cakes are shared among four children. Each cake is cut into four quarters and each child takes one quarter from each cake, three quarters in all.
+    fr: Trois gâteaux sont partagés entre quatre enfants. On coupe chaque gâteau en quatre quarts et chaque enfant prend un quart de chaque gâteau, soit trois quarts en tout.
+  - en: Two strips of paper shared among three children give two thirds of a strip to each.
+    fr: Deux bandes de papier partagées entre trois enfants donnent deux tiers de bande à chacun.
+  - en: Five cakes shared among four children give five quarters to each, which is one whole cake and one quarter more.
+    fr: Cinq gâteaux partagés entre quatre enfants donnent cinq quarts à chacun, soit un gâteau entier et encore un quart.
 notes:
   en:
     - Until now three could not be divided by four, and five divided by four left a remainder. Here every division has an answer, and a fraction stops being only parts of a whole to become the answer to a division. The same three quarters is now three parts of one cake cut in four and one part of three cakes cut in four.

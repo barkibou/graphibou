@@ -26,14 +26,12 @@ description:
     puis les centimètres qui restent. Chaque unité convient à certaines
     longueurs, le mètre pour une pièce et le centimètre pour un crayon.
 examples:
-  en:
-    - A door is about two meters high, which is two hundred centimeters.
-    - A table is one meter and twenty centimeters long. That is one hundred centimeters and twenty more, one hundred and twenty centimeters.
-    - The length of a classroom is measured in meters and the length of a pencil in centimeters.
-  fr:
-    - Une porte mesure environ deux mètres de haut, soit deux cents centimètres.
-    - Une table mesure un mètre et vingt centimètres de long. Cela fait cent centimètres et vingt de plus, soit cent vingt centimètres.
-    - La longueur d'une salle de classe se mesure en mètres et celle d'un crayon en centimètres.
+  - en: A door is about two meters high, which is two hundred centimeters.
+    fr: Une porte mesure environ deux mètres de haut, soit deux cents centimètres.
+  - en: A table is one meter and twenty centimeters long. That is one hundred centimeters and twenty more, one hundred and twenty centimeters.
+    fr: Une table mesure un mètre et vingt centimètres de long. Cela fait cent centimètres et vingt de plus, soit cent vingt centimètres.
+  - en: The length of a classroom is measured in meters and the length of a pencil in centimeters.
+    fr: La longueur d'une salle de classe se mesure en mètres et celle d'un crayon en centimètres.
 notes:
   en:
     - A meter is a group of a hundred centimeters, which is why this node requires grouping-in-hundreds.

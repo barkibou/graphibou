@@ -24,14 +24,12 @@ description:
     souvent deux nombres qui font dix. Les nombres qui restent sont ensuite
     ajoutés au résultat.
 examples:
-  en:
-    - Three plus eight plus seven. Three and seven make ten, and ten and eight make eighteen.
-    - Six plus five plus four. Six and four make ten, and ten and five make fifteen.
-    - Two plus nine plus one plus three. Nine and one make ten, two and three make five, and ten and five make fifteen.
-  fr:
-    - Trois plus huit plus sept. Trois et sept font dix, et dix et huit font dix-huit.
-    - Six plus cinq plus quatre. Six et quatre font dix, et dix et cinq font quinze.
-    - Deux plus neuf plus un plus trois. Neuf et un font dix, deux et trois font cinq, et dix et cinq font quinze.
+  - en: Three plus eight plus seven. Three and seven make ten, and ten and eight make eighteen.
+    fr: Trois plus huit plus sept. Trois et sept font dix, et dix et huit font dix-huit.
+  - en: Six plus five plus four. Six and four make ten, and ten and five make fifteen.
+    fr: Six plus cinq plus quatre. Six et quatre font dix, et dix et cinq font quinze.
+  - en: Two plus nine plus one plus three. Nine and one make ten, two and three make five, and ten and five make fifteen.
+    fr: Deux plus neuf plus un plus trois. Neuf et un font dix, deux et trois font cinq, et dix et cinq font quinze.
 notes:
   en:
     - A strategy, since adding the numbers in the order they come, as in adding-several-numbers, gives the same sum.

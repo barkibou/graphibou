@@ -29,18 +29,16 @@ description:
     eux. Les multiples de la lettre se regroupent avec leurs signes, et le
     résultat peut être négatif.
 examples:
-  en:
-    - For n = 4, −2n is −2 × 4 = −8. For n = −3, it is −2 × (−3) = 6.
-    - −n is not always negative. For n = −3, −n is the opposite of −3, which is 3.
-    - 3n − 5n = −2n, since 3 − 5 = −2. For n = 4, it is 12 − 20 = −8.
-    - −4n − n = −5n, and 2n − 2n = 0.
-    - 3n − 5 is the sum of the terms 3n and −5. Written in the other order it is −5 + 3n, each term keeping its sign.
-  fr:
-    - Pour n = 4, −2n vaut −2 × 4 = −8. Pour n = −3, il vaut −2 × (−3) = 6.
-    - −n n'est pas toujours négatif. Pour n = −3, −n est l'opposé de −3, soit 3.
-    - 3n − 5n = −2n, puisque 3 − 5 = −2. Pour n = 4, cela fait 12 − 20 = −8.
-    - −4n − n = −5n, et 2n − 2n = 0.
-    - 3n − 5 est la somme des termes 3n et −5. Écrit dans l'autre ordre c'est −5 + 3n, chaque terme gardant son signe.
+  - en: For n = 4, −2n is −2 × 4 = −8. For n = −3, it is −2 × (−3) = 6.
+    fr: Pour n = 4, −2n vaut −2 × 4 = −8. Pour n = −3, il vaut −2 × (−3) = 6.
+  - en: −n is not always negative. For n = −3, −n is the opposite of −3, which is 3.
+    fr: −n n'est pas toujours négatif. Pour n = −3, −n est l'opposé de −3, soit 3.
+  - en: 3n − 5n = −2n, since 3 − 5 = −2. For n = 4, it is 12 − 20 = −8.
+    fr: 3n − 5n = −2n, puisque 3 − 5 = −2. Pour n = 4, cela fait 12 − 20 = −8.
+  - en: −4n − n = −5n, and 2n − 2n = 0.
+    fr: −4n − n = −5n, et 2n − 2n = 0.
+  - en: 3n − 5 is the sum of the terms 3n and −5. Written in the other order it is −5 + 3n, each term keeping its sign.
+    fr: 3n − 5 est la somme des termes 3n et −5. Écrit dans l'autre ordre c'est −5 + 3n, chaque terme gardant son signe.
 notes:
   en:
     - The sign − in front of a letter says "the opposite of", not "a negative number". Taking −n to be negative whatever n is, is among the most lasting mistakes of algebra, and the second example is there for it.

@@ -26,18 +26,16 @@ description:
     qu'ils restent égaux, comme les deux plateaux d'une balance dont on
     retire le même poids.
 examples:
-  en:
-    - n + 3 = 10. Taking 3 from both sides leaves n = 10 − 3, so n = 7.
-    - A balance holds a bag and 3 marbles on one pan and 10 marbles on the other. Taking 3 marbles off each pan keeps it level, with the bag against 7 marbles.
-    - n − 5 = 2. Adding 5 to both sides gives n = 2 + 5, so n = 7.
-    - 4n = 20. Dividing both sides by 4 gives n = 20 ÷ 4, so n = 5.
-    - n ÷ 3 = 4. Multiplying both sides by 3 gives n = 3 × 4, so n = 12.
-  fr:
-    - n + 3 = 10. Retirer 3 des deux côtés laisse n = 10 − 3, donc n = 7.
-    - Une balance porte un sac et 3 billes sur un plateau, et 10 billes sur l'autre. Retirer 3 billes de chaque plateau la laisse en équilibre, avec le sac face à 7 billes.
-    - n − 5 = 2. Ajouter 5 des deux côtés donne n = 2 + 5, donc n = 7.
-    - 4n = 20. Diviser les deux côtés par 4 donne n = 20 ÷ 4, donc n = 5.
-    - n ÷ 3 = 4. Multiplier les deux côtés par 3 donne n = 3 × 4, donc n = 12.
+  - en: n + 3 = 10. Taking 3 from both sides leaves n = 10 − 3, so n = 7.
+    fr: n + 3 = 10. Retirer 3 des deux côtés laisse n = 10 − 3, donc n = 7.
+  - en: A balance holds a bag and 3 marbles on one pan and 10 marbles on the other. Taking 3 marbles off each pan keeps it level, with the bag against 7 marbles.
+    fr: Une balance porte un sac et 3 billes sur un plateau, et 10 billes sur l'autre. Retirer 3 billes de chaque plateau la laisse en équilibre, avec le sac face à 7 billes.
+  - en: n − 5 = 2. Adding 5 to both sides gives n = 2 + 5, so n = 7.
+    fr: n − 5 = 2. Ajouter 5 des deux côtés donne n = 2 + 5, donc n = 7.
+  - en: 4n = 20. Dividing both sides by 4 gives n = 20 ÷ 4, so n = 5.
+    fr: 4n = 20. Diviser les deux côtés par 4 donne n = 20 ÷ 4, donc n = 5.
+  - en: n ÷ 3 = 4. Multiplying both sides by 3 gives n = 3 × 4, so n = 12.
+    fr: n ÷ 3 = 4. Multiplier les deux côtés par 3 donne n = 3 × 4, donc n = 12.
 notes:
   en:
     - These are the questions of subtraction-as-missing-addend and division-as-missing-factor, written with a letter. What is new is doing the same thing to both sides, which goes on working when the equation has several steps.

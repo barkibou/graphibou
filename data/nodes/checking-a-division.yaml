@@ -22,14 +22,12 @@ description:
     reste, doit redonner le nombre que l'on a divisé. Le reste doit aussi
     être plus petit que le nombre par lequel on divise.
 examples:
-  en:
-    - Forty-three divided by five is eight, remainder three. Eight times five is forty, and three more make forty-three, so the division is right.
-    - Eleven apples were shared between two children, five each with one left over. Two shares of five are ten apples, and the one left over makes eleven.
-    - Someone finds that seventeen divided by five is two, remainder seven. Two times five is ten, and seven more do make seventeen, but seven is not smaller than five. The division is not finished.
-  fr:
-    - Quarante-trois divisé par cinq font huit, reste trois. Huit fois cinq font quarante, et encore trois font quarante-trois, donc la division est juste.
-    - Onze pommes ont été partagées entre deux enfants, cinq chacun et il en reste une. Deux parts de cinq font dix pommes, et celle qui reste fait onze.
-    - Quelqu'un trouve que dix-sept divisé par cinq font deux, reste sept. Deux fois cinq font dix, et encore sept font bien dix-sept, mais sept n'est pas plus petit que cinq. La division n'est pas terminée.
+  - en: Forty-three divided by five is eight, remainder three. Eight times five is forty, and three more make forty-three, so the division is right.
+    fr: Quarante-trois divisé par cinq font huit, reste trois. Huit fois cinq font quarante, et encore trois font quarante-trois, donc la division est juste.
+  - en: Eleven apples were shared between two children, five each with one left over. Two shares of five are ten apples, and the one left over makes eleven.
+    fr: Onze pommes ont été partagées entre deux enfants, cinq chacun et il en reste une. Deux parts de cinq font dix pommes, et celle qui reste fait onze.
+  - en: Someone finds that seventeen divided by five is two, remainder seven. Two times five is ten, and seven more do make seventeen, but seven is not smaller than five. The division is not finished.
+    fr: Quelqu'un trouve que dix-sept divisé par cinq font deux, reste sept. Deux fois cinq font dix, et encore sept font bien dix-sept, mais sept n'est pas plus petit que cinq. La division n'est pas terminée.
 notes:
   en:
     - Extends division-as-missing-factor to divisions that leave a remainder.

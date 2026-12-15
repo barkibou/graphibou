@@ -27,14 +27,12 @@ description:
     groupement par dix qui forme les dizaines et les centaines va maintenant
     dans l'autre sens, vers des parts plus petites que un.
 examples:
-  en:
-    - A strip is cut into ten equal parts. Three parts are three tenths of the strip, and ten parts make the whole strip again.
-    - Twelve tenths make one whole (ten tenths) and two tenths more.
-    - Twenty-five hundredths are two tenths (twenty hundredths) and five hundredths more.
-  fr:
-    - Une bande est coupée en dix parts égales. Trois parts sont trois dixièmes de la bande, et dix parts redonnent toute la bande.
-    - Douze dixièmes font une unité (dix dixièmes) et deux dixièmes en plus.
-    - Vingt-cinq centièmes font deux dixièmes (vingt centièmes) et cinq centièmes en plus.
+  - en: A strip is cut into ten equal parts. Three parts are three tenths of the strip, and ten parts make the whole strip again.
+    fr: Une bande est coupée en dix parts égales. Trois parts sont trois dixièmes de la bande, et dix parts redonnent toute la bande.
+  - en: Twelve tenths make one whole (ten tenths) and two tenths more.
+    fr: Douze dixièmes font une unité (dix dixièmes) et deux dixièmes en plus.
+  - en: Twenty-five hundredths are two tenths (twenty hundredths) and five hundredths more.
+    fr: Vingt-cinq centièmes font deux dixièmes (vingt centièmes) et cinq centièmes en plus.
 notes:
   en:
     - What changes is the place of the one. Until here it was the smallest unit of the number system, and grouping by ten only went up, ten ones making a ten. Here the one is itself made of ten smaller units, and each of those of ten more. It is grouping-in-tens read downwards, and it is what lets a number between two whole numbers be written with digits. A learner who has not made this change reads 2.35 as two whole numbers side by side, which shows in comparing-decimals.

@@ -25,12 +25,10 @@ description:
     paires par cœur, c'est trouver tout de suite, pour un nombre plus petit
     que dix, celui qui va avec lui pour faire dix.
 examples:
-  en:
-    - Seven fingers are up, so three are down. Seven and three make ten.
-    - Asked what goes with four to make ten, answering six without counting.
-  fr:
-    - Sept doigts sont levés, donc trois sont baissés. Sept et trois font dix.
-    - À la question « qu'est-ce qui va avec quatre pour faire dix ? », répondre six sans compter.
+  - en: Seven fingers are up, so three are down. Seven and three make ten.
+    fr: Sept doigts sont levés, donc trois sont baissés. Sept et trois font dix.
+  - en: Asked what goes with four to make ten, answering six without counting.
+    fr: À la question « qu'est-ce qui va avec quatre pour faire dix ? », répondre six sans compter.
 notes:
   en:
     - Stated as ways of splitting ten, so that it only needs decomposing-small-numbers and not addition.

@@ -25,16 +25,14 @@ description:
     la fin de la table. Elle continue sans fin, chaque multiple valant
     trois de plus que le précédent.
 examples:
-  en:
-    - Twenty-four is a multiple of six, because four times six is twenty-four.
-    - Twenty-five is not a multiple of six. It falls between four times six, twenty-four, and five times six, thirty.
-    - After ten times seven, which is seventy, the multiples of seven go on with seventy-seven and eighty-four.
-    - Twenty-four is a multiple of six and also of four, of eight and of three.
-  fr:
-    - Vingt-quatre est un multiple de six, parce que quatre fois six font vingt-quatre.
-    - Vingt-cinq n'est pas un multiple de six. Il tombe entre quatre fois six, vingt-quatre, et cinq fois six, trente.
-    - Après dix fois sept, soit soixante-dix, les multiples de sept continuent avec soixante-dix-sept et quatre-vingt-quatre.
-    - Vingt-quatre est un multiple de six, et aussi de quatre, de huit et de trois.
+  - en: Twenty-four is a multiple of six, because four times six is twenty-four.
+    fr: Vingt-quatre est un multiple de six, parce que quatre fois six font vingt-quatre.
+  - en: Twenty-five is not a multiple of six. It falls between four times six, twenty-four, and five times six, thirty.
+    fr: Vingt-cinq n'est pas un multiple de six. Il tombe entre quatre fois six, vingt-quatre, et cinq fois six, trente.
+  - en: After ten times seven, which is seventy, the multiples of seven go on with seventy-seven and eighty-four.
+    fr: Après dix fois sept, soit soixante-dix, les multiples de sept continuent avec soixante-dix-sept et quatre-vingt-quatre.
+  - en: Twenty-four is a multiple of six and also of four, of eight and of three.
+    fr: Vingt-quatre est un multiple de six, et aussi de quatre, de huit et de trois.
 notes:
   en:
     - Requires all the times tables, since the examples give their products as known. The multiples of two, five and ten alone could come earlier.

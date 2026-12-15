@@ -17,14 +17,12 @@ description:
     Voir d'un coup d'œil, sans compter, qu'une collection contient un, deux
     ou trois objets, et le dire avec les mots un, deux, trois.
 examples:
-  en:
-    - Seeing two birds on a branch and saying "two birds" straight away.
-    - Showing three fingers when asked for three.
-    - Recognizing the three dots on the face of a die.
-  fr:
-    - Voir deux oiseaux sur une branche et dire tout de suite « deux oiseaux ».
-    - Montrer trois doigts quand on demande trois.
-    - Reconnaître les trois points sur la face d'un dé.
+  - en: Seeing two birds on a branch and saying "two birds" straight away.
+    fr: Voir deux oiseaux sur une branche et dire tout de suite « deux oiseaux ».
+  - en: Showing three fingers when asked for three.
+    fr: Montrer trois doigts quand on demande trois.
+  - en: Recognizing the three dots on the face of a die.
+    fr: Reconnaître les trois points sur la face d'un dé.
 notes:
   en:
     - The words one, two, three are met here as names of quantities, independently of the counting sequence learned in counting-to-ten.

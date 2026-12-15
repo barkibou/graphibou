@@ -34,14 +34,12 @@ description:
     doivent toutes avoir la même taille : couper une bande en quatre morceaux
     inégaux ne fait pas des quarts.
 examples:
-  en:
-    - A strip of paper is folded in two so that both parts have the same length. Each part is one half of the strip.
-    - A strip is cut into four equal parts and three of them are shaded. The shaded part is three quarters of the strip.
-    - A cake is cut into three equal slices. One slice is one third of the cake, and two slices are two thirds.
-  fr:
-    - Une bande de papier est pliée en deux de sorte que les deux parts aient la même longueur. Chaque part est la moitié de la bande, un demi.
-    - Une bande est coupée en quatre parts égales et trois d'entre elles sont coloriées. La partie coloriée représente trois quarts de la bande.
-    - Un gâteau est coupé en trois parts égales. Une part est un tiers du gâteau, et deux parts sont deux tiers.
+  - en: A strip of paper is folded in two so that both parts have the same length. Each part is one half of the strip.
+    fr: Une bande de papier est pliée en deux de sorte que les deux parts aient la même longueur. Chaque part est la moitié de la bande, un demi.
+  - en: A strip is cut into four equal parts and three of them are shaded. The shaded part is three quarters of the strip.
+    fr: Une bande est coupée en quatre parts égales et trois d'entre elles sont coloriées. La partie coloriée représente trois quarts de la bande.
+  - en: A cake is cut into three equal slices. One slice is one third of the cake, and two slices are two thirds.
+    fr: Un gâteau est coupé en trois parts égales. Une part est un tiers du gâteau, et deux parts sont deux tiers.
 notes:
   en:
     - "A number stops counting only whole objects and now names a part of a single object. It takes two counts to say it: how many equal parts make the whole, and how many of those parts are taken."

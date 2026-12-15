@@ -26,12 +26,10 @@ description:
     plus à gauche qui n'est pas 0, et on le fait descendre une colonne à
     la fois.
 examples:
-  en:
-    - To find 5234 − 1876, one ten is traded, so the 3 becomes 2 and the 4 becomes 14, and 14 − 6 = 8. One hundred is traded, so the 2 of the hundreds becomes 1 and the 2 of the tens becomes 12, and 12 − 7 = 5. One thousand is traded, so the 5 becomes 4 and the 1 becomes 11, and 11 − 8 = 3. For the thousands, 4 − 1 = 3. So 5234 − 1876 = 3358.
-    - To find 4003 − 1257, a ten is needed and 4003 has no tens and no hundreds. One thousand is traded, so the 4 becomes 3 and the hundreds become 10. One hundred is traded, so the hundreds become 9 and the tens become 10. One ten is traded, so the tens become 9 and the 3 becomes 13. Then 13 − 7 = 6, 9 − 5 = 4, 9 − 2 = 7 and 3 − 1 = 2. So 4003 − 1257 = 2746.
-  fr:
-    - Pour trouver 5234 − 1876, on échange une dizaine, donc le 3 devient 2 et le 4 devient 14, et 14 − 6 = 8. On échange une centaine, donc le 2 des centaines devient 1 et le 2 des dizaines devient 12, et 12 − 7 = 5. On échange un millier, donc le 5 devient 4 et le 1 devient 11, et 11 − 8 = 3. Pour les milliers, 4 − 1 = 3. Donc 5234 − 1876 = 3358.
-    - Pour trouver 4003 − 1257, il faut une dizaine et 4003 n'a ni dizaines ni centaines. On échange un millier, donc le 4 devient 3 et les centaines deviennent 10. On échange une centaine, donc les centaines deviennent 9 et les dizaines deviennent 10. On échange une dizaine, donc les dizaines deviennent 9 et le 3 devient 13. Puis 13 − 7 = 6, 9 − 5 = 4, 9 − 2 = 7 et 3 − 1 = 2. Donc 4003 − 1257 = 2746.
+  - en: To find 5234 − 1876, one ten is traded, so the 3 becomes 2 and the 4 becomes 14, and 14 − 6 = 8. One hundred is traded, so the 2 of the hundreds becomes 1 and the 2 of the tens becomes 12, and 12 − 7 = 5. One thousand is traded, so the 5 becomes 4 and the 1 becomes 11, and 11 − 8 = 3. For the thousands, 4 − 1 = 3. So 5234 − 1876 = 3358.
+    fr: Pour trouver 5234 − 1876, on échange une dizaine, donc le 3 devient 2 et le 4 devient 14, et 14 − 6 = 8. On échange une centaine, donc le 2 des centaines devient 1 et le 2 des dizaines devient 12, et 12 − 7 = 5. On échange un millier, donc le 5 devient 4 et le 1 devient 11, et 11 − 8 = 3. Pour les milliers, 4 − 1 = 3. Donc 5234 − 1876 = 3358.
+  - en: To find 4003 − 1257, a ten is needed and 4003 has no tens and no hundreds. One thousand is traded, so the 4 becomes 3 and the hundreds become 10. One hundred is traded, so the hundreds become 9 and the tens become 10. One ten is traded, so the tens become 9 and the 3 becomes 13. Then 13 − 7 = 6, 9 − 5 = 4, 9 − 2 = 7 and 3 − 1 = 2. So 4003 − 1257 = 2746.
+    fr: Pour trouver 4003 − 1257, il faut une dizaine et 4003 n'a ni dizaines ni centaines. On échange un millier, donc le 4 devient 3 et les centaines deviennent 10. On échange une centaine, donc les centaines deviennent 9 et les dizaines deviennent 10. On échange une dizaine, donc les dizaines deviennent 9 et le 3 devient 13. Puis 13 − 7 = 6, 9 − 5 = 4, 9 − 2 = 7 et 3 − 1 = 2. Donc 4003 − 1257 = 2746.
 notes:
   en:
     - The last node for this method. The examples keep to four digits, but nothing changes with more.

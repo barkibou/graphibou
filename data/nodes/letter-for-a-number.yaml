@@ -33,16 +33,14 @@ description:
     nombre, le résultat du calcul qu'elle décrit, bien qu'on ne puisse pas
     le calculer tant que la lettre n'a pas reçu de valeur.
 examples:
-  en:
-    - A bag holds marbles, and nobody has counted them. Calling their number n, the bag holds n + 3 marbles once three more are put in.
-    - Each car has four wheels. For n cars the number of wheels is 4 × n, whatever the number of cars.
-    - Léa is two years older than her brother. If her brother is n years old, Léa is n + 2 years old. This stays true every year, as n changes.
-    - A pattern is made of a row of squares with one triangle at each end. With n squares it has n + 2 shapes.
-  fr:
-    - Un sac contient des billes, que personne n'a comptées. En appelant n leur nombre, le sac contient n + 3 billes une fois que l'on en a ajouté trois.
-    - Chaque voiture a quatre roues. Pour n voitures, le nombre de roues est 4 × n, quel que soit le nombre de voitures.
-    - Léa a deux ans de plus que son frère. Si son frère a n ans, Léa a n + 2 ans. Cela reste vrai chaque année, alors que n change.
-    - Un motif est fait d'une rangée de carrés avec un triangle à chaque bout. Avec n carrés, il compte n + 2 formes.
+  - en: A bag holds marbles, and nobody has counted them. Calling their number n, the bag holds n + 3 marbles once three more are put in.
+    fr: Un sac contient des billes, que personne n'a comptées. En appelant n leur nombre, le sac contient n + 3 billes une fois que l'on en a ajouté trois.
+  - en: Each car has four wheels. For n cars the number of wheels is 4 × n, whatever the number of cars.
+    fr: Chaque voiture a quatre roues. Pour n voitures, le nombre de roues est 4 × n, quel que soit le nombre de voitures.
+  - en: Léa is two years older than her brother. If her brother is n years old, Léa is n + 2 years old. This stays true every year, as n changes.
+    fr: Léa a deux ans de plus que son frère. Si son frère a n ans, Léa a n + 2 ans. Cela reste vrai chaque année, alors que n change.
+  - en: A pattern is made of a row of squares with one triangle at each end. With n squares it has n + 2 shapes.
+    fr: Un motif est fait d'une rangée de carrés avec un triangle à chaque bout. Avec n carrés, il compte n + 2 formes.
 notes:
   en:
     - Until here every sign on a line stood for one number that was known, and a calculation ended with a result. A letter stands for a number without saying which one, and n + 3 is a finished answer although nothing has been worked out. A learner who has not made this change asks "but how much is n?", or closes the expression by writing 3n or 4.

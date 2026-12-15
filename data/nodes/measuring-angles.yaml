@@ -29,18 +29,16 @@ description:
     90° est plus ouvert et s'appelle obtus. Deux angles droits côte à côte
     forment une ligne droite, soit 180°.
 examples:
-  en:
-    - A right angle folded exactly in two gives two angles of 45°.
-    - To measure an angle with a protractor, its center is put on the vertex and its zero line along one side. The number is read where the other side crosses the scale.
-    - An angle that looks less open than a right angle and is read as 130° has been read on the wrong scale. It is 50°.
-    - Two angles of 60° are drawn, one with sides of 3 cm and one with sides of 10 cm. They have the same measure.
-    - The corner of a set square and the corner of a door both measure 90°.
-  fr:
-    - Un angle droit plié exactement en deux donne deux angles de 45°.
-    - Pour mesurer un angle avec un rapporteur, on place son centre sur le sommet et sa ligne du zéro le long d'un côté. On lit le nombre là où l'autre côté croise la graduation.
-    - Un angle qui paraît moins ouvert qu'un angle droit et que l'on lit 130° a été lu sur la mauvaise graduation. Il mesure 50°.
-    - On trace deux angles de 60°, l'un avec des côtés de 3 cm et l'autre avec des côtés de 10 cm. Ils ont la même mesure.
-    - Le coin d'une équerre et le coin d'une porte mesurent tous deux 90°.
+  - en: A right angle folded exactly in two gives two angles of 45°.
+    fr: Un angle droit plié exactement en deux donne deux angles de 45°.
+  - en: To measure an angle with a protractor, its center is put on the vertex and its zero line along one side. The number is read where the other side crosses the scale.
+    fr: Pour mesurer un angle avec un rapporteur, on place son centre sur le sommet et sa ligne du zéro le long d'un côté. On lit le nombre là où l'autre côté croise la graduation.
+  - en: An angle that looks less open than a right angle and is read as 130° has been read on the wrong scale. It is 50°.
+    fr: Un angle qui paraît moins ouvert qu'un angle droit et que l'on lit 130° a été lu sur la mauvaise graduation. Il mesure 50°.
+  - en: Two angles of 60° are drawn, one with sides of 3 cm and one with sides of 10 cm. They have the same measure.
+    fr: On trace deux angles de 60°, l'un avec des côtés de 3 cm et l'autre avec des côtés de 10 cm. Ils ont la même mesure.
+  - en: The corner of a set square and the corner of a door both measure 90°.
+    fr: Le coin d'une équerre et le coin d'une porte mesurent tous deux 90°.
 notes:
   en:
     - An angle is a quantity of its own kind. It is neither a length nor an area, and it does not depend on how long its sides are drawn, as right-angles already showed.

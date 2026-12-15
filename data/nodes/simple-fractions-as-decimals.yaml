@@ -31,16 +31,14 @@ description:
     vingt-cinq centièmes, ce qui s'écrit 0,25. Ces quelques égalités se
     rencontrent si souvent qu'elles sont vite connues par cœur.
 examples:
-  en:
-    - 1/2 = 5/10, because 5 × 1 = 5 and 5 × 2 = 10. So 1/2 is written 0.5.
-    - 1/5 = 2/10, because 2 × 1 = 2 and 2 × 5 = 10. So 1/5 is written 0.2, and 3/5, which is 6/10, is written 0.6.
-    - Four times 25 is 100 (25, 50, 75, 100), so 1/4 = 25/100, which is written 0.25.
-    - Three quarters is three times 25 hundredths, which is 75 hundredths, so 3/4 is written 0.75.
-  fr:
-    - 1/2 = 5/10, parce que 5 × 1 = 5 et 5 × 2 = 10. Donc 1/2 s'écrit 0,5.
-    - 1/5 = 2/10, parce que 2 × 1 = 2 et 2 × 5 = 10. Donc 1/5 s'écrit 0,2, et 3/5, soit 6/10, s'écrit 0,6.
-    - Quatre fois 25 font 100 (25, 50, 75, 100), donc 1/4 = 25/100, ce qui s'écrit 0,25.
-    - Trois quarts, c'est trois fois 25 centièmes, soit 75 centièmes, donc 3/4 s'écrit 0,75.
+  - en: 1/2 = 5/10, because 5 × 1 = 5 and 5 × 2 = 10. So 1/2 is written 0.5.
+    fr: 1/2 = 5/10, parce que 5 × 1 = 5 et 5 × 2 = 10. Donc 1/2 s'écrit 0,5.
+  - en: 1/5 = 2/10, because 2 × 1 = 2 and 2 × 5 = 10. So 1/5 is written 0.2, and 3/5, which is 6/10, is written 0.6.
+    fr: 1/5 = 2/10, parce que 2 × 1 = 2 et 2 × 5 = 10. Donc 1/5 s'écrit 0,2, et 3/5, soit 6/10, s'écrit 0,6.
+  - en: Four times 25 is 100 (25, 50, 75, 100), so 1/4 = 25/100, which is written 0.25.
+    fr: Quatre fois 25 font 100 (25, 50, 75, 100), donc 1/4 = 25/100, ce qui s'écrit 0,25.
+  - en: Three quarters is three times 25 hundredths, which is 75 hundredths, so 3/4 is written 0.75.
+    fr: Trois quarts, c'est trois fois 25 centièmes, soit 75 centièmes, donc 3/4 s'écrit 0,75.
 notes:
   en:
     - The multiples of 25 are not in the times tables, so the third example counts them out.

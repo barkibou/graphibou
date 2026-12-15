@@ -26,14 +26,12 @@ description:
     quart ». On dit que l'on a décomposé la fraction en un entier et une
     fraction plus petite que un.
 examples:
-  en:
-    - 5/4 is four quarters and one quarter more, so 5/4 = 1 1/4.
-    - 7/3 is two wholes (six thirds) and one third more, so 7/3 = 2 1/3.
-    - 3/2 = 1 1/2, read "one and a half".
-  fr:
-    - 5/4, c'est quatre quarts et encore un quart, donc 5/4 = 1 + 1/4.
-    - 7/3, c'est deux unités (six tiers) et encore un tiers, donc 7/3 = 2 + 1/3.
-    - 3/2 = 1 + 1/2, soit un et demi.
+  - en: 5/4 is four quarters and one quarter more, so 5/4 = 1 1/4.
+    fr: 5/4, c'est quatre quarts et encore un quart, donc 5/4 = 1 + 1/4.
+  - en: 7/3 is two wholes (six thirds) and one third more, so 7/3 = 2 1/3.
+    fr: 7/3, c'est deux unités (six tiers) et encore un tiers, donc 7/3 = 2 + 1/3.
+  - en: 3/2 = 1 1/2, read "one and a half".
+    fr: 3/2 = 1 + 1/2, soit un et demi.
 notes:
   en:
     - The two languages write this differently. English-speaking schools write the whole number and the fraction side by side, 1 1/4, and use this form a great deal. French schools keep the sign +, 1 + 1/4, and use it mostly to place a fraction between two whole numbers.

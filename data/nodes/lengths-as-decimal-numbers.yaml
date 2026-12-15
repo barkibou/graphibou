@@ -28,16 +28,14 @@ description:
     centimètre, donc une longueur en centimètres et millimètres est un
     nombre décimal de centimètres.
 examples:
-  en:
-    - 3 m 25 cm is 3 meters and 25 hundredths of a meter, so it is written 3.25 m.
-    - 1 m 5 cm is 1 meter and 5 hundredths of a meter, so it is written 1.05 m, and not 1.5 m, which is 1 m 50 cm.
-    - 3 cm 4 mm is 3 centimeters and 4 tenths of a centimeter, so it is written 3.4 cm.
-    - 0.5 m is 5 tenths of a meter, which is 50 cm.
-  fr:
-    - 3 m 25 cm, ce sont 3 mètres et 25 centièmes de mètre, donc on écrit 3,25 m.
-    - 1 m 5 cm, c'est 1 mètre et 5 centièmes de mètre, donc on écrit 1,05 m, et non 1,5 m, qui fait 1 m 50 cm.
-    - 3 cm 4 mm, ce sont 3 centimètres et 4 dixièmes de centimètre, donc on écrit 3,4 cm.
-    - 0,5 m, ce sont 5 dixièmes de mètre, soit 50 cm.
+  - en: 3 m 25 cm is 3 meters and 25 hundredths of a meter, so it is written 3.25 m.
+    fr: 3 m 25 cm, ce sont 3 mètres et 25 centièmes de mètre, donc on écrit 3,25 m.
+  - en: 1 m 5 cm is 1 meter and 5 hundredths of a meter, so it is written 1.05 m, and not 1.5 m, which is 1 m 50 cm.
+    fr: 1 m 5 cm, c'est 1 mètre et 5 centièmes de mètre, donc on écrit 1,05 m, et non 1,5 m, qui fait 1 m 50 cm.
+  - en: 3 cm 4 mm is 3 centimeters and 4 tenths of a centimeter, so it is written 3.4 cm.
+    fr: 3 cm 4 mm, ce sont 3 centimètres et 4 dixièmes de centimètre, donc on écrit 3,4 cm.
+  - en: 0.5 m is 5 tenths of a meter, which is 50 cm.
+    fr: 0,5 m, ce sont 5 dixièmes de mètre, soit 50 cm.
 notes:
   en:
     - This is the first use of decimal numbers outside pure numbers, and for many learners the one that gives them meaning.

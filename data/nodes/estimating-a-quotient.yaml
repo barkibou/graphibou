@@ -22,14 +22,12 @@ description:
     quotient exact en est proche. Un résultat éloigné de l'estimation révèle
     une erreur.
 examples:
-  en:
-    - Eighty-six divided by twenty-one is about eighty-six divided by twenty. Four twenties are eighty, and what is left is less than twenty, so the quotient is about four.
-    - Ninety-two divided by twenty-nine is about ninety-two divided by thirty. Three thirties are ninety, so the quotient is about three.
-    - Someone divides ninety-two by twenty-nine and finds thirty. The estimate was about three, so there is a mistake.
-  fr:
-    - Quatre-vingt-six divisé par vingt et un font à peu près quatre-vingt-six divisé par vingt. Quatre fois vingt font quatre-vingts, et ce qui reste est plus petit que vingt, donc le quotient est à peu près quatre.
-    - Quatre-vingt-douze divisé par vingt-neuf font à peu près quatre-vingt-douze divisé par trente. Trois fois trente font quatre-vingt-dix, donc le quotient est à peu près trois.
-    - Quelqu'un divise quatre-vingt-douze par vingt-neuf et trouve trente. L'estimation donnait à peu près trois, donc il y a une erreur.
+  - en: Eighty-six divided by twenty-one is about eighty-six divided by twenty. Four twenties are eighty, and what is left is less than twenty, so the quotient is about four.
+    fr: Quatre-vingt-six divisé par vingt et un font à peu près quatre-vingt-six divisé par vingt. Quatre fois vingt font quatre-vingts, et ce qui reste est plus petit que vingt, donc le quotient est à peu près quatre.
+  - en: Ninety-two divided by twenty-nine is about ninety-two divided by thirty. Three thirties are ninety, so the quotient is about three.
+    fr: Quatre-vingt-douze divisé par vingt-neuf font à peu près quatre-vingt-douze divisé par trente. Trois fois trente font quatre-vingt-dix, donc le quotient est à peu près trois.
+  - en: Someone divides ninety-two by twenty-nine and finds thirty. The estimate was about three, so there is a mistake.
+    fr: Quelqu'un divise quatre-vingt-douze par vingt-neuf et trouve trente. L'estimation donnait à peu près trois, donc il y a une erreur.
 notes:
   en:
     - Only the number divided by is rounded, unlike in the three other estimates. This is how each digit of the quotient is found in column-division-by-a-two-digit-number.

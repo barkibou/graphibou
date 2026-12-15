@@ -24,16 +24,14 @@ description:
     d'abord à sa partie entière, puis en avançant de ses dixièmes, puis de
     ses centièmes.
 examples:
-  en:
-    - With the length from 0 to 1 cut into ten equal parts, 0.3 is the third new mark.
-    - 1.7 is seven tenths past 1, between 1 and 2 and nearer to 2.
-    - 2.35 lies between 2.3 and 2.4, midway between them.
-    - 0.5 is midway between 0 and 1, on the same mark as one half.
-  fr:
-    - Avec la longueur de 0 à 1 partagée en dix parts égales, 0,3 est le troisième nouveau repère.
-    - 1,7 se trouve sept dixièmes après 1, entre 1 et 2 et plus près de 2.
-    - 2,35 se trouve entre 2,3 et 2,4, au milieu des deux.
-    - 0,5 est au milieu entre 0 et 1, sur le même repère qu'un demi.
+  - en: With the length from 0 to 1 cut into ten equal parts, 0.3 is the third new mark.
+    fr: Avec la longueur de 0 à 1 partagée en dix parts égales, 0,3 est le troisième nouveau repère.
+  - en: 1.7 is seven tenths past 1, between 1 and 2 and nearer to 2.
+    fr: 1,7 se trouve sept dixièmes après 1, entre 1 et 2 et plus près de 2.
+  - en: 2.35 lies between 2.3 and 2.4, midway between them.
+    fr: 2,35 se trouve entre 2,3 et 2,4, au milieu des deux.
+  - en: 0.5 is midway between 0 and 1, on the same mark as one half.
+    fr: 0,5 est au milieu entre 0 et 1, sur le même repère qu'un demi.
 notes:
   en:
     - Between 2.3 and 2.4, which look like neighbors, there are still nine numbers with hundredths. Unlike a whole number, a decimal number has no next number.

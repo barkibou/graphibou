@@ -22,14 +22,12 @@ description:
     s'écrire et se lire dans les deux sens, et il peut y avoir une addition
     des deux côtés.
 examples:
-  en:
-    - The equalities 5 + 3 = 8 and 8 = 5 + 3 say the same thing, that five plus three and eight are the same number.
-    - The equality 5 + 3 = 6 + 2 is true, because both sides are eight.
-    - In 3 + 4 = □ + 2, the missing number is 5, because 3 + 4 is seven and 5 + 2 is seven too. It is not 7.
-  fr:
-    - Les égalités 5 + 3 = 8 et 8 = 5 + 3 disent la même chose, que cinq plus trois et huit sont le même nombre.
-    - L'égalité 5 + 3 = 6 + 2 est vraie, parce que les deux côtés valent huit.
-    - Dans 3 + 4 = □ + 2, le nombre qui manque est 5, parce que 3 + 4 vaut sept et que 5 + 2 vaut sept aussi. Ce n'est pas 7.
+  - en: The equalities 5 + 3 = 8 and 8 = 5 + 3 say the same thing, that five plus three and eight are the same number.
+    fr: Les égalités 5 + 3 = 8 et 8 = 5 + 3 disent la même chose, que cinq plus trois et huit sont le même nombre.
+  - en: The equality 5 + 3 = 6 + 2 is true, because both sides are eight.
+    fr: L'égalité 5 + 3 = 6 + 2 est vraie, parce que les deux côtés valent huit.
+  - en: In 3 + 4 = □ + 2, the missing number is 5, because 3 + 4 is seven and 5 + 2 is seven too. It is not 7.
+    fr: Dans 3 + 4 = □ + 2, le nombre qui manque est 5, parce que 3 + 4 vaut sept et que 5 + 2 vaut sept aussi. Ce n'est pas 7.
 notes:
   en:
     - The sign = stops being a signal to compute and becomes a relation between two sides. A learner who still reads it as "the answer comes next" rejects 8 = 5 + 3 and answers 7 in the last example.

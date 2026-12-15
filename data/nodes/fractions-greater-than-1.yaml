@@ -26,14 +26,12 @@ description:
     fraction peut être plus grande que un. Cinq quarts, c'est une unité et
     encore un quart, et sept tiers, ce sont deux unités et encore un tiers.
 examples:
-  en:
-    - Four quarters of a strip make one whole strip.
-    - Five quarters of a cake are one whole cake and one quarter of a second cake.
-    - Seven thirds make two wholes (six thirds) and one third left over.
-  fr:
-    - Quatre quarts d'une bande font une bande entière.
-    - Cinq quarts de gâteau représentent un gâteau entier et un quart d'un second gâteau.
-    - Sept tiers font deux unités (six tiers) et un tiers en plus.
+  - en: Four quarters of a strip make one whole strip.
+    fr: Quatre quarts d'une bande font une bande entière.
+  - en: Five quarters of a cake are one whole cake and one quarter of a second cake.
+    fr: Cinq quarts de gâteau représentent un gâteau entier et un quart d'un second gâteau.
+  - en: Seven thirds make two wholes (six thirds) and one third left over.
+    fr: Sept tiers font deux unités (six tiers) et un tiers en plus.
 notes:
   en:
     - A fraction stops being only a piece broken off one object and becomes a number that can be equal to or larger than one. A learner who still thinks of a fraction only as part of a single cake rejects five quarters as impossible.

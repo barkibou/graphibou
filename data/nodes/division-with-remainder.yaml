@@ -25,14 +25,12 @@ description:
     par lequel on divise, sinon on pourrait faire un tour de distribution
     de plus, ou un paquet de plus.
 examples:
-  en:
-    - Fourteen apples are shared among three children. Each gets four and two apples are left over, so fourteen divided by three is four, remainder two.
-    - Eleven eggs are put into boxes of four. Two boxes are filled and three eggs are left over, so eleven divided by four is two, remainder three.
-    - Sharing fourteen apples among three children by giving three to each leaves five. That is enough for another round, so the sharing is not finished.
-  fr:
-    - Quatorze pommes sont partagées entre trois enfants. Chacun en reçoit quatre et il reste deux pommes, donc quatorze divisé par trois font quatre, reste deux.
-    - Onze œufs sont rangés par boîtes de quatre. Deux boîtes sont remplies et il reste trois œufs, donc onze divisé par quatre font deux, reste trois.
-    - Partager quatorze pommes entre trois enfants en en donnant trois à chacun en laisse cinq. C'est assez pour un tour de plus, donc le partage n'est pas terminé.
+  - en: Fourteen apples are shared among three children. Each gets four and two apples are left over, so fourteen divided by three is four, remainder two.
+    fr: Quatorze pommes sont partagées entre trois enfants. Chacun en reçoit quatre et il reste deux pommes, donc quatorze divisé par trois font quatre, reste deux.
+  - en: Eleven eggs are put into boxes of four. Two boxes are filled and three eggs are left over, so eleven divided by four is two, remainder three.
+    fr: Onze œufs sont rangés par boîtes de quatre. Deux boîtes sont remplies et il reste trois œufs, donc onze divisé par quatre font deux, reste trois.
+  - en: Sharing fourteen apples among three children by giving three to each leaves five. That is enough for another round, so the sharing is not finished.
+    fr: Partager quatorze pommes entre trois enfants en en donnant trois à chacun en laisse cinq. C'est assez pour un tour de plus, donc le partage n'est pas terminé.
 notes:
   en:
     - Kept apart from division so that the main node holds one idea, a single number answering both questions. Here the answer is two numbers.

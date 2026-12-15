@@ -19,12 +19,10 @@ description:
     plus grande. On prend les objets un à un en comptant, et on s'arrête au
     nombre demandé, même s'il reste des objets disponibles.
 examples:
-  en:
-    - Asked for five blocks from the box, taking blocks one at a time while saying "one, two, three, four, five", then stopping and handing over the five blocks.
-    - Four bowls are on the table. Counting the bowls, then fetching four spoons from the drawer in a single trip.
-  fr:
-    - Quand on demande cinq cubes de la boîte, prendre les cubes un à un en disant « un, deux, trois, quatre, cinq », puis s'arrêter et donner les cinq cubes.
-    - Quatre bols sont sur la table. Compter les bols, puis aller chercher quatre cuillères dans le tiroir en un seul voyage.
+  - en: Asked for five blocks from the box, taking blocks one at a time while saying "one, two, three, four, five", then stopping and handing over the five blocks.
+    fr: Quand on demande cinq cubes de la boîte, prendre les cubes un à un en disant « un, deux, trois, quatre, cinq », puis s'arrêter et donner les cinq cubes.
+  - en: Four bowls are on the table. Counting the bowls, then fetching four spoons from the drawer in a single trip.
+    fr: Quatre bols sont sur la table. Compter les bols, puis aller chercher quatre cuillères dans le tiroir en un seul voyage.
 notes:
   en:
     - Separate from counting-objects because the two are acquired at different times. A child who counts a given collection correctly often keeps taking objects past the number asked for.

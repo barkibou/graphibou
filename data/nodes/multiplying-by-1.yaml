@@ -18,14 +18,12 @@ description:
     quel autre nombre. Un groupe de cinq, ce sont cinq objets, et cinq
     groupes de un aussi, donc multiplier un nombre par un ne le change pas.
 examples:
-  en:
-    - A single plate holds five apples, so one times five is five.
-    - Five plates each hold one apple, so five times one is five.
-    - One plate holds one apple, so one times one is one.
-  fr:
-    - Une seule assiette contient cinq pommes, donc une fois cinq font cinq.
-    - Cinq assiettes contiennent chacune une pomme, donc cinq fois un font cinq.
-    - Une assiette contient une pomme, donc une fois un font un.
+  - en: A single plate holds five apples, so one times five is five.
+    fr: Une seule assiette contient cinq pommes, donc une fois cinq font cinq.
+  - en: Five plates each hold one apple, so five times one is five.
+    fr: Cinq assiettes contiennent chacune une pomme, donc cinq fois un font cinq.
+  - en: One plate holds one apple, so one times one is one.
+    fr: Une assiette contient une pomme, donc une fois un font un.
 notes:
   en:
     - Kept out of multiplication because a single group is hard to see as "several equal groups", so this case comes after the meaning is settled.

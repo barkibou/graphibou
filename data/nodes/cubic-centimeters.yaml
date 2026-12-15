@@ -24,16 +24,14 @@ description:
     centimètre cube, noté 1 cm³. Un volume de 8 cm³ est celui d'un solide
     fait de huit de ces cubes.
 examples:
-  en:
-    - A small die with an edge of 1 cm has a volume of 1 cm³.
-    - A tower of five cubes with an edge of 1 cm has a volume of 5 cm³.
-    - A sugar lump is about 4 cm³.
-    - Each face of the unit cube is a square of 1 cm², and each of its edges measures 1 cm. The same cube shows the three units, of length, of area and of volume.
-  fr:
-    - Un petit dé de 1 cm d'arête a un volume de 1 cm³.
-    - Une tour de cinq cubes de 1 cm d'arête a un volume de 5 cm³.
-    - Un morceau de sucre fait environ 4 cm³.
-    - Chaque face du cube unité est un carré de 1 cm², et chacune de ses arêtes mesure 1 cm. Le même cube montre les trois unités, de longueur, d'aire et de volume.
+  - en: A small die with an edge of 1 cm has a volume of 1 cm³.
+    fr: Un petit dé de 1 cm d'arête a un volume de 1 cm³.
+  - en: A tower of five cubes with an edge of 1 cm has a volume of 5 cm³.
+    fr: Une tour de cinq cubes de 1 cm d'arête a un volume de 5 cm³.
+  - en: A sugar lump is about 4 cm³.
+    fr: Un morceau de sucre fait environ 4 cm³.
+  - en: Each face of the unit cube is a square of 1 cm², and each of its edges measures 1 cm. The same cube shows the three units, of length, of area and of volume.
+    fr: Chaque face du cube unité est un carré de 1 cm², et chacune de ses arêtes mesure 1 cm. Le même cube montre les trois unités, de longueur, d'aire et de volume.
 notes:
   en:
     - Marked as notation, like square-centimeters. The idea is in measuring-volume-with-a-unit, and what is new is the agreed unit, its name and its writing.

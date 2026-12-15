@@ -22,16 +22,14 @@ description:
     Pythagore s'écrit a² + b² = c². La formule donne c sous la forme
     √(a² + b²), et a sous la forme √(c² − b²).
 examples:
-  en:
-    - For a = 3 cm and b = 4 cm, c² = 3² + 4² = 25, so c = √25 = 5 cm.
-    - For c = 13 cm and b = 5 cm, a² + 25 = 169. Then a² = 144, so a = √144 = 12 cm.
-    - For a = 1 cm and b = 2 cm, c = √(1² + 2²), which is √5 cm.
-    - c is not a + b. For a = 3 and b = 4, a + b is 7 and c is 5.
-  fr:
-    - Pour a = 3 cm et b = 4 cm, c² = 3² + 4² = 25, donc c = √25 = 5 cm.
-    - Pour c = 13 cm et b = 5 cm, a² + 25 = 169. Alors a² = 144, donc a = √144 = 12 cm.
-    - Pour a = 1 cm et b = 2 cm, c = √(1² + 2²), soit √5 cm.
-    - c n'est pas a + b. Pour a = 3 et b = 4, a + b vaut 7 et c vaut 5.
+  - en: For a = 3 cm and b = 4 cm, c² = 3² + 4² = 25, so c = √25 = 5 cm.
+    fr: Pour a = 3 cm et b = 4 cm, c² = 3² + 4² = 25, donc c = √25 = 5 cm.
+  - en: For c = 13 cm and b = 5 cm, a² + 25 = 169. Then a² = 144, so a = √144 = 12 cm.
+    fr: Pour c = 13 cm et b = 5 cm, a² + 25 = 169. Alors a² = 144, donc a = √144 = 12 cm.
+  - en: For a = 1 cm and b = 2 cm, c = √(1² + 2²), which is √5 cm.
+    fr: Pour a = 1 cm et b = 2 cm, c = √(1² + 2²), soit √5 cm.
+  - en: c is not a + b. For a = 3 and b = 4, a + b is 7 and c is 5.
+    fr: c n'est pas a + b. Pour a = 3 et b = 4, a + b vaut 7 et c vaut 5.
 notes:
   en:
     - The letters are fixed by their places, c always being the hypotenuse. In a triangle whose sides have other names, the formula has to be rewritten with those names, and learners who know it only as a² + b² = c² put the hypotenuse in the wrong place.

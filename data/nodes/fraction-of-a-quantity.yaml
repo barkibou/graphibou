@@ -24,14 +24,12 @@ description:
     autant de fois que le dit la fraction. Les trois quarts de douze, c'est
     trois fois le quart de douze.
 examples:
-  en:
-    - A quarter of twelve apples is three apples. Three quarters are three shares of three, and three plus three plus three is nine. So three quarters of twelve is nine.
-    - A third of twelve is four, so two thirds of twelve is two times four, which is four plus four, eight.
-    - A fifth of ten is two, so three fifths of ten is three times two, which is two plus two plus two, six.
-  fr:
-    - Le quart de douze pommes est trois pommes. Trois quarts font trois parts de trois, et trois plus trois plus trois font neuf. Donc les trois quarts de douze sont neuf.
-    - Le tiers de douze est quatre, donc les deux tiers de douze font deux fois quatre, soit quatre plus quatre, huit.
-    - Le cinquième de dix est deux, donc les trois cinquièmes de dix font trois fois deux, soit deux plus deux plus deux, six.
+  - en: A quarter of twelve apples is three apples. Three quarters are three shares of three, and three plus three plus three is nine. So three quarters of twelve is nine.
+    fr: Le quart de douze pommes est trois pommes. Trois quarts font trois parts de trois, et trois plus trois plus trois font neuf. Donc les trois quarts de douze sont neuf.
+  - en: A third of twelve is four, so two thirds of twelve is two times four, which is four plus four, eight.
+    fr: Le tiers de douze est quatre, donc les deux tiers de douze font deux fois quatre, soit quatre plus quatre, huit.
+  - en: A fifth of ten is two, so three fifths of ten is three times two, which is two plus two plus two, six.
+    fr: Le cinquième de dix est deux, donc les trois cinquièmes de dix font trois fois deux, soit deux plus deux plus deux, six.
 notes:
   en:
     - Separate from unit-fraction-of-a-quantity, which needs division only. This node adds a multiplication.

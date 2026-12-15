@@ -27,16 +27,14 @@ description:
     que l'indique le second. Le produit est donc encore une puissance de ce
     nombre, et son exposant est la somme des deux exposants.
 examples:
-  en:
-    - 2³ × 2⁴ is 2 × 2 × 2 times 2 × 2 × 2 × 2. The 2 is written 3 times and then 4 times, which is 7 times in all, so 2³ × 2⁴ = 2⁷.
-    - 2² is 4 and 2³ is 8, and 4 × 8 = 32. That is 2 × 2 × 2 × 2 × 2, so 2² × 2³ = 2⁵.
-    - 3² × 3² is 3 × 3 times 3 × 3, so it is 3⁴. Indeed 9 × 9 = 81, and 3⁴ is 81.
-    - 5⁴ × 5² = 5⁶, and none of the three powers has to be worked out to know it.
-  fr:
-    - 2³ × 2⁴, c'est 2 × 2 × 2 multiplié par 2 × 2 × 2 × 2. Le 2 est écrit 3 fois puis 4 fois, soit 7 fois en tout, donc 2³ × 2⁴ = 2⁷.
-    - 2² vaut 4 et 2³ vaut 8, et 4 × 8 = 32. C'est 2 × 2 × 2 × 2 × 2, donc 2² × 2³ = 2⁵.
-    - 3² × 3², c'est 3 × 3 multiplié par 3 × 3, donc 3⁴. En effet 9 × 9 = 81, et 3⁴ vaut 81.
-    - 5⁴ × 5² = 5⁶, et il n'est pas nécessaire de calculer les trois puissances pour le savoir.
+  - en: 2³ × 2⁴ is 2 × 2 × 2 times 2 × 2 × 2 × 2. The 2 is written 3 times and then 4 times, which is 7 times in all, so 2³ × 2⁴ = 2⁷.
+    fr: 2³ × 2⁴, c'est 2 × 2 × 2 multiplié par 2 × 2 × 2 × 2. Le 2 est écrit 3 fois puis 4 fois, soit 7 fois en tout, donc 2³ × 2⁴ = 2⁷.
+  - en: 2² is 4 and 2³ is 8, and 4 × 8 = 32. That is 2 × 2 × 2 × 2 × 2, so 2² × 2³ = 2⁵.
+    fr: 2² vaut 4 et 2³ vaut 8, et 4 × 8 = 32. C'est 2 × 2 × 2 × 2 × 2, donc 2² × 2³ = 2⁵.
+  - en: 3² × 3² is 3 × 3 times 3 × 3, so it is 3⁴. Indeed 9 × 9 = 81, and 3⁴ is 81.
+    fr: 3² × 3², c'est 3 × 3 multiplié par 3 × 3, donc 3⁴. En effet 9 × 9 = 81, et 3⁴ vaut 81.
+  - en: 5⁴ × 5² = 5⁶, and none of the three powers has to be worked out to know it.
+    fr: 5⁴ × 5² = 5⁶, et il n'est pas nécessaire de calculer les trois puissances pour le savoir.
 notes:
   en:
     - The common mistake is to multiply the exponents and to write 2¹² for 2³ × 2⁴. Multiplying the exponents is what power-of-a-power does. Another mistake is to multiply the two numbers as well, and to write 4⁷.

@@ -24,16 +24,14 @@ description:
     centimètre carré, noté 1 cm². Une aire de 8 cm² est celle d'une figure
     recouverte par huit de ces carrés.
 examples:
-  en:
-    - A square with a side of 1 cm is drawn with the ruler and the set square. Its area is 1 cm².
-    - A shape drawn along the lines of paper ruled in squares of 1 cm covers six squares. Its area is 6 cm².
-    - A fingernail covers about 1 cm².
-    - A long strip made of five squares of 1 cm in a row and an L made of five such squares both have an area of 5 cm².
-  fr:
-    - On trace à la règle et à l'équerre un carré de 1 cm de côté. Son aire est 1 cm².
-    - Une figure tracée en suivant les lignes d'un papier quadrillé en carrés de 1 cm couvre six carrés. Son aire est 6 cm².
-    - Un ongle couvre environ 1 cm².
-    - Une longue bande faite de cinq carrés de 1 cm alignés et un L fait de cinq de ces carrés ont tous deux une aire de 5 cm².
+  - en: A square with a side of 1 cm is drawn with the ruler and the set square. Its area is 1 cm².
+    fr: On trace à la règle et à l'équerre un carré de 1 cm de côté. Son aire est 1 cm².
+  - en: A shape drawn along the lines of paper ruled in squares of 1 cm covers six squares. Its area is 6 cm².
+    fr: Une figure tracée en suivant les lignes d'un papier quadrillé en carrés de 1 cm couvre six carrés. Son aire est 6 cm².
+  - en: A fingernail covers about 1 cm².
+    fr: Un ongle couvre environ 1 cm².
+  - en: A long strip made of five squares of 1 cm in a row and an L made of five such squares both have an area of 5 cm².
+    fr: Une longue bande faite de cinq carrés de 1 cm alignés et un L fait de cinq de ces carrés ont tous deux une aire de 5 cm².
 notes:
   en:
     - Marked as notation because the idea is already in measuring-area-with-a-unit. What is new is the agreed unit, its name and its writing.

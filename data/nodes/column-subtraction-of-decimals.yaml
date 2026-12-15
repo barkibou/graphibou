@@ -27,14 +27,12 @@ description:
     colonnes en partant de la droite, et on écrit une virgule dans la
     différence, sous les autres virgules.
 examples:
-  en:
-    - To find 7.8 − 2.3, write 2.3 under 7.8, point under point. For the tenths, 8 − 3 = 5. For the ones, 7 − 2 = 5. So 7.8 − 2.3 = 5.5.
-    - To find 4.75 − 2.3, write 2.3 as 2.30 under 4.75. For the hundredths, 5 − 0 = 5. For the tenths, 7 − 3 = 4. For the ones, 4 − 2 = 2. So 4.75 − 2.3 = 2.45.
-    - To find 0.96 − 0.4, write 0.4 as 0.40. For the hundredths, 6 − 0 = 6. For the tenths, 9 − 4 = 5. For the ones, 0 − 0 = 0. So 0.96 − 0.4 = 0.56.
-  fr:
-    - Pour trouver 7,8 − 2,3, écrire 2,3 sous 7,8, virgule sous virgule. Pour les dixièmes, 8 − 3 = 5. Pour les unités, 7 − 2 = 5. Donc 7,8 − 2,3 = 5,5.
-    - Pour trouver 4,75 − 2,3, écrire 2,3 sous la forme 2,30 sous 4,75. Pour les centièmes, 5 − 0 = 5. Pour les dixièmes, 7 − 3 = 4. Pour les unités, 4 − 2 = 2. Donc 4,75 − 2,3 = 2,45.
-    - Pour trouver 0,96 − 0,4, écrire 0,4 sous la forme 0,40. Pour les centièmes, 6 − 0 = 6. Pour les dixièmes, 9 − 4 = 5. Pour les unités, 0 − 0 = 0. Donc 0,96 − 0,4 = 0,56.
+  - en: To find 7.8 − 2.3, write 2.3 under 7.8, point under point. For the tenths, 8 − 3 = 5. For the ones, 7 − 2 = 5. So 7.8 − 2.3 = 5.5.
+    fr: Pour trouver 7,8 − 2,3, écrire 2,3 sous 7,8, virgule sous virgule. Pour les dixièmes, 8 − 3 = 5. Pour les unités, 7 − 2 = 5. Donc 7,8 − 2,3 = 5,5.
+  - en: To find 4.75 − 2.3, write 2.3 as 2.30 under 4.75. For the hundredths, 5 − 0 = 5. For the tenths, 7 − 3 = 4. For the ones, 4 − 2 = 2. So 4.75 − 2.3 = 2.45.
+    fr: Pour trouver 4,75 − 2,3, écrire 2,3 sous la forme 2,30 sous 4,75. Pour les centièmes, 5 − 0 = 5. Pour les dixièmes, 7 − 3 = 4. Pour les unités, 4 − 2 = 2. Donc 4,75 − 2,3 = 2,45.
+  - en: To find 0.96 − 0.4, write 0.4 as 0.40. For the hundredths, 6 − 0 = 6. For the tenths, 9 − 4 = 5. For the ones, 0 − 0 = 0. So 0.96 − 0.4 = 0.56.
+    fr: Pour trouver 0,96 − 0,4, écrire 0,4 sous la forme 0,40. Pour les centièmes, 6 − 0 = 6. Pour les dixièmes, 9 − 4 = 5. Pour les unités, 0 − 0 = 0. Donc 0,96 − 0,4 = 0,56.
 notes:
   en:
     - When a digit of the top number is too small, as in 5 − 2.35 written 5.00 − 2.35, the subtraction goes on with the method used for whole numbers, trading or equal additions. No example shows that case, because it would make this node require one of the two methods, and what is new here is only the lining up and the zeros.

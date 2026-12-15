@@ -28,18 +28,16 @@ description:
     7² = 49. Quand on prend la racine de tout un calcul, le calcul est
     mis entre parenthèses et effectué d'abord.
 examples:
-  en:
-    - √25 = 5 and √36 = 6.
-    - √64 = 8, since 8² = 64.
-    - √(9 + 16) is √25, which is 5. It is not √9 + √16, which is 3 + 4 = 7.
-    - 2 × √9 is 2 × 3 = 6.
-    - √(5²) is √25 = 5. Squaring and then taking the root gives the number back.
-  fr:
-    - √25 = 5 et √36 = 6.
-    - √64 = 8, puisque 8² = 64.
-    - √(9 + 16) vaut √25, soit 5. Ce n'est pas √9 + √16, qui vaut 3 + 4 = 7.
-    - 2 × √9 vaut 2 × 3 = 6.
-    - √(5²) vaut √25 = 5. Élever au carré puis prendre la racine redonne le nombre.
+  - en: √25 = 5 and √36 = 6.
+    fr: √25 = 5 et √36 = 6.
+  - en: √64 = 8, since 8² = 64.
+    fr: √64 = 8, puisque 8² = 64.
+  - en: √(9 + 16) is √25, which is 5. It is not √9 + √16, which is 3 + 4 = 7.
+    fr: √(9 + 16) vaut √25, soit 5. Ce n'est pas √9 + √16, qui vaut 3 + 4 = 7.
+  - en: 2 × √9 is 2 × 3 = 6.
+    fr: 2 × √9 vaut 2 × 3 = 6.
+  - en: √(5²) is √25 = 5. Squaring and then taking the root gives the number back.
+    fr: √(5²) vaut √25 = 5. Élever au carré puis prendre la racine redonne le nombre.
 notes:
   en:
     - In handwriting and in print the sign has a bar that runs over everything the root is taken of, and the bar does the work of the parentheses. Parentheses are written here since plain text has no bar.

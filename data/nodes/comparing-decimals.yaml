@@ -28,16 +28,14 @@ description:
     dixièmes sont aussi les mêmes, ce sont les centièmes qui décident. Le
     nombre de chiffres après la virgule ne décide de rien.
 examples:
-  en:
-    - 2.5 is larger than 2.35. Both have two wholes, and 2.5 has five tenths against three.
-    - 3.2 is larger than 2.95, because it has three wholes against two.
-    - 0.47 is smaller than 0.5. It has four tenths against five, and its seven hundredths do not make up for the missing tenth.
-    - 1.36 is larger than 1.34. Both have one whole and three tenths, and six hundredths are more than four.
-  fr:
-    - 2,5 est plus grand que 2,35. Les deux ont deux unités, et 2,5 a cinq dixièmes contre trois.
-    - 3,2 est plus grand que 2,95, parce qu'il a trois unités contre deux.
-    - 0,47 est plus petit que 0,5. Il a quatre dixièmes contre cinq, et ses sept centièmes ne compensent pas le dixième manquant.
-    - 1,36 est plus grand que 1,34. Les deux ont une unité et trois dixièmes, et six centièmes sont plus que quatre.
+  - en: 2.5 is larger than 2.35. Both have two wholes, and 2.5 has five tenths against three.
+    fr: 2,5 est plus grand que 2,35. Les deux ont deux unités, et 2,5 a cinq dixièmes contre trois.
+  - en: 3.2 is larger than 2.95, because it has three wholes against two.
+    fr: 3,2 est plus grand que 2,95, parce qu'il a trois unités contre deux.
+  - en: 0.47 is smaller than 0.5. It has four tenths against five, and its seven hundredths do not make up for the missing tenth.
+    fr: 0,47 est plus petit que 0,5. Il a quatre dixièmes contre cinq, et ses sept centièmes ne compensent pas le dixième manquant.
+  - en: 1.36 is larger than 1.34. Both have one whole and three tenths, and six hundredths are more than four.
+    fr: 1,36 est plus grand que 1,34. Les deux ont une unité et trois dixièmes, et six centièmes sont plus que quatre.
 notes:
   en:
     - With whole numbers the number with more digits is always the larger. That rule has to be given up here, and a learner who keeps it says that 2.35 is larger than 2.5 because 35 is larger than 5.

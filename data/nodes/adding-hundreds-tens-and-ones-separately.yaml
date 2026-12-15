@@ -19,14 +19,12 @@ description:
     et d'unités, on réunit les centaines entre elles, les dizaines entre
     elles et les unités entre elles.
 examples:
-  en:
-    - Three hundreds and two hundreds make five hundreds, so three hundred plus two hundred is five hundred.
-    - Two hundred and thirty-four plus one hundred and fifty-two. Two hundreds and one hundred make three hundreds, three tens and five tens make eight tens, and four ones and two ones make six ones. The sum is three hundred and eighty-six.
-    - Four hundred and ten plus two hundred and thirty-five makes six hundreds, four tens and five ones, which is six hundred and forty-five.
-  fr:
-    - Trois centaines et deux centaines font cinq centaines, donc trois cents plus deux cents font cinq cents.
-    - Deux cent trente-quatre plus cent cinquante-deux. Deux centaines et une centaine font trois centaines, trois dizaines et cinq dizaines font huit dizaines, et quatre unités et deux unités font six unités. La somme est trois cent quatre-vingt-six.
-    - Quatre cent dix plus deux cent trente-cinq font six centaines, quatre dizaines et cinq unités, soit six cent quarante-cinq.
+  - en: Three hundreds and two hundreds make five hundreds, so three hundred plus two hundred is five hundred.
+    fr: Trois centaines et deux centaines font cinq centaines, donc trois cents plus deux cents font cinq cents.
+  - en: Two hundred and thirty-four plus one hundred and fifty-two. Two hundreds and one hundred make three hundreds, three tens and five tens make eight tens, and four ones and two ones make six ones. The sum is three hundred and eighty-six.
+    fr: Deux cent trente-quatre plus cent cinquante-deux. Deux centaines et une centaine font trois centaines, trois dizaines et cinq dizaines font huit dizaines, et quatre unités et deux unités font six unités. La somme est trois cent quatre-vingt-six.
+  - en: Four hundred and ten plus two hundred and thirty-five makes six hundreds, four tens and five ones, which is six hundred and forty-five.
+    fr: Quatre cent dix plus deux cent trente-cinq font six centaines, quatre dizaines et cinq unités, soit six cent quarante-cinq.
 notes:
   en:
     - The tens and the ones each add up to less than ten in every example. Otherwise a trade is needed, with exchanging-tens-and-hundreds.

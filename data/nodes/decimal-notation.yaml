@@ -32,18 +32,16 @@ description:
     pas de dixièmes, on écrit le chiffre 0 à leur place, et quand la partie
     entière est nulle, on écrit un 0 avant la virgule.
 examples:
-  en:
-    - Two wholes, three tenths and five hundredths is written 2.35, read "two point three five".
-    - Four tenths is written 0.4.
-    - Three wholes and seven hundredths is written 3.07, with a 0 in the place of the tenths.
-    - Twelve tenths make one whole and two tenths, so they are written 1.2.
-    - Writing 2.50 says two wholes, five tenths and no hundredths, which is the same number as 2.5.
-  fr:
-    - Deux unités, trois dixièmes et cinq centièmes s'écrit 2,35, que l'on lit « deux virgule trente-cinq ».
-    - Quatre dixièmes s'écrit 0,4.
-    - Trois unités et sept centièmes s'écrit 3,07, avec un 0 à la place des dixièmes.
-    - Douze dixièmes font une unité et deux dixièmes, donc ils s'écrivent 1,2.
-    - Écrire 2,50 dit deux unités, cinq dixièmes et aucun centième, ce qui est le même nombre que 2,5.
+  - en: Two wholes, three tenths and five hundredths is written 2.35, read "two point three five".
+    fr: Deux unités, trois dixièmes et cinq centièmes s'écrit 2,35, que l'on lit « deux virgule trente-cinq ».
+  - en: Four tenths is written 0.4.
+    fr: Quatre dixièmes s'écrit 0,4.
+  - en: Three wholes and seven hundredths is written 3.07, with a 0 in the place of the tenths.
+    fr: Trois unités et sept centièmes s'écrit 3,07, avec un 0 à la place des dixièmes.
+  - en: Twelve tenths make one whole and two tenths, so they are written 1.2.
+    fr: Douze dixièmes font une unité et deux dixièmes, donc ils s'écrivent 1,2.
+  - en: Writing 2.50 says two wholes, five tenths and no hundredths, which is the same number as 2.5.
+    fr: Écrire 2,50 dit deux unités, cinq dixièmes et aucun centième, ce qui est le même nombre que 2,5.
 notes:
   en:
     - The two languages use different signs. English writes a point, 2.35, and French writes a comma, 2,35.

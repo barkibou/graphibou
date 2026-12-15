@@ -17,14 +17,12 @@ description:
     côte à côte. Le chiffre de gauche indique le nombre de dizaines, et le
     chiffre de droite le nombre d'unités restantes.
 examples:
-  en:
-    - Thirty-four is 3 tens and 4 ones, so it is written 34.
-    - Seventy-four is 7 tens and 4 ones, so it is written 74.
-    - Ten is 1 ten and 0 ones, so it is written 10.
-  fr:
-    - Trente-quatre, c'est 3 dizaines et 4 unités, donc on écrit 34.
-    - Soixante-quatorze, c'est 7 dizaines et 4 unités, donc on écrit 74.
-    - Dix, c'est 1 dizaine et 0 unité, donc on écrit 10.
+  - en: Thirty-four is 3 tens and 4 ones, so it is written 34.
+    fr: Trente-quatre, c'est 3 dizaines et 4 unités, donc on écrit 34.
+  - en: Seventy-four is 7 tens and 4 ones, so it is written 74.
+    fr: Soixante-quatorze, c'est 7 dizaines et 4 unités, donc on écrit 74.
+  - en: Ten is 1 ten and 0 ones, so it is written 10.
+    fr: Dix, c'est 1 dizaine et 0 unité, donc on écrit 10.
 notes:
   en:
     - 'A digit no longer stands only for itself: its position decides whether it counts tens or ones. Until that shift is made, 34 is read as "a three and a four", or thirty-four is written 304.'

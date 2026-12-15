@@ -29,16 +29,14 @@ description:
     sont effectués en premier. Il en va de même quand la somme est écrite
     en premier.
 examples:
-  en:
-    - 4 × (5 + 2) = 4 × 5 + 4 × 2. On the left, 4 × 7 = 28. On the right, 20 + 8 = 28.
-    - A chocolate bar has four rows of seven squares. Cut into four rows of five and four rows of two, it still has the same squares, which is what 4 × (5 + 2) = 4 × 5 + 4 × 2 says.
-    - To find 2 × 13, thirteen is written 10 + 3. Then 2 × (10 + 3) = 2 × 10 + 2 × 3, which is 20 + 6 = 26.
-    - (5 + 2) × 3 = 5 × 3 + 2 × 3. On the left, 7 × 3 = 21. On the right, 15 + 6 = 21.
-  fr:
-    - 4 × (5 + 2) = 4 × 5 + 4 × 2. À gauche, 4 × 7 = 28. À droite, 20 + 8 = 28.
-    - Une tablette de chocolat a quatre lignes de sept carrés. Coupée en quatre lignes de cinq et quatre lignes de deux, elle a toujours les mêmes carrés, et c'est ce que dit 4 × (5 + 2) = 4 × 5 + 4 × 2.
-    - Pour trouver 2 × 13, on écrit treize sous la forme 10 + 3. Alors 2 × (10 + 3) = 2 × 10 + 2 × 3, soit 20 + 6 = 26.
-    - (5 + 2) × 3 = 5 × 3 + 2 × 3. À gauche, 7 × 3 = 21. À droite, 15 + 6 = 21.
+  - en: 4 × (5 + 2) = 4 × 5 + 4 × 2. On the left, 4 × 7 = 28. On the right, 20 + 8 = 28.
+    fr: 4 × (5 + 2) = 4 × 5 + 4 × 2. À gauche, 4 × 7 = 28. À droite, 20 + 8 = 28.
+  - en: A chocolate bar has four rows of seven squares. Cut into four rows of five and four rows of two, it still has the same squares, which is what 4 × (5 + 2) = 4 × 5 + 4 × 2 says.
+    fr: Une tablette de chocolat a quatre lignes de sept carrés. Coupée en quatre lignes de cinq et quatre lignes de deux, elle a toujours les mêmes carrés, et c'est ce que dit 4 × (5 + 2) = 4 × 5 + 4 × 2.
+  - en: To find 2 × 13, thirteen is written 10 + 3. Then 2 × (10 + 3) = 2 × 10 + 2 × 3, which is 20 + 6 = 26.
+    fr: Pour trouver 2 × 13, on écrit treize sous la forme 10 + 3. Alors 2 × (10 + 3) = 2 × 10 + 2 × 3, soit 20 + 6 = 26.
+  - en: (5 + 2) × 3 = 5 × 3 + 2 × 3. On the left, 7 × 3 = 21. On the right, 15 + 6 = 21.
+    fr: (5 + 2) × 3 = 5 × 3 + 2 × 3. À gauche, 7 × 3 = 21. À droite, 15 + 6 = 21.
 notes:
   en:
     - The idea is in distributivity, which is free of signs. This node is the writing of it, which needs both parentheses and the rule of multiplying first.

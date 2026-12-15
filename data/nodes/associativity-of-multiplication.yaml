@@ -25,14 +25,12 @@ description:
     grand groupe. Les deux façons comptent les mêmes objets, donc elles
     donnent le même nombre.
 examples:
-  en:
-    - Two boxes each hold two rows of three eggs. There are two times two rows, so four rows of three eggs. One box holds two times three eggs, so there are two boxes of six eggs. Four times three and two times six are the same number, since they count the same eggs.
-    - Three shelves each hold two packs of five pencils. That is six packs of five pencils, and it is also three shelves of ten pencils.
-    - Four tables each seat two children, and each child raises two hands. That is eight children with two hands each, and it is also four tables with four hands each.
-  fr:
-    - Deux boîtes contiennent chacune deux rangées de trois œufs. Il y a deux fois deux rangées, donc quatre rangées de trois œufs. Une boîte contient deux fois trois œufs, donc il y a deux boîtes de six œufs. Quatre fois trois et deux fois six sont le même nombre, puisqu'ils comptent les mêmes œufs.
-    - Trois étagères portent chacune deux paquets de cinq crayons. Cela fait six paquets de cinq crayons, et aussi trois étagères de dix crayons.
-    - Quatre tables accueillent chacune deux enfants, et chaque enfant lève deux mains. Cela fait huit enfants qui lèvent chacun deux mains, et aussi quatre tables de quatre mains chacune.
+  - en: Two boxes each hold two rows of three eggs. There are two times two rows, so four rows of three eggs. One box holds two times three eggs, so there are two boxes of six eggs. Four times three and two times six are the same number, since they count the same eggs.
+    fr: Deux boîtes contiennent chacune deux rangées de trois œufs. Il y a deux fois deux rangées, donc quatre rangées de trois œufs. Une boîte contient deux fois trois œufs, donc il y a deux boîtes de six œufs. Quatre fois trois et deux fois six sont le même nombre, puisqu'ils comptent les mêmes œufs.
+  - en: Three shelves each hold two packs of five pencils. That is six packs of five pencils, and it is also three shelves of ten pencils.
+    fr: Trois étagères portent chacune deux paquets de cinq crayons. Cela fait six paquets de cinq crayons, et aussi trois étagères de dix crayons.
+  - en: Four tables each seat two children, and each child raises two hands. That is eight children with two hands each, and it is also four tables with four hands each.
+    fr: Quatre tables accueillent chacune deux enfants, et chaque enfant lève deux mains. Cela fait huit enfants qui lèvent chacun deux mains, et aussi quatre tables de quatre mains chacune.
 notes:
   en:
     - Nothing is swapped. In each example the three numbers keep their order, and only the grouping changes. That the number of groups and the size of a group can be exchanged is commutativity-of-multiplication, a separate idea, and neither of the two needs the other.

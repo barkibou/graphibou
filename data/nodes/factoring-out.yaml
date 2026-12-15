@@ -26,16 +26,14 @@ description:
     parenthèses. C'est l'égalité de la multiplication d'une somme, lue de
     droite à gauche.
 examples:
-  en:
-    - 7 × 6 + 3 × 6 = (7 + 3) × 6. That is 10 × 6, which is 60, found without working out 7 × 6.
-    - Seven boxes of six eggs and three boxes of six eggs are ten boxes of six eggs.
-    - 4 × 8 + 4 × 2 = 4 × (8 + 2). That is 4 × 10, which is 40.
-    - In 5 × 3 + 2 × 4 the two products have no number in common, so nothing can be taken out.
-  fr:
-    - 7 × 6 + 3 × 6 = (7 + 3) × 6. Cela fait 10 × 6, soit 60, trouvé sans calculer 7 × 6.
-    - Sept boîtes de six œufs et trois boîtes de six œufs font dix boîtes de six œufs.
-    - 4 × 8 + 4 × 2 = 4 × (8 + 2). Cela fait 4 × 10, soit 40.
-    - Dans 5 × 3 + 2 × 4 les deux produits n'ont aucun nombre en commun, donc rien ne peut être mis en facteur.
+  - en: 7 × 6 + 3 × 6 = (7 + 3) × 6. That is 10 × 6, which is 60, found without working out 7 × 6.
+    fr: 7 × 6 + 3 × 6 = (7 + 3) × 6. Cela fait 10 × 6, soit 60, trouvé sans calculer 7 × 6.
+  - en: Seven boxes of six eggs and three boxes of six eggs are ten boxes of six eggs.
+    fr: Sept boîtes de six œufs et trois boîtes de six œufs font dix boîtes de six œufs.
+  - en: 4 × 8 + 4 × 2 = 4 × (8 + 2). That is 4 × 10, which is 40.
+    fr: 4 × 8 + 4 × 2 = 4 × (8 + 2). Cela fait 4 × 10, soit 40.
+  - en: In 5 × 3 + 2 × 4 the two products have no number in common, so nothing can be taken out.
+    fr: Dans 5 × 3 + 2 × 4 les deux produits n'ont aucun nombre en commun, donc rien ne peut être mis en facteur.
 notes:
   en:
     - Not a new property but a new direction. Going from a product to a sum only asks to follow a rule, while going from a sum to a product asks to see the common number first.

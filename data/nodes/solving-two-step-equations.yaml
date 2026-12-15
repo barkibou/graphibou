@@ -26,18 +26,16 @@ description:
     des deux côtés et donne une équation plus simple qui a la même
     solution, jusqu'à ce que la lettre soit seule.
 examples:
-  en:
-    - 3n + 2 = 14. Taking 2 from both sides gives 3n = 12. Dividing both sides by 3 gives n = 4.
-    - To check, 3 × 4 + 2 is 12 + 2, which is 14.
-    - A balance holds three bags and 2 marbles against 14 marbles. Taking 2 marbles off each pan leaves three bags against 12 marbles, so each bag holds 4.
-    - 2n − 5 = 7. Adding 5 to both sides gives 2n = 12, so n = 6.
-    - I think of a number, multiply it by 5 and add 3, and I get 18. Then 5n + 3 = 18, so 5n = 15 and n = 3.
-  fr:
-    - 3n + 2 = 14. Retirer 2 des deux côtés donne 3n = 12. Diviser les deux côtés par 3 donne n = 4.
-    - Pour vérifier, 3 × 4 + 2 vaut 12 + 2, soit 14.
-    - Une balance porte trois sacs et 2 billes face à 14 billes. Retirer 2 billes de chaque plateau laisse trois sacs face à 12 billes, donc chaque sac en contient 4.
-    - 2n − 5 = 7. Ajouter 5 des deux côtés donne 2n = 12, donc n = 6.
-    - Je pense à un nombre, je le multiplie par 5 et j'ajoute 3, et j'obtiens 18. Alors 5n + 3 = 18, donc 5n = 15 et n = 3.
+  - en: 3n + 2 = 14. Taking 2 from both sides gives 3n = 12. Dividing both sides by 3 gives n = 4.
+    fr: 3n + 2 = 14. Retirer 2 des deux côtés donne 3n = 12. Diviser les deux côtés par 3 donne n = 4.
+  - en: To check, 3 × 4 + 2 is 12 + 2, which is 14.
+    fr: Pour vérifier, 3 × 4 + 2 vaut 12 + 2, soit 14.
+  - en: A balance holds three bags and 2 marbles against 14 marbles. Taking 2 marbles off each pan leaves three bags against 12 marbles, so each bag holds 4.
+    fr: Une balance porte trois sacs et 2 billes face à 14 billes. Retirer 2 billes de chaque plateau laisse trois sacs face à 12 billes, donc chaque sac en contient 4.
+  - en: 2n − 5 = 7. Adding 5 to both sides gives 2n = 12, so n = 6.
+    fr: 2n − 5 = 7. Ajouter 5 des deux côtés donne 2n = 12, donc n = 6.
+  - en: I think of a number, multiply it by 5 and add 3, and I get 18. Then 5n + 3 = 18, so 5n = 15 and n = 3.
+    fr: Je pense à un nombre, je le multiplie par 5 et j'ajoute 3, et j'obtiens 18. Alors 5n + 3 = 18, donc 5n = 15 et n = 3.
 notes:
   en:
     - The order of undoing is the reverse of the order of operations. In 3n + 2 the multiplication is done first, so it is undone last.

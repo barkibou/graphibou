@@ -28,18 +28,16 @@ description:
     négatif quand ils diffèrent. On regroupe ensuite les termes comme
     d'habitude.
 examples:
-  en:
-    - −2(n − 3) = −2n + 6. The second product is −2 times −3, which is 6.
-    - (n − 2)(n + 3) = n² + 3n − 2n − 6, which is n² + n − 6. The last product is −2 times 3.
-    - For n = 5, the left side is 3 × 8 = 24 and the right side is 25 + 5 − 6 = 24.
-    - (n − 1)(n − 4) = n² − 4n − n + 4, which is n² − 5n + 4. The last product is −1 times −4, which is 4.
-    - (n + 3)(n − 3) = n² − 3n + 3n − 9, which is n² − 9. The two middle products cancel.
-  fr:
-    - −2(n − 3) = −2n + 6. Le second produit est −2 fois −3, soit 6.
-    - (n − 2)(n + 3) = n² + 3n − 2n − 6, soit n² + n − 6. Le dernier produit est −2 fois 3.
-    - Pour n = 5, le côté gauche vaut 3 × 8 = 24 et le côté droit vaut 25 + 5 − 6 = 24.
-    - (n − 1)(n − 4) = n² − 4n − n + 4, soit n² − 5n + 4. Le dernier produit est −1 fois −4, soit 4.
-    - (n + 3)(n − 3) = n² − 3n + 3n − 9, soit n² − 9. Les deux produits du milieu s'annulent.
+  - en: −2(n − 3) = −2n + 6. The second product is −2 times −3, which is 6.
+    fr: −2(n − 3) = −2n + 6. Le second produit est −2 fois −3, soit 6.
+  - en: (n − 2)(n + 3) = n² + 3n − 2n − 6, which is n² + n − 6. The last product is −2 times 3.
+    fr: (n − 2)(n + 3) = n² + 3n − 2n − 6, soit n² + n − 6. Le dernier produit est −2 fois 3.
+  - en: For n = 5, the left side is 3 × 8 = 24 and the right side is 25 + 5 − 6 = 24.
+    fr: Pour n = 5, le côté gauche vaut 3 × 8 = 24 et le côté droit vaut 25 + 5 − 6 = 24.
+  - en: (n − 1)(n − 4) = n² − 4n − n + 4, which is n² − 5n + 4. The last product is −1 times −4, which is 4.
+    fr: (n − 1)(n − 4) = n² − 4n − n + 4, soit n² − 5n + 4. Le dernier produit est −1 fois −4, soit 4.
+  - en: (n + 3)(n − 3) = n² − 3n + 3n − 9, which is n² − 9. The two middle products cancel.
+    fr: (n + 3)(n − 3) = n² − 3n + 3n − 9, soit n² − 9. Les deux produits du milieu s'annulent.
 notes:
   en:
     - The common mistake is in the last product. For (n − 1)(n − 4) learners write − 4 at the end, taking the sign from one set of parentheses only.

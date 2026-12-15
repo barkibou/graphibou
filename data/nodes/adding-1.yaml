@@ -23,14 +23,12 @@ description:
     pas en avant dans la suite des nombres, donc la somme est connue tout
     de suite, sans recompter la collection.
 examples:
-  en:
-    - Six plus one is seven, because seven is the number said right after six.
-    - A bowl holds six apples and one more is put in. There are now seven apples, and there is no need to count them again.
-    - Asked nine plus one, answering ten, the number after nine.
-  fr:
-    - Six plus un font sept, parce que sept est le nombre que l'on dit juste après six.
-    - Une corbeille contient six pommes et on en ajoute une. Il y a maintenant sept pommes, et il n'est pas nécessaire de les recompter.
-    - À la question « neuf plus un ? », répondre dix, le nombre qui suit neuf.
+  - en: Six plus one is seven, because seven is the number said right after six.
+    fr: Six plus un font sept, parce que sept est le nombre que l'on dit juste après six.
+  - en: A bowl holds six apples and one more is put in. There are now seven apples, and there is no need to count them again.
+    fr: Une corbeille contient six pommes et on en ajoute une. Il y a maintenant sept pommes, et il n'est pas nécessaire de les recompter.
+  - en: Asked nine plus one, answering ten, the number after nine.
+    fr: À la question « neuf plus un ? », répondre dix, le nombre qui suit neuf.
 notes:
   en:
     - This node is where addition meets the counting sequence. successor already says that one more object gives the next number, and addition says what a sum is. Here the two are put together, and the sums with one are known from the count and not learned one by one.

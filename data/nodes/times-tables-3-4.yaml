@@ -24,14 +24,12 @@ description:
     par les tables de deux, cinq et dix. Les autres sont d'abord retrouvés en
     additionnant, jusqu'à être retenus.
 examples:
-  en:
-    - Asked four times seven, answering twenty-eight straight away.
-    - Three times five is already known. It is five times three, from the table of five.
-    - Not remembering three times four, and finding it by adding. Four plus four is eight, and four more makes twelve.
-  fr:
-    - À la question « quatre fois sept ? », répondre vingt-huit tout de suite.
-    - Trois fois cinq est déjà connu. C'est cinq fois trois, dans la table de cinq.
-    - Ne plus se souvenir de trois fois quatre, et le retrouver en additionnant. Quatre plus quatre font huit, et encore quatre font douze.
+  - en: Asked four times seven, answering twenty-eight straight away.
+    fr: À la question « quatre fois sept ? », répondre vingt-huit tout de suite.
+  - en: Three times five is already known. It is five times three, from the table of five.
+    fr: Trois fois cinq est déjà connu. C'est cinq fois trois, dans la table de cinq.
+  - en: Not remembering three times four, and finding it by adding. Four plus four is eight, and four more makes twelve.
+    fr: Ne plus se souvenir de trois fois quatre, et le retrouver en additionnant. Quatre plus quatre font huit, et encore quatre font douze.
 notes:
   en:
     - The larger products are also rebuilt from a neighbor, three times seven being two times seven and seven more. That takes additions beyond twenty, which the examples avoid so as not to put a calculation method on the path to the tables.

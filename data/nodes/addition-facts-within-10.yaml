@@ -28,14 +28,12 @@ description:
     n'ont pas à être apprises, et les compléments à dix font partie des
     autres.
 examples:
-  en:
-    - Asked five plus three, answering eight straight away.
-    - Knowing that two plus six is eight gives six plus two as well.
-    - Four plus six is ten, one of the pairs that make ten.
-  fr:
-    - À la question « cinq plus trois ? », répondre huit tout de suite.
-    - Savoir que deux plus six font huit donne aussi six plus deux.
-    - Quatre plus six font dix, c'est l'un des compléments à dix.
+  - en: Asked five plus three, answering eight straight away.
+    fr: À la question « cinq plus trois ? », répondre huit tout de suite.
+  - en: Knowing that two plus six is eight gives six plus two as well.
+    fr: Savoir que deux plus six font huit donne aussi six plus deux.
+  - en: Four plus six is ten, one of the pairs that make ten.
+    fr: Quatre plus six font dix, c'est l'un des compléments à dix.
 notes:
   en:
     - Stated in words. Writing these sums with signs needs addition-notation as well.

@@ -28,16 +28,14 @@ description:
     avant, sans signe. On l'écrit parfois avec le signe + devant lui pour
     bien montrer qu'il est positif, donc +3 et 3 sont le même nombre.
 examples:
-  en:
-    - A thermometer that shows five degrees below zero reads −5.
-    - The marks of a number line around zero carry −3, −2, −1, 0, 1, 2, 3.
-    - In many buildings, the second floor below street level is numbered −2.
-    - Reading −7 aloud as "minus seven".
-  fr:
-    - Un thermomètre qui indique cinq degrés en dessous de zéro affiche −5.
-    - Les repères d'une droite graduée autour de zéro portent −3, −2, −1, 0, 1, 2, 3.
-    - Dans beaucoup d'immeubles, le deuxième étage sous le rez-de-chaussée porte le numéro −2.
-    - Lire −7 à voix haute en disant « moins sept ».
+  - en: A thermometer that shows five degrees below zero reads −5.
+    fr: Un thermomètre qui indique cinq degrés en dessous de zéro affiche −5.
+  - en: The marks of a number line around zero carry −3, −2, −1, 0, 1, 2, 3.
+    fr: Les repères d'une droite graduée autour de zéro portent −3, −2, −1, 0, 1, 2, 3.
+  - en: In many buildings, the second floor below street level is numbered −2.
+    fr: Dans beaucoup d'immeubles, le deuxième étage sous le rez-de-chaussée porte le numéro −2.
+  - en: Reading −7 aloud as "minus seven".
+    fr: Lire −7 à voix haute en disant « moins sept ».
 notes:
   en:
     - That one sign does two jobs is a known source of trouble. In −3 it belongs to the number, in 5 − 3 it is an operation. Some textbooks write the first one raised or shorter to tell them apart.

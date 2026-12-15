@@ -20,16 +20,14 @@ description:
     unité, son aire est A = (b × h) ÷ 2. Les parenthèses disent que l'on
     calcule d'abord le produit, puis que l'on en prend la moitié.
 examples:
-  en:
-    - A triangle has b = 8 cm and h = 4 cm. Its area is A = (8 × 4) ÷ 2, which is 32 ÷ 2 = 16 cm².
-    - A triangle has b = 10 cm and h = 3 cm. Its area is A = (10 × 3) ÷ 2 = 15 cm².
-    - A triangle has an area of 20 cm² and a base of 8 cm. Then 20 = (8 × h) ÷ 2, so 8 × h = 40 and h = 5 cm.
-    - The rectangle with the same two lengths has A = b × h. The triangle has half of it, which is the ÷ 2.
-  fr:
-    - Un triangle a b = 8 cm et h = 4 cm. Son aire est A = (8 × 4) ÷ 2, soit 32 ÷ 2 = 16 cm².
-    - Un triangle a b = 10 cm et h = 3 cm. Son aire est A = (10 × 3) ÷ 2 = 15 cm².
-    - Un triangle a une aire de 20 cm² et une base de 8 cm. Alors 20 = (8 × h) ÷ 2, donc 8 × h = 40 et h = 5 cm.
-    - Le rectangle qui a les deux mêmes longueurs a pour aire A = b × h. Le triangle en a la moitié, d'où le ÷ 2.
+  - en: A triangle has b = 8 cm and h = 4 cm. Its area is A = (8 × 4) ÷ 2, which is 32 ÷ 2 = 16 cm².
+    fr: Un triangle a b = 8 cm et h = 4 cm. Son aire est A = (8 × 4) ÷ 2, soit 32 ÷ 2 = 16 cm².
+  - en: A triangle has b = 10 cm and h = 3 cm. Its area is A = (10 × 3) ÷ 2 = 15 cm².
+    fr: Un triangle a b = 10 cm et h = 3 cm. Son aire est A = (10 × 3) ÷ 2 = 15 cm².
+  - en: A triangle has an area of 20 cm² and a base of 8 cm. Then 20 = (8 × h) ÷ 2, so 8 × h = 40 and h = 5 cm.
+    fr: Un triangle a une aire de 20 cm² et une base de 8 cm. Alors 20 = (8 × h) ÷ 2, donc 8 × h = 40 et h = 5 cm.
+  - en: The rectangle with the same two lengths has A = b × h. The triangle has half of it, which is the ÷ 2.
+    fr: Le rectangle qui a les deux mêmes longueurs a pour aire A = b × h. Le triangle en a la moitié, d'où le ÷ 2.
 notes:
   en:
     - The common mistake is to forget the halving, and to give the area of the rectangle.

@@ -26,16 +26,14 @@ description:
     rend donc. Avec les signes, 10 − (4 − 3) et 10 − 4 + 3 sont le même
     nombre.
 examples:
-  en:
-    - 10 − (4 − 3) = 10 − 4 + 3. On the left, 4 − 3 = 1 and 10 − 1 = 9. On the right, 10 − 4 = 6 and 6 + 3 = 9.
-    - Ten birds sit on a wire. Four fly off, but three of them come straight back. Only 4 − 3 birds have left, and the wire holds 10 − 4 + 3 birds.
-    - 12 − (5 − 2) = 12 − 5 + 2. Both sides are 9.
-    - To find 15 − 9, nine is written 10 − 1. Then 15 − (10 − 1) = 15 − 10 + 1, which is 5 + 1 = 6.
-  fr:
-    - 10 − (4 − 3) = 10 − 4 + 3. À gauche, 4 − 3 = 1 et 10 − 1 = 9. À droite, 10 − 4 = 6 et 6 + 3 = 9.
-    - Dix oiseaux sont posés sur un fil. Quatre s'envolent, mais trois d'entre eux reviennent aussitôt. Seuls 4 − 3 oiseaux sont partis, et le fil porte 10 − 4 + 3 oiseaux.
-    - 12 − (5 − 2) = 12 − 5 + 2. Les deux côtés valent 9.
-    - Pour trouver 15 − 9, on écrit neuf sous la forme 10 − 1. Alors 15 − (10 − 1) = 15 − 10 + 1, soit 5 + 1 = 6.
+  - en: 10 − (4 − 3) = 10 − 4 + 3. On the left, 4 − 3 = 1 and 10 − 1 = 9. On the right, 10 − 4 = 6 and 6 + 3 = 9.
+    fr: 10 − (4 − 3) = 10 − 4 + 3. À gauche, 4 − 3 = 1 et 10 − 1 = 9. À droite, 10 − 4 = 6 et 6 + 3 = 9.
+  - en: Ten birds sit on a wire. Four fly off, but three of them come straight back. Only 4 − 3 birds have left, and the wire holds 10 − 4 + 3 birds.
+    fr: Dix oiseaux sont posés sur un fil. Quatre s'envolent, mais trois d'entre eux reviennent aussitôt. Seuls 4 − 3 oiseaux sont partis, et le fil porte 10 − 4 + 3 oiseaux.
+  - en: 12 − (5 − 2) = 12 − 5 + 2. Both sides are 9.
+    fr: 12 − (5 − 2) = 12 − 5 + 2. Les deux côtés valent 9.
+  - en: To find 15 − 9, nine is written 10 − 1. Then 15 − (10 − 1) = 15 − 10 + 1, which is 5 + 1 = 6.
+    fr: Pour trouver 15 − 9, on écrit neuf sous la forme 10 − 1. Alors 15 − (10 − 1) = 15 − 10 + 1, soit 5 + 1 = 6.
 notes:
   en:
     - Together with subtracting-a-sum, this gives the rule for parentheses that follow the sign −. When they are removed, every sign inside is turned into the other one.

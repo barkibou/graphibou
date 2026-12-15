@@ -26,14 +26,12 @@ description:
     fraction de départ devient alors un nombre de petites parts, et l'on
     prend la fraction voulue de ce nombre.
 examples:
-  en:
-    - A strip is folded in two, then in two again. Half of one half is one of the four equal parts, so half of a half is a quarter.
-    - Each half of a cake is cut into three. The cake is now in sixths, so a third of a half is a sixth.
-    - To take two thirds of four fifths of a strip, each fifth is cut into three, which gives fifteenths. Four fifths are twelve fifteenths, and two thirds of twelve is eight. So two thirds of four fifths is eight fifteenths.
-  fr:
-    - Une bande est pliée en deux, puis encore en deux. La moitié d'une moitié est l'une des quatre parts égales, donc la moitié d'un demi est un quart.
-    - On coupe en trois chaque moitié d'un gâteau. Le gâteau est maintenant en sixièmes, donc le tiers d'un demi est un sixième.
-    - Pour prendre les deux tiers des quatre cinquièmes d'une bande, on coupe chaque cinquième en trois, ce qui donne des quinzièmes. Quatre cinquièmes font douze quinzièmes, et les deux tiers de douze sont huit. Donc les deux tiers de quatre cinquièmes sont huit quinzièmes.
+  - en: A strip is folded in two, then in two again. Half of one half is one of the four equal parts, so half of a half is a quarter.
+    fr: Une bande est pliée en deux, puis encore en deux. La moitié d'une moitié est l'une des quatre parts égales, donc la moitié d'un demi est un quart.
+  - en: Each half of a cake is cut into three. The cake is now in sixths, so a third of a half is a sixth.
+    fr: On coupe en trois chaque moitié d'un gâteau. Le gâteau est maintenant en sixièmes, donc le tiers d'un demi est un sixième.
+  - en: To take two thirds of four fifths of a strip, each fifth is cut into three, which gives fifteenths. Four fifths are twelve fifteenths, and two thirds of twelve is eight. So two thirds of four fifths is eight fifteenths.
+    fr: Pour prendre les deux tiers des quatre cinquièmes d'une bande, on coupe chaque cinquième en trois, ce qui donne des quinzièmes. Quatre cinquièmes font douze quinzièmes, et les deux tiers de douze sont huit. Donc les deux tiers de quatre cinquièmes sont huit quinzièmes.
 notes:
   en:
     - Brings together two earlier ideas, cutting the parts again from equal-fractions and taking a fraction of a number of things from fraction-of-a-quantity.

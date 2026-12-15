@@ -25,14 +25,12 @@ description:
     parmi des fractions d'une seule part, celle dont le nom vient du plus
     grand nombre est la plus petite.
 examples:
-  en:
-    - Two strips of the same length are cut, one into three equal parts and the other into four. Laid along each other, a third goes further than a quarter.
-    - A cake shared equally among eight people gives smaller slices than the same cake shared among four. One eighth is less than one quarter.
-    - One half, one third, one quarter, one fifth are in order from largest to smallest.
-  fr:
-    - Deux bandes de même longueur sont coupées, l'une en trois parts égales et l'autre en quatre. Posé le long d'un quart, un tiers va plus loin.
-    - Un gâteau partagé équitablement entre huit personnes donne des parts plus petites que le même gâteau partagé entre quatre. Un huitième, c'est moins qu'un quart.
-    - Un demi, un tiers, un quart, un cinquième sont rangés du plus grand au plus petit.
+  - en: Two strips of the same length are cut, one into three equal parts and the other into four. Laid along each other, a third goes further than a quarter.
+    fr: Deux bandes de même longueur sont coupées, l'une en trois parts égales et l'autre en quatre. Posé le long d'un quart, un tiers va plus loin.
+  - en: A cake shared equally among eight people gives smaller slices than the same cake shared among four. One eighth is less than one quarter.
+    fr: Un gâteau partagé équitablement entre huit personnes donne des parts plus petites que le même gâteau partagé entre quatre. Un huitième, c'est moins qu'un quart.
+  - en: One half, one third, one quarter, one fifth are in order from largest to smallest.
+    fr: Un demi, un tiers, un quart, un cinquième sont rangés du plus grand au plus petit.
 notes:
   en:
     - Until now a larger number always meant more. Here the number in the name of the part counts how many parts share the whole, so a larger number means less. A learner who has not taken this in says that one quarter is more than one third because four is more than three.

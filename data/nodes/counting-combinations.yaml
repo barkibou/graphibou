@@ -29,16 +29,14 @@ description:
     second. Chaque case du tableau est un couple, donc le nombre de
     couples est le produit des deux nombres de choses.
 examples:
-  en:
-    - Léa has three shirts and four jackets. A table with three rows and four columns has one box for each outfit. Three times four is twelve, so she can dress in twelve ways.
-    - With the red shirt there are four outfits, one for each jacket. The same is true of each shirt, which gives three groups of four.
-    - A café offers two drinks and five cakes. A drink with a cake can be chosen in two times five ways, which is ten.
-    - Counted by cakes, there are five groups of two, and five times two is ten as well.
-  fr:
-    - Léa a trois chemises et quatre vestes. Un tableau de trois lignes et quatre colonnes a une case pour chaque tenue. Trois fois quatre font douze, donc elle peut s'habiller de douze façons.
-    - Avec la chemise rouge il y a quatre tenues, une pour chaque veste. Il en va de même pour chaque chemise, ce qui donne trois groupes de quatre.
-    - Un café propose deux boissons et cinq gâteaux. On peut choisir une boisson avec un gâteau de deux fois cinq façons, soit dix.
-    - En comptant par gâteaux, il y a cinq groupes de deux, et cinq fois deux font dix aussi.
+  - en: Léa has three shirts and four jackets. A table with three rows and four columns has one box for each outfit. Three times four is twelve, so she can dress in twelve ways.
+    fr: Léa a trois chemises et quatre vestes. Un tableau de trois lignes et quatre colonnes a une case pour chaque tenue. Trois fois quatre font douze, donc elle peut s'habiller de douze façons.
+  - en: With the red shirt there are four outfits, one for each jacket. The same is true of each shirt, which gives three groups of four.
+    fr: Avec la chemise rouge il y a quatre tenues, une pour chaque veste. Il en va de même pour chaque chemise, ce qui donne trois groupes de quatre.
+  - en: A café offers two drinks and five cakes. A drink with a cake can be chosen in two times five ways, which is ten.
+    fr: Un café propose deux boissons et cinq gâteaux. On peut choisir une boisson avec un gâteau de deux fois cinq façons, soit dix.
+  - en: Counted by cakes, there are five groups of two, and five times two is ten as well.
+    fr: En comptant par gâteaux, il y a cinq groupes de deux, et cinq fois deux font dix aussi.
 notes:
   en:
     - What changes is what the product counts. In equal groups the product is a number of the things that are in the groups. Here it counts outfits, and an outfit is neither a shirt nor a jacket. There are twelve of them and only seven pieces of clothing. The two numbers also play the same role, as the two sides of a rectangle do.

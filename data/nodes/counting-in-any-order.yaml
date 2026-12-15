@@ -27,16 +27,14 @@ description:
     soit pointé une seule fois. Le nombre appartient donc à la collection,
     et non à une façon de la compter.
 examples:
-  en:
-    - Five marbles lie scattered on a table. Counted again starting from a different marble, they are still five.
-    - Four apples lie in a row. Counted from one end they are four, and counted from the other end they are four as well.
-    - Two children count the same seven blocks, each in their own way. Both end on seven.
-    - A handful of buttons is counted twice, in two different orders, and the counts end on eight and then on nine. One of the two counts has a mistake, since the number of buttons cannot have changed.
-  fr:
-    - Cinq billes sont éparpillées sur une table. Recomptées en commençant par une autre bille, elles sont toujours cinq.
-    - Quatre pommes sont alignées. Comptées en partant d'un bout, elles sont quatre, et en partant de l'autre bout, elles sont quatre aussi.
-    - Deux enfants comptent les mêmes sept cubes, chacun à sa façon. Tous les deux s'arrêtent sur sept.
-    - Une poignée de boutons est comptée deux fois, dans deux ordres différents, et l'on s'arrête sur huit puis sur neuf. L'un des deux comptages contient une erreur, puisque le nombre de boutons n'a pas pu changer.
+  - en: Five marbles lie scattered on a table. Counted again starting from a different marble, they are still five.
+    fr: Cinq billes sont éparpillées sur une table. Recomptées en commençant par une autre bille, elles sont toujours cinq.
+  - en: Four apples lie in a row. Counted from one end they are four, and counted from the other end they are four as well.
+    fr: Quatre pommes sont alignées. Comptées en partant d'un bout, elles sont quatre, et en partant de l'autre bout, elles sont quatre aussi.
+  - en: Two children count the same seven blocks, each in their own way. Both end on seven.
+    fr: Deux enfants comptent les mêmes sept cubes, chacun à sa façon. Tous les deux s'arrêtent sur sept.
+  - en: A handful of buttons is counted twice, in two different orders, and the counts end on eight and then on nine. One of the two counts has a mistake, since the number of buttons cannot have changed.
+    fr: Une poignée de boutons est comptée deux fois, dans deux ordres différents, et l'on s'arrête sur huit puis sur neuf. L'un des deux comptages contient une erreur, puisque le nombre de boutons n'a pas pu changer.
 notes:
   en:
     - The leap is in what a number is. In counting-objects it is what one count ended on. Here it becomes a property of the collection, the same however the count is done, and only then does "the number of objects" mean something by itself. counting-objects is flagged for an earlier change, a word becoming a size.

@@ -23,16 +23,14 @@ description:
     tout. Un pour cent d'un tout en est un centième, et cent pour cent est
     le tout entier.
 examples:
-  en:
-    - In a school of one hundred pupils, thirty percent come on foot. That is thirty pupils.
-    - In a school of two hundred pupils, thirty percent is thirty for each hundred, sixty pupils. In a school of three hundred pupils it is ninety.
-    - A book has a hundred pages. Reading twenty percent of it is reading twenty pages.
-    - A battery at a hundred percent is full, and a battery at zero percent is empty.
-  fr:
-    - Dans une école de cent élèves, trente pour cent viennent à pied. Cela fait trente élèves.
-    - Dans une école de deux cents élèves, trente pour cent, c'est trente pour chaque centaine, soixante élèves. Dans une école de trois cents élèves, cela fait quatre-vingt-dix.
-    - Un livre a cent pages. En lire vingt pour cent, c'est lire vingt pages.
-    - Une batterie à cent pour cent est pleine, et une batterie à zéro pour cent est vide.
+  - en: In a school of one hundred pupils, thirty percent come on foot. That is thirty pupils.
+    fr: Dans une école de cent élèves, trente pour cent viennent à pied. Cela fait trente élèves.
+  - en: In a school of two hundred pupils, thirty percent is thirty for each hundred, sixty pupils. In a school of three hundred pupils it is ninety.
+    fr: Dans une école de deux cents élèves, trente pour cent, c'est trente pour chaque centaine, soixante élèves. Dans une école de trois cents élèves, cela fait quatre-vingt-dix.
+  - en: A book has a hundred pages. Reading twenty percent of it is reading twenty pages.
+    fr: Un livre a cent pages. En lire vingt pour cent, c'est lire vingt pages.
+  - en: A battery at a hundred percent is full, and a battery at zero percent is empty.
+    fr: Une batterie à cent pour cent est pleine, et une batterie à zéro pour cent est vide.
 notes:
   en:
     - Free of signs. The sign % is in percent-sign.

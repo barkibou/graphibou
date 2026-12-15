@@ -23,14 +23,12 @@ description:
     le long de lui. Le nombre écrit sur le repère de l'autre bout est la
     longueur en centimètres.
 examples:
-  en:
-    - A pencil is laid along a ruler with one end at 0. Its other end is at the mark 8, so the pencil is 8 cm long.
-    - A key reaches from 0 to the mark 5. It is 5 cm long, which is five centimeters laid end to end.
-    - On a ruler whose end is broken off, a nail goes from the mark 2 to the mark 7. Counting the centimeters between the two marks gives five, so the nail is 5 cm long and not 7 cm.
-  fr:
-    - Un crayon est posé le long d'une règle, un bout sur le 0. Son autre bout est sur le repère 8, donc le crayon mesure 8 cm.
-    - Une clé va du 0 au repère 5. Elle mesure 5 cm, soit cinq centimètres mis bout à bout.
-    - Sur une règle dont le bout est cassé, un clou va du repère 2 au repère 7. En comptant les centimètres entre les deux repères on en trouve cinq, donc le clou mesure 5 cm et non 7 cm.
+  - en: A pencil is laid along a ruler with one end at 0. Its other end is at the mark 8, so the pencil is 8 cm long.
+    fr: Un crayon est posé le long d'une règle, un bout sur le 0. Son autre bout est sur le repère 8, donc le crayon mesure 8 cm.
+  - en: A key reaches from 0 to the mark 5. It is 5 cm long, which is five centimeters laid end to end.
+    fr: Une clé va du 0 au repère 5. Elle mesure 5 cm, soit cinq centimètres mis bout à bout.
+  - en: On a ruler whose end is broken off, a nail goes from the mark 2 to the mark 7. Counting the centimeters between the two marks gives five, so the nail is 5 cm long and not 7 cm.
+    fr: Sur une règle dont le bout est cassé, un clou va du repère 2 au repère 7. En comptant les centimètres entre les deux repères on en trouve cinq, donc le clou mesure 5 cm et non 7 cm.
 notes:
   en:
     - Starting from the edge of the ruler or from the mark 1 is the usual mistake. The third example is there for it, since what is measured is the number of units between the two ends, not the number read at one end.

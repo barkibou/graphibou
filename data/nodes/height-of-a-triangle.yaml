@@ -23,18 +23,16 @@ description:
     distance le sommet se trouve de la base. Chacun des trois côtés peut
     être choisi comme base, et chacun a sa propre hauteur.
 examples:
-  en:
-    - A triangle is drawn with one side flat at the bottom. One edge of the set square is slid along that side until the other edge passes through the top vertex, and the height is drawn along it.
-    - The height is not a side. In a triangle that leans, the sloping side is longer than the height.
-    - In a right triangle, each side of the right angle is the height when the other is the base.
-    - The height cuts the triangle into two right triangles, one on each side of it.
-    - Turning the page so that another side is at the bottom gives another base and another height of the same triangle.
-  fr:
-    - On trace un triangle avec un côté à plat en bas. On fait glisser un bord de l'équerre le long de ce côté jusqu'à ce que l'autre bord passe par le sommet du haut, et l'on trace la hauteur le long de ce bord.
-    - La hauteur n'est pas un côté. Dans un triangle penché, le côté en pente est plus long que la hauteur.
-    - Dans un triangle rectangle, chaque côté de l'angle droit est la hauteur quand l'autre est la base.
-    - La hauteur coupe le triangle en deux triangles rectangles, un de chaque côté.
-    - Tourner la page pour mettre un autre côté en bas donne une autre base et une autre hauteur du même triangle.
+  - en: A triangle is drawn with one side flat at the bottom. One edge of the set square is slid along that side until the other edge passes through the top vertex, and the height is drawn along it.
+    fr: On trace un triangle avec un côté à plat en bas. On fait glisser un bord de l'équerre le long de ce côté jusqu'à ce que l'autre bord passe par le sommet du haut, et l'on trace la hauteur le long de ce bord.
+  - en: The height is not a side. In a triangle that leans, the sloping side is longer than the height.
+    fr: La hauteur n'est pas un côté. Dans un triangle penché, le côté en pente est plus long que la hauteur.
+  - en: In a right triangle, each side of the right angle is the height when the other is the base.
+    fr: Dans un triangle rectangle, chaque côté de l'angle droit est la hauteur quand l'autre est la base.
+  - en: The height cuts the triangle into two right triangles, one on each side of it.
+    fr: La hauteur coupe le triangle en deux triangles rectangles, un de chaque côté.
+  - en: Turning the page so that another side is at the bottom gives another base and another height of the same triangle.
+    fr: Tourner la page pour mettre un autre côté en bas donne une autre base et une autre hauteur du même triangle.
 notes:
   en:
     - The word height suggests something upright on the page, and the word base something at the bottom. Neither is true of the idea, which only needs a side and the vertex facing it. The last example is there for that.

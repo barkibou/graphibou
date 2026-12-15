@@ -20,14 +20,12 @@ description:
     le nombre que l'on enlève est le nombre de départ, la différence est
     zéro.
 examples:
-  en:
-    - A bowl holds six apples and all six are eaten. No apple is left, so six minus six is zero.
-    - Nine pencils are in a box and all nine are taken out. The box is empty, so nine minus nine is zero.
-    - A bowl holds one apple and it is eaten. One minus one is zero.
-  fr:
-    - Une corbeille contient six pommes et les six sont mangées. Il ne reste aucune pomme, donc six moins six font zéro.
-    - Neuf crayons sont dans une boîte et on les sort tous les neuf. La boîte est vide, donc neuf moins neuf font zéro.
-    - Une corbeille contient une pomme et on la mange. Un moins un font zéro.
+  - en: A bowl holds six apples and all six are eaten. No apple is left, so six minus six is zero.
+    fr: Une corbeille contient six pommes et les six sont mangées. Il ne reste aucune pomme, donc six moins six font zéro.
+  - en: Nine pencils are in a box and all nine are taken out. The box is empty, so nine minus nine is zero.
+    fr: Neuf crayons sont dans une boîte et on les sort tous les neuf. La boîte est vide, donc neuf moins neuf font zéro.
+  - en: A bowl holds one apple and it is eaten. One minus one is zero.
+    fr: Une corbeille contient une pomme et on la mange. Un moins un font zéro.
 notes:
   en:
     - zero already says that taking every object away leaves zero objects. Here the same fact is named as a difference, which needs subtraction.

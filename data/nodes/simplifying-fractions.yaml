@@ -30,16 +30,14 @@ description:
     n'ont plus d'autre diviseur commun que 1, la fraction est irréductible.
     Diviser par le plus grand diviseur commun y mène en une seule étape.
 examples:
-  en:
-    - In 6/8, both 6 and 8 can be divided by 2, which gives 3 and 4. So 6/8 = 3/4, and six eighths put together two by two make three quarters.
-    - In 12/18, dividing both numbers by 2 gives 6/9, and dividing both again by 3 gives 2/3. Dividing straight away by 6, their greatest common divisor, gives 2/3 in one step.
-    - 10/15 = 2/3, dividing both numbers by 5.
-    - 4/9 cannot be simplified, because 4 and 9 have no common divisor but 1.
-  fr:
-    - Dans 6/8, on peut diviser 6 et 8 par 2, ce qui donne 3 et 4. Donc 6/8 = 3/4, et six huitièmes regroupés deux par deux font trois quarts.
-    - Dans 12/18, diviser les deux nombres par 2 donne 6/9, et les diviser encore par 3 donne 2/3. Diviser tout de suite par 6, leur plus grand diviseur commun, donne 2/3 en une seule étape.
-    - 10/15 = 2/3, en divisant les deux nombres par 5.
-    - 4/9 ne peut pas être simplifiée, parce que 4 et 9 n'ont pas d'autre diviseur commun que 1.
+  - en: In 6/8, both 6 and 8 can be divided by 2, which gives 3 and 4. So 6/8 = 3/4, and six eighths put together two by two make three quarters.
+    fr: Dans 6/8, on peut diviser 6 et 8 par 2, ce qui donne 3 et 4. Donc 6/8 = 3/4, et six huitièmes regroupés deux par deux font trois quarts.
+  - en: In 12/18, dividing both numbers by 2 gives 6/9, and dividing both again by 3 gives 2/3. Dividing straight away by 6, their greatest common divisor, gives 2/3 in one step.
+    fr: Dans 12/18, diviser les deux nombres par 2 donne 6/9, et les diviser encore par 3 donne 2/3. Diviser tout de suite par 6, leur plus grand diviseur commun, donne 2/3 en une seule étape.
+  - en: 10/15 = 2/3, dividing both numbers by 5.
+    fr: 10/15 = 2/3, en divisant les deux nombres par 5.
+  - en: 4/9 cannot be simplified, because 4 and 9 have no common divisor but 1.
+    fr: 4/9 ne peut pas être simplifiée, parce que 4 et 9 n'ont pas d'autre diviseur commun que 1.
 notes:
   en:
     - The reverse of equal-fractions-in-writing, which only multiplies.

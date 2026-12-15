@@ -28,14 +28,12 @@ description:
     dizaines. Quand il faut une dizaine et que le nombre du haut n'en a pas,
     on échange d'abord une centaine, puis l'une des dix nouvelles dizaines.
 examples:
-  en:
-    - To find 586 − 234, write 234 under 586. For the ones, 6 − 4 = 2. For the tens, 8 − 3 = 5. For the hundreds, 5 − 2 = 3. So 586 − 234 = 352.
-    - To find 524 − 187, one ten is traded, so the 2 becomes 1 and the 4 becomes 14. For the ones, 14 − 7 = 7. Eight tens cannot be taken from one ten, so one hundred is traded. The 5 becomes 4 and the 1 becomes 11. For the tens, 11 − 8 = 3. For the hundreds, 4 − 1 = 3. So 524 − 187 = 337.
-    - To find 302 − 147, a ten is needed and 302 has none. One hundred is traded, so the 3 becomes 2 and the 0 becomes 10. Then one ten is traded, so the 10 becomes 9 and the 2 becomes 12. For the ones, 12 − 7 = 5. For the tens, 9 − 4 = 5. For the hundreds, 2 − 1 = 1. So 302 − 147 = 155.
-  fr:
-    - Pour trouver 586 − 234, écrire 234 sous 586. Pour les unités, 6 − 4 = 2. Pour les dizaines, 8 − 3 = 5. Pour les centaines, 5 − 2 = 3. Donc 586 − 234 = 352.
-    - Pour trouver 524 − 187, on échange une dizaine, donc le 2 devient 1 et le 4 devient 14. Pour les unités, 14 − 7 = 7. On ne peut pas enlever huit dizaines à une dizaine, donc on échange une centaine. Le 5 devient 4 et le 1 devient 11. Pour les dizaines, 11 − 8 = 3. Pour les centaines, 4 − 1 = 3. Donc 524 − 187 = 337.
-    - Pour trouver 302 − 147, il faut une dizaine et 302 n'en a pas. On échange une centaine, donc le 3 devient 2 et le 0 devient 10. Puis on échange une dizaine, donc le 10 devient 9 et le 2 devient 12. Pour les unités, 12 − 7 = 5. Pour les dizaines, 9 − 4 = 5. Pour les centaines, 2 − 1 = 1. Donc 302 − 147 = 155.
+  - en: To find 586 − 234, write 234 under 586. For the ones, 6 − 4 = 2. For the tens, 8 − 3 = 5. For the hundreds, 5 − 2 = 3. So 586 − 234 = 352.
+    fr: Pour trouver 586 − 234, écrire 234 sous 586. Pour les unités, 6 − 4 = 2. Pour les dizaines, 8 − 3 = 5. Pour les centaines, 5 − 2 = 3. Donc 586 − 234 = 352.
+  - en: To find 524 − 187, one ten is traded, so the 2 becomes 1 and the 4 becomes 14. For the ones, 14 − 7 = 7. Eight tens cannot be taken from one ten, so one hundred is traded. The 5 becomes 4 and the 1 becomes 11. For the tens, 11 − 8 = 3. For the hundreds, 4 − 1 = 3. So 524 − 187 = 337.
+    fr: Pour trouver 524 − 187, on échange une dizaine, donc le 2 devient 1 et le 4 devient 14. Pour les unités, 14 − 7 = 7. On ne peut pas enlever huit dizaines à une dizaine, donc on échange une centaine. Le 5 devient 4 et le 1 devient 11. Pour les dizaines, 11 − 8 = 3. Pour les centaines, 4 − 1 = 3. Donc 524 − 187 = 337.
+  - en: To find 302 − 147, a ten is needed and 302 has none. One hundred is traded, so the 3 becomes 2 and the 0 becomes 10. Then one ten is traded, so the 10 becomes 9 and the 2 becomes 12. For the ones, 12 − 7 = 5. For the tens, 9 − 4 = 5. For the hundreds, 2 − 1 = 1. So 302 − 147 = 155.
+    fr: Pour trouver 302 − 147, il faut une dizaine et 302 n'en a pas. On échange une centaine, donc le 3 devient 2 et le 0 devient 10. Puis on échange une dizaine, donc le 10 devient 9 et le 2 devient 12. Pour les unités, 12 − 7 = 5. Pour les dizaines, 9 − 4 = 5. Pour les centaines, 2 − 1 = 1. Donc 302 − 147 = 155.
 notes:
   en:
     - The third example, a zero in the tens of the top number, is where this method most often goes wrong.

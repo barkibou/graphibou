@@ -19,12 +19,10 @@ description:
     quatre-vingt-neuf, quatre-vingt-dix, quatre-vingt-onze, …,
     quatre-vingt-dix-neuf. Après quatre-vingt-dix-neuf vient cent.
 examples:
-  en:
-    - After twenty-nine comes thirty.
-    - Reciting "eighty-eight, eighty-nine, ninety, ninety-one".
-  fr:
-    - Après soixante-dix-neuf vient quatre-vingts, puis quatre-vingt-un.
-    - Réciter « quatre-vingt-huit, quatre-vingt-neuf, quatre-vingt-dix, quatre-vingt-onze ».
+  - en: After twenty-nine comes thirty.
+    fr: Après soixante-dix-neuf vient quatre-vingts, puis quatre-vingt-un.
+  - en: Reciting "eighty-eight, eighty-nine, ninety, ninety-one".
+    fr: Réciter « quatre-vingt-huit, quatre-vingt-neuf, quatre-vingt-dix, quatre-vingt-onze ».
 notes:
   en:
     - The two languages describe different steps. In English this node covers everything after twenty, because the French-only nodes counting-to-sixty-nine and counting-to-seventy-nine are skipped. In French it covers only eighty to one hundred.

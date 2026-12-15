@@ -25,18 +25,16 @@ description:
     l'équation vraie, et elle n'a pas de solution. Si elle est vraie,
     toutes les valeurs conviennent.
 examples:
-  en:
-    - n + 1 = n. No number is one more than itself. Taking n from both sides leaves 1 = 0, which is false, so the equation has no solution.
-    - 2n + 3 = 2n + 5. Taking 2n from both sides leaves 3 = 5, which is false. Whatever is in the bags, three more marbles on one pan never balance five more on the other.
-    - n + n = 2n. Taking 2n from both sides leaves 0 = 0, which is true. Every value of n is a solution, since the two sides are the same expression written in two ways.
-    - 3n + 2 = 2 + 3n is true for every value, and 3n + 2 = 3n is true for none.
-    - 3n = 2n is neither case. Taking 2n from both sides leaves n = 0, so it has one solution, which is zero.
-  fr:
-    - n + 1 = n. Aucun nombre ne vaut un de plus que lui-même. Retirer n des deux côtés laisse 1 = 0, ce qui est faux, donc l'équation n'a pas de solution.
-    - 2n + 3 = 2n + 5. Retirer 2n des deux côtés laisse 3 = 5, ce qui est faux. Quel que soit le contenu des sacs, trois billes de plus sur un plateau n'équilibrent jamais cinq de plus sur l'autre.
-    - n + n = 2n. Retirer 2n des deux côtés laisse 0 = 0, ce qui est vrai. Toute valeur de n est solution, puisque les deux côtés sont la même expression écrite de deux façons.
-    - 3n + 2 = 2 + 3n est vraie pour toute valeur, et 3n + 2 = 3n n'est vraie pour aucune.
-    - 3n = 2n n'est aucun des deux cas. Retirer 2n des deux côtés laisse n = 0, donc elle a une solution, qui est zéro.
+  - en: n + 1 = n. No number is one more than itself. Taking n from both sides leaves 1 = 0, which is false, so the equation has no solution.
+    fr: n + 1 = n. Aucun nombre ne vaut un de plus que lui-même. Retirer n des deux côtés laisse 1 = 0, ce qui est faux, donc l'équation n'a pas de solution.
+  - en: 2n + 3 = 2n + 5. Taking 2n from both sides leaves 3 = 5, which is false. Whatever is in the bags, three more marbles on one pan never balance five more on the other.
+    fr: 2n + 3 = 2n + 5. Retirer 2n des deux côtés laisse 3 = 5, ce qui est faux. Quel que soit le contenu des sacs, trois billes de plus sur un plateau n'équilibrent jamais cinq de plus sur l'autre.
+  - en: n + n = 2n. Taking 2n from both sides leaves 0 = 0, which is true. Every value of n is a solution, since the two sides are the same expression written in two ways.
+    fr: n + n = 2n. Retirer 2n des deux côtés laisse 0 = 0, ce qui est vrai. Toute valeur de n est solution, puisque les deux côtés sont la même expression écrite de deux façons.
+  - en: 3n + 2 = 2 + 3n is true for every value, and 3n + 2 = 3n is true for none.
+    fr: 3n + 2 = 2 + 3n est vraie pour toute valeur, et 3n + 2 = 3n n'est vraie pour aucune.
+  - en: 3n = 2n is neither case. Taking 2n from both sides leaves n = 0, so it has one solution, which is zero.
+    fr: 3n = 2n n'est aucun des deux cas. Retirer 2n des deux côtés laisse n = 0, donc elle a une solution, qui est zéro.
 notes:
   en:
     - Not flagged as a leap. That an equation is a question, true for some values and false for others, is the change made in equations. This node shows the two ends of it, where the answer is none or all.

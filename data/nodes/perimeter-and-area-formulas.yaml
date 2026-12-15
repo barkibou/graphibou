@@ -29,20 +29,18 @@ description:
     ligne ce que l'on faisait en faisant le tour de la figure et en
     comptant des carrés.
 examples:
-  en:
-    - A rectangle has l = 6 cm and w = 4 cm. Its perimeter is P = 2 × (6 + 4), which is 2 × 10 = 20 cm. Its area is A = 6 × 4 = 24 cm².
-    - Going round the same rectangle gives 6 + 4 + 6 + 4. There are two lengths and two widths, which is 2l + 2w, and one length and one width taken twice, which is 2 × (l + w).
-    - A square has s = 5 cm. Its perimeter is P = 4 × 5 = 20 cm and its area is A = 5² = 25 cm².
-    - The rectangle and the square of these examples have the same perimeter and not the same area.
-    - A rectangle has an area of 24 cm² and a length of 6 cm. In A = l × w this gives 24 = 6w, so w = 4 cm.
-    - A rectangle has a perimeter of 20 cm and a length of 7 cm. In P = 2l + 2w this gives 20 = 14 + 2w. Then 2w = 6, so w = 3 cm.
-  fr:
-    - Un rectangle a L = 6 cm et l = 4 cm. Son périmètre est P = 2 × (6 + 4), soit 2 × 10 = 20 cm. Son aire est A = 6 × 4 = 24 cm².
-    - Faire le tour du même rectangle donne 6 + 4 + 6 + 4. Il y a deux longueurs et deux largeurs, soit 2L + 2l, et une longueur et une largeur prises deux fois, soit 2 × (L + l).
-    - Un carré a c = 5 cm. Son périmètre est P = 4 × 5 = 20 cm et son aire est A = 5² = 25 cm².
-    - Le rectangle et le carré de ces exemples ont le même périmètre et pas la même aire.
-    - Un rectangle a une aire de 24 cm² et une longueur de 6 cm. Dans A = L × l cela donne 24 = 6l, donc l = 4 cm.
-    - Un rectangle a un périmètre de 20 cm et une longueur de 7 cm. Dans P = 2L + 2l cela donne 20 = 14 + 2l. Alors 2l = 6, donc l = 3 cm.
+  - en: A rectangle has l = 6 cm and w = 4 cm. Its perimeter is P = 2 × (6 + 4), which is 2 × 10 = 20 cm. Its area is A = 6 × 4 = 24 cm².
+    fr: Un rectangle a L = 6 cm et l = 4 cm. Son périmètre est P = 2 × (6 + 4), soit 2 × 10 = 20 cm. Son aire est A = 6 × 4 = 24 cm².
+  - en: Going round the same rectangle gives 6 + 4 + 6 + 4. There are two lengths and two widths, which is 2l + 2w, and one length and one width taken twice, which is 2 × (l + w).
+    fr: Faire le tour du même rectangle donne 6 + 4 + 6 + 4. Il y a deux longueurs et deux largeurs, soit 2L + 2l, et une longueur et une largeur prises deux fois, soit 2 × (L + l).
+  - en: A square has s = 5 cm. Its perimeter is P = 4 × 5 = 20 cm and its area is A = 5² = 25 cm².
+    fr: Un carré a c = 5 cm. Son périmètre est P = 4 × 5 = 20 cm et son aire est A = 5² = 25 cm².
+  - en: The rectangle and the square of these examples have the same perimeter and not the same area.
+    fr: Le rectangle et le carré de ces exemples ont le même périmètre et pas la même aire.
+  - en: A rectangle has an area of 24 cm² and a length of 6 cm. In A = l × w this gives 24 = 6w, so w = 4 cm.
+    fr: Un rectangle a une aire de 24 cm² et une longueur de 6 cm. Dans A = L × l cela donne 24 = 6l, donc l = 4 cm.
+  - en: A rectangle has a perimeter of 20 cm and a length of 7 cm. In P = 2l + 2w this gives 20 = 14 + 2w. Then 2w = 6, so w = 3 cm.
+    fr: Un rectangle a un périmètre de 20 cm et une longueur de 7 cm. Dans P = 2L + 2l cela donne 20 = 14 + 2l. Alors 2l = 6, donc l = 3 cm.
 notes:
   en:
     - perimeter added the sides one by one and kept multiplication out. This node is where the perimeter gets its short form.

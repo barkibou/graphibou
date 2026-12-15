@@ -23,14 +23,12 @@ description:
     trois, par exemple, fait trois fois plus de parts dans l'unité et trois
     fois plus de parts prises, alors que la quantité prise reste la même.
 examples:
-  en:
-    - Each of the 4 parts of 3/4 is cut in two. There are now 2 × 4 = 8 parts, and 2 × 3 = 6 of them are taken, so 3/4 = 6/8.
-    - Each third of 2/3 is cut into three. Since 3 × 2 = 6 and 3 × 3 = 9, 2/3 = 6/9.
-    - Each quarter of 2/4 is cut in two. Since 2 × 2 = 4 and 2 × 4 = 8, 2/4 = 4/8.
-  fr:
-    - On coupe en deux chacune des 4 parts de 3/4. Il y a maintenant 2 × 4 = 8 parts, et on en prend 2 × 3 = 6, donc 3/4 = 6/8.
-    - On coupe en trois chaque tiers de 2/3. Comme 3 × 2 = 6 et 3 × 3 = 9, 2/3 = 6/9.
-    - On coupe en deux chaque quart de 2/4. Comme 2 × 2 = 4 et 2 × 4 = 8, 2/4 = 4/8.
+  - en: Each of the 4 parts of 3/4 is cut in two. There are now 2 × 4 = 8 parts, and 2 × 3 = 6 of them are taken, so 3/4 = 6/8.
+    fr: On coupe en deux chacune des 4 parts de 3/4. Il y a maintenant 2 × 4 = 8 parts, et on en prend 2 × 3 = 6, donc 3/4 = 6/8.
+  - en: Each third of 2/3 is cut into three. Since 3 × 2 = 6 and 3 × 3 = 9, 2/3 = 6/9.
+    fr: On coupe en trois chaque tiers de 2/3. Comme 3 × 2 = 6 et 3 × 3 = 9, 2/3 = 6/9.
+  - en: Each quarter of 2/4 is cut in two. Since 2 × 2 = 4 and 2 × 4 = 8, 2/4 = 4/8.
+    fr: On coupe en deux chaque quart de 2/4. Comme 2 × 2 = 4 et 2 × 4 = 8, 2/4 = 4/8.
 notes:
   en:
     - The examples keep to one-digit numbers and avoid multiplying by one, so this node requires neither two-digit-numbers nor multiplying-by-1.

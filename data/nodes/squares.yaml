@@ -20,18 +20,16 @@ description:
     largeur sont égales. Un carré n'a qu'une seule longueur à donner, celle
     de son côté.
 examples:
-  en:
-    - A rectangle 5 cm long and 5 cm wide is a square with a side of 5 cm.
-    - To check that a quadrilateral is a square, its four angles are checked with the set square and its four sides are measured.
-    - A rectangular sheet is folded so that a short side lies along a long side, and the strip that sticks out is cut off. Unfolded, the sheet is a square.
-    - A square drawn standing on a vertex is still a square. Its four sides are equal and its four angles are right.
-    - A quadrilateral with four equal sides that leans has no right angles. It is not a square.
-  fr:
-    - Un rectangle de 5 cm de long et de 5 cm de large est un carré de 5 cm de côté.
-    - Pour vérifier qu'un quadrilatère est un carré, on vérifie ses quatre angles à l'équerre et l'on mesure ses quatre côtés.
-    - On plie une feuille rectangulaire en ramenant un petit côté le long d'un grand côté, et l'on coupe la bande qui dépasse. Dépliée, la feuille est un carré.
-    - Un carré dessiné posé sur un sommet reste un carré. Ses quatre côtés sont égaux et ses quatre angles sont droits.
-    - Un quadrilatère penché à quatre côtés égaux n'a pas d'angle droit. Ce n'est pas un carré.
+  - en: A rectangle 5 cm long and 5 cm wide is a square with a side of 5 cm.
+    fr: Un rectangle de 5 cm de long et de 5 cm de large est un carré de 5 cm de côté.
+  - en: To check that a quadrilateral is a square, its four angles are checked with the set square and its four sides are measured.
+    fr: Pour vérifier qu'un quadrilatère est un carré, on vérifie ses quatre angles à l'équerre et l'on mesure ses quatre côtés.
+  - en: A rectangular sheet is folded so that a short side lies along a long side, and the strip that sticks out is cut off. Unfolded, the sheet is a square.
+    fr: On plie une feuille rectangulaire en ramenant un petit côté le long d'un grand côté, et l'on coupe la bande qui dépasse. Dépliée, la feuille est un carré.
+  - en: A square drawn standing on a vertex is still a square. Its four sides are equal and its four angles are right.
+    fr: Un carré dessiné posé sur un sommet reste un carré. Ses quatre côtés sont égaux et ses quatre angles sont droits.
+  - en: A quadrilateral with four equal sides that leans has no right angles. It is not a square.
+    fr: Un quadrilatère penché à quatre côtés égaux n'a pas d'angle droit. Ce n'est pas un carré.
 notes:
   en:
     - A square is a rectangle, and the node is written to say so. Many learners sort shapes into squares and rectangles as two separate kinds, and refuse to call a square a rectangle. What is true of every rectangle is true of a square.

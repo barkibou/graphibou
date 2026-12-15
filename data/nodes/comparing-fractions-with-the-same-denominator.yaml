@@ -21,14 +21,12 @@ description:
     quarts avec des quarts et des cinquièmes avec des cinquièmes comme on
     compare des objets, en comparant leur nombre.
 examples:
-  en:
-    - Three fifths of a strip is more than two fifths of the same strip, because three parts are more than two parts of the same size.
-    - Five eighths of a cake is less than seven eighths of it.
-    - One quarter, two quarters, three quarters are in order from smallest to largest.
-  fr:
-    - Trois cinquièmes d'une bande, c'est plus que deux cinquièmes de la même bande, parce que trois parts sont plus que deux parts de même taille.
-    - Cinq huitièmes d'un gâteau, c'est moins que sept huitièmes de ce gâteau.
-    - Un quart, deux quarts, trois quarts sont rangés du plus petit au plus grand.
+  - en: Three fifths of a strip is more than two fifths of the same strip, because three parts are more than two parts of the same size.
+    fr: Trois cinquièmes d'une bande, c'est plus que deux cinquièmes de la même bande, parce que trois parts sont plus que deux parts de même taille.
+  - en: Five eighths of a cake is less than seven eighths of it.
+    fr: Cinq huitièmes d'un gâteau, c'est moins que sept huitièmes de ce gâteau.
+  - en: One quarter, two quarters, three quarters are in order from smallest to largest.
+    fr: Un quart, deux quarts, trois quarts sont rangés du plus petit au plus grand.
 notes:
   en:
     - Stated without written signs, so the word denominator, which belongs to fraction-notation, is only an alias.

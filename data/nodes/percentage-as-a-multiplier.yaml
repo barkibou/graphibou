@@ -23,16 +23,14 @@ description:
     0,3 fois ce nombre. La partie est proportionnelle au tout, et le
     pourcentage est le coefficient de proportionnalité.
 examples:
-  en:
-    - 30% is 0.3, so 30% of 20 is 0.3 × 20 = 6.
-    - 50% is 0.5, so 50% of 60 is 0.5 × 60 = 30, which is half of 60 as before.
-    - 10% is 0.1, so 10% of 70 is 0.1 × 70 = 7.
-    - 150% is 1.5, so 150% of 20 is 1.5 × 20 = 30, which is more than 20.
-  fr:
-    - 30 %, c'est 0,3, donc 30 % de 20, c'est 0,3 × 20 = 6.
-    - 50 %, c'est 0,5, donc 50 % de 60, c'est 0,5 × 60 = 30, soit la moitié de 60 comme avant.
-    - 10 %, c'est 0,1, donc 10 % de 70, c'est 0,1 × 70 = 7.
-    - 150 %, c'est 1,5, donc 150 % de 20, c'est 1,5 × 20 = 30, ce qui est plus que 20.
+  - en: 30% is 0.3, so 30% of 20 is 0.3 × 20 = 6.
+    fr: 30 %, c'est 0,3, donc 30 % de 20, c'est 0,3 × 20 = 6.
+  - en: 50% is 0.5, so 50% of 60 is 0.5 × 60 = 30, which is half of 60 as before.
+    fr: 50 %, c'est 0,5, donc 50 % de 60, c'est 0,5 × 60 = 30, soit la moitié de 60 comme avant.
+  - en: 10% is 0.1, so 10% of 70 is 0.1 × 70 = 7.
+    fr: 10 %, c'est 0,1, donc 10 % de 70, c'est 0,1 × 70 = 7.
+  - en: 150% is 1.5, so 150% of 20 is 1.5 × 20 = 30, which is more than 20.
+    fr: 150 %, c'est 1,5, donc 150 % de 20, c'est 1,5 × 20 = 30, ce qui est plus que 20.
 notes:
   en:
     - With this, any percentage of any number is one multiplication, 30% of 45 being 0.3 × 45, worked out with a written multiplication. The examples keep to products found in the head.

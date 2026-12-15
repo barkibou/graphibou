@@ -20,12 +20,10 @@ description:
     nombre ce qui lui manque pour faire dix, en le prenant au second, puis on
     ajoute à dix ce qui reste du second nombre.
 examples:
-  en:
-    - To find eight plus five, eight needs two to make ten. Five is two and three. Eight and two make ten, and ten and three make thirteen, so eight plus five is thirteen.
-    - To find nine plus six, nine needs one to make ten. Six is one and five. Ten and five make fifteen, so nine plus six is fifteen.
-  fr:
-    - Pour trouver huit plus cinq, il manque deux à huit pour faire dix. Cinq, c'est deux et trois. Huit et deux font dix, et dix et trois font treize, donc huit plus cinq font treize.
-    - Pour trouver neuf plus six, il manque un à neuf pour faire dix. Six, c'est un et cinq. Dix et cinq font quinze, donc neuf plus six font quinze.
+  - en: To find eight plus five, eight needs two to make ten. Five is two and three. Eight and two make ten, and ten and three make thirteen, so eight plus five is thirteen.
+    fr: Pour trouver huit plus cinq, il manque deux à huit pour faire dix. Cinq, c'est deux et trois. Huit et deux font dix, et dix et trois font treize, donc huit plus cinq font treize.
+  - en: To find nine plus six, nine needs one to make ten. Six is one and five. Ten and five make fifteen, so nine plus six is fifteen.
+    fr: Pour trouver neuf plus six, il manque un à neuf pour faire dix. Six, c'est un et cinq. Dix et cinq font quinze, donc neuf plus six font quinze.
 requires:
   - addition
   - number-bonds-to-10

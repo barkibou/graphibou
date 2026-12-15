@@ -26,14 +26,12 @@ description:
     ne reste aucune unité, donc on écrit un 0 à la place des unités. Le
     produit s'écrit avec les mêmes chiffres suivis d'un 0.
 examples:
-  en:
-    - In 23 the digit 2 counts tens and the digit 3 counts ones. In 10 × 23 the 2 counts hundreds and the 3 counts tens, so 10 × 23 = 230.
-    - 10 × 142 = 1420.
-    - 10 × 305 = 3050. The 0 of 305 moves like the other digits.
-  fr:
-    - Dans 23 le chiffre 2 compte des dizaines et le chiffre 3 des unités. Dans 10 × 23 le 2 compte des centaines et le 3 des dizaines, donc 10 × 23 = 230.
-    - 10 × 142 = 1420.
-    - 10 × 305 = 3050. Le 0 de 305 se décale comme les autres chiffres.
+  - en: In 23 the digit 2 counts tens and the digit 3 counts ones. In 10 × 23 the 2 counts hundreds and the 3 counts tens, so 10 × 23 = 230.
+    fr: Dans 23 le chiffre 2 compte des dizaines et le chiffre 3 des unités. Dans 10 × 23 le 2 compte des centaines et le 3 des dizaines, donc 10 × 23 = 230.
+  - en: 10 × 142 = 1420.
+    fr: 10 × 142 = 1420.
+  - en: 10 × 305 = 3050. The 0 of 305 moves like the other digits.
+    fr: 10 × 305 = 3050. Le 0 de 305 se décale comme les autres chiffres.
 notes:
   en:
     - Described as digits moving, with the 0 as a consequence. "Add a zero" learned as the rule itself fails later with decimal numbers.

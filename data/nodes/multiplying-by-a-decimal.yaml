@@ -31,16 +31,14 @@ description:
     dixièmes de ce nombre. Multiplier par un nombre plus petit que un donne
     un produit plus petit que le nombre de départ.
 examples:
-  en:
-    - 0.1 × 20 is one tenth of 20, which is 20 ÷ 10. So 0.1 × 20 = 2.
-    - 0.3 × 20 is three tenths of 20. One tenth of 20 is 2, and three times 2 is 6, so 0.3 × 20 = 6.
-    - 1.5 × 20 is once 20 and five tenths of 20, which is 20 and 10. So 1.5 × 20 = 30.
-    - 0.1 × 0.1 is one tenth of one tenth, which is one hundredth. So 0.1 × 0.1 = 0.01.
-  fr:
-    - 0,1 × 20, c'est le dixième de 20, soit 20 ÷ 10. Donc 0,1 × 20 = 2.
-    - 0,3 × 20, ce sont les trois dixièmes de 20. Le dixième de 20 est 2, et trois fois 2 font 6, donc 0,3 × 20 = 6.
-    - 1,5 × 20, c'est une fois 20 et cinq dixièmes de 20, soit 20 et 10. Donc 1,5 × 20 = 30.
-    - 0,1 × 0,1, c'est le dixième d'un dixième, soit un centième. Donc 0,1 × 0,1 = 0,01.
+  - en: 0.1 × 20 is one tenth of 20, which is 20 ÷ 10. So 0.1 × 20 = 2.
+    fr: 0,1 × 20, c'est le dixième de 20, soit 20 ÷ 10. Donc 0,1 × 20 = 2.
+  - en: 0.3 × 20 is three tenths of 20. One tenth of 20 is 2, and three times 2 is 6, so 0.3 × 20 = 6.
+    fr: 0,3 × 20, ce sont les trois dixièmes de 20. Le dixième de 20 est 2, et trois fois 2 font 6, donc 0,3 × 20 = 6.
+  - en: 1.5 × 20 is once 20 and five tenths of 20, which is 20 and 10. So 1.5 × 20 = 30.
+    fr: 1,5 × 20, c'est une fois 20 et cinq dixièmes de 20, soit 20 et 10. Donc 1,5 × 20 = 30.
+  - en: 0.1 × 0.1 is one tenth of one tenth, which is one hundredth. So 0.1 × 0.1 = 0.01.
+    fr: 0,1 × 0,1, c'est le dixième d'un dixième, soit un centième. Donc 0,1 × 0,1 = 0,01.
 notes:
   en:
     - Not flagged as a leap. That the number of times can be a part, so that a product can be smaller, is the change of multiplying-by-a-fraction, and 0.3 is three tenths written another way. A learner who kept "multiplying makes bigger" still rejects 0.3 × 20 = 6, and having accepted it with fractions does not always carry over to decimal numbers.

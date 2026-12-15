@@ -21,14 +21,12 @@ description:
     parts ne change pas : des quarts ajoutés à des quarts donnent des
     quarts. La somme peut dépasser une unité.
 examples:
-  en:
-    - Two fifths of a strip are shaded, then one more fifth. Three fifths are shaded now, so two fifths plus one fifth is three fifths.
-    - One eighth plus four eighths is five eighths.
-    - Three quarters plus two quarters is five quarters, which is one whole and one quarter more.
-  fr:
-    - On colorie deux cinquièmes d'une bande, puis encore un cinquième. Trois cinquièmes sont maintenant coloriés, donc deux cinquièmes plus un cinquième font trois cinquièmes.
-    - Un huitième plus quatre huitièmes font cinq huitièmes.
-    - Trois quarts plus deux quarts font cinq quarts, soit une unité et encore un quart.
+  - en: Two fifths of a strip are shaded, then one more fifth. Three fifths are shaded now, so two fifths plus one fifth is three fifths.
+    fr: On colorie deux cinquièmes d'une bande, puis encore un cinquième. Trois cinquièmes sont maintenant coloriés, donc deux cinquièmes plus un cinquième font trois cinquièmes.
+  - en: One eighth plus four eighths is five eighths.
+    fr: Un huitième plus quatre huitièmes font cinq huitièmes.
+  - en: Three quarters plus two quarters is five quarters, which is one whole and one quarter more.
+    fr: Trois quarts plus deux quarts font cinq quarts, soit une unité et encore un quart.
 notes:
   en:
     - The parts are added like objects, three quarters and two quarters like three apples and two apples. Once fractions are written, the usual mistake is to add the bottom numbers too.

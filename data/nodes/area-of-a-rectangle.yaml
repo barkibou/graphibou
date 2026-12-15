@@ -32,18 +32,16 @@ description:
     L'aire en centimètres carrés est le produit des deux longueurs en
     centimètres.
 examples:
-  en:
-    - A rectangle is 6 cm long and 4 cm wide. It holds 4 rows of 6 squares, so its area is 4 × 6 = 24 cm².
-    - The same rectangle seen the other way holds 6 columns of 4 squares, and 6 × 4 = 24 as well. Turning the rectangle does not change its area.
-    - A rectangle 5 cm long and 3 cm wide has an area of 3 × 5 = 15 cm².
-    - A square with a side of 3 cm holds 3 rows of 3 squares. Its area is 3 × 3 = 9 cm².
-    - A rectangle has an area of 12 cm² and is 4 cm long. It holds 4 squares in each row, and three rows of 4 make 12, so it is 3 cm wide.
-  fr:
-    - Un rectangle mesure 6 cm de long et 4 cm de large. Il contient 4 lignes de 6 carrés, donc son aire est 4 × 6 = 24 cm².
-    - Le même rectangle vu dans l'autre sens contient 6 colonnes de 4 carrés, et 6 × 4 = 24 aussi. Tourner le rectangle ne change pas son aire.
-    - Un rectangle de 5 cm de long et de 3 cm de large a une aire de 3 × 5 = 15 cm².
-    - Un carré de 3 cm de côté contient 3 lignes de 3 carrés. Son aire est 3 × 3 = 9 cm².
-    - Un rectangle a une aire de 12 cm² et mesure 4 cm de long. Il contient 4 carrés par ligne, et trois lignes de 4 font 12, donc il mesure 3 cm de large.
+  - en: A rectangle is 6 cm long and 4 cm wide. It holds 4 rows of 6 squares, so its area is 4 × 6 = 24 cm².
+    fr: Un rectangle mesure 6 cm de long et 4 cm de large. Il contient 4 lignes de 6 carrés, donc son aire est 4 × 6 = 24 cm².
+  - en: The same rectangle seen the other way holds 6 columns of 4 squares, and 6 × 4 = 24 as well. Turning the rectangle does not change its area.
+    fr: Le même rectangle vu dans l'autre sens contient 6 colonnes de 4 carrés, et 6 × 4 = 24 aussi. Tourner le rectangle ne change pas son aire.
+  - en: A rectangle 5 cm long and 3 cm wide has an area of 3 × 5 = 15 cm².
+    fr: Un rectangle de 5 cm de long et de 3 cm de large a une aire de 3 × 5 = 15 cm².
+  - en: A square with a side of 3 cm holds 3 rows of 3 squares. Its area is 3 × 3 = 9 cm².
+    fr: Un carré de 3 cm de côté contient 3 lignes de 3 carrés. Son aire est 3 × 3 = 9 cm².
+  - en: A rectangle has an area of 12 cm² and is 4 cm long. It holds 4 squares in each row, and three rows of 4 make 12, so it is 3 cm wide.
+    fr: Un rectangle a une aire de 12 cm² et mesure 4 cm de long. Il contient 4 carrés par ligne, et trois lignes de 4 font 12, donc il mesure 3 cm de large.
 notes:
   en:
     - What changes is what a product is. Until here one number counted and the other was counted, as in four cars with six seats each, and the product was a number of the same things as one factor. Here both numbers are lengths and play the same role, and the product is neither. Centimeters multiplied by centimeters give square centimeters, a quantity of another kind.

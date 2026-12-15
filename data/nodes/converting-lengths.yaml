@@ -26,16 +26,14 @@ description:
     chiffres indiquent les centimètres restants. De même, dans un nombre de
     millimètres, le chiffre des dizaines indique les centimètres entiers.
 examples:
-  en:
-    - 3 m 25 cm is 3 hundreds of centimeters and 25 more, so 3 m 25 cm = 325 cm.
-    - 250 cm is 2 hundreds of centimeters and 50 more, so 250 cm = 2 m 50 cm.
-    - 4 m 5 cm = 405 cm, with a 0 in the place of the tens, and not 45 cm.
-    - 34 mm = 3 cm 4 mm, and 6 cm = 60 mm.
-  fr:
-    - 3 m 25 cm, ce sont 3 centaines de centimètres et 25 de plus, donc 3 m 25 cm = 325 cm.
-    - 250 cm, ce sont 2 centaines de centimètres et 50 de plus, donc 250 cm = 2 m 50 cm.
-    - 4 m 5 cm = 405 cm, avec un 0 à la place des dizaines, et non 45 cm.
-    - 34 mm = 3 cm 4 mm, et 6 cm = 60 mm.
+  - en: 3 m 25 cm is 3 hundreds of centimeters and 25 more, so 3 m 25 cm = 325 cm.
+    fr: 3 m 25 cm, ce sont 3 centaines de centimètres et 25 de plus, donc 3 m 25 cm = 325 cm.
+  - en: 250 cm is 2 hundreds of centimeters and 50 more, so 250 cm = 2 m 50 cm.
+    fr: 250 cm, ce sont 2 centaines de centimètres et 50 de plus, donc 250 cm = 2 m 50 cm.
+  - en: 4 m 5 cm = 405 cm, with a 0 in the place of the tens, and not 45 cm.
+    fr: 4 m 5 cm = 405 cm, avec un 0 à la place des dizaines, et non 45 cm.
+  - en: 34 mm = 3 cm 4 mm, and 6 cm = 60 mm.
+    fr: 34 mm = 3 cm 4 mm, et 6 cm = 60 mm.
 notes:
   en:
     - Nothing is calculated. The work is reading the digits of a written number as hundreds or tens, which is why this node requires three-digit-numbers.

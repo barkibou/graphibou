@@ -31,18 +31,16 @@ description:
     ou par cent, ce qui ne change pas le quotient. Diviser par un nombre
     plus petit que un donne un résultat plus grand que le nombre divisé.
 examples:
-  en:
-    - To find 3 ÷ 0.5, read 3 as 30 tenths and 0.5 as 5 tenths. Five tenths fit six times in thirty tenths, so 3 ÷ 0.5 = 6, the same as 30 ÷ 5.
-    - The same division another way. 0.5 is a half, and each unit holds two halves, so there are six halves in 3.
-    - To find 3.6 ÷ 0.4, read 36 tenths and 4 tenths. So 3.6 ÷ 0.4 = 9, the same as 36 ÷ 4.
-    - To find 0.24 ÷ 0.06, read 24 hundredths and 6 hundredths. So 0.24 ÷ 0.06 = 4, the same as 24 ÷ 6.
-    - 2 is 20 tenths, so 0.1 fits twenty times in 2, and 2 ÷ 0.1 = 20.
-  fr:
-    - Pour trouver 3 ÷ 0,5, on lit 3 comme 30 dixièmes et 0,5 comme 5 dixièmes. Cinq dixièmes sont contenus six fois dans trente dixièmes, donc 3 ÷ 0,5 = 6, comme 30 ÷ 5.
-    - La même division d'une autre façon. 0,5 est un demi, et chaque unité contient deux demis, donc il y a six demis dans 3.
-    - Pour trouver 3,6 ÷ 0,4, on lit 36 dixièmes et 4 dixièmes. Donc 3,6 ÷ 0,4 = 9, comme 36 ÷ 4.
-    - Pour trouver 0,24 ÷ 0,06, on lit 24 centièmes et 6 centièmes. Donc 0,24 ÷ 0,06 = 4, comme 24 ÷ 6.
-    - 2, c'est 20 dixièmes, donc 0,1 est contenu vingt fois dans 2, et 2 ÷ 0,1 = 20.
+  - en: To find 3 ÷ 0.5, read 3 as 30 tenths and 0.5 as 5 tenths. Five tenths fit six times in thirty tenths, so 3 ÷ 0.5 = 6, the same as 30 ÷ 5.
+    fr: Pour trouver 3 ÷ 0,5, on lit 3 comme 30 dixièmes et 0,5 comme 5 dixièmes. Cinq dixièmes sont contenus six fois dans trente dixièmes, donc 3 ÷ 0,5 = 6, comme 30 ÷ 5.
+  - en: The same division another way. 0.5 is a half, and each unit holds two halves, so there are six halves in 3.
+    fr: La même division d'une autre façon. 0,5 est un demi, et chaque unité contient deux demis, donc il y a six demis dans 3.
+  - en: To find 3.6 ÷ 0.4, read 36 tenths and 4 tenths. So 3.6 ÷ 0.4 = 9, the same as 36 ÷ 4.
+    fr: Pour trouver 3,6 ÷ 0,4, on lit 36 dixièmes et 4 dixièmes. Donc 3,6 ÷ 0,4 = 9, comme 36 ÷ 4.
+  - en: To find 0.24 ÷ 0.06, read 24 hundredths and 6 hundredths. So 0.24 ÷ 0.06 = 4, the same as 24 ÷ 6.
+    fr: Pour trouver 0,24 ÷ 0,06, on lit 24 centièmes et 6 centièmes. Donc 0,24 ÷ 0,06 = 4, comme 24 ÷ 6.
+  - en: 2 is 20 tenths, so 0.1 fits twenty times in 2, and 2 ÷ 0.1 = 20.
+    fr: 2, c'est 20 dixièmes, donc 0,1 est contenu vingt fois dans 2, et 2 ÷ 0,1 = 20.
 notes:
   en:
     - Not flagged as a leap. That dividing by a number smaller than one gives more, because the question is how many times it fits, is the change of dividing-by-a-unit-fraction, and 0.5 is a half written another way. What this node adds is the way of working it out for any decimal divisor.

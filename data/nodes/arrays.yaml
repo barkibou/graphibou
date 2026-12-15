@@ -25,12 +25,10 @@ description:
     des groupes égaux de deux façons, ligne par ligne ou colonne par
     colonne.
 examples:
-  en:
-    - A box of eggs has two rows of six eggs. Looked at the other way, it has six columns of two eggs.
-    - A chocolate bar has three rows of four squares, which are also four columns of three squares.
-  fr:
-    - Une boîte d'œufs contient deux lignes de six œufs. Vue dans l'autre sens, elle contient six colonnes de deux œufs.
-    - Une tablette de chocolat a trois lignes de quatre carrés, qui sont aussi quatre colonnes de trois carrés.
+  - en: A box of eggs has two rows of six eggs. Looked at the other way, it has six columns of two eggs.
+    fr: Une boîte d'œufs contient deux lignes de six œufs. Vue dans l'autre sens, elle contient six colonnes de deux œufs.
+  - en: A chocolate bar has three rows of four squares, which are also four columns of three squares.
+    fr: Une tablette de chocolat a trois lignes de quatre carrés, qui sont aussi quatre colonnes de trois carrés.
 notes:
   en:
     - Kept free of multiplication. It is the picture that commutativity-of-multiplication relies on, and later area-of-a-rectangle.

@@ -22,13 +22,11 @@ description:
     reste des objets en contient plus, et s'il ne reste rien les deux
     collections contiennent autant d'objets l'une que l'autre.
 examples:
-  en:
-    - A big pile of blocks has more blocks than a pair of blocks placed next to it.
-    - Each doll gets a hat and one hat is left over, so there are more hats than dolls.
-    - Each bowl gets a spoon and nothing is left over, so there are as many spoons as bowls.
-  fr:
-    - Un gros tas de cubes contient plus de cubes qu'une paire de cubes posée à côté.
-    - Chaque poupée reçoit un chapeau et il reste un chapeau, donc il y a plus de chapeaux que de poupées.
-    - Chaque bol reçoit une cuillère et il ne reste rien, donc il y a autant de cuillères que de bols.
+  - en: A big pile of blocks has more blocks than a pair of blocks placed next to it.
+    fr: Un gros tas de cubes contient plus de cubes qu'une paire de cubes posée à côté.
+  - en: Each doll gets a hat and one hat is left over, so there are more hats than dolls.
+    fr: Chaque poupée reçoit un chapeau et il reste un chapeau, donc il y a plus de chapeaux que de poupées.
+  - en: Each bowl gets a spoon and nothing is left over, so there are as many spoons as bowls.
+    fr: Chaque bol reçoit une cuillère et il ne reste rien, donc il y a autant de cuillères que de bols.
 requires:
   - one-to-one-matching

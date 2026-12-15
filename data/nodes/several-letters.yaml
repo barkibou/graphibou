@@ -27,18 +27,16 @@ description:
     regroupent pas. Entre deux lettres le signe × peut être omis, de sorte
     que a × b s'écrit ab.
 examples:
-  en:
-    - For a = 2 and b = 3, the expression 2a + 3b is 2 × 2 + 3 × 3, which is 4 + 9 = 13.
-    - 2a + 3b cannot be written more simply. It is not 5ab, which for a = 2 and b = 3 would be 30.
-    - 2a + 3b + a + 2b = 3a + 5b, the multiples of a together and the multiples of b together.
-    - a + b for a = 3 and b = 3 is 6. Nothing prevents two letters from having the same value.
-    - Two bags hold a marbles each and three boxes hold b marbles each. Together they hold 2a + 3b marbles, which cannot be said in one word until a and b are known.
-  fr:
-    - Pour a = 2 et b = 3, l'expression 2a + 3b vaut 2 × 2 + 3 × 3, soit 4 + 9 = 13.
-    - 2a + 3b ne peut pas s'écrire plus simplement. Ce n'est pas 5ab, qui pour a = 2 et b = 3 vaudrait 30.
-    - 2a + 3b + a + 2b = 3a + 5b, les multiples de a ensemble et les multiples de b ensemble.
-    - a + b pour a = 3 et b = 3 vaut 6. Rien n'empêche deux lettres d'avoir la même valeur.
-    - Deux sacs contiennent a billes chacun et trois boîtes contiennent b billes chacune. Ensemble ils contiennent 2a + 3b billes, ce qui ne se dit pas en un mot tant que a et b ne sont pas connus.
+  - en: For a = 2 and b = 3, the expression 2a + 3b is 2 × 2 + 3 × 3, which is 4 + 9 = 13.
+    fr: Pour a = 2 et b = 3, l'expression 2a + 3b vaut 2 × 2 + 3 × 3, soit 4 + 9 = 13.
+  - en: 2a + 3b cannot be written more simply. It is not 5ab, which for a = 2 and b = 3 would be 30.
+    fr: 2a + 3b ne peut pas s'écrire plus simplement. Ce n'est pas 5ab, qui pour a = 2 et b = 3 vaudrait 30.
+  - en: 2a + 3b + a + 2b = 3a + 5b, the multiples of a together and the multiples of b together.
+    fr: 2a + 3b + a + 2b = 3a + 5b, les multiples de a ensemble et les multiples de b ensemble.
+  - en: a + b for a = 3 and b = 3 is 6. Nothing prevents two letters from having the same value.
+    fr: a + b pour a = 3 et b = 3 vaut 6. Rien n'empêche deux lettres d'avoir la même valeur.
+  - en: Two bags hold a marbles each and three boxes hold b marbles each. Together they hold 2a + 3b marbles, which cannot be said in one word until a and b are known.
+    fr: Deux sacs contiennent a billes chacun et trois boîtes contiennent b billes chacune. Ensemble ils contiennent 2a + 3b billes, ce qui ne se dit pas en un mot tant que a et b ne sont pas connus.
 notes:
   en:
     - Until here the only letter was n. This node is where another letter appears, and from here the letter is chosen to recall what it stands for.

@@ -23,14 +23,12 @@ description:
     deux centaines font six centaines, donc trois fois deux cents font six
     cents.
 examples:
-  en:
-    - Three children each have two bundles of ten pencils. That makes six bundles, so three times twenty is sixty.
-    - Two times four tens are eight tens, so two times forty is eighty.
-    - Two times four hundreds are eight hundreds, so two times four hundred is eight hundred.
-  fr:
-    - Trois enfants ont chacun deux paquets de dix crayons. Cela fait six paquets, donc trois fois vingt font soixante.
-    - Deux fois quatre dizaines font huit dizaines, donc deux fois quarante font quatre-vingts.
-    - Deux fois quatre centaines font huit centaines, donc deux fois quatre cents font huit cents.
+  - en: Three children each have two bundles of ten pencils. That makes six bundles, so three times twenty is sixty.
+    fr: Trois enfants ont chacun deux paquets de dix crayons. Cela fait six paquets, donc trois fois vingt font soixante.
+  - en: Two times four tens are eight tens, so two times forty is eighty.
+    fr: Deux fois quatre dizaines font huit dizaines, donc deux fois quarante font quatre-vingts.
+  - en: Two times four hundreds are eight hundreds, so two times four hundred is eight hundred.
+    fr: Deux fois quatre centaines font huit centaines, donc deux fois quatre cents font huit cents.
 notes:
   en:
     - The examples give fewer than ten tens and fewer than ten hundreds. When there are ten or more, a trade is needed, with exchanging-tens-and-hundreds.

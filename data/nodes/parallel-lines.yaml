@@ -27,18 +27,16 @@ description:
     un point situé en dehors d'une droite il ne passe qu'une seule droite
     qui lui soit parallèle.
 examples:
-  en:
-    - The two rails of a straight railway track and the lines of a ruled page are parallel.
-    - A pencil run along each of the two long edges of a ruler draws two parallel lines.
-    - To check that two lines are parallel, the distance from one to the other is measured at two places far apart. If both are 3 cm, the lines are parallel. If one is 3 cm and the other a little less, they meet somewhere off the sheet.
-    - To draw the parallel to a line through a point, a perpendicular to the line is drawn first. Then the line through the point that is perpendicular to this new line is drawn.
-    - The lines that carry two facing sides of a rectangle are parallel, since both are perpendicular to a third side.
-  fr:
-    - Les deux rails d'une voie ferrée rectiligne et les lignes d'une page lignée sont parallèles.
-    - Un crayon passé le long de chacun des deux grands bords d'une règle trace deux droites parallèles.
-    - Pour vérifier que deux droites sont parallèles, on mesure la distance de l'une à l'autre en deux endroits éloignés. Si l'on trouve deux fois 3 cm, les droites sont parallèles. Si l'on trouve 3 cm et un peu moins, elles se rencontrent quelque part en dehors de la feuille.
-    - Pour tracer la parallèle à une droite qui passe par un point, on trace d'abord une perpendiculaire à la droite. Puis on trace la droite qui passe par le point et qui est perpendiculaire à cette nouvelle droite.
-    - Les droites qui portent deux côtés opposés d'un rectangle sont parallèles, puisqu'elles sont toutes deux perpendiculaires à un troisième côté.
+  - en: The two rails of a straight railway track and the lines of a ruled page are parallel.
+    fr: Les deux rails d'une voie ferrée rectiligne et les lignes d'une page lignée sont parallèles.
+  - en: A pencil run along each of the two long edges of a ruler draws two parallel lines.
+    fr: Un crayon passé le long de chacun des deux grands bords d'une règle trace deux droites parallèles.
+  - en: To check that two lines are parallel, the distance from one to the other is measured at two places far apart. If both are 3 cm, the lines are parallel. If one is 3 cm and the other a little less, they meet somewhere off the sheet.
+    fr: Pour vérifier que deux droites sont parallèles, on mesure la distance de l'une à l'autre en deux endroits éloignés. Si l'on trouve deux fois 3 cm, les droites sont parallèles. Si l'on trouve 3 cm et un peu moins, elles se rencontrent quelque part en dehors de la feuille.
+  - en: To draw the parallel to a line through a point, a perpendicular to the line is drawn first. Then the line through the point that is perpendicular to this new line is drawn.
+    fr: Pour tracer la parallèle à une droite qui passe par un point, on trace d'abord une perpendiculaire à la droite. Puis on trace la droite qui passe par le point et qui est perpendiculaire à cette nouvelle droite.
+  - en: The lines that carry two facing sides of a rectangle are parallel, since both are perpendicular to a third side.
+    fr: Les droites qui portent deux côtés opposés d'un rectangle sont parallèles, puisqu'elles sont toutes deux perpendiculaires à un troisième côté.
 notes:
   en:
     - Never meeting cannot be checked on a sheet, since only parts of the lines are drawn. The same distance apart, and perpendicular to the same line, are what can be checked. That the three say the same thing is taken as a fact here.

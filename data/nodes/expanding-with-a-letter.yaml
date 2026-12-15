@@ -24,16 +24,14 @@ description:
     une somme ou une différence de nombres. Cela donne une expression égale
     sans parenthèses.
 examples:
-  en:
-    - 3(n + 2) = 3n + 6. Three bags that each hold n marbles and 2 more hold three times n marbles and 6 more.
-    - For n = 4, the left side is 3 × 6 = 18 and the right side is 12 + 6 = 18.
-    - 2(n − 4) = 2n − 8.
-    - 5(2n + 1) = 10n + 5, since five times 2n is 10n.
-  fr:
-    - 3(n + 2) = 3n + 6. Trois sacs qui contiennent chacun n billes et 2 de plus contiennent trois fois n billes et 6 de plus.
-    - Pour n = 4, le côté gauche vaut 3 × 6 = 18 et le côté droit vaut 12 + 6 = 18.
-    - 2(n − 4) = 2n − 8.
-    - 5(2n + 1) = 10n + 5, puisque cinq fois 2n font 10n.
+  - en: 3(n + 2) = 3n + 6. Three bags that each hold n marbles and 2 more hold three times n marbles and 6 more.
+    fr: 3(n + 2) = 3n + 6. Trois sacs qui contiennent chacun n billes et 2 de plus contiennent trois fois n billes et 6 de plus.
+  - en: For n = 4, the left side is 3 × 6 = 18 and the right side is 12 + 6 = 18.
+    fr: Pour n = 4, le côté gauche vaut 3 × 6 = 18 et le côté droit vaut 12 + 6 = 18.
+  - en: 2(n − 4) = 2n − 8.
+    fr: 2(n − 4) = 2n − 8.
+  - en: 5(2n + 1) = 10n + 5, since five times 2n is 10n.
+    fr: 5(2n + 1) = 10n + 5, puisque cinq fois 2n font 10n.
 notes:
   en:
     - With numbers the parentheses could always be worked out first, and multiplying-a-sum was a second route. With a letter it is the only route, which is where the property becomes necessary.

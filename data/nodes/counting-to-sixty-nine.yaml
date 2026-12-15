@@ -9,9 +9,8 @@ description:
     de un à neuf, comme dans vingt et un, vingt-deux, …, vingt-neuf, puis
     vient la dizaine suivante.
 examples:
-  fr:
-    - Après vingt-neuf vient trente.
-    - Réciter « quarante-six, quarante-sept, quarante-huit, quarante-neuf, cinquante, cinquante et un ».
+  - fr: Après vingt-neuf vient trente.
+  - fr: Réciter « quarante-six, quarante-sept, quarante-huit, quarante-neuf, cinquante, cinquante et un ».
 notes:
   en:
     - French only. The regular pattern of French tens ends at sixty-nine, so French students stop here before the irregular numbers (see counting-to-seventy-nine and counting-to-a-hundred). English has no such step, and in the English graph counting-to-a-hundred follows counting-to-twenty directly.

@@ -23,14 +23,12 @@ description:
     comme un mètre. Il fait dix fois le cent mètres que courent les
     sprinteurs.
 examples:
-  en:
-    - The school is one kilometer from the town hall, which is one thousand meters.
-    - A path three kilometers long is three thousand meters long.
-    - Two kilometers and five hundred meters is two thousand five hundred meters.
-  fr:
-    - L'école est à un kilomètre de la mairie, soit mille mètres.
-    - Un chemin de trois kilomètres mesure trois mille mètres.
-    - Deux kilomètres et cinq cents mètres font deux mille cinq cents mètres.
+  - en: The school is one kilometer from the town hall, which is one thousand meters.
+    fr: L'école est à un kilomètre de la mairie, soit mille mètres.
+  - en: A path three kilometers long is three thousand meters long.
+    fr: Un chemin de trois kilomètres mesure trois mille mètres.
+  - en: Two kilometers and five hundred meters is two thousand five hundred meters.
+    fr: Deux kilomètres et cinq cents mètres font deux mille cinq cents mètres.
 notes:
   en:
     - A kilometer is a group of a thousand meters, which is why this node requires grouping-in-thousands.

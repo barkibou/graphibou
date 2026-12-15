@@ -9,9 +9,8 @@ description:
     mots de dix à dix-neuf, ce qui donne soixante-dix, soixante et onze,
     soixante-douze, …, soixante-dix-neuf.
 examples:
-  fr:
-    - Après soixante-neuf vient soixante-dix, puis soixante et onze.
-    - Réciter « soixante-seize, soixante-dix-sept, soixante-dix-huit, soixante-dix-neuf ».
+  - fr: Après soixante-neuf vient soixante-dix, puis soixante et onze.
+  - fr: Réciter « soixante-seize, soixante-dix-sept, soixante-dix-huit, soixante-dix-neuf ».
 notes:
   en:
     - French only. In the French of France seventy has no word of its own and is said "sixty-ten". In Belgium and Switzerland seventy is "septante" and the pattern stays regular.

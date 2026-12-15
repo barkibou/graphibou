@@ -23,16 +23,14 @@ description:
     chaque ligne, ce qui dessine un carré. Les nombres obtenus ainsi sont
     appelés des carrés.
 examples:
-  en:
-    - Four rows of four counters make a square of sixteen counters. Sixteen is the square of four.
-    - Seven times seven is forty-nine, so the square of seven is forty-nine.
-    - The squares of two, three, four and five are four, nine, sixteen and twenty-five.
-    - Twelve counters can be set out in three rows of four, but not in a square. Twelve is not a square number.
-  fr:
-    - Quatre lignes de quatre jetons forment un carré de seize jetons. Seize est le carré de quatre.
-    - Sept fois sept font quarante-neuf, donc le carré de sept est quarante-neuf.
-    - Les carrés de deux, trois, quatre et cinq sont quatre, neuf, seize et vingt-cinq.
-    - Douze jetons peuvent être disposés en trois lignes de quatre, mais pas en carré. Douze n'est pas un carré.
+  - en: Four rows of four counters make a square of sixteen counters. Sixteen is the square of four.
+    fr: Quatre lignes de quatre jetons forment un carré de seize jetons. Seize est le carré de quatre.
+  - en: Seven times seven is forty-nine, so the square of seven is forty-nine.
+    fr: Sept fois sept font quarante-neuf, donc le carré de sept est quarante-neuf.
+  - en: The squares of two, three, four and five are four, nine, sixteen and twenty-five.
+    fr: Les carrés de deux, trois, quatre et cinq sont quatre, neuf, seize et vingt-cinq.
+  - en: Twelve counters can be set out in three rows of four, but not in a square. Twelve is not a square number.
+    fr: Douze jetons peuvent être disposés en trois lignes de quatre, mais pas en carré. Douze n'est pas un carré.
 notes:
   en:
     - Free of signs. Writing a square with a small raised 2 is in exponent-notation.

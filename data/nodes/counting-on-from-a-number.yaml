@@ -17,12 +17,10 @@ description:
     Commencer à compter à un mot-nombre autre que un et continuer à partir de
     là, sans réciter d'abord les mots qui le précèdent.
 examples:
-  en:
-    - Starting from six, saying "six, seven, eight, nine, ten".
-    - Hearing "four" and carrying on with "five, six, seven".
-  fr:
-    - En partant de six, dire « six, sept, huit, neuf, dix ».
-    - Entendre « quatre » et continuer avec « cinq, six, sept ».
+  - en: Starting from six, saying "six, seven, eight, nine, ten".
+    fr: En partant de six, dire « six, sept, huit, neuf, dix ».
+  - en: Hearing "four" and carrying on with "five, six, seven".
+    fr: Entendre « quatre » et continuer avec « cinq, six, sept ».
 notes:
   en:
     - Separate from counting-to-ten because reciting from one comes first. For a long time the sequence can only be said as a whole, starting from one.

@@ -25,18 +25,16 @@ description:
     Pour vérifier un angle, on pose dessus le coin de l'équerre. L'angle
     est droit quand ses deux côtés suivent les deux bords de l'équerre.
 examples:
-  en:
-    - A sheet of any shape is folded once, then folded again so that the first fold lies on itself. The corner made is a right angle, and it can be used as a set square.
-    - The corner of a book, of a door and of a window pane are right angles.
-    - The corner of the set square is laid on an angle, with one edge along one side. If the other side shows beyond the other edge, the angle is more open than a right angle. If it is hidden under the set square, the angle is less open.
-    - Two right angles are drawn, one with sides 2 cm long and one with sides 9 cm long. The set square fits both. They are the same angle.
-    - A right angle drawn tilted on the page is still a right angle. The set square is turned to check it.
-  fr:
-    - On plie une feuille de forme quelconque une fois, puis une seconde fois en ramenant le premier pli sur lui-même. Le coin obtenu est un angle droit, et il peut servir d'équerre.
-    - Le coin d'un livre, d'une porte et d'une vitre sont des angles droits.
-    - On pose le coin de l'équerre sur un angle, un bord le long d'un côté. Si l'autre côté dépasse de l'autre bord, l'angle est plus ouvert qu'un angle droit. S'il est caché sous l'équerre, l'angle est moins ouvert.
-    - On trace deux angles droits, l'un avec des côtés de 2 cm et l'autre avec des côtés de 9 cm. L'équerre convient aux deux. C'est le même angle.
-    - Un angle droit dessiné penché sur la page reste un angle droit. On tourne l'équerre pour le vérifier.
+  - en: A sheet of any shape is folded once, then folded again so that the first fold lies on itself. The corner made is a right angle, and it can be used as a set square.
+    fr: On plie une feuille de forme quelconque une fois, puis une seconde fois en ramenant le premier pli sur lui-même. Le coin obtenu est un angle droit, et il peut servir d'équerre.
+  - en: The corner of a book, of a door and of a window pane are right angles.
+    fr: Le coin d'un livre, d'une porte et d'une vitre sont des angles droits.
+  - en: The corner of the set square is laid on an angle, with one edge along one side. If the other side shows beyond the other edge, the angle is more open than a right angle. If it is hidden under the set square, the angle is less open.
+    fr: On pose le coin de l'équerre sur un angle, un bord le long d'un côté. Si l'autre côté dépasse de l'autre bord, l'angle est plus ouvert qu'un angle droit. S'il est caché sous l'équerre, l'angle est moins ouvert.
+  - en: Two right angles are drawn, one with sides 2 cm long and one with sides 9 cm long. The set square fits both. They are the same angle.
+    fr: On trace deux angles droits, l'un avec des côtés de 2 cm et l'autre avec des côtés de 9 cm. L'équerre convient aux deux. C'est le même angle.
+  - en: A right angle drawn tilted on the page is still a right angle. The set square is turned to check it.
+    fr: Un angle droit dessiné penché sur la page reste un angle droit. On tourne l'équerre pour le vérifier.
 notes:
   en:
     - An angle is neither a count nor a length. It is an opening, and it does not depend on how long its sides are drawn. The common mistake is to judge an angle larger because its sides are longer, and the fourth example is there for that.
