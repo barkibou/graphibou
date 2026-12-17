@@ -267,7 +267,9 @@ Flags help someone find their way through the graph. A node can carry several.
   once without being worked out, such as the times tables. Understanding it
   is not enough, because later written methods use it as a step. The cases
   that the facts and the tables leave out carry it too, such as adding one,
-  adding zero, or multiplying by one, by zero or by ten. The first
+  adding zero, or multiplying by one, by zero or by ten. So do the digits
+  and the writing of numbers of up to four digits, which are read at a
+  glance; larger numbers are read group by group, by a rule. The first
   counting sequences carry it, up to one hundred, forwards, backwards and
   from any number, since their words are known by heart. The nodes that
   carry the count on past one hundred do not: they give the rule by which
