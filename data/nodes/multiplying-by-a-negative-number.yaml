@@ -33,10 +33,16 @@ description:
 examples:
   - en: The products 3 × 2 = 6, 2 × 2 = 4, 1 × 2 = 2 and 0 × 2 = 0 go down by two each time. Going on in the same way, (−1) × 2 = −2, (−2) × 2 = −4 and (−3) × 2 = −6.
     fr: Les produits 3 × 2 = 6, 2 × 2 = 4, 1 × 2 = 2 et 0 × 2 = 0 baissent de deux à chaque fois. En continuant de la même façon, (−1) × 2 = −2, (−2) × 2 = −4 et (−3) × 2 = −6.
+    requires:
+      - multiplying-by-1
+      - multiplying-by-0
   - en: The order of the two numbers still does not matter, since (−3) × 2 and 2 × (−3) are both −6.
     fr: L'ordre des deux nombres ne compte toujours pas, puisque (−3) × 2 et 2 × (−3) valent tous deux −6.
   - en: The products 3 × (−2) = −6, 2 × (−2) = −4, 1 × (−2) = −2 and 0 × (−2) = 0 go up by two each time. Going on in the same way, (−1) × (−2) = 2, (−2) × (−2) = 4 and (−3) × (−2) = 6.
     fr: Les produits 3 × (−2) = −6, 2 × (−2) = −4, 1 × (−2) = −2 et 0 × (−2) = 0 montent de deux à chaque fois. En continuant de la même façon, (−1) × (−2) = 2, (−2) × (−2) = 4 et (−3) × (−2) = 6.
+    requires:
+      - multiplying-by-1
+      - multiplying-by-0
   - en: In a game, three cards that each say "lose 2 points" are taken back from a player. Their score changes by (−3) × (−2) = 6, so it goes up six points.
     fr: Dans un jeu, on reprend à un joueur trois cartes qui disaient chacune « perds 2 points ». Son score change de (−3) × (−2) = 6, il monte donc de six points.
 notes:
@@ -50,5 +56,3 @@ notes:
     - Multiplier par −1 donne l'opposé d'un nombre.
 requires:
   - multiplying-a-negative-number
-  - multiplying-by-1
-  - multiplying-by-0

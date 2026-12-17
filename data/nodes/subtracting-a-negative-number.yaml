@@ -33,6 +33,8 @@ examples:
     fr: Il fait 3 degrés à midi et il faisait −2 degrés le matin. De −2 jusqu'à 3 il y a cinq degrés, donc 3 − (−2) = 5, soit 3 + 2.
   - en: The differences 3 − 2 = 1, 3 − 1 = 2 and 3 − 0 = 3 go up by one each time. Going on in the same way, 3 − (−1) = 4 and 3 − (−2) = 5.
     fr: Les différences 3 − 2 = 1, 3 − 1 = 2 et 3 − 0 = 3 montent de un à chaque fois. En continuant de la même façon, 3 − (−1) = 4 et 3 − (−2) = 5.
+    requires:
+      - subtracting-0
   - en: In a game, a player has 4 points and a card that says "lose 3 points" is taken back. Their score is 4 − (−3), which is 4 + 3 = 7.
     fr: Dans un jeu, un joueur a 4 points et l'on annule une carte qui disait « perds 3 points ». Son score est 4 − (−3), soit 4 + 3 = 7.
   - en: To find (−5) − (−2), add the opposite of −2, so it is −5 + 2 = −3.
@@ -52,4 +54,3 @@ notes:
     - Une fois la soustraction devenue l'addition de l'opposé, une ligne d'additions et de soustractions peut être réordonnée librement. Cet usage se trouve dans reordering-additions-and-subtractions.
 requires:
   - adding-a-negative-number
-  - subtracting-0

@@ -30,6 +30,8 @@ examples:
     fr: Dans un jeu, une joueuse a 5 points et tire une carte qui dit « perds 3 points ». Son score est 5 + (−3), soit 5 − 3 = 2.
   - en: The sums 5 + 2 = 7, 5 + 1 = 6 and 5 + 0 = 5 go down by one each time. Going on in the same way, 5 + (−1) = 4 and 5 + (−2) = 3.
     fr: Les sommes 5 + 2 = 7, 5 + 1 = 6 et 5 + 0 = 5 baissent de un à chaque fois. En continuant de la même façon, 5 + (−1) = 4 et 5 + (−2) = 3.
+    requires:
+      - adding-0
   - en: To find (−2) + (−3), start at −2 and go three units to the left, so (−2) + (−3) = −5. Two losses make a larger loss.
     fr: Pour trouver (−2) + (−3), on part de −2 et l'on va de trois unités vers la gauche, donc (−2) + (−3) = −5. Deux pertes font une perte plus grande.
   - en: To find 2 + (−6), take away 6 from 2, so 2 + (−6) = −4.
@@ -49,4 +51,3 @@ requires:
   - adding-and-subtracting-across-0
   - opposite-numbers
   - parentheses
-  - adding-0

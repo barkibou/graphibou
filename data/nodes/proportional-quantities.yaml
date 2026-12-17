@@ -28,10 +28,14 @@ description:
 examples:
   - en: A recipe needs two eggs for six pancakes. Twelve pancakes are twice as many, so they need twice as many eggs, four. Eighteen pancakes are three times as many, so they need six eggs.
     fr: Une recette demande deux œufs pour six crêpes. Douze crêpes, c'est deux fois plus, donc il faut deux fois plus d'œufs, quatre. Dix-huit crêpes, c'est trois fois plus, donc il faut six œufs.
+    requires:
+      - times-tables-3-4
   - en: Three pancakes are half of six, so they need half of two eggs, one egg.
     fr: Trois crêpes, c'est la moitié de six, donc il faut la moitié de deux œufs, un œuf.
   - en: Every car has four wheels, so the number of wheels is proportional to the number of cars. Five cars have twenty wheels, and ten cars, twice as many, have forty.
     fr: Chaque voiture a quatre roues, donc le nombre de roues est proportionnel au nombre de voitures. Cinq voitures ont vingt roues, et dix voitures, deux fois plus, en ont quarante.
+    requires:
+      - times-tables-3-4
   - en: Six pancakes need two eggs and twelve pancakes need four. Eighteen pancakes are six and twelve together, so they need two and four eggs together, which is six again.
     fr: Six crêpes demandent deux œufs et douze crêpes en demandent quatre. Dix-huit crêpes, ce sont six et douze réunis, donc il faut deux et quatre œufs réunis, ce qui fait encore six.
 notes:
@@ -44,5 +48,5 @@ notes:
     - Sans signes. Le tableau qui présente les couples se trouve dans proportionality-table, et le nombre unique qui lie les deux grandeurs dans constant-of-proportionality.
     - Le dernier exemple additionne deux couples. Cela découle de la définition, et c'est souvent le chemin le plus rapide.
 requires:
-  - times-tables-3-4
   - halves
+  - multiplication

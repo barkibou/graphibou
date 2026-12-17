@@ -29,14 +29,20 @@ description:
 examples:
   - en: −0.5 is the opposite of 0.5. It sits halfway between −1 and 0.
     fr: −0,5 est l'opposé de 0,5. Il se place à mi-chemin entre −1 et 0.
+    requires:
+      - simple-fractions-as-decimals
   - en: −2.5 sits between −3 and −2. It is smaller than −2, since it is further to the left.
     fr: −2,5 se place entre −3 et −2. Il est plus petit que −2, puisqu'il est plus à gauche.
   - en: A thermometer shows −1.5 degrees, between −2 and −1.
     fr: Un thermomètre indique −1,5 degré, entre −2 et −1.
   - en: −1/2 and −0.5 are the same number, as 1/2 and 0.5 are.
     fr: −1/2 et −0,5 sont le même nombre, comme 1/2 et 0,5.
+    requires:
+      - simple-fractions-as-decimals
   - en: (−1) ÷ 2 = −0.5. A division of negative numbers that does not come out exactly gives a negative decimal number or a negative fraction.
     fr: (−1) ÷ 2 = −0,5. Une division de nombres négatifs qui ne tombe pas juste donne un nombre décimal négatif ou une fraction négative.
+    requires:
+      - simple-fractions-as-decimals
   - en: −0.5 + 1 = 0.5, a move of one unit to the right that passes zero.
     fr: −0,5 + 1 = 0,5, un déplacement d'une unité vers la droite qui passe par zéro.
 notes:
@@ -52,4 +58,3 @@ requires:
   - comparing-negative-numbers
   - dividing-negative-numbers
   - decimals-on-a-number-line
-  - simple-fractions-as-decimals

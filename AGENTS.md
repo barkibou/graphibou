@@ -47,29 +47,37 @@ report.
 1. **Read the files of the nodes your batch `requires`** before writing — do
    not guess what they cover or leave out from their ids alone.
 2. **Write atomic nodes with minimal `requires`** — list only the direct
-   prerequisites strictly needed to read `description` and `examples` (no
-   loosely related nodes, no redundant transitive edges). When in doubt, split
-   rather than bundle (see *Cutting nodes* in `README.md`). If the validator
-   asks for a prerequisite edge because of a single example, first ask whether
-   the example should change instead.
+   prerequisites that the idea needs in general (no loosely related nodes,
+   no redundant transitive edges). What only a concrete case needs, such as
+   the facts to calculate it, goes in the `requires` of that example, and a
+   case shown inside `description` does not count for the node either.
+   When in doubt, split rather than bundle (see *Cutting nodes* in
+   `README.md`). If the validator asks for a prerequisite edge because of a
+   single example, first ask whether the example should change instead.
 3. **Check the ideas used in words.** The validator only sees written signs.
    For each idea a `description` or an example relies on without a sign (a
    half, a right angle, a perimeter), check that it is available to the node:
    `uv run graphibou requires <node> <idea> [<idea> ...]`. A "no" means an
-   edge is missing or the example should change.
-4. **Update `NOTATION_RULES`** in `graphibou/validate.py` if the batch adds a
+   edge is missing or the example should change. A "yes" for the examples
+   only is not enough for what the idea itself relies on, and is enough for
+   a case shown inside `description`.
+4. **Check the nodes above an edge you removed or moved onto an example.**
+   Run `uv run graphibou changed` and read the description of each node it
+   lists: an idea that reached it only through that edge must now be in its
+   own `requires`.
+5. **Update `NOTATION_RULES`** in `graphibou/validate.py` if the batch adds a
    new `kind: notation` symbol that should be enforced across the graph.
-5. **Fix stale notes** in existing nodes (search for *"not covered"*, *"left
+6. **Fix stale notes** in existing nodes (search for *"not covered"*, *"left
    to"*, *"does not have"*, etc.) and update them in both languages.
-6. **Run all checks** until clean:
+7. **Run all checks** until clean:
    ```
    uv run graphibou validate
    uv run mypy
    ```
-7. **Report**: a table of new nodes (`id`, `requires`, `kind`/`flags`), any
+8. **Report**: a table of new nodes (`id`, `requires`, `kind`/`flags`), any
    borderline calls a maintainer may want to revisit, and a commit message
    (including `Model: <model id>`).
-8. **Commit on the branch**, then push it and open the pull request when
+9. **Commit on the branch**, then push it and open the pull request when
    asked, filling in the template.
 
 ## Reviewing a batch
@@ -81,8 +89,9 @@ polite (and if everything is clean, say so briefly without inventing nits):
 - Check atomicity (whether any node bundles two ideas that should be split) and
   verify all arithmetic and `en`/`fr` parity.
 - Check `requires` minimality and transitive prerequisites against every
-  example — catch missing prerequisites *and* edges that exist only because of
-  one example (suggest changing the example instead).
+  example — catch missing prerequisites *and* edges of the node that exist
+  only because of its examples (suggest changing the example, or moving the
+  edge onto the examples that need it).
 - Challenge `leap` (does an *existing* concept change meaning, or is it a
   downstream symptom/application?), `milestone`, and `kind: strategy` (could a
   later node need to require it?).

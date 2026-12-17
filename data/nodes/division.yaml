@@ -40,8 +40,12 @@ description:
 examples:
   - en: Twelve apples are shared equally among three children, and each child gets four. Twelve divided by three is four.
     fr: Douze pommes sont partagées équitablement entre trois enfants, et chaque enfant en reçoit quatre. Douze divisé par trois font quatre.
+    requires:
+      - counting-to-twenty
   - en: Twelve apples are put into bags of three, which fills four bags. Again twelve divided by three is four.
     fr: Douze pommes sont rangées par sachets de trois, ce qui remplit quatre sachets. Là encore douze divisé par trois font quatre.
+    requires:
+      - counting-to-twenty
   - en: Ten cards are dealt to two players, five cards each. Ten cards laid out in pairs make five pairs. Ten divided by two is five.
     fr: Dix cartes sont distribuées à deux joueurs, cinq cartes chacun. Dix cartes posées par paires forment cinq paires. Dix divisé par deux font cinq.
 notes:
@@ -58,4 +62,3 @@ notes:
 requires:
   - equal-sharing
   - making-equal-groups
-  - counting-to-twenty

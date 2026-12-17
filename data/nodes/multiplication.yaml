@@ -34,6 +34,8 @@ description:
 examples:
   - en: Three plates each hold four apples. Four plus four is eight, and eight plus four is twelve, so three times four is twelve.
     fr: Trois assiettes contiennent chacune quatre pommes. Quatre plus quatre font huit, et huit plus quatre font douze, donc trois fois quatre font douze.
+    requires:
+      - counting-to-twenty
   - en: Five children each raise two hands. Two plus two plus two plus two plus two is ten, so five times two is ten.
     fr: Cinq enfants lèvent chacun deux mains. Deux plus deux plus deux plus deux plus deux font dix, donc cinq fois deux font dix.
 notes:
@@ -48,4 +50,3 @@ notes:
 requires:
   - equal-groups
   - adding-several-numbers
-  - counting-to-twenty

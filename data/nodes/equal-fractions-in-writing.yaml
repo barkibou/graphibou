@@ -25,18 +25,24 @@ description:
 examples:
   - en: Each of the 4 parts of 3/4 is cut in two. There are now 2 × 4 = 8 parts, and 2 × 3 = 6 of them are taken, so 3/4 = 6/8.
     fr: On coupe en deux chacune des 4 parts de 3/4. Il y a maintenant 2 × 4 = 8 parts, et on en prend 2 × 3 = 6, donc 3/4 = 6/8.
+    requires:
+      - times-tables-2-5-10
   - en: Each third of 2/3 is cut into three. Since 3 × 2 = 6 and 3 × 3 = 9, 2/3 = 6/9.
     fr: On coupe en trois chaque tiers de 2/3. Comme 3 × 2 = 6 et 3 × 3 = 9, 2/3 = 6/9.
+    requires:
+      - times-tables-3-4
   - en: Each quarter of 2/4 is cut in two. Since 2 × 2 = 4 and 2 × 4 = 8, 2/4 = 4/8.
     fr: On coupe en deux chaque quart de 2/4. Comme 2 × 2 = 4 et 2 × 4 = 8, 2/4 = 4/8.
+    requires:
+      - times-tables-2-5-10
 notes:
   en:
-    - The examples keep to one-digit numbers and avoid multiplying by one, so this node requires neither two-digit-numbers nor multiplying-by-1.
+    - The examples keep to one-digit numbers and avoid multiplying by one, so they require neither two-digit-numbers nor multiplying-by-1.
     - Only the multiplying direction. Dividing both numbers to get a simpler fraction comes later.
     - Has no kind. It is not a way of writing something nor one method among others, but what cutting the parts again looks like on written fractions.
     - Adding the same number to both, instead of multiplying, is the usual mistake.
   fr:
-    - Les exemples s'en tiennent aux nombres à un chiffre et évitent de multiplier par un, donc ce nœud ne requiert ni two-digit-numbers ni multiplying-by-1.
+    - Les exemples s'en tiennent aux nombres à un chiffre et évitent de multiplier par un, donc ils ne requièrent ni two-digit-numbers ni multiplying-by-1.
     - Seulement dans le sens de la multiplication. Diviser les deux nombres pour obtenir une fraction plus simple vient plus tard.
     - Ce nœud n'a pas de nature. Ce n'est ni une façon d'écrire ni une méthode parmi d'autres, mais ce que devient le fait de recouper les parts sur des fractions écrites.
     - Ajouter un même nombre aux deux, au lieu de multiplier, est l'erreur habituelle.
@@ -44,4 +50,3 @@ requires:
   - equal-fractions
   - fraction-notation
   - multiplication-notation
-  - times-tables-3-4
