@@ -10,6 +10,8 @@ aliases:
     - Ne rien enlever
 topics:
   - subtraction
+flags:
+  - fluency
 description:
   en: >
     Zero can be taken away like any other number. Taking nothing away from
