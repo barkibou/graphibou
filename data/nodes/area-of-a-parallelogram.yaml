@@ -33,6 +33,8 @@ examples:
     fr: Les côtés en pente de ce parallélogramme mesurent 5 cm. Ils ne jouent aucun rôle, et 7 × 5 = 35 cm² n'est pas son aire.
   - en: A frame of four rods is a rectangle with sides of 7 cm and 5 cm, and an area of 35 cm². Pushed sideways until its height is 4 cm, it has an area of 28 cm². Its perimeter has not changed.
     fr: Un cadre de quatre tiges est un rectangle de côtés 7 cm et 5 cm, d'aire 35 cm². Poussé de côté jusqu'à ce que sa hauteur soit 4 cm, il a une aire de 28 cm². Son périmètre n'a pas changé.
+    requires:
+      - perimeter
   - en: Two parallelograms with the same base and the same height have the same area, even when one leans much more than the other.
     fr: Deux parallélogrammes de même base et de même hauteur ont la même aire, même quand l'un penche beaucoup plus que l'autre.
 notes:
@@ -52,4 +54,3 @@ requires:
   - parallelograms
   - area-of-a-rectangle
   - right-triangles
-  - perimeter

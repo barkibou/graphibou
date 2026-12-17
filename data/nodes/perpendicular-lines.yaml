@@ -31,6 +31,8 @@ examples:
     fr: Les deux plis d'une feuille pliée en quatre sont perpendiculaires.
   - en: The lines that carry two sides of a rectangle that meet are perpendicular.
     fr: Les droites qui portent deux côtés d'un rectangle qui se rejoignent sont perpendiculaires.
+    requires:
+      - rectangles
   - en: To check that two lines are perpendicular, the corner of the set square is laid on their crossing point. One angle is enough, since the three others are then right angles too.
     fr: Pour vérifier que deux droites sont perpendiculaires, on pose le coin de l'équerre sur leur point de rencontre. Un seul angle suffit, puisque les trois autres sont alors droits aussi.
   - en: A point is marked away from a line. The set square is slid along the line until its other edge reaches the point, and the perpendicular is drawn along that edge.
@@ -48,4 +50,4 @@ notes:
     - La hauteur d'un triangle, dans height-of-a-triangle, se trace de cette façon.
 requires:
   - lines
-  - rectangles
+  - right-angles

@@ -32,6 +32,8 @@ examples:
     fr: Un morceau de sucre fait environ 4 cm³.
   - en: Each face of the unit cube is a square of 1 cm², and each of its edges measures 1 cm. The same cube shows the three units, of length, of area and of volume.
     fr: Chaque face du cube unité est un carré de 1 cm², et chacune de ses arêtes mesure 1 cm. Le même cube montre les trois unités, de longueur, d'aire et de volume.
+    requires:
+      - square-centimeters
 notes:
   en:
     - Marked as notation, like square-centimeters. The idea is in measuring-volume-with-a-unit, and what is new is the agreed unit, its name and its writing.
@@ -43,4 +45,3 @@ notes:
     - Les mètres cubes, les litres et le changement d'unité d'un volume ne sont pas traités.
 requires:
   - measuring-volume-with-a-unit
-  - square-centimeters

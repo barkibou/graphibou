@@ -31,8 +31,12 @@ examples:
     fr: Trois boîtes d'œufs pleines et 4 œufs à part font 22 œufs. Combien d'œufs contient une boîte ? En appelant n ce nombre, 3n + 4 = 22. Alors 3n = 18 et n = 6, donc une boîte contient 6 œufs. Trois boîtes de 6 et 4 de plus font 22.
   - en: Tom has some marbles and Léa has three times as many. Together they have 24. Calling Tom's number n, Léa has 3n, and n + 3n = 24. One bag and three bags are four bags, so 4n = 24 and n = 6. Tom has 6 marbles and Léa has 18.
     fr: Tom a des billes et Léa en a trois fois plus. Ensemble ils en ont 24. En appelant n le nombre de Tom, Léa en a 3n, et n + 3n = 24. Un sac et trois sacs font quatre sacs, donc 4n = 24 et n = 6. Tom a 6 billes et Léa en a 18.
+    requires:
+      - collecting-like-terms
   - en: Léa is 2 years older than Tom, and their ages add up to 20. Calling Tom's age n, Léa's is n + 2, and n + n + 2 = 20. So 2n + 2 = 20, then 2n = 18 and n = 9. Tom is 9 and Léa is 11.
     fr: Léa a 2 ans de plus que Tom, et la somme de leurs âges est 20. En appelant n l'âge de Tom, celui de Léa est n + 2, et n + n + 2 = 20. Donc 2n + 2 = 20, puis 2n = 18 et n = 9. Tom a 9 ans et Léa en a 11.
+    requires:
+      - collecting-like-terms
 notes:
   en:
     - The hard part is the first step, choosing what the letter stands for and saying it. In the second and third examples two numbers are unknown, and one of them is written with the letter of the other.
@@ -44,4 +48,3 @@ notes:
     - Le premier exemple peut se résoudre sans lettre, en défaisant les opérations. L'équation devient utile quand l'inconnue apparaît deux fois, comme dans les deux autres.
 requires:
   - solving-two-step-equations
-  - collecting-like-terms
