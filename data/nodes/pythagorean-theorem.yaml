@@ -44,6 +44,8 @@ examples:
     fr: Le même fait en une ligne est 3² + 4² = 5².
   - en: A right triangle with sides of 6 cm and 8 cm round its right angle has a hypotenuse of 10 cm, and 36 + 64 = 100.
     fr: Un triangle rectangle dont les côtés de l'angle droit mesurent 6 cm et 8 cm a une hypoténuse de 10 cm, et 36 + 64 = 100.
+    requires:
+      - three-digit-numbers
   - en: For the triangle of the first example the large square has a side of 7 cm and an area of 49 cm². The four triangles cover 24 cm² of it wherever they are put, so 25 cm² stay uncovered both times.
     fr: Pour le triangle du premier exemple, le grand carré a un côté de 7 cm et une aire de 49 cm². Les quatre triangles en couvrent 24 cm² où qu'on les place, donc 25 cm² restent à découvert les deux fois.
   - en: The rule is about the squares, not the sides. 3 + 4 is 7, and the hypotenuse is 5.
@@ -64,4 +66,3 @@ notes:
 requires:
   - area-of-a-right-triangle
   - exponent-notation
-  - three-digit-numbers
