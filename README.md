@@ -419,6 +419,19 @@ is there for the examples and not for the idea of the node itself, or for
 some examples only, and the chain then shows with `~>` each edge that only
 examples require.
 
+Check the nodes above an edge that moved. Taking an edge off a node, or
+moving it onto an example, takes it away as an idea from every node above.
+The validator sees this only for written signs. So list the nodes whose ideas
+are no longer those of `origin/main`, each with its description, and read
+whether any of them relied on what it lost:
+
+```
+uv run graphibou changed
+uv run graphibou changed HEAD
+```
+
+The revision to compare with is `origin/main` unless another is given.
+
 Build the viewer, a single HTML page described in "Browsing the graph" above:
 
 ```

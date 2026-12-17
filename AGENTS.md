@@ -61,19 +61,23 @@ report.
    edge is missing or the example should change. A "yes" for the examples
    only is not enough for what the idea itself relies on, and is enough for
    a case shown inside `description`.
-4. **Update `NOTATION_RULES`** in `graphibou/validate.py` if the batch adds a
+4. **Check the nodes above an edge you removed or moved onto an example.**
+   Run `uv run graphibou changed` and read the description of each node it
+   lists: an idea that reached it only through that edge must now be in its
+   own `requires`.
+5. **Update `NOTATION_RULES`** in `graphibou/validate.py` if the batch adds a
    new `kind: notation` symbol that should be enforced across the graph.
-5. **Fix stale notes** in existing nodes (search for *"not covered"*, *"left
+6. **Fix stale notes** in existing nodes (search for *"not covered"*, *"left
    to"*, *"does not have"*, etc.) and update them in both languages.
-6. **Run all checks** until clean:
+7. **Run all checks** until clean:
    ```
    uv run graphibou validate
    uv run mypy
    ```
-7. **Report**: a table of new nodes (`id`, `requires`, `kind`/`flags`), any
+8. **Report**: a table of new nodes (`id`, `requires`, `kind`/`flags`), any
    borderline calls a maintainer may want to revisit, and a commit message
    (including `Model: <model id>`).
-8. **Commit on the branch**, then push it and open the pull request when
+9. **Commit on the branch**, then push it and open the pull request when
    asked, filling in the template.
 
 ## Reviewing a batch
