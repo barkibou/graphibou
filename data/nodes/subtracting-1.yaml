@@ -12,6 +12,8 @@ aliases:
 topics:
   - subtraction
   - order
+flags:
+  - fluency
 description:
   en: >
     Taking one away from a number after one gives the previous number, the

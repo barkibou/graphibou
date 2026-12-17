@@ -11,6 +11,8 @@ aliases:
 topics:
   - addition
   - order
+flags:
+  - fluency
 description:
   en: >
     Adding one to a number gives the next number, the one said right after

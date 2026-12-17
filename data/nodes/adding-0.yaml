@@ -10,6 +10,8 @@ aliases:
     - Ne rien ajouter
 topics:
   - addition
+flags:
+  - fluency
 description:
   en: >
     Zero can be added like any other number. Putting an empty collection

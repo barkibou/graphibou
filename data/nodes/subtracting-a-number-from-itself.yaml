@@ -10,6 +10,8 @@ aliases:
     - Une différence nulle
 topics:
   - subtraction
+flags:
+  - fluency
 description:
   en: >
     Taking every object away from a collection leaves none. So when the

@@ -8,6 +8,8 @@ aliases:
     - Dix fois un nombre
 topics:
   - multiplication
+flags:
+  - fluency
 description:
   en: >
     Taking a number ten times turns each of its ones into a ten, each of

@@ -265,7 +265,9 @@ Flags help someone find their way through the graph. A node can carry several.
   is written, the idea is missing a node of its own (see *Cutting nodes*).
 - `fluency`: a node that must become quick and sure, where the answer comes at
   once without being worked out, such as the times tables. Understanding it
-  is not enough, because later written methods use it as a step. The first
+  is not enough, because later written methods use it as a step. The cases
+  that the facts and the tables leave out carry it too, such as adding one,
+  adding zero, or multiplying by one, by zero or by ten. The first
   counting sequences carry it, up to one hundred, forwards, backwards and
   from any number, since their words are known by heart. The nodes that
   carry the count on past one hundred do not: they give the rule by which
