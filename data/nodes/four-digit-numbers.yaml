@@ -4,6 +4,8 @@ label:
 kind: notation
 topics:
   - writing-numbers
+flags:
+  - fluency
 description:
   en: >
     The numbers from one thousand to nine thousand nine hundred and
@@ -29,8 +31,10 @@ examples:
 notes:
   en:
     - The thousands are often set apart, with a comma in English (2,345) and a space in French (2 345). The graph writes the digits together, so that the same writing serves both languages.
+    - Flagged as fluency because written multiplication and division give four-digit numbers at every turn, and reading them must not slow the method down. Years, which are read every day, make these numbers familiar early.
   fr:
     - Les milliers sont souvent séparés, par une espace en français (2 345) et par une virgule en anglais (2,345). Le graphe écrit les chiffres ensemble, pour que la même écriture serve aux deux langues.
+    - Marqué comme automatisme parce que la multiplication et la division posées donnent sans cesse des nombres à quatre chiffres, et que les lire ne doit pas ralentir la méthode. Les années, qu'on lit tous les jours, rendent ces nombres familiers très tôt.
 requires:
   - three-digit-numbers
   - grouping-in-thousands

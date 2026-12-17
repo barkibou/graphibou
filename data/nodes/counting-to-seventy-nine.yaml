@@ -2,6 +2,8 @@ label:
   fr: Compter jusqu'à soixante-dix-neuf
 topics:
   - counting
+flags:
+  - fluency
 description:
   fr: >
     Continuer à compter après soixante-neuf. Il n'y a pas de nouveau mot de

@@ -297,9 +297,15 @@ Flags help someone find their way through the graph. A node can carry several.
   is written, the idea is missing a node of its own (see *Cutting nodes*).
 - `fluency`: a node that must become quick and sure, where the answer comes at
   once without being worked out, such as the times tables. Understanding it
-  is not enough, because later written methods use it as a step. Counting
-  sequences do not carry it, since reciting them smoothly is already what
-  those nodes are.
+  is not enough, because later written methods use it as a step. The cases
+  that the facts and the tables leave out carry it too, such as adding one,
+  adding zero, or multiplying by one, by zero or by ten. So do the digits
+  and the writing of numbers of up to four digits, which are read at a
+  glance; larger numbers are read group by group, by a rule. The first
+  counting sequences carry it, up to one hundred, forwards, backwards and
+  from any number, since their words are known by heart. The nodes that
+  carry the count on past one hundred do not: they give the rule by which
+  the same words are said again, and nobody recites those sequences.
 
 Flags do not depend on any school program: what is expected at the end of a
 given year is a different question. Like topics and kinds, they never create a
