@@ -26,10 +26,16 @@ description:
 examples:
   - en: For the pancake recipe, the row of pancakes reads 6, 12, 18 and the row of eggs under it reads 2, 4, 6. The first column says that 6 pancakes need 2 eggs.
     fr: Pour la recette de crêpes, la ligne des crêpes porte 6, 12, 18 et la ligne des œufs, en dessous, porte 2, 4, 6. La première colonne dit que 6 crêpes demandent 2 œufs.
+    requires:
+      - two-digit-numbers
   - en: To add a column for 30 pancakes, the first column is multiplied by five. Five times 6 is 30 and five times 2 is 10, so 10 is written under 30.
     fr: Pour ajouter une colonne pour 30 crêpes, on multiplie la première colonne par cinq. Cinq fois 6 font 30 et cinq fois 2 font 10, donc on écrit 10 sous 30.
+    requires:
+      - two-digit-numbers
   - en: The same column comes from adding the columns of 12 and 18. Twelve and eighteen pancakes are 30 pancakes, and four and six eggs are 10 eggs.
     fr: La même colonne s'obtient en additionnant les colonnes de 12 et de 18. Douze et dix-huit crêpes font 30 crêpes, et quatre et six œufs font 10 œufs.
+    requires:
+      - two-digit-numbers
   - en: To add a column for 3 pancakes, the first column is divided by two, which gives 3 and 1.
     fr: Pour ajouter une colonne pour 3 crêpes, on divise la première colonne par deux, ce qui donne 3 et 1.
 notes:
@@ -41,5 +47,4 @@ notes:
     - Passer d'une ligne à l'autre par une seule multiplication se trouve dans constant-of-proportionality.
 requires:
   - proportional-quantities
-  - two-digit-numbers
   - division

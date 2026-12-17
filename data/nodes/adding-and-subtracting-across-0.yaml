@@ -29,14 +29,24 @@ description:
 examples:
   - en: To find 3 − 5, start at 3 and go five units to the left. Three units reach 0 and two more reach −2, so 3 − 5 = −2.
     fr: Pour trouver 3 − 5, on part de 3 et l'on va de cinq unités vers la gauche. Trois unités mènent à 0 et deux de plus mènent à −2, donc 3 − 5 = −2.
+    requires:
+      - subtraction-facts-within-10
   - en: It is 2 degrees and the temperature goes down 6 degrees. It is then 2 − 6 = −4 degrees.
     fr: Il fait 2 degrés et la température baisse de 6 degrés. Il fait alors 2 − 6 = −4 degrés.
+    requires:
+      - subtraction-facts-within-10
   - en: To find −2 − 3, start at −2 and go three more units to the left, so −2 − 3 = −5. The first sign belongs to the number −2, the second is the subtraction.
     fr: Pour trouver −2 − 3, on part de −2 et l'on va de trois unités de plus vers la gauche, donc −2 − 3 = −5. Le premier signe appartient au nombre −2, le second est la soustraction.
+    requires:
+      - addition-facts-within-10
   - en: To find −5 + 3, start at −5 and go three units to the right, so −5 + 3 = −2.
     fr: Pour trouver −5 + 3, on part de −5 et l'on va de trois unités vers la droite, donc −5 + 3 = −2.
+    requires:
+      - subtraction-facts-within-10
   - en: To find −2 + 6, two units reach 0 and four more reach 4, so −2 + 6 = 4.
     fr: Pour trouver −2 + 6, deux unités mènent à 0 et quatre de plus mènent à 4, donc −2 + 6 = 4.
+    requires:
+      - subtraction-facts-within-10
 notes:
   en:
     - Only positive numbers are added or subtracted here. Adding or subtracting a negative number asks what the operation means, which is in adding-a-negative-number and subtracting-a-negative-number.
@@ -48,4 +58,3 @@ notes:
     - Passer par zéro en deux étapes est le même geste que le passage par dix dans l'addition et la soustraction jusqu'à vingt.
 requires:
   - negative-number-notation
-  - subtraction-facts-within-10
