@@ -27,8 +27,12 @@ examples:
     fr: Quatre lignes de quatre jetons forment un carré de seize jetons. Seize est le carré de quatre.
   - en: Seven times seven is forty-nine, so the square of seven is forty-nine.
     fr: Sept fois sept font quarante-neuf, donc le carré de sept est quarante-neuf.
+    requires:
+      - times-tables-6-to-9
   - en: The squares of two, three, four and five are four, nine, sixteen and twenty-five.
     fr: Les carrés de deux, trois, quatre et cinq sont quatre, neuf, seize et vingt-cinq.
+    requires:
+      - times-tables-3-4
   - en: Twelve counters can be set out in three rows of four, but not in a square. Twelve is not a square number.
     fr: Douze jetons peuvent être disposés en trois lignes de quatre, mais pas en carré. Douze n'est pas un carré.
 notes:
@@ -41,4 +45,5 @@ notes:
     - Les carrés sont la diagonale de la table de multiplication, et sont connus avec les tables.
     - Le carré comme figure se trouve dans squares, et ce nœud n'en a pas besoin. Le mot ne sert ici que pour l'image des lignes. L'aire d'un carré se trouve dans area-of-a-rectangle.
 requires:
-  - times-tables-6-to-9
+  - multiplication
+  - arrays

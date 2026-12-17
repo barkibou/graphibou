@@ -7,6 +7,9 @@ const TEXT = {
     hint: "Select a concept to see what it requires and what builds on it. Double-click it to show only those.",
     aliases: "Also called", kind: "Kind", flags: "Flags", topics: "Topics", examples: "Examples", notes: "Editorial notes", sources: "Sources",
     requires: "Requires directly", requiredBy: "Directly required by",
+    exampleRequires: "This example also needs",
+    legendExamples: "Needed by examples only",
+    ideas: "Without examples", ideasTitle: "Leave out what only the examples need (the dashed links)", ideasLeave: "Show again what the examples need",
     allBefore: "Everything needed first", none: "Nothing",
     buildOn: (n) => n === 1 ? "1 concept builds on this" : n + " concepts build on this",
     kinds: { notation: "Notation", strategy: "Strategy" },
@@ -29,6 +32,9 @@ const TEXT = {
     hint: "Sélectionnez une notion pour voir ce qu'elle requiert et ce qui s'appuie dessus. Double-cliquez dessus pour n'afficher que celles-là.",
     aliases: "Aussi appelé", kind: "Nature", flags: "Repères", topics: "Thèmes", examples: "Exemples", notes: "Notes éditoriales", sources: "Sources",
     requires: "Requiert directement", requiredBy: "Directement requis par",
+    exampleRequires: "Cet exemple demande aussi",
+    legendExamples: "Requis par des exemples seulement",
+    ideas: "Sans les exemples", ideasTitle: "Retirer ce que seuls les exemples demandent (les liens en pointillés)", ideasLeave: "Afficher de nouveau ce que les exemples demandent",
     allBefore: "Tout ce qu'il faut connaître avant", none: "Rien",
     buildOn: (n) => n === 1 ? "1 notion s'appuie dessus" : n + " notions s'appuient dessus",
     kinds: { notation: "Notation", strategy: "Stratégie" },
@@ -61,8 +67,12 @@ let focused = null;
 // leaving the focus comes back to them.
 let topic = null;
 let milestonesOnly = false;
-// The graph as seen in the current language (see buildView).
-let ids = [], requires = {}, requiredBy = {};
+// Whether the graph leaves out what only examples require. It is then the
+// graph of the ideas alone, and otherwise the graph of what is learned first.
+let ideasOnly = false;
+// The graph as seen in the current language (see buildView). `byExamples`
+// holds, for each node, those of its links that only its examples require.
+let ids = [], requires = {}, requiredBy = {}, byExamples = {};
 // The part of it that is drawn (see shownGraph).
 let shown = [], shownRequires = {};
 
@@ -80,29 +90,56 @@ function reach(start, next) {
 const ancestors = (id) => reach(id, (n) => requires[n]);
 const descendants = (id) => reach(id, (n) => requiredBy[n]);
 
+// What the examples of a node require on top of the node.
+const exampleRequires = (id) => NODES[id].examples.flatMap((example) => example.requires ?? []);
+
 // A node only exists in the languages its label is written in. In the other
 // languages it is skipped, and whatever required it requires its prerequisites
 // instead.
 function buildView() {
   ids = Object.keys(NODES).filter((id) => lang in NODES[id].label);
-  const visible = new Set(ids), memo = {};
-  const effective = (id, trail) => {
-    if (memo[id]) return memo[id];
-    const out = new Set();
-    if (trail.has(id)) return out; // cycle; the validator reports it
-    trail.add(id);
-    for (const req of NODES[id].requires) {
-      if (!(req in NODES)) continue;
-      if (visible.has(req)) out.add(req);
-      else for (const passed of effective(req, trail)) out.add(passed);
-    }
-    return (memo[id] = out);
+  const visible = new Set(ids);
+  // The links between the nodes of this language, each node starting from `own`.
+  const linksFrom = (own) => {
+    const memo = {};
+    const effective = (id, trail) => {
+      if (memo[id]) return memo[id];
+      const out = new Set();
+      if (trail.has(id)) return out; // cycle; the validator reports it
+      trail.add(id);
+      for (const req of own(id)) {
+        if (!(req in NODES)) continue;
+        if (visible.has(req)) out.add(req);
+        else for (const passed of effective(req, trail)) out.add(passed);
+      }
+      return (memo[id] = out);
+    };
+    return Object.fromEntries(ids.map((id) => [id, [...effective(id, new Set())]]));
   };
-  requires = Object.fromEntries(ids.map((id) => [id, [...effective(id, new Set())]]));
-  // Skipping nodes can leave an edge that is already implied by another one.
+  const belowIn = (graph) => {
+    const memo = {};
+    return (id) => (memo[id] ??= reach(id, (n) => graph[n]));
+  };
+  // Skipping nodes can leave a link that is already implied by another one.
+  const ideas = linksFrom((id) => NODES[id].requires);
+  const belowIdeas = belowIn(ideas);
+  requires = {};
+  byExamples = {};
   for (const id of ids) {
-    const list = requires[id];
-    requires[id] = list.filter((req) => !list.some((other) => other !== req && ancestors(other).has(req)));
+    const list = ideas[id];
+    requires[id] = list.filter((req) => !list.some((other) => other !== req && belowIdeas(other).has(req)));
+    byExamples[id] = new Set();
+  }
+  if (!ideasOnly) {
+    // A link that an example requires is added unless another link implies it.
+    const all = linksFrom((id) => [...NODES[id].requires, ...exampleRequires(id)]);
+    const belowAll = belowIn(all);
+    for (const id of ids) {
+      const list = all[id];
+      const added = list.filter((req) => !ideas[id].includes(req) && !list.some((other) => other !== req && belowAll(other).has(req)));
+      requires[id] = [...requires[id], ...added];
+      byExamples[id] = new Set(added);
+    }
   }
   requiredBy = Object.fromEntries(ids.map((id) => [id, []]));
   for (const id of ids) for (const req of requires[id]) requiredBy[req].push(id);
@@ -298,7 +335,7 @@ let drawn = null;
 // Draws the graph to show, and says whether it differs from the one in place.
 function draw() {
   const graph = shownGraph();
-  const key = [lang, focused ?? "", focused ? "" : topic ?? "", !focused && milestonesOnly ? "milestones" : ""].join(" ");
+  const key = [lang, ideasOnly ? "ideas" : "", focused ?? "", focused ? "" : topic ?? "", !focused && milestonesOnly ? "milestones" : ""].join(" ");
   if (key === drawn) return false;
   drawn = key;
   shown = graph.list;
@@ -331,9 +368,11 @@ function draw() {
       }
       const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
       path.setAttribute("d", d);
-      path.setAttribute("class", "edge");
+      // Dashed when the link is one that only examples of the node require.
+      const kind = byExamples[id].has(req) ? "edge examples " : "edge ";
+      path.setAttribute("class", kind);
       svg.append(path);
-      edgeEls.push({ path, from: req, to: id });
+      edgeEls.push({ path, kind, from: req, to: id });
     }
     const button = el("button", { type: "button", className: "node" });
     Object.assign(button.style, {
@@ -389,6 +428,9 @@ function render() {
   milestonesButton.textContent = t.milestones;
   milestonesButton.title = milestonesOnly ? t.milestonesLeave : t.milestonesTitle;
   milestonesButton.setAttribute("aria-pressed", milestonesOnly && !focused);
+  ideasButton.textContent = t.ideas;
+  ideasButton.title = ideasOnly ? t.ideasLeave : t.ideasTitle;
+  ideasButton.setAttribute("aria-pressed", ideasOnly);
 
   const before = selected ? ancestors(selected) : new Set();
   const after = selected ? descendants(selected) : new Set();
@@ -398,10 +440,10 @@ function render() {
     nodeEls[id].replaceChildren(NODES[id].label[lang], el("span", { className: "badges" }, badges));
     nodeEls[id].className = "node " + state(id) + (NODES[id].kind ? " kind-" + NODES[id].kind : "");
   }
-  for (const { path, from, to } of edgeEls) {
+  for (const { path, kind, from, to } of edgeEls) {
     const onBefore = (to === selected || before.has(to)) && before.has(from);
     const onAfter = (from === selected || after.has(from)) && after.has(to);
-    path.setAttribute("class", "edge " + (onBefore ? "before" : onAfter ? "after" : selected ? "dim" : ""));
+    path.setAttribute("class", kind + (onBefore ? "before" : onAfter ? "after" : selected ? "dim" : ""));
   }
 
   panel.replaceChildren();
@@ -416,8 +458,9 @@ function render() {
     return;
   }
   const node = NODES[selected];
-  const direct = requires[selected];
-  const indirect = [...before].filter((id) => !direct.includes(id));
+  const linked = requires[selected];
+  const direct = linked.filter((id) => !byExamples[selected].has(id));
+  const indirect = [...before].filter((id) => !linked.includes(id));
   panel.append(
     el("h2", { textContent: node.label[lang] }),
     el("div", { className: "id", textContent: selected }),
@@ -435,10 +478,16 @@ function render() {
   panel.append(
     el("p", { textContent: node.description[lang], style: "margin-top: 12px" }),
     el("h3", { textContent: t.examples }),
-    el("ul", {}, node.examples.map((example) => el("li", { textContent: example[lang] }))),
+    el("ul", {}, node.examples.map((example) => {
+      // What the example requires of its own, among the nodes of this language.
+      const needs = (example.requires ?? []).filter((id) => ids.includes(id));
+      return el("li", { textContent: example[lang] }, needs.length ? [
+        el("div", { className: "needs" }, [el("span", { textContent: t.exampleRequires }), linkList(needs, "before")]),
+      ] : []);
+    })),
     el("h3", { textContent: t.requires }), linkList(direct, "before"),
   );
-  if (indirect.length) panel.append(el("h3", { textContent: t.allBefore }), linkList([...direct, ...indirect], "before"));
+  if (indirect.length || linked.length > direct.length) panel.append(el("h3", { textContent: t.allBefore }), linkList([...linked, ...indirect], "before"));
   panel.append(el("h3", { textContent: t.requiredBy }), linkList(requiredBy[selected], "after"));
   const notes = node.notes?.[lang];
   if (notes?.length) panel.append(
@@ -601,6 +650,7 @@ const zoomFitButton = document.getElementById("zoom-fit");
 const focusButton = document.getElementById("focus");
 const topicSelect = document.getElementById("topic");
 const milestonesButton = document.getElementById("milestones");
+const ideasButton = document.getElementById("ideas");
 const ZOOM_MAX = 1, ZOOM_STEP = 1.25;
 let zoom = 1;
 // The scale the reader last chose. A drawing that does not fit at that scale,
@@ -675,6 +725,12 @@ focusButton.addEventListener("click", () => focusOn(focused ? null : selected));
 topicSelect.addEventListener("change", () => showFiltered(topicSelect.value || null, milestonesOnly));
 // While a focus is drawn the button is not pressed, and brings the milestones back.
 milestonesButton.addEventListener("click", () => showFiltered(topic, focused ? true : !milestonesOnly));
+ideasButton.addEventListener("click", () => {
+  ideasOnly = !ideasOnly;
+  buildView();
+  // Redraws, since the two graphs do not have the same links.
+  select(selected);
+});
 document.getElementById("scroll").addEventListener("click", () => select(null));
 // A double click on the background leaves the focused drawing.
 document.getElementById("scroll").addEventListener("dblclick", () => { if (focused) focusOn(null); });

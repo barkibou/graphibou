@@ -28,6 +28,10 @@ requires.
   orange).
 - **Focus** on it, with the Focus button or a double click, to draw only that
   concept with everything before and after it.
+- **A dashed link** is one that only examples of the concept need, such as
+  the times tables for working out 5 × 2 × 4. The button "Without examples"
+  leaves these links out, which shows how the ideas alone depend on each
+  other.
 - **Choose a topic** in the menu to draw the concepts of that topic alone.
 - **Press Milestones** to draw the milestones alone, of the whole graph or of
   the chosen topic.
@@ -99,8 +103,20 @@ Rules that follow from it:
 - **Rigor is a separate node too.** The ε–N definition of a limit requires the
   intuitive notion of a limit, not the other way round.
 - **Examples stay inside the prerequisites.** A learner should be able to
-  follow every example using only what the node requires. If an example needs
-  more, change the example.
+  follow every example using only what the node requires and what that
+  example requires of its own (next rule).
+- **An example can require what the idea does not.** The `requires` of a node
+  lists what the idea is made of, which is what its `description` needs.
+  Working a concrete case often needs more: the times tables to find
+  5 × 2 × 4, or a way of writing the numbers. Such a node goes in the
+  `requires` of each example that needs it, and not in that of the node.
+  `multiplying-several-numbers` requires the sign × and the two properties it
+  writes down, and its examples require `times-tables-2-5-10`.
+- **The same files give two graphs.** The graph of the ideas follows what the
+  nodes require. The graph of what is learned first follows what the nodes
+  and their examples require. The second gives the order of learning and the
+  depth of a node, and it is the one that must be connected and free of
+  cycles.
 - **A written method requires the facts its steps use as known**, such as
   the addition facts for written addition.
 - **Notes do not count.** `notes` are editorial remarks and never create a
@@ -112,7 +128,10 @@ Rules that follow from it:
   comes with the node that ties it to the rest, and that tie is never an
   artificial edge.
 - **List only direct prerequisites.** Requiring is transitive: if A requires B
-  and B requires C, A already requires C and does not list it.
+  and B requires C, A already requires C and does not list it. A node still
+  lists an idea of its own that reaches it only through the examples of
+  another node, since those examples could change. An example does not list what is already
+  learned before the node.
 - **Everyday words create an edge only when they carry the idea.** "The next
   number is the one said right after it" relies on *after*, so it requires
   `before-and-after`. "Pointing at the apples, then answering" does not.
@@ -141,7 +160,9 @@ next begins.
   Going on to zero is its own node, `zero-in-counting-sequence`.
 - **An example must not bring in a prerequisite the idea does not need.**
   If "the third bead starting from the left" is the only reason a node
-  requires `left-and-right`, change the example.
+  requires `left-and-right`, change the example. Give an example its own
+  `requires` only for what no example of the idea could do without, such as
+  the facts needed to calculate.
 - **No umbrella nodes.** There is no node for "addition in general" that
   gathers the others. Grouping is done by topics.
 - **A thin node is fine, an artificial edge is not.** `equals-sign` says
@@ -201,6 +222,8 @@ examples:
     fr: Un premier exemple traité.
   - en: A second one.
     fr: Un deuxième.
+    requires:       # optional: what this example needs and the idea does not
+      - id-of-a-node-this-example-needs
 notes:              # optional: editorial remarks for contributors and teachers
   en:
     - Why this node is cut the way it is.
@@ -214,7 +237,9 @@ requires:
 `label`, `description`, `examples` and `requires` are mandatory, in both
 languages. Use `requires: []` for a node with no prerequisite.
 
-Each example is written once, in both languages side by side.
+Each example is written once, in both languages side by side. It may list
+under `requires` the nodes that it needs and the idea does not (see *What
+"requires" means*).
 
 A French colon (with a space before it) inside an example or a list item
 breaks the YAML unless the whole text is quoted. The validator reports it.
@@ -376,7 +401,10 @@ uv run graphibou requires area-of-a-triangle halves right-angles parallel-lines
 ```
 
 Each answer is yes, with the chain of nodes that leads there, or no, in which
-case the node needs an edge or a different example.
+case the node needs an edge or a different example. A yes says when the idea
+is there for the examples and not for the description, or for some examples
+only, and the chain then shows with `~>` each edge that only examples
+require.
 
 Build the viewer, a single HTML page described in "Browsing the graph" above:
 
