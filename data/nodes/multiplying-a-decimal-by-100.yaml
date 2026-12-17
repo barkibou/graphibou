@@ -9,6 +9,8 @@ aliases:
 topics:
   - decimals
   - multiplication
+flags:
+  - fluency
 description:
   en: >
     A hundred times a decimal number is ten times ten times that number, so

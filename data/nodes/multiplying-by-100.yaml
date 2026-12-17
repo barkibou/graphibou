@@ -11,6 +11,8 @@ aliases:
 topics:
   - multiplication
   - writing-numbers
+flags:
+  - fluency
 description:
   en: >
     A hundred times a number is ten times ten times that number, so each

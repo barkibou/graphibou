@@ -9,6 +9,8 @@ aliases:
 topics:
   - counting
   - order
+flags:
+  - fluency
 description:
   en: >
     Saying the number words in reverse order, stepping each time to the

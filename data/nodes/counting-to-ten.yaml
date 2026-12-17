@@ -3,6 +3,8 @@ label:
   fr: Compter jusqu'à dix
 topics:
   - counting
+flags:
+  - fluency
 description:
   en: >
     Saying the number words one, two, three, four, five, six, seven, eight,
