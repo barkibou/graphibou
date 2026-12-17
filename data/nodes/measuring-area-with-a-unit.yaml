@@ -25,18 +25,16 @@ description:
     Deux aires mesurées avec la même unité se comparent en comparant les
     deux nombres, sans poser une figure sur l'autre.
 examples:
-  en:
-    - A shape drawn on squared paper along the lines covers eight squares. Its area is eight squares.
-    - An L-shaped figure covers seven squares and a rectangle covers six. Seven is larger than six, so the L has the larger area, although it does not cover the rectangle.
-    - A table top is covered by nine square tiles laid edge to edge. Its area is nine tiles.
-    - The same table top measured with smaller tiles needs more of them. The number depends on the unit, so the unit is always said.
-    - Tiles that overlap, or that leave gaps, give a wrong count.
-  fr:
-    - Une figure tracée sur du papier quadrillé en suivant les lignes couvre huit carreaux. Son aire est de huit carreaux.
-    - Une figure en forme de L couvre sept carreaux et un rectangle en couvre six. Sept est plus grand que six, donc le L a la plus grande aire, bien qu'il ne recouvre pas le rectangle.
-    - Le dessus d'une table est recouvert par neuf carreaux carrés posés bord à bord. Son aire est de neuf carreaux.
-    - Le même dessus de table mesuré avec des carreaux plus petits en demande davantage. Le nombre dépend de l'unité, donc on dit toujours l'unité.
-    - Des carreaux qui se chevauchent, ou qui laissent des espaces, donnent un compte faux.
+  - en: A shape drawn on squared paper along the lines covers eight squares. Its area is eight squares.
+    fr: Une figure tracée sur du papier quadrillé en suivant les lignes couvre huit carreaux. Son aire est de huit carreaux.
+  - en: An L-shaped figure covers seven squares and a rectangle covers six. Seven is larger than six, so the L has the larger area, although it does not cover the rectangle.
+    fr: Une figure en forme de L couvre sept carreaux et un rectangle en couvre six. Sept est plus grand que six, donc le L a la plus grande aire, bien qu'il ne recouvre pas le rectangle.
+  - en: A table top is covered by nine square tiles laid edge to edge. Its area is nine tiles.
+    fr: Le dessus d'une table est recouvert par neuf carreaux carrés posés bord à bord. Son aire est de neuf carreaux.
+  - en: The same table top measured with smaller tiles needs more of them. The number depends on the unit, so the unit is always said.
+    fr: Le même dessus de table mesuré avec des carreaux plus petits en demande davantage. Le nombre dépend de l'unité, donc on dit toujours l'unité.
+  - en: Tiles that overlap, or that leave gaps, give a wrong count.
+    fr: Des carreaux qui se chevauchent, ou qui laissent des espaces, donnent un compte faux.
 notes:
   en:
     - Built as measuring-length-with-a-unit is for length, with any square as unit. The standard unit is in square-centimeters.

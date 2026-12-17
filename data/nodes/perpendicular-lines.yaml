@@ -27,18 +27,16 @@ description:
     passe par le point. Par un point il ne passe qu'une seule droite
     perpendiculaire à une droite donnée.
 examples:
-  en:
-    - The two folds of a sheet folded in four are perpendicular.
-    - The lines that carry two sides of a rectangle that meet are perpendicular.
-    - To check that two lines are perpendicular, the corner of the set square is laid on their crossing point. One angle is enough, since the three others are then right angles too.
-    - A point is marked away from a line. The set square is slid along the line until its other edge reaches the point, and the perpendicular is drawn along that edge.
-    - Two lines that cross like the strokes of a letter X, tilted on the page, can be perpendicular. The set square decides.
-  fr:
-    - Les deux plis d'une feuille pliée en quatre sont perpendiculaires.
-    - Les droites qui portent deux côtés d'un rectangle qui se rejoignent sont perpendiculaires.
-    - Pour vérifier que deux droites sont perpendiculaires, on pose le coin de l'équerre sur leur point de rencontre. Un seul angle suffit, puisque les trois autres sont alors droits aussi.
-    - On marque un point en dehors d'une droite. On fait glisser l'équerre le long de la droite jusqu'à ce que son autre bord atteigne le point, et l'on trace la perpendiculaire le long de ce bord.
-    - Deux droites qui se croisent comme les traits de la lettre X, penchées sur la page, peuvent être perpendiculaires. C'est l'équerre qui décide.
+  - en: The two folds of a sheet folded in four are perpendicular.
+    fr: Les deux plis d'une feuille pliée en quatre sont perpendiculaires.
+  - en: The lines that carry two sides of a rectangle that meet are perpendicular.
+    fr: Les droites qui portent deux côtés d'un rectangle qui se rejoignent sont perpendiculaires.
+  - en: To check that two lines are perpendicular, the corner of the set square is laid on their crossing point. One angle is enough, since the three others are then right angles too.
+    fr: Pour vérifier que deux droites sont perpendiculaires, on pose le coin de l'équerre sur leur point de rencontre. Un seul angle suffit, puisque les trois autres sont alors droits aussi.
+  - en: A point is marked away from a line. The set square is slid along the line until its other edge reaches the point, and the perpendicular is drawn along that edge.
+    fr: On marque un point en dehors d'une droite. On fait glisser l'équerre le long de la droite jusqu'à ce que son autre bord atteigne le point, et l'on trace la perpendiculaire le long de ce bord.
+  - en: Two lines that cross like the strokes of a letter X, tilted on the page, can be perpendicular. The set square decides.
+    fr: Deux droites qui se croisent comme les traits de la lettre X, penchées sur la page, peuvent être perpendiculaires. C'est l'équerre qui décide.
 notes:
   en:
     - right-angles is about one corner. Here the right angle becomes a relation between two lines, which holds wherever they are drawn and however the page is turned.

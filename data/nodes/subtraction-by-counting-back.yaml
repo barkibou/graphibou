@@ -21,12 +21,10 @@ description:
     au nombre précédent une fois pour chaque unité retirée, en s'aidant de
     ses doigts. Le nombre atteint est la différence.
 examples:
-  en:
-    - To find eight minus three, say "seven, six, five" while raising one finger per word, and stop when three fingers are up. Eight minus three is five.
-    - A bowl holds eight apples and three are eaten. Counting back from eight, "seven, six, five", gives five apples left without counting them.
-  fr:
-    - Pour trouver huit moins trois, dire « sept, six, cinq » en levant un doigt par mot, et s'arrêter quand trois doigts sont levés. Huit moins trois font cinq.
-    - Une corbeille contient huit pommes et trois sont mangées. En décomptant à partir de huit, « sept, six, cinq », on trouve qu'il reste cinq pommes sans les dénombrer.
+  - en: To find eight minus three, say "seven, six, five" while raising one finger per word, and stop when three fingers are up. Eight minus three is five.
+    fr: Pour trouver huit moins trois, dire « sept, six, cinq » en levant un doigt par mot, et s'arrêter quand trois doigts sont levés. Huit moins trois font cinq.
+  - en: A bowl holds eight apples and three are eaten. Counting back from eight, "seven, six, five", gives five apples left without counting them.
+    fr: Une corbeille contient huit pommes et trois sont mangées. En décomptant à partir de huit, « sept, six, cinq », on trouve qu'il reste cinq pommes sans les dénombrer.
 requires:
   - subtracting-1
   - counting-backwards

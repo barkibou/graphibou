@@ -24,12 +24,10 @@ description:
     comparent en comparant les deux nombres, même quand les objets ne peuvent
     pas être rapprochés.
 examples:
-  en:
-    - Six paper clips laid end to end go from one end of the pencil to the other, so the pencil is six paper clips long.
-    - The table is seven pencils long and the shelf is five pencils long. Seven is larger than five, so the table is longer than the shelf.
-  fr:
-    - Six trombones posés bout à bout vont d'un bout du crayon à l'autre, donc le crayon mesure six trombones.
-    - La table mesure sept crayons et l'étagère mesure cinq crayons. Sept est plus grand que cinq, donc la table est plus longue que l'étagère.
+  - en: Six paper clips laid end to end go from one end of the pencil to the other, so the pencil is six paper clips long.
+    fr: Six trombones posés bout à bout vont d'un bout du crayon à l'autre, donc le crayon mesure six trombones.
+  - en: The table is seven pencils long and the shelf is five pencils long. Seven is larger than five, so the table is longer than the shelf.
+    fr: La table mesure sept crayons et l'étagère mesure cinq crayons. Sept est plus grand que cinq, donc la table est plus longue que l'étagère.
 notes:
   en:
     - Uses everyday objects as units. Centimeters and the ruler are in standard-units-of-length and measuring-with-a-ruler.

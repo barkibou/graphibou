@@ -23,14 +23,12 @@ description:
     divisant. La valeur qui va avec n'importe quel autre nombre se trouve
     ensuite en multipliant.
 examples:
-  en:
-    - Four identical boxes hold 12 eggs. How many do seven boxes hold? One box holds 12 ÷ 4 = 3 eggs, so seven boxes hold 7 × 3 = 21 eggs.
-    - Three identical bunches have 15 flowers. One bunch has 15 ÷ 3 = 5 flowers, so eight bunches have 8 × 5 = 40 flowers.
-    - Five turns of a pedal move a bicycle forward 20 steps. One turn moves it 20 ÷ 5 = 4 steps, so six turns move it 6 × 4 = 24 steps.
-  fr:
-    - Quatre boîtes identiques contiennent 12 œufs. Combien en contiennent sept boîtes ? Une boîte contient 12 ÷ 4 = 3 œufs, donc sept boîtes contiennent 7 × 3 = 21 œufs.
-    - Trois bouquets identiques ont 15 fleurs. Un bouquet a 15 ÷ 3 = 5 fleurs, donc huit bouquets ont 8 × 5 = 40 fleurs.
-    - Cinq tours de pédale font avancer un vélo de 20 pas. Un tour le fait avancer de 20 ÷ 5 = 4 pas, donc six tours le font avancer de 6 × 4 = 24 pas.
+  - en: Four identical boxes hold 12 eggs. How many do seven boxes hold? One box holds 12 ÷ 4 = 3 eggs, so seven boxes hold 7 × 3 = 21 eggs.
+    fr: Quatre boîtes identiques contiennent 12 œufs. Combien en contiennent sept boîtes ? Une boîte contient 12 ÷ 4 = 3 œufs, donc sept boîtes contiennent 7 × 3 = 21 œufs.
+  - en: Three identical bunches have 15 flowers. One bunch has 15 ÷ 3 = 5 flowers, so eight bunches have 8 × 5 = 40 flowers.
+    fr: Trois bouquets identiques ont 15 fleurs. Un bouquet a 15 ÷ 3 = 5 fleurs, donc huit bouquets ont 8 × 5 = 40 fleurs.
+  - en: Five turns of a pedal move a bicycle forward 20 steps. One turn moves it 20 ÷ 5 = 4 steps, so six turns move it 6 × 4 = 24 steps.
+    fr: Cinq tours de pédale font avancer un vélo de 20 pas. Un tour le fait avancer de 20 ÷ 5 = 4 pas, donc six tours le font avancer de 6 × 4 = 24 pas.
 notes:
   en:
     - A strategy, since the same value can be found by doubling, by adding two pairs or with the constant of proportionality. It is the way that always works, which is why it is taught as a rule.

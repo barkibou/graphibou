@@ -28,14 +28,12 @@ description:
     la barre (écrit avant la barre oblique ici), appelé le numérateur, dit
     combien de ces parts on prend.
 examples:
-  en:
-    - Three quarters is written 3/4. The denominator 4 says the whole is cut into four equal parts, and the numerator 3 says three of them are taken.
-    - Reading 1/2 aloud as "one half" and 2/3 as "two thirds".
-    - One fifth is written 1/5, and two fifths is written 2/5.
-  fr:
-    - Trois quarts s'écrit 3/4. Le dénominateur 4 dit que l'unité est partagée en quatre parts égales, et le numérateur 3 dit qu'on en prend trois.
-    - Lire 1/2 à voix haute en disant « un demi » et 2/3 en disant « deux tiers ».
-    - Un cinquième s'écrit 1/5, et deux cinquièmes s'écrit 2/5.
+  - en: Three quarters is written 3/4. The denominator 4 says the whole is cut into four equal parts, and the numerator 3 says three of them are taken.
+    fr: Trois quarts s'écrit 3/4. Le dénominateur 4 dit que l'unité est partagée en quatre parts égales, et le numérateur 3 dit qu'on en prend trois.
+  - en: Reading 1/2 aloud as "one half" and 2/3 as "two thirds".
+    fr: Lire 1/2 à voix haute en disant « un demi » et 2/3 en disant « deux tiers ».
+  - en: One fifth is written 1/5, and two fifths is written 2/5.
+    fr: Un cinquième s'écrit 1/5, et deux cinquièmes s'écrit 2/5.
 notes:
   en:
     - Keeps to single digits so that this node does not require two-digit-numbers.

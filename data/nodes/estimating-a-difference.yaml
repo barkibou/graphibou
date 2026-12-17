@@ -22,14 +22,12 @@ description:
     La différence exacte doit en être proche. Un résultat exact éloigné de
     l'estimation révèle une erreur.
 examples:
-  en:
-    - Eighty-one minus thirty-nine is about eighty minus forty, so about forty.
-    - Sixty-two minus nineteen is about sixty minus twenty, so about forty.
-    - Someone subtracts thirty-nine from eighty-one and finds sixty-two. The estimate was about forty, so there is a mistake.
-  fr:
-    - Quatre-vingt-un moins trente-neuf font à peu près quatre-vingts moins quarante, donc à peu près quarante.
-    - Soixante-deux moins dix-neuf font à peu près soixante moins vingt, donc à peu près quarante.
-    - Quelqu'un soustrait trente-neuf de quatre-vingt-un et trouve soixante-deux. L'estimation donnait à peu près quarante, donc il y a une erreur.
+  - en: Eighty-one minus thirty-nine is about eighty minus forty, so about forty.
+    fr: Quatre-vingt-un moins trente-neuf font à peu près quatre-vingts moins quarante, donc à peu près quarante.
+  - en: Sixty-two minus nineteen is about sixty minus twenty, so about forty.
+    fr: Soixante-deux moins dix-neuf font à peu près soixante moins vingt, donc à peu près quarante.
+  - en: Someone subtracts thirty-nine from eighty-one and finds sixty-two. The estimate was about forty, so there is a mistake.
+    fr: Quelqu'un soustrait trente-neuf de quatre-vingt-un et trouve soixante-deux. L'estimation donnait à peu près quarante, donc il y a une erreur.
 notes:
   en:
     - The estimate says little when the two numbers are close to each other. Forty-one and thirty-nine both round to forty, and the estimate is then nothing at all, while the difference is two. The estimate is not wrong, since it is as close as any other, but a difference that small cannot be seen after rounding to tens.

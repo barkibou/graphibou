@@ -435,7 +435,7 @@ function render() {
   panel.append(
     el("p", { textContent: node.description[lang], style: "margin-top: 12px" }),
     el("h3", { textContent: t.examples }),
-    el("ul", {}, node.examples[lang].map((example) => el("li", { textContent: example }))),
+    el("ul", {}, node.examples.map((example) => el("li", { textContent: example[lang] }))),
     el("h3", { textContent: t.requires }), linkList(direct, "before"),
   );
   if (indirect.length) panel.append(el("h3", { textContent: t.allBefore }), linkList([...direct, ...indirect], "before"));

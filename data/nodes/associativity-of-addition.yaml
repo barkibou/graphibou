@@ -22,14 +22,12 @@ description:
     puis la troisième, ou d'abord les deux dernières puis la première. Les
     nombres restent dans le même ordre, et seul le regroupement change.
 examples:
-  en:
-    - A string holds three red beads, then two blue ones, then four green ones. Taking the red and the blue together and then the green, or the red and then the blue and the green together, there are the same nine beads.
-    - Three bowls in a row hold two, three and four apples. Emptying the first two into one bowl gives five apples, and with the four others that makes nine. Emptying the last two into one bowl gives seven apples, and with the two others that also makes nine.
-    - One plus four plus two. One plus four is five, and five plus two is seven. Or four plus two is six, and one plus six is seven.
-  fr:
-    - Un fil porte trois perles rouges, puis deux bleues, puis quatre vertes. En prenant les rouges et les bleues ensemble puis les vertes, ou les rouges puis les bleues et les vertes ensemble, ce sont les neuf mêmes perles.
-    - Trois corbeilles alignées contiennent deux, trois et quatre pommes. En vidant les deux premières dans une seule on a cinq pommes, et avec les quatre autres cela fait neuf. En vidant les deux dernières dans une seule on a sept pommes, et avec les deux autres cela fait neuf aussi.
-    - Un plus quatre plus deux. Un plus quatre font cinq, et cinq plus deux font sept. Ou bien quatre plus deux font six, et un plus six font sept.
+  - en: A string holds three red beads, then two blue ones, then four green ones. Taking the red and the blue together and then the green, or the red and then the blue and the green together, there are the same nine beads.
+    fr: Un fil porte trois perles rouges, puis deux bleues, puis quatre vertes. En prenant les rouges et les bleues ensemble puis les vertes, ou les rouges puis les bleues et les vertes ensemble, ce sont les neuf mêmes perles.
+  - en: Three bowls in a row hold two, three and four apples. Emptying the first two into one bowl gives five apples, and with the four others that makes nine. Emptying the last two into one bowl gives seven apples, and with the two others that also makes nine.
+    fr: Trois corbeilles alignées contiennent deux, trois et quatre pommes. En vidant les deux premières dans une seule on a cinq pommes, et avec les quatre autres cela fait neuf. En vidant les deux dernières dans une seule on a sept pommes, et avec les deux autres cela fait neuf aussi.
+  - en: One plus four plus two. One plus four is five, and five plus two is seven. Or four plus two is six, and one plus six is seven.
+    fr: Un plus quatre plus deux. Un plus quatre font cinq, et cinq plus deux font sept. Ou bien quatre plus deux font six, et un plus six font sept.
 notes:
   en:
     - Nothing is swapped. That a sum of two numbers does not depend on which comes first is commutativity-of-addition, a separate idea, and neither of the two needs the other.

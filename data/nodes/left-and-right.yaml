@@ -14,14 +14,12 @@ description:
     une page ou dans une rangée d'objets, la gauche et la droite sont celles
     de la personne qui regarde.
 examples:
-  en:
-    - Raising the right hand when asked, then the left hand.
-    - On the page, the sun is drawn on the left and the tree on the right.
-    - In a row of three blocks, the red block is to the left of the blue block and the green block is to the right of it.
-  fr:
-    - Lever la main droite quand on le demande, puis la main gauche.
-    - Sur la page, le soleil est dessiné à gauche et l'arbre à droite.
-    - Dans une rangée de trois cubes, le cube rouge est à gauche du cube bleu et le cube vert est à sa droite.
+  - en: Raising the right hand when asked, then the left hand.
+    fr: Lever la main droite quand on le demande, puis la main gauche.
+  - en: On the page, the sun is drawn on the left and the tree on the right.
+    fr: Sur la page, le soleil est dessiné à gauche et l'arbre à droite.
+  - en: In a row of three blocks, the red block is to the left of the blue block and the green block is to the right of it.
+    fr: Dans une rangée de trois cubes, le cube rouge est à gauche du cube bleu et le cube vert est à sa droite.
 notes:
   en:
     - Separate from position-words because it is acquired much later. In front of and behind are settled years before left and right.

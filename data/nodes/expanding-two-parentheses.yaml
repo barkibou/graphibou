@@ -29,18 +29,16 @@ description:
     quatre produits. Le produit de la lettre par elle-même, n × n, s'écrit
     n². On regroupe ensuite les multiples de la lettre.
 examples:
-  en:
-    - (n + 2)(n + 3) = n² + 3n + 2n + 6. Since 3n + 2n = 5n, this is n² + 5n + 6.
-    - For n = 4, the left side is 6 × 7 = 42. The right side is 16 + 20 + 6 = 42.
-    - A floor has n + 2 rows of n + 3 tiles. Cut after the first n rows and the first n columns, it is in four blocks, of n rows of n, n rows of 3, 2 rows of n and 2 rows of 3.
-    - (n + 1)(n + 1) = n² + n + n + 1, which is n² + 2n + 1.
-    - (2n + 1)(n + 4) = 2n² + 8n + n + 4, which is 2n² + 9n + 4.
-  fr:
-    - (n + 2)(n + 3) = n² + 3n + 2n + 6. Comme 3n + 2n = 5n, cela fait n² + 5n + 6.
-    - Pour n = 4, le côté gauche vaut 6 × 7 = 42. Le côté droit vaut 16 + 20 + 6 = 42.
-    - Un sol a n + 2 rangées de n + 3 carreaux. Coupé après les n premières rangées et les n premières colonnes, il est en quatre blocs, de n rangées de n, n rangées de 3, 2 rangées de n et 2 rangées de 3.
-    - (n + 1)(n + 1) = n² + n + n + 1, soit n² + 2n + 1.
-    - (2n + 1)(n + 4) = 2n² + 8n + n + 4, soit 2n² + 9n + 4.
+  - en: (n + 2)(n + 3) = n² + 3n + 2n + 6. Since 3n + 2n = 5n, this is n² + 5n + 6.
+    fr: (n + 2)(n + 3) = n² + 3n + 2n + 6. Comme 3n + 2n = 5n, cela fait n² + 5n + 6.
+  - en: For n = 4, the left side is 6 × 7 = 42. The right side is 16 + 20 + 6 = 42.
+    fr: Pour n = 4, le côté gauche vaut 6 × 7 = 42. Le côté droit vaut 16 + 20 + 6 = 42.
+  - en: A floor has n + 2 rows of n + 3 tiles. Cut after the first n rows and the first n columns, it is in four blocks, of n rows of n, n rows of 3, 2 rows of n and 2 rows of 3.
+    fr: Un sol a n + 2 rangées de n + 3 carreaux. Coupé après les n premières rangées et les n premières colonnes, il est en quatre blocs, de n rangées de n, n rangées de 3, 2 rangées de n et 2 rangées de 3.
+  - en: (n + 1)(n + 1) = n² + n + n + 1, which is n² + 2n + 1.
+    fr: (n + 1)(n + 1) = n² + n + n + 1, soit n² + 2n + 1.
+  - en: (2n + 1)(n + 4) = 2n² + 8n + n + 4, which is 2n² + 9n + 4.
+    fr: (2n + 1)(n + 4) = 2n² + 8n + n + 4, soit 2n² + 9n + 4.
 notes:
   en:
     - The common mistake is to write n² + 6 for (n + 2)(n + 3), with only two of the four products. The fourth example is the best-known case, where (n + 1)(n + 1) is taken to be n² + 1. The two blocks of n tiles in the floor are what is forgotten.

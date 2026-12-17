@@ -29,16 +29,14 @@ description:
     la fin les mêmes nombres premiers. On les appelle les facteurs premiers
     du nombre.
 examples:
-  en:
-    - 12 = 3 × 4, and 4 = 2 × 2, so 12 = 3 × 2 × 2.
-    - Starting another way, 12 = 2 × 6, and 6 = 2 × 3, so 12 = 2 × 2 × 3. The prime factors are the same, two 2s and one 3.
-    - 30 = 3 × 10, and 10 = 2 × 5, so 30 = 3 × 2 × 5.
-    - 24 = 4 × 6, with 4 = 2 × 2 and 6 = 2 × 3, so 24 = 2 × 2 × 2 × 3.
-  fr:
-    - 12 = 3 × 4, et 4 = 2 × 2, donc 12 = 3 × 2 × 2.
-    - En partant autrement, 12 = 2 × 6, et 6 = 2 × 3, donc 12 = 2 × 2 × 3. Les facteurs premiers sont les mêmes, deux fois 2 et une fois 3.
-    - 30 = 3 × 10, et 10 = 2 × 5, donc 30 = 3 × 2 × 5.
-    - 24 = 4 × 6, avec 4 = 2 × 2 et 6 = 2 × 3, donc 24 = 2 × 2 × 2 × 3.
+  - en: 12 = 3 × 4, and 4 = 2 × 2, so 12 = 3 × 2 × 2.
+    fr: 12 = 3 × 4, et 4 = 2 × 2, donc 12 = 3 × 2 × 2.
+  - en: Starting another way, 12 = 2 × 6, and 6 = 2 × 3, so 12 = 2 × 2 × 3. The prime factors are the same, two 2s and one 3.
+    fr: En partant autrement, 12 = 2 × 6, et 6 = 2 × 3, donc 12 = 2 × 2 × 3. Les facteurs premiers sont les mêmes, deux fois 2 et une fois 3.
+  - en: 30 = 3 × 10, and 10 = 2 × 5, so 30 = 3 × 2 × 5.
+    fr: 30 = 3 × 10, et 10 = 2 × 5, donc 30 = 3 × 2 × 5.
+  - en: 24 = 4 × 6, with 4 = 2 × 2 and 6 = 2 × 3, so 24 = 2 × 2 × 2 × 3.
+    fr: 24 = 4 × 6, avec 4 = 2 × 2 et 6 = 2 × 3, donc 24 = 2 × 2 × 2 × 3.
 notes:
   en:
     - The prime numbers are to multiplication what one is to addition, the pieces from which every number is built. That the pieces are always the same, whatever the route, is a deep fact that is only observed here.

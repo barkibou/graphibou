@@ -27,16 +27,14 @@ description:
     positif quand les deux nombres ont le même signe, et négatif quand
     leurs signes sont différents.
 examples:
-  en:
-    - (−6) ÷ 2 = −3, since (−3) × 2 = −6.
-    - Two players share a loss of 6 points equally. Each one's score changes by (−6) ÷ 2 = −3 points.
-    - 6 ÷ (−2) = −3, since (−3) × (−2) = 6.
-    - (−12) ÷ (−4) = 3, since 3 × (−4) = −12.
-  fr:
-    - (−6) ÷ 2 = −3, puisque (−3) × 2 = −6.
-    - Deux joueurs se partagent également une perte de 6 points. Le score de chacun change de (−6) ÷ 2 = −3 points.
-    - 6 ÷ (−2) = −3, puisque (−3) × (−2) = 6.
-    - (−12) ÷ (−4) = 3, puisque 3 × (−4) = −12.
+  - en: (−6) ÷ 2 = −3, since (−3) × 2 = −6.
+    fr: (−6) ÷ 2 = −3, puisque (−3) × 2 = −6.
+  - en: Two players share a loss of 6 points equally. Each one's score changes by (−6) ÷ 2 = −3 points.
+    fr: Deux joueurs se partagent également une perte de 6 points. Le score de chacun change de (−6) ÷ 2 = −3 points.
+  - en: 6 ÷ (−2) = −3, since (−3) × (−2) = 6.
+    fr: 6 ÷ (−2) = −3, puisque (−3) × (−2) = 6.
+  - en: (−12) ÷ (−4) = 3, since 3 × (−4) = −12.
+    fr: (−12) ÷ (−4) = 3, puisque 3 × (−4) = −12.
 notes:
   en:
     - No leap of its own. Division was already the search for a missing factor, and the change in what a product is belongs to multiplying-by-a-negative-number.

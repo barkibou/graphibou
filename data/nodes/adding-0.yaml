@@ -21,14 +21,12 @@ description:
     zéro à un nombre ne le change pas, et ajouter un nombre à zéro donne ce
     nombre.
 examples:
-  en:
-    - A bowl holds five apples and nothing is put in. There are still five apples, so five plus zero is five.
-    - Four apples are put into an empty bowl. It now holds four apples, so zero plus four is four.
-    - Two empty boxes hold no pencils between them, so zero plus zero is zero.
-  fr:
-    - Une corbeille contient cinq pommes et on n'y met rien. Il y a toujours cinq pommes, donc cinq plus zéro font cinq.
-    - On met quatre pommes dans une corbeille vide. Elle contient maintenant quatre pommes, donc zéro plus quatre font quatre.
-    - Deux boîtes vides ne contiennent aucun crayon à elles deux, donc zéro plus zéro font zéro.
+  - en: A bowl holds five apples and nothing is put in. There are still five apples, so five plus zero is five.
+    fr: Une corbeille contient cinq pommes et on n'y met rien. Il y a toujours cinq pommes, donc cinq plus zéro font cinq.
+  - en: Four apples are put into an empty bowl. It now holds four apples, so zero plus four is four.
+    fr: On met quatre pommes dans une corbeille vide. Elle contient maintenant quatre pommes, donc zéro plus quatre font quatre.
+  - en: Two empty boxes hold no pencils between them, so zero plus zero is zero.
+    fr: Deux boîtes vides ne contiennent aucun crayon à elles deux, donc zéro plus zéro font zéro.
 notes:
   en:
     - Kept out of addition so that a boundary case does not make the main node require zero, as multiplying-by-0 is kept out of multiplication. addition-facts-within-10 leaves the sums with zero out for the same reason.

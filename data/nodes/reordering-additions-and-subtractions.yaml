@@ -28,18 +28,16 @@ description:
     lui. On peut alors regrouper d'un côté les nombres ajoutés et de
     l'autre les nombres soustraits.
 examples:
-  en:
-    - 5 − 8 + 3 − 2 is the sum 5 + (−8) + 3 + (−2).
-    - Moving each number with its sign, 5 − 8 + 3 − 2 is 5 + 3 − 8 − 2. The numbers added make 8 and those subtracted make 10, so the result is 8 − 10 = −2.
-    - From left to right the same line gives −3, then 0, then −2.
-    - To find 7 − 9 + 3, it is easier to write 7 + 3 − 9, which is 10 − 9 = 1.
-    - In 6 − 4 + 1 the 4 cannot be swapped with the 6 on its own. 4 − 6 + 1 is another calculation. With its sign it can, since −4 + 6 + 1 is 3 as well.
-  fr:
-    - 5 − 8 + 3 − 2 est la somme 5 + (−8) + 3 + (−2).
-    - En déplaçant chaque nombre avec son signe, 5 − 8 + 3 − 2 vaut 5 + 3 − 8 − 2. Les nombres ajoutés font 8 et les nombres soustraits font 10, donc le résultat est 8 − 10 = −2.
-    - De gauche à droite, la même ligne donne −3, puis 0, puis −2.
-    - Pour trouver 7 − 9 + 3, il est plus facile d'écrire 7 + 3 − 9, soit 10 − 9 = 1.
-    - Dans 6 − 4 + 1, le 4 ne peut pas être échangé seul avec le 6. 4 − 6 + 1 est un autre calcul. Avec son signe, il le peut, puisque −4 + 6 + 1 vaut aussi 3.
+  - en: 5 − 8 + 3 − 2 is the sum 5 + (−8) + 3 + (−2).
+    fr: 5 − 8 + 3 − 2 est la somme 5 + (−8) + 3 + (−2).
+  - en: Moving each number with its sign, 5 − 8 + 3 − 2 is 5 + 3 − 8 − 2. The numbers added make 8 and those subtracted make 10, so the result is 8 − 10 = −2.
+    fr: En déplaçant chaque nombre avec son signe, 5 − 8 + 3 − 2 vaut 5 + 3 − 8 − 2. Les nombres ajoutés font 8 et les nombres soustraits font 10, donc le résultat est 8 − 10 = −2.
+  - en: From left to right the same line gives −3, then 0, then −2.
+    fr: De gauche à droite, la même ligne donne −3, puis 0, puis −2.
+  - en: To find 7 − 9 + 3, it is easier to write 7 + 3 − 9, which is 10 − 9 = 1.
+    fr: Pour trouver 7 − 9 + 3, il est plus facile d'écrire 7 + 3 − 9, soit 10 − 9 = 1.
+  - en: In 6 − 4 + 1 the 4 cannot be swapped with the 6 on its own. 4 − 6 + 1 is another calculation. With its sign it can, since −4 + 6 + 1 is 3 as well.
+    fr: Dans 6 − 4 + 1, le 4 ne peut pas être échangé seul avec le 6. 4 − 6 + 1 est un autre calcul. Avec son signe, il le peut, puisque −4 + 6 + 1 vaut aussi 3.
 notes:
   en:
     - With this the sign − in front of a number is read in one way only, as part of the number, whether it stood for a subtraction or for a negative number. It is the reading that expressions with letters rely on.

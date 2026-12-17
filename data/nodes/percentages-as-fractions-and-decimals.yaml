@@ -27,18 +27,16 @@ description:
     75 %, c'est trois quarts, 10 %, c'est un dixième et 20 %, c'est un
     cinquième.
 examples:
-  en:
-    - 50% is 50/100, which is 1/2 and is written 0.5.
-    - 25% is 25/100, which is 1/4 and is written 0.25. Three times as much, 75%, is 3/4 and is written 0.75.
-    - 10% is 10/100, which is 1/10 and is written 0.1. Twice as much, 20%, is 2/10, which is 1/5 and is written 0.2.
-    - 1% is 1/100 and is written 0.01.
-    - 100% is 100/100, which is 1.
-  fr:
-    - 50 %, c'est 50/100, soit 1/2, qui s'écrit 0,5.
-    - 25 %, c'est 25/100, soit 1/4, qui s'écrit 0,25. Trois fois plus, 75 %, c'est 3/4, qui s'écrit 0,75.
-    - 10 %, c'est 10/100, soit 1/10, qui s'écrit 0,1. Deux fois plus, 20 %, c'est 2/10, soit 1/5, qui s'écrit 0,2.
-    - 1 %, c'est 1/100, qui s'écrit 0,01.
-    - 100 %, c'est 100/100, soit 1.
+  - en: 50% is 50/100, which is 1/2 and is written 0.5.
+    fr: 50 %, c'est 50/100, soit 1/2, qui s'écrit 0,5.
+  - en: 25% is 25/100, which is 1/4 and is written 0.25. Three times as much, 75%, is 3/4 and is written 0.75.
+    fr: 25 %, c'est 25/100, soit 1/4, qui s'écrit 0,25. Trois fois plus, 75 %, c'est 3/4, qui s'écrit 0,75.
+  - en: 10% is 10/100, which is 1/10 and is written 0.1. Twice as much, 20%, is 2/10, which is 1/5 and is written 0.2.
+    fr: 10 %, c'est 10/100, soit 1/10, qui s'écrit 0,1. Deux fois plus, 20 %, c'est 2/10, soit 1/5, qui s'écrit 0,2.
+  - en: 1% is 1/100 and is written 0.01.
+    fr: 1 %, c'est 1/100, qui s'écrit 0,01.
+  - en: 100% is 100/100, which is 1.
+    fr: 100 %, c'est 100/100, soit 1.
 notes:
   en:
     - Flagged as fluency because these few must come at once. Taking 25% of a number is taking a quarter of it, which is far quicker than going through hundredths.

@@ -25,16 +25,14 @@ description:
     donne une fraction. Les étapes sont les mêmes qu'avec les nombres
     entiers, et la solution se vérifie de la même façon.
 examples:
-  en:
-    - n + 5 = 2. Taking 5 from both sides gives n = 2 − 5, so n = −3. To check, −3 + 5 = 2.
-    - 2n + 7 = 3. Taking 7 from both sides gives 2n = −4. Dividing both sides by 2 gives n = −2. To check, 2 × (−2) + 7 is −4 + 7, which is 3.
-    - 3n = 2. Dividing both sides by 3 gives n = 2 ÷ 3, which is the fraction 2/3. Three times two thirds is six thirds, which is 2.
-    - 4n + 1 = 3. Taking 1 from both sides gives 4n = 2, so n = 2/4, which is 1/2 or 0.5.
-  fr:
-    - n + 5 = 2. Retirer 5 des deux côtés donne n = 2 − 5, donc n = −3. Pour vérifier, −3 + 5 = 2.
-    - 2n + 7 = 3. Retirer 7 des deux côtés donne 2n = −4. Diviser les deux côtés par 2 donne n = −2. Pour vérifier, 2 × (−2) + 7 vaut −4 + 7, soit 3.
-    - 3n = 2. Diviser les deux côtés par 3 donne n = 2 ÷ 3, c'est-à-dire la fraction 2/3. Trois fois deux tiers font six tiers, soit 2.
-    - 4n + 1 = 3. Retirer 1 des deux côtés donne 4n = 2, donc n = 2/4, soit 1/2 ou 0,5.
+  - en: n + 5 = 2. Taking 5 from both sides gives n = 2 − 5, so n = −3. To check, −3 + 5 = 2.
+    fr: n + 5 = 2. Retirer 5 des deux côtés donne n = 2 − 5, donc n = −3. Pour vérifier, −3 + 5 = 2.
+  - en: 2n + 7 = 3. Taking 7 from both sides gives 2n = −4. Dividing both sides by 2 gives n = −2. To check, 2 × (−2) + 7 is −4 + 7, which is 3.
+    fr: 2n + 7 = 3. Retirer 7 des deux côtés donne 2n = −4. Diviser les deux côtés par 2 donne n = −2. Pour vérifier, 2 × (−2) + 7 vaut −4 + 7, soit 3.
+  - en: 3n = 2. Dividing both sides by 3 gives n = 2 ÷ 3, which is the fraction 2/3. Three times two thirds is six thirds, which is 2.
+    fr: 3n = 2. Diviser les deux côtés par 3 donne n = 2 ÷ 3, c'est-à-dire la fraction 2/3. Trois fois deux tiers font six tiers, soit 2.
+  - en: 4n + 1 = 3. Taking 1 from both sides gives 4n = 2, so n = 2/4, which is 1/2 or 0.5.
+    fr: 4n + 1 = 3. Retirer 1 des deux côtés donne 4n = 2, donc n = 2/4, soit 1/2 ou 0,5.
 notes:
   en:
     - These are the equations that guessing does not solve. Nobody tries two thirds, and the method is what finds it.

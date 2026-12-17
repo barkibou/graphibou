@@ -27,16 +27,14 @@ description:
     produit est positif. Quand ils ont des signes différents, le produit
     est négatif.
 examples:
-  en:
-    - (−4) × (−5) = 20. The signs are the same, so the product is positive.
-    - (−3) × 4 = −12. The signs are different, so the product is negative.
-    - 6 × (−2) = −12.
-    - (−7) × (−3) = 21.
-  fr:
-    - (−4) × (−5) = 20. Les signes sont les mêmes, donc le produit est positif.
-    - (−3) × 4 = −12. Les signes sont différents, donc le produit est négatif.
-    - 6 × (−2) = −12.
-    - (−7) × (−3) = 21.
+  - en: (−4) × (−5) = 20. The signs are the same, so the product is positive.
+    fr: (−4) × (−5) = 20. Les signes sont les mêmes, donc le produit est positif.
+  - en: (−3) × 4 = −12. The signs are different, so the product is negative.
+    fr: (−3) × 4 = −12. Les signes sont différents, donc le produit est négatif.
+  - en: 6 × (−2) = −12.
+    fr: 6 × (−2) = −12.
+  - en: (−7) × (−3) = 21.
+    fr: (−7) × (−3) = 21.
 notes:
   en:
     - Flagged as fluency because the sign must come at once, without going back to why. Every later calculation with negative numbers uses it as a step.

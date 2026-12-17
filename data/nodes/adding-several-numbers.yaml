@@ -19,12 +19,10 @@ description:
     ajoutant le suivant au résultat, jusqu'à ce que tous les nombres aient
     été ajoutés.
 examples:
-  en:
-    - Three bowls hold two, three and four apples. Two plus three is five, and five plus four is nine, so there are nine apples altogether.
-    - Two plus two plus two. Two plus two is four, and four plus two is six.
-  fr:
-    - Trois corbeilles contiennent deux, trois et quatre pommes. Deux plus trois font cinq, et cinq plus quatre font neuf, donc il y a neuf pommes en tout.
-    - Deux plus deux plus deux. Deux plus deux font quatre, et quatre plus deux font six.
+  - en: Three bowls hold two, three and four apples. Two plus three is five, and five plus four is nine, so there are nine apples altogether.
+    fr: Trois corbeilles contiennent deux, trois et quatre pommes. Deux plus trois font cinq, et cinq plus quatre font neuf, donc il y a neuf pommes en tout.
+  - en: Two plus two plus two. Two plus two is four, and four plus two is six.
+    fr: Deux plus deux plus deux. Deux plus deux font quatre, et quatre plus deux font six.
 notes:
   en:
     - Says nothing about choosing which numbers to add first. That any two neighbors can be added first is associativity-of-addition. Adding in a convenient order, such as pairing two numbers that make ten, is the strategy in adding-in-a-convenient-order.

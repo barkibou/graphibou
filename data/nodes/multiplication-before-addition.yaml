@@ -33,18 +33,16 @@ description:
     soustraction doit être effectuée avant une multiplication, des
     parenthèses le disent.
 examples:
-  en:
-    - To find 2 + 3 × 4, the product comes first, 3 × 4 = 12, and then 2 + 12 = 14.
-    - One bag holds two apples and three bags hold four apples each. There are 2 + 3 × 4 apples, two and three fours, which is 14.
-    - In 2 + 3 × 4, going from left to right would give 5 × 4 = 20. That is the result of (2 + 3) × 4, another calculation, five bags of four apples.
-    - To find 10 − 6 ÷ 2, first 6 ÷ 2 = 3, and then 10 − 3 = 7.
-    - To find 2 × 3 + 2 × 4, the two products first, 6 and 8, and then 6 + 8 = 14.
-  fr:
-    - Pour trouver 2 + 3 × 4, le produit vient en premier, 3 × 4 = 12, puis 2 + 12 = 14.
-    - Un sac contient deux pommes et trois sacs contiennent quatre pommes chacun. Il y a 2 + 3 × 4 pommes, deux et trois fois quatre, soit 14.
-    - Dans 2 + 3 × 4, aller de gauche à droite donnerait 5 × 4 = 20. C'est le résultat de (2 + 3) × 4, un autre calcul, cinq sacs de quatre pommes.
-    - Pour trouver 10 − 6 ÷ 2, d'abord 6 ÷ 2 = 3, puis 10 − 3 = 7.
-    - Pour trouver 2 × 3 + 2 × 4, les deux produits d'abord, 6 et 8, puis 6 + 8 = 14.
+  - en: To find 2 + 3 × 4, the product comes first, 3 × 4 = 12, and then 2 + 12 = 14.
+    fr: Pour trouver 2 + 3 × 4, le produit vient en premier, 3 × 4 = 12, puis 2 + 12 = 14.
+  - en: One bag holds two apples and three bags hold four apples each. There are 2 + 3 × 4 apples, two and three fours, which is 14.
+    fr: Un sac contient deux pommes et trois sacs contiennent quatre pommes chacun. Il y a 2 + 3 × 4 pommes, deux et trois fois quatre, soit 14.
+  - en: In 2 + 3 × 4, going from left to right would give 5 × 4 = 20. That is the result of (2 + 3) × 4, another calculation, five bags of four apples.
+    fr: Dans 2 + 3 × 4, aller de gauche à droite donnerait 5 × 4 = 20. C'est le résultat de (2 + 3) × 4, un autre calcul, cinq sacs de quatre pommes.
+  - en: To find 10 − 6 ÷ 2, first 6 ÷ 2 = 3, and then 10 − 3 = 7.
+    fr: Pour trouver 10 − 6 ÷ 2, d'abord 6 ÷ 2 = 3, puis 10 − 3 = 7.
+  - en: To find 2 × 3 + 2 × 4, the two products first, 6 and 8, and then 6 + 8 = 14.
+    fr: Pour trouver 2 × 3 + 2 × 4, les deux produits d'abord, 6 et 8, puis 6 + 8 = 14.
 notes:
   en:
     - Until here a line of signs was calculated in the order in which it is read. Now the order of calculating is no longer the order of writing, and nothing on the line shows it. A learner who has not made this change finds 20 for 2 + 3 × 4.

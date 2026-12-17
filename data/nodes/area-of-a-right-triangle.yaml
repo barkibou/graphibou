@@ -23,16 +23,14 @@ description:
     d'un triangle rectangle est donc la moitié de l'aire du rectangle
     construit sur les deux côtés de son angle droit.
 examples:
-  en:
-    - A rectangle 6 cm long and 4 cm wide has an area of 24 cm². Cut from corner to corner, it gives two right triangles of 12 cm² each.
-    - A right triangle has sides of 6 cm and 4 cm round its right angle. A second triangle like it, turned round and set against its longest side, completes a rectangle of 24 cm². The triangle has an area of 12 cm².
-    - A right triangle with sides of 5 cm and 2 cm round its right angle is half of a rectangle of 10 cm². Its area is 5 cm².
-    - Drawn on squared paper, the triangle of the last example covers some whole squares and some pieces of squares, which cannot be counted. Half of the rectangle gives the area without counting.
-  fr:
-    - Un rectangle de 6 cm de long et de 4 cm de large a une aire de 24 cm². Coupé d'un coin à l'autre, il donne deux triangles rectangles de 12 cm² chacun.
-    - Un triangle rectangle a des côtés de 6 cm et 4 cm autour de son angle droit. Un second triangle pareil, retourné et placé contre son plus long côté, complète un rectangle de 24 cm². Le triangle a une aire de 12 cm².
-    - Un triangle rectangle dont les côtés de l'angle droit mesurent 5 cm et 2 cm est la moitié d'un rectangle de 10 cm². Son aire est 5 cm².
-    - Tracé sur du papier quadrillé, le triangle du dernier exemple couvre des carreaux entiers et des morceaux de carreaux, que l'on ne peut pas compter. La moitié du rectangle donne l'aire sans compter.
+  - en: A rectangle 6 cm long and 4 cm wide has an area of 24 cm². Cut from corner to corner, it gives two right triangles of 12 cm² each.
+    fr: Un rectangle de 6 cm de long et de 4 cm de large a une aire de 24 cm². Coupé d'un coin à l'autre, il donne deux triangles rectangles de 12 cm² chacun.
+  - en: A right triangle has sides of 6 cm and 4 cm round its right angle. A second triangle like it, turned round and set against its longest side, completes a rectangle of 24 cm². The triangle has an area of 12 cm².
+    fr: Un triangle rectangle a des côtés de 6 cm et 4 cm autour de son angle droit. Un second triangle pareil, retourné et placé contre son plus long côté, complète un rectangle de 24 cm². Le triangle a une aire de 12 cm².
+  - en: A right triangle with sides of 5 cm and 2 cm round its right angle is half of a rectangle of 10 cm². Its area is 5 cm².
+    fr: Un triangle rectangle dont les côtés de l'angle droit mesurent 5 cm et 2 cm est la moitié d'un rectangle de 10 cm². Son aire est 5 cm².
+  - en: Drawn on squared paper, the triangle of the last example covers some whole squares and some pieces of squares, which cannot be counted. Half of the rectangle gives the area without counting.
+    fr: Tracé sur du papier quadrillé, le triangle du dernier exemple couvre des carreaux entiers et des morceaux de carreaux, que l'on ne peut pas compter. La moitié du rectangle donne l'aire sans compter.
 notes:
   en:
     - The first area that cannot be found by counting squares. It is found by a reason, from the fact stated in comparing-areas that cutting and moving pieces keeps the area.

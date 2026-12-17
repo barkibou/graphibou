@@ -23,14 +23,12 @@ description:
     parts, et ce sont toujours des cinquièmes. On ne multiplie donc que le
     nombre de parts, et la taille des parts ne change pas.
 examples:
-  en:
-    - Three children each eat two fifths of a cake. Together they eat six fifths, which is one whole cake and one fifth more. Three times two fifths is six fifths.
-    - Two times three eighths is six eighths.
-    - Four times one quarter is four quarters, which is one whole.
-  fr:
-    - Trois enfants mangent chacun deux cinquièmes de gâteau. Ensemble ils mangent six cinquièmes, soit un gâteau entier et encore un cinquième. Trois fois deux cinquièmes font six cinquièmes.
-    - Deux fois trois huitièmes font six huitièmes.
-    - Quatre fois un quart font quatre quarts, soit une unité.
+  - en: Three children each eat two fifths of a cake. Together they eat six fifths, which is one whole cake and one fifth more. Three times two fifths is six fifths.
+    fr: Trois enfants mangent chacun deux cinquièmes de gâteau. Ensemble ils mangent six cinquièmes, soit un gâteau entier et encore un cinquième. Trois fois deux cinquièmes font six cinquièmes.
+  - en: Two times three eighths is six eighths.
+    fr: Deux fois trois huitièmes font six huitièmes.
+  - en: Four times one quarter is four quarters, which is one whole.
+    fr: Quatre fois un quart font quatre quarts, soit une unité.
 notes:
   en:
     - Once fractions are written, the usual mistake is to multiply the denominator too, which gives an equal fraction and not three times as much.

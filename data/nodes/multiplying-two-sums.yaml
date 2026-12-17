@@ -24,16 +24,14 @@ description:
     additionne. C'est la multiplication d'une somme faite deux fois, une
     fois pour chaque nombre de la première parenthèse.
 examples:
-  en:
-    - (10 + 3) × (10 + 2) = 10 × 10 + 10 × 2 + 3 × 10 + 3 × 2. The four products are 100, 20, 30 and 6, and their sum is 156. So 13 × 12 = 156.
-    - A floor has 13 rows of 12 tiles. One line is drawn after the tenth row and another after the tenth column. The floor is now in four blocks, of 10 rows of 10, 10 rows of 2, 3 rows of 10 and 3 rows of 2.
-    - In two steps, (10 + 3) × 12 is 10 × 12 + 3 × 12. Then each of these is split again, as 10 × (10 + 2) and 3 × (10 + 2).
-    - (2 + 3) × (4 + 1) = 2 × 4 + 2 × 1 + 3 × 4 + 3 × 1, which is 8 + 2 + 12 + 3 = 25. Worked the short way, it is 5 × 5 = 25.
-  fr:
-    - (10 + 3) × (10 + 2) = 10 × 10 + 10 × 2 + 3 × 10 + 3 × 2. Les quatre produits sont 100, 20, 30 et 6, et leur somme est 156. Donc 13 × 12 = 156.
-    - Un sol a 13 rangées de 12 carreaux. On trace un trait après la dixième rangée et un autre après la dixième colonne. Le sol est maintenant en quatre blocs, de 10 rangées de 10, 10 rangées de 2, 3 rangées de 10 et 3 rangées de 2.
-    - En deux temps, (10 + 3) × 12 vaut 10 × 12 + 3 × 12. Puis chacun de ces produits est encore décomposé, en 10 × (10 + 2) et 3 × (10 + 2).
-    - (2 + 3) × (4 + 1) = 2 × 4 + 2 × 1 + 3 × 4 + 3 × 1, soit 8 + 2 + 12 + 3 = 25. Par le chemin court, c'est 5 × 5 = 25.
+  - en: (10 + 3) × (10 + 2) = 10 × 10 + 10 × 2 + 3 × 10 + 3 × 2. The four products are 100, 20, 30 and 6, and their sum is 156. So 13 × 12 = 156.
+    fr: (10 + 3) × (10 + 2) = 10 × 10 + 10 × 2 + 3 × 10 + 3 × 2. Les quatre produits sont 100, 20, 30 et 6, et leur somme est 156. Donc 13 × 12 = 156.
+  - en: A floor has 13 rows of 12 tiles. One line is drawn after the tenth row and another after the tenth column. The floor is now in four blocks, of 10 rows of 10, 10 rows of 2, 3 rows of 10 and 3 rows of 2.
+    fr: Un sol a 13 rangées de 12 carreaux. On trace un trait après la dixième rangée et un autre après la dixième colonne. Le sol est maintenant en quatre blocs, de 10 rangées de 10, 10 rangées de 2, 3 rangées de 10 et 3 rangées de 2.
+  - en: In two steps, (10 + 3) × 12 is 10 × 12 + 3 × 12. Then each of these is split again, as 10 × (10 + 2) and 3 × (10 + 2).
+    fr: En deux temps, (10 + 3) × 12 vaut 10 × 12 + 3 × 12. Puis chacun de ces produits est encore décomposé, en 10 × (10 + 2) et 3 × (10 + 2).
+  - en: (2 + 3) × (4 + 1) = 2 × 4 + 2 × 1 + 3 × 4 + 3 × 1, which is 8 + 2 + 12 + 3 = 25. Worked the short way, it is 5 × 5 = 25.
+    fr: (2 + 3) × (4 + 1) = 2 × 4 + 2 × 1 + 3 × 4 + 3 × 1, soit 8 + 2 + 12 + 3 = 25. Par le chemin court, c'est 5 × 5 = 25.
 notes:
   en:
     - The common mistake is to multiply the first numbers together and the second numbers together, and to stop at two products. For 13 × 12 this gives 100 + 6. The floor of the second example shows the two blocks that are forgotten.

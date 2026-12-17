@@ -27,16 +27,14 @@ description:
     opérations, la division commence par les plus grandes unités, parce que
     ce qui reste descend vers les plus petites.
 examples:
-  en:
-    - Eighty-four pencils, in eight bundles of ten and four loose pencils, are shared among four children. Each child gets two bundles and one loose pencil, which is twenty-one pencils.
-    - Ninety-six pencils are shared among four children. The nine bundles give two bundles to each child, and one bundle is left over. It is untied, which makes sixteen loose pencils with the six others, and each child gets four of them. Each child has twenty-four pencils.
-    - Eight hundred and fifty-two shared among three. The eight hundreds give two hundreds each, with two hundreds left over. These are twenty tens, which makes twenty-five tens with the five others, and they give eight tens each, with one ten left over. It is ten ones, which makes twelve ones with the two others, and they give four ones each. Each share is two hundred and eighty-four.
-    - Two hundred and fifty-two shared among six. Two hundreds are too few to give one to each, so they are traded and there are twenty-five tens. They give four tens each, with one ten left over. The twelve ones give two ones each. Each share is forty-two.
-  fr:
-    - Quatre-vingt-quatre crayons, en huit paquets de dix et quatre crayons seuls, sont partagés entre quatre enfants. Chaque enfant reçoit deux paquets et un crayon seul, soit vingt et un crayons.
-    - Quatre-vingt-seize crayons sont partagés entre quatre enfants. Les neuf paquets donnent deux paquets à chaque enfant, et il reste un paquet. On le détache, ce qui fait seize crayons seuls avec les six autres, et chaque enfant en reçoit quatre. Chaque enfant a vingt-quatre crayons.
-    - Huit cent cinquante-deux partagé entre trois. Les huit centaines donnent deux centaines à chacun, et il reste deux centaines. Ce sont vingt dizaines, ce qui fait vingt-cinq dizaines avec les cinq autres, et elles donnent huit dizaines à chacun, avec une dizaine de reste. Ce sont dix unités, ce qui fait douze unités avec les deux autres, et elles donnent quatre unités à chacun. Chaque part est deux cent quatre-vingt-quatre.
-    - Deux cent cinquante-deux partagé entre six. Deux centaines ne suffisent pas pour en donner une à chacun, donc on les échange et il y a vingt-cinq dizaines. Elles donnent quatre dizaines à chacun, avec une dizaine de reste. Les douze unités donnent deux unités à chacun. Chaque part est quarante-deux.
+  - en: Eighty-four pencils, in eight bundles of ten and four loose pencils, are shared among four children. Each child gets two bundles and one loose pencil, which is twenty-one pencils.
+    fr: Quatre-vingt-quatre crayons, en huit paquets de dix et quatre crayons seuls, sont partagés entre quatre enfants. Chaque enfant reçoit deux paquets et un crayon seul, soit vingt et un crayons.
+  - en: Ninety-six pencils are shared among four children. The nine bundles give two bundles to each child, and one bundle is left over. It is untied, which makes sixteen loose pencils with the six others, and each child gets four of them. Each child has twenty-four pencils.
+    fr: Quatre-vingt-seize crayons sont partagés entre quatre enfants. Les neuf paquets donnent deux paquets à chaque enfant, et il reste un paquet. On le détache, ce qui fait seize crayons seuls avec les six autres, et chaque enfant en reçoit quatre. Chaque enfant a vingt-quatre crayons.
+  - en: Eight hundred and fifty-two shared among three. The eight hundreds give two hundreds each, with two hundreds left over. These are twenty tens, which makes twenty-five tens with the five others, and they give eight tens each, with one ten left over. It is ten ones, which makes twelve ones with the two others, and they give four ones each. Each share is two hundred and eighty-four.
+    fr: Huit cent cinquante-deux partagé entre trois. Les huit centaines donnent deux centaines à chacun, et il reste deux centaines. Ce sont vingt dizaines, ce qui fait vingt-cinq dizaines avec les cinq autres, et elles donnent huit dizaines à chacun, avec une dizaine de reste. Ce sont dix unités, ce qui fait douze unités avec les deux autres, et elles donnent quatre unités à chacun. Chaque part est deux cent quatre-vingt-quatre.
+  - en: Two hundred and fifty-two shared among six. Two hundreds are too few to give one to each, so they are traded and there are twenty-five tens. They give four tens each, with one ten left over. The twelve ones give two ones each. Each share is forty-two.
+    fr: Deux cent cinquante-deux partagé entre six. Deux centaines ne suffisent pas pour en donner une à chacun, donc on les échange et il y a vingt-cinq dizaines. Elles donnent quatre dizaines à chacun, avec une dizaine de reste. Les douze unités donnent deux unités à chacun. Chaque part est quarante-deux.
 notes:
   en:
     - Uses no written digits. This is the idea that column-division writes down.

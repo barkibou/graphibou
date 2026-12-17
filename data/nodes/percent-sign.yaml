@@ -21,16 +21,14 @@ description:
     cent s'écrit 30 %. Comme un pour cent est un centième, 30 % et 30/100
     écrivent le même nombre.
 examples:
-  en:
-    - Reading 25% aloud as "twenty-five percent".
-    - A label that says 100% cotton means that all of the cloth is cotton.
-    - 7% and 7/100 are the same number, seven hundredths.
-    - A screen shows that a battery is at 80%.
-  fr:
-    - Lire 25 % à voix haute en disant « vingt-cinq pour cent ».
-    - Une étiquette qui indique 100 % coton veut dire que tout le tissu est en coton.
-    - 7 % et 7/100 sont le même nombre, sept centièmes.
-    - Un écran indique qu'une batterie est à 80 %.
+  - en: Reading 25% aloud as "twenty-five percent".
+    fr: Lire 25 % à voix haute en disant « vingt-cinq pour cent ».
+  - en: A label that says 100% cotton means that all of the cloth is cotton.
+    fr: Une étiquette qui indique 100 % coton veut dire que tout le tissu est en coton.
+  - en: 7% and 7/100 are the same number, seven hundredths.
+    fr: 7 % et 7/100 sont le même nombre, sept centièmes.
+  - en: A screen shows that a battery is at 80%.
+    fr: Un écran indique qu'une batterie est à 80 %.
 notes:
   en:
     - The two languages write it differently. French puts a space between the number and the sign, English does not.

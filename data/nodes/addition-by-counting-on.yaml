@@ -22,12 +22,10 @@ description:
     une fois pour chaque unité du second, en s'aidant de ses doigts. Le
     nombre atteint est la somme.
 examples:
-  en:
-    - To find five plus three, say "six, seven, eight" while raising one finger per word, and stop when three fingers are up. Five plus three is eight.
-    - A bowl holds five apples and three more are put in. Counting on from five, "six, seven, eight", gives eight apples without counting the first five again.
-  fr:
-    - Pour trouver cinq plus trois, dire « six, sept, huit » en levant un doigt par mot, et s'arrêter quand trois doigts sont levés. Cinq plus trois font huit.
-    - Une corbeille contient cinq pommes et on en ajoute trois. En surcomptant à partir de cinq, « six, sept, huit », on trouve huit pommes sans recompter les cinq premières.
+  - en: To find five plus three, say "six, seven, eight" while raising one finger per word, and stop when three fingers are up. Five plus three is eight.
+    fr: Pour trouver cinq plus trois, dire « six, sept, huit » en levant un doigt par mot, et s'arrêter quand trois doigts sont levés. Cinq plus trois font huit.
+  - en: A bowl holds five apples and three more are put in. Counting on from five, "six, seven, eight", gives eight apples without counting the first five again.
+    fr: Une corbeille contient cinq pommes et on en ajoute trois. En surcomptant à partir de cinq, « six, sept, huit », on trouve huit pommes sans recompter les cinq premières.
 requires:
   - adding-1
   - counting-on-from-a-number

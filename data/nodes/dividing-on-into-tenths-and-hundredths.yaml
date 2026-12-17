@@ -27,16 +27,14 @@ description:
     entière, de dixièmes et de centièmes, et le reste devient plus petit à
     chaque étape jusqu'à ce que, souvent, il ne reste rien.
 examples:
-  en:
-    - Nine cakes are shared between two children. Each gets four cakes and one cake is left over. It is ten tenths, which give five tenths to each. Each share is four cakes and five tenths.
-    - Seven shared among four gives one each, with three left over. These are thirty tenths, which give seven tenths each, with two tenths left over. These are twenty hundredths, which give five hundredths each. Each share is one whole, seven tenths and five hundredths.
-    - Three shared among four gives no whole to anyone. The three wholes are thirty tenths, and the sharing goes on as before. Each share is seven tenths and five hundredths.
-    - Ten shared among three gives three each, with one left over. It is ten tenths, which give three tenths each, with one tenth left over. It is ten hundredths, which give three hundredths each, with one hundredth left over. One is left over at every step, so this sharing never ends.
-  fr:
-    - Neuf gâteaux sont partagés entre deux enfants. Chacun en reçoit quatre et il reste un gâteau. Il fait dix dixièmes, qui donnent cinq dixièmes à chacun. Chaque part est de quatre gâteaux et cinq dixièmes.
-    - Sept partagé en quatre donne un à chacun, et il reste trois. Cela fait trente dixièmes, qui donnent sept dixièmes à chacun, et il reste deux dixièmes. Cela fait vingt centièmes, qui donnent cinq centièmes à chacun. Chaque part est d'une unité, sept dixièmes et cinq centièmes.
-    - Trois partagé en quatre ne donne aucune unité entière à personne. Les trois unités font trente dixièmes, et le partage se poursuit comme avant. Chaque part est de sept dixièmes et cinq centièmes.
-    - Dix partagé en trois donne trois à chacun, et il reste un. Cela fait dix dixièmes, qui donnent trois dixièmes à chacun, et il reste un dixième. Cela fait dix centièmes, qui donnent trois centièmes à chacun, et il reste un centième. Il reste un à chaque étape, donc ce partage ne se termine jamais.
+  - en: Nine cakes are shared between two children. Each gets four cakes and one cake is left over. It is ten tenths, which give five tenths to each. Each share is four cakes and five tenths.
+    fr: Neuf gâteaux sont partagés entre deux enfants. Chacun en reçoit quatre et il reste un gâteau. Il fait dix dixièmes, qui donnent cinq dixièmes à chacun. Chaque part est de quatre gâteaux et cinq dixièmes.
+  - en: Seven shared among four gives one each, with three left over. These are thirty tenths, which give seven tenths each, with two tenths left over. These are twenty hundredths, which give five hundredths each. Each share is one whole, seven tenths and five hundredths.
+    fr: Sept partagé en quatre donne un à chacun, et il reste trois. Cela fait trente dixièmes, qui donnent sept dixièmes à chacun, et il reste deux dixièmes. Cela fait vingt centièmes, qui donnent cinq centièmes à chacun. Chaque part est d'une unité, sept dixièmes et cinq centièmes.
+  - en: Three shared among four gives no whole to anyone. The three wholes are thirty tenths, and the sharing goes on as before. Each share is seven tenths and five hundredths.
+    fr: Trois partagé en quatre ne donne aucune unité entière à personne. Les trois unités font trente dixièmes, et le partage se poursuit comme avant. Chaque part est de sept dixièmes et cinq centièmes.
+  - en: Ten shared among three gives three each, with one left over. It is ten tenths, which give three tenths each, with one tenth left over. It is ten hundredths, which give three hundredths each, with one hundredth left over. One is left over at every step, so this sharing never ends.
+    fr: Dix partagé en trois donne trois à chacun, et il reste un. Cela fait dix dixièmes, qui donnent trois dixièmes à chacun, et il reste un dixième. Cela fait dix centièmes, qui donnent trois centièmes à chacun, et il reste un centième. Il reste un à chaque étape, donc ce partage ne se termine jamais.
 notes:
   en:
     - The same passing down of what is left over as in dividing-hundreds-tens-and-ones-in-turn, carried on below one.

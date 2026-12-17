@@ -27,16 +27,14 @@ description:
     et de 9, et laisse un. Ce qui reste du nombre entier est alors autant
     d'unités que la somme de ses chiffres.
 examples:
-  en:
-    - The digits of 72 are 7 and 2, and seven plus two is nine. So 72 is a multiple of 9, and of 3.
-    - The digits of 51 add up to six, which is a multiple of 3 but not of 9. So 51 is a multiple of 3 and not of 9.
-    - The digits of 52 add up to seven, which is not a multiple of 3. So 52 is not a multiple of 3.
-    - 42 is 4 tens and 2 ones. The 4 tens are four nines and four ones, so beside the nines there are four and two, six ones. Six is a multiple of 3, so 42 is too.
-  fr:
-    - Les chiffres de 72 sont 7 et 2, et sept plus deux font neuf. Donc 72 est un multiple de 9, et de 3.
-    - La somme des chiffres de 51 est six, qui est un multiple de 3 mais pas de 9. Donc 51 est un multiple de 3 et pas de 9.
-    - La somme des chiffres de 52 est sept, qui n'est pas un multiple de 3. Donc 52 n'est pas un multiple de 3.
-    - 42, c'est 4 dizaines et 2 unités. Les 4 dizaines font quatre neuf et quatre unités, donc à côté des neuf il y a quatre et deux, soit six unités. Six est un multiple de 3, donc 42 aussi.
+  - en: The digits of 72 are 7 and 2, and seven plus two is nine. So 72 is a multiple of 9, and of 3.
+    fr: Les chiffres de 72 sont 7 et 2, et sept plus deux font neuf. Donc 72 est un multiple de 9, et de 3.
+  - en: The digits of 51 add up to six, which is a multiple of 3 but not of 9. So 51 is a multiple of 3 and not of 9.
+    fr: La somme des chiffres de 51 est six, qui est un multiple de 3 mais pas de 9. Donc 51 est un multiple de 3 et pas de 9.
+  - en: The digits of 52 add up to seven, which is not a multiple of 3. So 52 is not a multiple of 3.
+    fr: La somme des chiffres de 52 est sept, qui n'est pas un multiple de 3. Donc 52 n'est pas un multiple de 3.
+  - en: 42 is 4 tens and 2 ones. The 4 tens are four nines and four ones, so beside the nines there are four and two, six ones. Six is a multiple of 3, so 42 is too.
+    fr: 42, c'est 4 dizaines et 2 unités. Les 4 dizaines font quatre neuf et quatre unités, donc à côté des neuf il y a quatre et deux, soit six unités. Six est un multiple de 3, donc 42 aussi.
 notes:
   en:
     - The last digit says nothing here. 13 and 23 end in 3 and are not multiples of 3, while 12 is.

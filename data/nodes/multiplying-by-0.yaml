@@ -21,14 +21,12 @@ description:
     plus, donc un produit vaut zéro dès que l'un de ses deux nombres est
     zéro.
 examples:
-  en:
-    - Three empty plates hold no apples at all, so three times zero is zero.
-    - With no plates on the table there are no apples, so zero times four is zero.
-    - Each box is empty, and no box is taken, so zero times zero is zero.
-  fr:
-    - Trois assiettes vides ne contiennent aucune pomme, donc trois fois zéro font zéro.
-    - Sans aucune assiette sur la table il n'y a aucune pomme, donc zéro fois quatre font zéro.
-    - Chaque boîte est vide et on n'en prend aucune, donc zéro fois zéro font zéro.
+  - en: Three empty plates hold no apples at all, so three times zero is zero.
+    fr: Trois assiettes vides ne contiennent aucune pomme, donc trois fois zéro font zéro.
+  - en: With no plates on the table there are no apples, so zero times four is zero.
+    fr: Sans aucune assiette sur la table il n'y a aucune pomme, donc zéro fois quatre font zéro.
+  - en: Each box is empty, and no box is taken, so zero times zero is zero.
+    fr: Chaque boîte est vide et on n'en prend aucune, donc zéro fois zéro font zéro.
 notes:
   en:
     - Kept out of multiplication so that a boundary case does not make the main node require zero, and because having zero groups is hard to see as "several equal groups".

@@ -28,18 +28,16 @@ description:
     est un facteur commun. Un multiple de la lettre et un nombre seul ne
     peuvent pas être réunis.
 examples:
-  en:
-    - 2n + 3n = 5n. Two bags and three bags of n marbles are five bags of n marbles, whatever n is.
-    - It is the common factor taken out, since 2n + 3n is (2 + 3) × n.
-    - 7n − 4n = 3n.
-    - 2n + 3 cannot be written more simply. It is not 5n. For n = 2 the first is 7 and the second is 10.
-    - 2n + 3 + 4n + 1 = 6n + 4, the multiples of n together and the numbers together.
-  fr:
-    - 2n + 3n = 5n. Deux sacs et trois sacs de n billes font cinq sacs de n billes, quel que soit n.
-    - C'est le facteur commun mis en facteur, puisque 2n + 3n vaut (2 + 3) × n.
-    - 7n − 4n = 3n.
-    - 2n + 3 ne peut pas s'écrire plus simplement. Ce n'est pas 5n. Pour n = 2, le premier vaut 7 et le second vaut 10.
-    - 2n + 3 + 4n + 1 = 6n + 4, les multiples de n ensemble et les nombres ensemble.
+  - en: 2n + 3n = 5n. Two bags and three bags of n marbles are five bags of n marbles, whatever n is.
+    fr: 2n + 3n = 5n. Deux sacs et trois sacs de n billes font cinq sacs de n billes, quel que soit n.
+  - en: It is the common factor taken out, since 2n + 3n is (2 + 3) × n.
+    fr: C'est le facteur commun mis en facteur, puisque 2n + 3n vaut (2 + 3) × n.
+  - en: 7n − 4n = 3n.
+    fr: 7n − 4n = 3n.
+  - en: 2n + 3 cannot be written more simply. It is not 5n. For n = 2 the first is 7 and the second is 10.
+    fr: 2n + 3 ne peut pas s'écrire plus simplement. Ce n'est pas 5n. Pour n = 2, le premier vaut 7 et le second vaut 10.
+  - en: 2n + 3 + 4n + 1 = 6n + 4, the multiples of n together and the numbers together.
+    fr: 2n + 3 + 4n + 1 = 6n + 4, les multiples de n ensemble et les nombres ensemble.
 notes:
   en:
     - One value of the letter is enough to show that two expressions are not equal, as in the fourth example. No number of values shows that they are equal. That takes a reason, here the common factor.

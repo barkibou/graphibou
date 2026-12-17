@@ -20,12 +20,10 @@ description:
     dizaines et deux unités sont le même nombre que quatre dizaines et douze
     unités.
 examples:
-  en:
-    - There are five bundles of ten pencils and two loose pencils. One bundle is untied. Now there are four bundles and twelve loose pencils, and still 52 pencils.
-    - Three tens with no ones are the same number as two tens and ten ones.
-  fr:
-    - Il y a cinq paquets de dix crayons et deux crayons seuls. On détache un paquet. Il y a maintenant quatre paquets et douze crayons seuls, et toujours 52 crayons.
-    - Trois dizaines sans unité sont le même nombre que deux dizaines et dix unités.
+  - en: There are five bundles of ten pencils and two loose pencils. One bundle is untied. Now there are four bundles and twelve loose pencils, and still 52 pencils.
+    fr: Il y a cinq paquets de dix crayons et deux crayons seuls. On détache un paquet. Il y a maintenant quatre paquets et douze crayons seuls, et toujours 52 crayons.
+  - en: Three tens with no ones are the same number as two tens and ten ones.
+    fr: Trois dizaines sans unité sont le même nombre que deux dizaines et dix unités.
 notes:
   en:
     - Requires exchanging-10-ones-for-a-ten because it is the same idea read backwards, and that node is where a number first takes several forms in tens and ones.

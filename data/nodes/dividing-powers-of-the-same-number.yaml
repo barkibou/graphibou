@@ -29,18 +29,16 @@ description:
     ajouter au plus petit exposant pour atteindre le plus grand,
     c'est-à-dire le plus grand exposant moins le plus petit.
 examples:
-  en:
-    - 2⁵ ÷ 2² is the number that gives 2⁵ when it is multiplied by 2². Since 2³ × 2² = 2⁵, it is 2³.
-    - 2⁵ is 32 and 2² is 4, and 32 ÷ 4 = 8. That is 2³, as the exponents say, since 5 minus 2 is 3.
-    - 3⁴ ÷ 3² = 3². Indeed 81 ÷ 9 = 9.
-    - 5⁷ ÷ 5³ = 5⁴, since 5⁴ × 5³ = 5⁷. None of the three powers has to be worked out.
-    - 2⁵ ÷ 2⁴ is 2, since 2⁵ is 2⁴ multiplied once more by 2.
-  fr:
-    - 2⁵ ÷ 2² est le nombre qui donne 2⁵ quand on le multiplie par 2². Comme 2³ × 2² = 2⁵, c'est 2³.
-    - 2⁵ vaut 32 et 2² vaut 4, et 32 ÷ 4 = 8. C'est 2³, comme le disent les exposants, puisque 5 moins 2 égale 3.
-    - 3⁴ ÷ 3² = 3². En effet 81 ÷ 9 = 9.
-    - 5⁷ ÷ 5³ = 5⁴, puisque 5⁴ × 5³ = 5⁷. Il n'est pas nécessaire de calculer les trois puissances.
-    - 2⁵ ÷ 2⁴ vaut 2, puisque 2⁵, c'est 2⁴ multiplié encore une fois par 2.
+  - en: 2⁵ ÷ 2² is the number that gives 2⁵ when it is multiplied by 2². Since 2³ × 2² = 2⁵, it is 2³.
+    fr: 2⁵ ÷ 2² est le nombre qui donne 2⁵ quand on le multiplie par 2². Comme 2³ × 2² = 2⁵, c'est 2³.
+  - en: 2⁵ is 32 and 2² is 4, and 32 ÷ 4 = 8. That is 2³, as the exponents say, since 5 minus 2 is 3.
+    fr: 2⁵ vaut 32 et 2² vaut 4, et 32 ÷ 4 = 8. C'est 2³, comme le disent les exposants, puisque 5 moins 2 égale 3.
+  - en: 3⁴ ÷ 3² = 3². Indeed 81 ÷ 9 = 9.
+    fr: 3⁴ ÷ 3² = 3². En effet 81 ÷ 9 = 9.
+  - en: 5⁷ ÷ 5³ = 5⁴, since 5⁴ × 5³ = 5⁷. None of the three powers has to be worked out.
+    fr: 5⁷ ÷ 5³ = 5⁴, puisque 5⁴ × 5³ = 5⁷. Il n'est pas nécessaire de calculer les trois puissances.
+  - en: 2⁵ ÷ 2⁴ is 2, since 2⁵ is 2⁴ multiplied once more by 2.
+    fr: 2⁵ ÷ 2⁴ vaut 2, puisque 2⁵, c'est 2⁴ multiplié encore une fois par 2.
 notes:
   en:
     - The common mistake is to divide the exponents and to write 2³ for 2⁶ ÷ 2². It is 2⁴, since 64 ÷ 4 = 16.

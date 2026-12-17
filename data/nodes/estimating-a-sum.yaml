@@ -21,14 +21,12 @@ description:
     arrondis, ce qui va vite. La somme exacte doit en être proche. Un résultat
     exact éloigné de l'estimation révèle une erreur.
 examples:
-  en:
-    - Forty-eight plus thirty-one is about fifty plus thirty, so about eighty.
-    - Twenty-nine plus twenty-two is about thirty plus twenty, so about fifty.
-    - Someone adds forty-eight and thirty-one and finds fifty-nine. The estimate was about eighty, so there is a mistake.
-  fr:
-    - Quarante-huit plus trente et un font à peu près cinquante plus trente, donc à peu près quatre-vingts.
-    - Vingt-neuf plus vingt-deux font à peu près trente plus vingt, donc à peu près cinquante.
-    - Quelqu'un additionne quarante-huit et trente et un et trouve cinquante-neuf. L'estimation donnait à peu près quatre-vingts, donc il y a une erreur.
+  - en: Forty-eight plus thirty-one is about fifty plus thirty, so about eighty.
+    fr: Quarante-huit plus trente et un font à peu près cinquante plus trente, donc à peu près quatre-vingts.
+  - en: Twenty-nine plus twenty-two is about thirty plus twenty, so about fifty.
+    fr: Vingt-neuf plus vingt-deux font à peu près trente plus vingt, donc à peu près cinquante.
+  - en: Someone adds forty-eight and thirty-one and finds fifty-nine. The estimate was about eighty, so there is a mistake.
+    fr: Quelqu'un additionne quarante-huit et trente et un et trouve cinquante-neuf. L'estimation donnait à peu près quatre-vingts, donc il y a une erreur.
 notes:
   en:
     - An estimate catches the mistakes that change the size of a result, such as digits written in the wrong column. It does not catch a small slip.

@@ -26,14 +26,12 @@ description:
     de centièmes, et on replace la virgule pour le dire. Le produit a
     autant de chiffres après la virgule que le nombre décimal en avait.
 examples:
-  en:
-    - To find 3 × 2.4, read 2.4 as 24 tenths. For 3 × 24, the ones give 3 × 4 = 12, so 2 is written and 1 is carried. For the tens, 3 × 2 = 6, and the carry makes 7. So 3 × 24 = 72, and three times 24 tenths is 72 tenths, which is 7.2. So 3 × 2.4 = 7.2.
-    - To find 7 × 3.6, read 3.6 as 36 tenths. For 7 × 36, the ones give 7 × 6 = 42, so 2 is written and 4 is carried. For the tens, 7 × 3 = 21, and the carry makes 25. So 7 × 36 = 252, and 252 tenths is 25.2. So 7 × 3.6 = 25.2.
-    - To find 4 × 1.25, read 1.25 as 125 hundredths. The written multiplication gives 4 × 125 = 500, and 500 hundredths is 5.00, which is 5. So 4 × 1.25 = 5.
-  fr:
-    - Pour trouver 3 × 2,4, lire 2,4 comme 24 dixièmes. Pour 3 × 24, les unités donnent 3 × 4 = 12, donc on écrit 2 et on retient 1. Pour les dizaines, 3 × 2 = 6, et la retenue fait 7. Donc 3 × 24 = 72, et trois fois 24 dixièmes font 72 dixièmes, soit 7,2. Donc 3 × 2,4 = 7,2.
-    - Pour trouver 7 × 3,6, lire 3,6 comme 36 dixièmes. Pour 7 × 36, les unités donnent 7 × 6 = 42, donc on écrit 2 et on retient 4. Pour les dizaines, 7 × 3 = 21, et la retenue fait 25. Donc 7 × 36 = 252, et 252 dixièmes font 25,2. Donc 7 × 3,6 = 25,2.
-    - Pour trouver 4 × 1,25, lire 1,25 comme 125 centièmes. La multiplication posée donne 4 × 125 = 500, et 500 centièmes font 5,00, soit 5. Donc 4 × 1,25 = 5.
+  - en: To find 3 × 2.4, read 2.4 as 24 tenths. For 3 × 24, the ones give 3 × 4 = 12, so 2 is written and 1 is carried. For the tens, 3 × 2 = 6, and the carry makes 7. So 3 × 24 = 72, and three times 24 tenths is 72 tenths, which is 7.2. So 3 × 2.4 = 7.2.
+    fr: Pour trouver 3 × 2,4, lire 2,4 comme 24 dixièmes. Pour 3 × 24, les unités donnent 3 × 4 = 12, donc on écrit 2 et on retient 1. Pour les dizaines, 3 × 2 = 6, et la retenue fait 7. Donc 3 × 24 = 72, et trois fois 24 dixièmes font 72 dixièmes, soit 7,2. Donc 3 × 2,4 = 7,2.
+  - en: To find 7 × 3.6, read 3.6 as 36 tenths. For 7 × 36, the ones give 7 × 6 = 42, so 2 is written and 4 is carried. For the tens, 7 × 3 = 21, and the carry makes 25. So 7 × 36 = 252, and 252 tenths is 25.2. So 7 × 3.6 = 25.2.
+    fr: Pour trouver 7 × 3,6, lire 3,6 comme 36 dixièmes. Pour 7 × 36, les unités donnent 7 × 6 = 42, donc on écrit 2 et on retient 4. Pour les dizaines, 7 × 3 = 21, et la retenue fait 25. Donc 7 × 36 = 252, et 252 dixièmes font 25,2. Donc 7 × 3,6 = 25,2.
+  - en: To find 4 × 1.25, read 1.25 as 125 hundredths. The written multiplication gives 4 × 125 = 500, and 500 hundredths is 5.00, which is 5. So 4 × 1.25 = 5.
+    fr: Pour trouver 4 × 1,25, lire 1,25 comme 125 centièmes. La multiplication posée donne 4 × 125 = 500, et 500 centièmes font 5,00, soit 5. Donc 4 × 1,25 = 5.
 notes:
   en:
     - The point is placed by what the product counts, tenths or hundredths. Counting the digits after the point is the rule that follows from it.

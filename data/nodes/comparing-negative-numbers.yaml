@@ -24,16 +24,14 @@ description:
     positif. De deux nombres négatifs, le plus petit est celui qui est le
     plus loin de zéro.
 examples:
-  en:
-    - −5 is smaller than −2, since it is further to the left. A night at −5 degrees is colder than a night at −2 degrees.
-    - −8 is smaller than 1, though 8 is larger than 1. A negative number is smaller than any positive one.
-    - From the smallest to the largest, the numbers 3, −4, 0 and −1 are −4, −1, 0, 3.
-    - The number just before −6 is −7, and the number just after it is −5.
-  fr:
-    - −5 est plus petit que −2, puisqu'il est plus à gauche. Une nuit à −5 degrés est plus froide qu'une nuit à −2 degrés.
-    - −8 est plus petit que 1, bien que 8 soit plus grand que 1. Un nombre négatif est plus petit que tout nombre positif.
-    - Du plus petit au plus grand, les nombres 3, −4, 0 et −1 se rangent −4, −1, 0, 3.
-    - Le nombre juste avant −6 est −7, et le nombre juste après est −5.
+  - en: −5 is smaller than −2, since it is further to the left. A night at −5 degrees is colder than a night at −2 degrees.
+    fr: −5 est plus petit que −2, puisqu'il est plus à gauche. Une nuit à −5 degrés est plus froide qu'une nuit à −2 degrés.
+  - en: −8 is smaller than 1, though 8 is larger than 1. A negative number is smaller than any positive one.
+    fr: −8 est plus petit que 1, bien que 8 soit plus grand que 1. Un nombre négatif est plus petit que tout nombre positif.
+  - en: From the smallest to the largest, the numbers 3, −4, 0 and −1 are −4, −1, 0, 3.
+    fr: Du plus petit au plus grand, les nombres 3, −4, 0 et −1 se rangent −4, −1, 0, 3.
+  - en: The number just before −6 is −7, and the number just after it is −5.
+    fr: Le nombre juste avant −6 est −7, et le nombre juste après est −5.
 notes:
   en:
     - The trap is to compare the digits and to say that −5 is larger than −2 because 5 is larger than 2. Among negative numbers the order of the digits is turned round.

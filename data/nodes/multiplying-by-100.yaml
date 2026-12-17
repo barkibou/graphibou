@@ -26,16 +26,14 @@ description:
     cents fois un nombre, c'est trois fois ce nombre, puis cent fois le
     résultat.
 examples:
-  en:
-    - 10 × 23 = 230 and 10 × 230 = 2300, so 100 × 23 = 2300.
-    - 100 × 142 = 14 200.
-    - 1000 × 36 = 36 000.
-    - To find 200 × 32, first 2 × 32 = 64, and then 100 × 64 = 6400.
-  fr:
-    - 10 × 23 = 230 et 10 × 230 = 2300, donc 100 × 23 = 2300.
-    - 100 × 142 = 14 200.
-    - 1000 × 36 = 36 000.
-    - Pour trouver 200 × 32, d'abord 2 × 32 = 64, puis 100 × 64 = 6400.
+  - en: 10 × 23 = 230 and 10 × 230 = 2300, so 100 × 23 = 2300.
+    fr: 10 × 23 = 230 et 10 × 230 = 2300, donc 100 × 23 = 2300.
+  - en: 100 × 142 = 14 200.
+    fr: 100 × 142 = 14 200.
+  - en: 1000 × 36 = 36 000.
+    fr: 1000 × 36 = 36 000.
+  - en: To find 200 × 32, first 2 × 32 = 64, and then 100 × 64 = 6400.
+    fr: Pour trouver 200 × 32, d'abord 2 × 32 = 64, puis 100 × 64 = 6400.
 notes:
   en:
     - One node for words and writing together, unlike multiplying-by-10 and multiplying-by-10-in-writing, because the idea is already there and only repeats.

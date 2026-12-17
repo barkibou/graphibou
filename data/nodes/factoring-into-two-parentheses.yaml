@@ -30,18 +30,16 @@ description:
     ne convient, l'expression ne peut pas s'écrire ainsi avec des nombres
     entiers.
 examples:
-  en:
-    - For n² + 7n + 12, the pairs with product 12 are 1 and 12, 2 and 6, 3 and 4. Only 3 and 4 have the sum 7, so n² + 7n + 12 = (n + 3)(n + 4).
-    - To check, (n + 3)(n + 4) = n² + 4n + 3n + 12, which is n² + 7n + 12.
-    - n² + 6n + 9 = (n + 3)(n + 3), since 3 + 3 = 6 and 3 × 3 = 9.
-    - For n² + 5n + 5, the only pair with product 5 is 1 and 5, whose sum is 6. No two whole numbers fit.
-    - n² + 3n has no term without the letter. Both terms are multiples of n, so n² + 3n = n(n + 3).
-  fr:
-    - Pour n² + 7n + 12, les paires de produit 12 sont 1 et 12, 2 et 6, 3 et 4. Seuls 3 et 4 ont pour somme 7, donc n² + 7n + 12 = (n + 3)(n + 4).
-    - Pour vérifier, (n + 3)(n + 4) = n² + 4n + 3n + 12, soit n² + 7n + 12.
-    - n² + 6n + 9 = (n + 3)(n + 3), puisque 3 + 3 = 6 et 3 × 3 = 9.
-    - Pour n² + 5n + 5, la seule paire de produit 5 est 1 et 5, dont la somme est 6. Aucune paire de nombres entiers ne convient.
-    - n² + 3n n'a pas de terme sans la lettre. Les deux termes sont des multiples de n, donc n² + 3n = n(n + 3).
+  - en: For n² + 7n + 12, the pairs with product 12 are 1 and 12, 2 and 6, 3 and 4. Only 3 and 4 have the sum 7, so n² + 7n + 12 = (n + 3)(n + 4).
+    fr: Pour n² + 7n + 12, les paires de produit 12 sont 1 et 12, 2 et 6, 3 et 4. Seuls 3 et 4 ont pour somme 7, donc n² + 7n + 12 = (n + 3)(n + 4).
+  - en: To check, (n + 3)(n + 4) = n² + 4n + 3n + 12, which is n² + 7n + 12.
+    fr: Pour vérifier, (n + 3)(n + 4) = n² + 4n + 3n + 12, soit n² + 7n + 12.
+  - en: n² + 6n + 9 = (n + 3)(n + 3), since 3 + 3 = 6 and 3 × 3 = 9.
+    fr: n² + 6n + 9 = (n + 3)(n + 3), puisque 3 + 3 = 6 et 3 × 3 = 9.
+  - en: For n² + 5n + 5, the only pair with product 5 is 1 and 5, whose sum is 6. No two whole numbers fit.
+    fr: Pour n² + 5n + 5, la seule paire de produit 5 est 1 et 5, dont la somme est 6. Aucune paire de nombres entiers ne convient.
+  - en: n² + 3n has no term without the letter. Both terms are multiples of n, so n² + 3n = n(n + 3).
+    fr: n² + 3n n'a pas de terme sans la lettre. Les deux termes sont des multiples de n, donc n² + 3n = n(n + 3).
 notes:
   en:
     - Expanding follows a rule and always succeeds. Factoring is a search, and it can fail.

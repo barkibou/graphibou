@@ -31,16 +31,14 @@ description:
     (−3) × (−2) est l'opposé de 3 × (−2), soit 6. Le produit de deux
     nombres négatifs est positif.
 examples:
-  en:
-    - The products 3 × 2 = 6, 2 × 2 = 4, 1 × 2 = 2 and 0 × 2 = 0 go down by two each time. Going on in the same way, (−1) × 2 = −2, (−2) × 2 = −4 and (−3) × 2 = −6.
-    - The order of the two numbers still does not matter, since (−3) × 2 and 2 × (−3) are both −6.
-    - The products 3 × (−2) = −6, 2 × (−2) = −4, 1 × (−2) = −2 and 0 × (−2) = 0 go up by two each time. Going on in the same way, (−1) × (−2) = 2, (−2) × (−2) = 4 and (−3) × (−2) = 6.
-    - In a game, three cards that each say "lose 2 points" are taken back from a player. Their score changes by (−3) × (−2) = 6, so it goes up six points.
-  fr:
-    - Les produits 3 × 2 = 6, 2 × 2 = 4, 1 × 2 = 2 et 0 × 2 = 0 baissent de deux à chaque fois. En continuant de la même façon, (−1) × 2 = −2, (−2) × 2 = −4 et (−3) × 2 = −6.
-    - L'ordre des deux nombres ne compte toujours pas, puisque (−3) × 2 et 2 × (−3) valent tous deux −6.
-    - Les produits 3 × (−2) = −6, 2 × (−2) = −4, 1 × (−2) = −2 et 0 × (−2) = 0 montent de deux à chaque fois. En continuant de la même façon, (−1) × (−2) = 2, (−2) × (−2) = 4 et (−3) × (−2) = 6.
-    - Dans un jeu, on reprend à un joueur trois cartes qui disaient chacune « perds 2 points ». Son score change de (−3) × (−2) = 6, il monte donc de six points.
+  - en: The products 3 × 2 = 6, 2 × 2 = 4, 1 × 2 = 2 and 0 × 2 = 0 go down by two each time. Going on in the same way, (−1) × 2 = −2, (−2) × 2 = −4 and (−3) × 2 = −6.
+    fr: Les produits 3 × 2 = 6, 2 × 2 = 4, 1 × 2 = 2 et 0 × 2 = 0 baissent de deux à chaque fois. En continuant de la même façon, (−1) × 2 = −2, (−2) × 2 = −4 et (−3) × 2 = −6.
+  - en: The order of the two numbers still does not matter, since (−3) × 2 and 2 × (−3) are both −6.
+    fr: L'ordre des deux nombres ne compte toujours pas, puisque (−3) × 2 et 2 × (−3) valent tous deux −6.
+  - en: The products 3 × (−2) = −6, 2 × (−2) = −4, 1 × (−2) = −2 and 0 × (−2) = 0 go up by two each time. Going on in the same way, (−1) × (−2) = 2, (−2) × (−2) = 4 and (−3) × (−2) = 6.
+    fr: Les produits 3 × (−2) = −6, 2 × (−2) = −4, 1 × (−2) = −2 et 0 × (−2) = 0 montent de deux à chaque fois. En continuant de la même façon, (−1) × (−2) = 2, (−2) × (−2) = 4 et (−3) × (−2) = 6.
+  - en: In a game, three cards that each say "lose 2 points" are taken back from a player. Their score changes by (−3) × (−2) = 6, so it goes up six points.
+    fr: Dans un jeu, on reprend à un joueur trois cartes qui disaient chacune « perds 2 points ». Son score change de (−3) × (−2) = 6, il monte donc de six points.
 notes:
   en:
     - Until here a product was a number taken a certain number of times, and it could be seen as groups or as rows. A product by a negative number cannot be seen that way. It is not found by looking at a situation, it is fixed so that the rules already known go on working. A learner who has not made this change asks what "minus times minus" really is, and finds no picture for it.

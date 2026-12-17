@@ -18,12 +18,10 @@ description:
     et encore quelques-uns. Treize, c'est dix et trois, et dix-sept, c'est
     dix et sept. Dans l'autre sens, dix et encore trois font treize.
 examples:
-  en:
-    - There are thirteen pencils. Ten are put in a pot, and three are left on the table.
-    - Two hands show ten fingers and a friend shows four more. That makes fourteen fingers.
-  fr:
-    - Il y a treize crayons. On en met dix dans un pot, et il en reste trois sur la table.
-    - Deux mains montrent dix doigts et un camarade en montre encore quatre. Cela fait quatorze doigts.
+  - en: There are thirteen pencils. Ten are put in a pot, and three are left on the table.
+    fr: Il y a treize crayons. On en met dix dans un pot, et il en reste trois sur la table.
+  - en: Two hands show ten fingers and a friend shows four more. That makes fourteen fingers.
+    fr: Deux mains montrent dix doigts et un camarade en montre encore quatre. Cela fait quatorze doigts.
 notes:
   en:
     - A first step towards grouping-in-tens, kept separate because it only needs counting to twenty, and adding-through-10 relies on it.

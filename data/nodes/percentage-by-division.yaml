@@ -21,14 +21,12 @@ description:
     centièmes de ce nombre comme le pourcentage. Ce qui vient après les
     centièmes donne un pourcentage qui est lui-même un nombre décimal.
 examples:
-  en:
-    - Seven pupils out of 20 walk to school. 7 ÷ 20 = 0.35, which is 35 hundredths, so 35% of the pupils walk.
-    - Nine seats out of 12 are taken. 9 ÷ 12 = 0.75, so 75% of the seats are taken.
-    - Three pupils out of 8 play music. 3 ÷ 8 = 0.375, which is 37 hundredths and 5 thousandths, so 37.5% of the pupils play music.
-  fr:
-    - Sept élèves sur 20 viennent à pied. 7 ÷ 20 = 0,35, soit 35 centièmes, donc 35 % des élèves viennent à pied.
-    - Neuf places sur 12 sont prises. 9 ÷ 12 = 0,75, donc 75 % des places sont prises.
-    - Trois élèves sur 8 font de la musique. 3 ÷ 8 = 0,375, soit 37 centièmes et 5 millièmes, donc 37,5 % des élèves font de la musique.
+  - en: Seven pupils out of 20 walk to school. 7 ÷ 20 = 0.35, which is 35 hundredths, so 35% of the pupils walk.
+    fr: Sept élèves sur 20 viennent à pied. 7 ÷ 20 = 0,35, soit 35 centièmes, donc 35 % des élèves viennent à pied.
+  - en: Nine seats out of 12 are taken. 9 ÷ 12 = 0.75, so 75% of the seats are taken.
+    fr: Neuf places sur 12 sont prises. 9 ÷ 12 = 0,75, donc 75 % des places sont prises.
+  - en: Three pupils out of 8 play music. 3 ÷ 8 = 0.375, which is 37 hundredths and 5 thousandths, so 37.5% of the pupils play music.
+    fr: Trois élèves sur 8 font de la musique. 3 ÷ 8 = 0,375, soit 37 centièmes et 5 millièmes, donc 37,5 % des élèves font de la musique.
 notes:
   en:
     - Not a strategy, although finding-a-percentage reaches some of the same results. An equal fraction with the denominator 100 only exists for some wholes, and it cannot give 37.5%. Dividing works for every whole.

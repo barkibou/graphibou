@@ -19,14 +19,12 @@ description:
     nombre. Il se lit « égale ». Les deux côtés jouent le même rôle, et peu
     importe donc lequel est écrit en premier.
 examples:
-  en:
-    - There are four spoons and four bowls. The number of spoons is the same as the number of bowls, so we write 4 = 4.
-    - There are five dolls and three hats. Five and three are not the same number, so we do not write 5 = 3.
-    - Reading 6 = 6 aloud as "six equals six".
-  fr:
-    - Il y a quatre cuillères et quatre bols. Le nombre de cuillères est le même que le nombre de bols, donc on écrit 4 = 4.
-    - Il y a cinq poupées et trois chapeaux. Cinq et trois ne sont pas le même nombre, donc on n'écrit pas 5 = 3.
-    - Lire 6 = 6 à voix haute en disant « six égale six ».
+  - en: There are four spoons and four bowls. The number of spoons is the same as the number of bowls, so we write 4 = 4.
+    fr: Il y a quatre cuillères et quatre bols. Le nombre de cuillères est le même que le nombre de bols, donc on écrit 4 = 4.
+  - en: There are five dolls and three hats. Five and three are not the same number, so we do not write 5 = 3.
+    fr: Il y a cinq poupées et trois chapeaux. Cinq et trois ne sont pas le même nombre, donc on n'écrit pas 5 = 3.
+  - en: Reading 6 = 6 aloud as "six equals six".
+    fr: Lire 6 = 6 à voix haute en disant « six égale six ».
 notes:
   en:
     - Introduced on its own, before any operation, so that no operation owns the sign and it is not learned as "the result comes next". What it means once operations appear on either side is in reading-equalities-both-ways.

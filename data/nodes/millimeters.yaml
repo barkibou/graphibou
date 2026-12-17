@@ -22,14 +22,12 @@ description:
     servent à mesurer de petites choses et les longueurs qui ne tombent pas
     sur un nombre entier de centimètres.
 examples:
-  en:
-    - An ant is about five millimeters long.
-    - A paper clip goes from the mark 0 to four small marks past the mark 3. It is three centimeters and four millimeters long.
-    - Three centimeters and four millimeters is three tens of millimeters and four more, which is thirty-four millimeters.
-  fr:
-    - Une fourmi mesure environ cinq millimètres.
-    - Un trombone va du repère 0 jusqu'à quatre petits repères après le repère 3. Il mesure trois centimètres et quatre millimètres.
-    - Trois centimètres et quatre millimètres, ce sont trois dizaines de millimètres et quatre de plus, soit trente-quatre millimètres.
+  - en: An ant is about five millimeters long.
+    fr: Une fourmi mesure environ cinq millimètres.
+  - en: A paper clip goes from the mark 0 to four small marks past the mark 3. It is three centimeters and four millimeters long.
+    fr: Un trombone va du repère 0 jusqu'à quatre petits repères après le repère 3. Il mesure trois centimètres et quatre millimètres.
+  - en: Three centimeters and four millimeters is three tens of millimeters and four more, which is thirty-four millimeters.
+    fr: Trois centimètres et quatre millimètres, ce sont trois dizaines de millimètres et quatre de plus, soit trente-quatre millimètres.
 notes:
   en:
     - A centimeter is a group of ten millimeters, which is why this node requires grouping-in-tens.

@@ -25,18 +25,16 @@ description:
     Deux solides faits du même nombre de cubes ont le même volume, quelles
     que soient leurs formes.
 examples:
-  en:
-    - A tower is made of five cubes stacked up. Its volume is five cubes.
-    - The five cubes are taken down and laid in a row. The row has the same volume as the tower.
-    - A small box is filled by eight cubes, four at the bottom and four on top of them. Its volume is eight cubes.
-    - A staircase is built with three cubes at the bottom, two above and one on top. Its volume is six cubes.
-    - In a block of cubes some cubes are hidden behind or under the others. They are counted too.
-  fr:
-    - Une tour est faite de cinq cubes empilés. Son volume est de cinq cubes.
-    - On défait la tour et l'on aligne les cinq cubes. La rangée a le même volume que la tour.
-    - Une petite boîte est remplie par huit cubes, quatre au fond et quatre posés dessus. Son volume est de huit cubes.
-    - On construit un escalier avec trois cubes en bas, deux au-dessus et un tout en haut. Son volume est de six cubes.
-    - Dans un bloc de cubes, certains cubes sont cachés derrière ou sous les autres. On les compte aussi.
+  - en: A tower is made of five cubes stacked up. Its volume is five cubes.
+    fr: Une tour est faite de cinq cubes empilés. Son volume est de cinq cubes.
+  - en: The five cubes are taken down and laid in a row. The row has the same volume as the tower.
+    fr: On défait la tour et l'on aligne les cinq cubes. La rangée a le même volume que la tour.
+  - en: A small box is filled by eight cubes, four at the bottom and four on top of them. Its volume is eight cubes.
+    fr: Une petite boîte est remplie par huit cubes, quatre au fond et quatre posés dessus. Son volume est de huit cubes.
+  - en: A staircase is built with three cubes at the bottom, two above and one on top. Its volume is six cubes.
+    fr: On construit un escalier avec trois cubes en bas, deux au-dessus et un tout en haut. Son volume est de six cubes.
+  - en: In a block of cubes some cubes are hidden behind or under the others. They are counted too.
+    fr: Dans un bloc de cubes, certains cubes sont cachés derrière ou sous les autres. On les compte aussi.
 notes:
   en:
     - Built as measuring-area-with-a-unit is for area, with any cube as unit. There is no separate node for comparing two volumes without numbers. Solids cannot be laid one on the other, and comparing by pouring belongs to capacity, which is not covered.

@@ -20,14 +20,12 @@ description:
     ne change pas : des cinquièmes enlevés à des cinquièmes laissent des
     cinquièmes.
 examples:
-  en:
-    - Four fifths of a strip are shaded, and one fifth is rubbed out. Three fifths are still shaded, so four fifths minus one fifth is three fifths.
-    - Seven eighths minus two eighths is five eighths.
-    - Three quarters minus two quarters is one quarter.
-  fr:
-    - Quatre cinquièmes d'une bande sont coloriés, et on efface un cinquième. Il reste trois cinquièmes coloriés, donc quatre cinquièmes moins un cinquième font trois cinquièmes.
-    - Sept huitièmes moins deux huitièmes font cinq huitièmes.
-    - Trois quarts moins deux quarts font un quart.
+  - en: Four fifths of a strip are shaded, and one fifth is rubbed out. Three fifths are still shaded, so four fifths minus one fifth is three fifths.
+    fr: Quatre cinquièmes d'une bande sont coloriés, et on efface un cinquième. Il reste trois cinquièmes coloriés, donc quatre cinquièmes moins un cinquième font trois cinquièmes.
+  - en: Seven eighths minus two eighths is five eighths.
+    fr: Sept huitièmes moins deux huitièmes font cinq huitièmes.
+  - en: Three quarters minus two quarters is one quarter.
+    fr: Trois quarts moins deux quarts font un quart.
 notes:
   en:
     - The examples stay below one whole, so this node requires fractions and not fractions-greater-than-1. Taking a fraction away from a whole, or from five quarters, works the same way once the whole is seen as all its parts.

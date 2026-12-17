@@ -27,18 +27,16 @@ description:
     connu du carré de l'hypoténuse, puis on prend la racine carrée du
     résultat. Le résultat n'est souvent pas un nombre entier.
 examples:
-  en:
-    - The sides of the right angle measure 5 cm and 12 cm. Then 5² + 12² = 25 + 144 = 169, and √169 = 13. The hypotenuse measures 13 cm.
-    - The hypotenuse measures 10 cm and one side 6 cm. Then 10² − 6² = 100 − 36 = 64, and √64 = 8. The third side measures 8 cm.
-    - The sides of the right angle measure 2 cm and 3 cm. Then 2² + 3² = 13, so the hypotenuse measures √13 cm. Since 3.6² = 12.96, that is a little more than 3.6 cm.
-    - A rectangle 4 cm long and 3 cm wide is cut by the line from corner to corner into two right triangles. That line is their hypotenuse, and it measures 5 cm.
-    - A square of side 1 cm cut from corner to corner gives 1² + 1² = 2. The line from corner to corner measures √2 cm.
-  fr:
-    - Les côtés de l'angle droit mesurent 5 cm et 12 cm. Alors 5² + 12² = 25 + 144 = 169, et √169 = 13. L'hypoténuse mesure 13 cm.
-    - L'hypoténuse mesure 10 cm et un côté 6 cm. Alors 10² − 6² = 100 − 36 = 64, et √64 = 8. Le troisième côté mesure 8 cm.
-    - Les côtés de l'angle droit mesurent 2 cm et 3 cm. Alors 2² + 3² = 13, donc l'hypoténuse mesure √13 cm. Comme 3,6² = 12,96, cela fait un peu plus de 3,6 cm.
-    - Un rectangle de 4 cm de long et de 3 cm de large est coupé par le trait qui joint deux coins opposés en deux triangles rectangles. Ce trait est leur hypoténuse, et il mesure 5 cm.
-    - Un carré de côté 1 cm coupé d'un coin au coin opposé donne 1² + 1² = 2. Le trait qui joint les deux coins mesure √2 cm.
+  - en: The sides of the right angle measure 5 cm and 12 cm. Then 5² + 12² = 25 + 144 = 169, and √169 = 13. The hypotenuse measures 13 cm.
+    fr: Les côtés de l'angle droit mesurent 5 cm et 12 cm. Alors 5² + 12² = 25 + 144 = 169, et √169 = 13. L'hypoténuse mesure 13 cm.
+  - en: The hypotenuse measures 10 cm and one side 6 cm. Then 10² − 6² = 100 − 36 = 64, and √64 = 8. The third side measures 8 cm.
+    fr: L'hypoténuse mesure 10 cm et un côté 6 cm. Alors 10² − 6² = 100 − 36 = 64, et √64 = 8. Le troisième côté mesure 8 cm.
+  - en: The sides of the right angle measure 2 cm and 3 cm. Then 2² + 3² = 13, so the hypotenuse measures √13 cm. Since 3.6² = 12.96, that is a little more than 3.6 cm.
+    fr: Les côtés de l'angle droit mesurent 2 cm et 3 cm. Alors 2² + 3² = 13, donc l'hypoténuse mesure √13 cm. Comme 3,6² = 12,96, cela fait un peu plus de 3,6 cm.
+  - en: A rectangle 4 cm long and 3 cm wide is cut by the line from corner to corner into two right triangles. That line is their hypotenuse, and it measures 5 cm.
+    fr: Un rectangle de 4 cm de long et de 3 cm de large est coupé par le trait qui joint deux coins opposés en deux triangles rectangles. Ce trait est leur hypoténuse, et il mesure 5 cm.
+  - en: A square of side 1 cm cut from corner to corner gives 1² + 1² = 2. The line from corner to corner measures √2 cm.
+    fr: Un carré de côté 1 cm coupé d'un coin au coin opposé donne 1² + 1² = 2. Le trait qui joint les deux coins mesure √2 cm.
 notes:
   en:
     - The first step is to say which side is the hypotenuse, since it decides between adding and subtracting. The common mistake is to add the squares whatever side is asked for.

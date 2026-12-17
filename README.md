@@ -197,10 +197,10 @@ description:
     L'introduction : ce qu'est la notion, dans les mots avec lesquels un
     élève la rencontre pour la première fois.
 examples:
-  en:
-    - A first worked example.
-  fr:
-    - Un premier exemple traité.
+  - en: A first worked example.
+    fr: Un premier exemple traité.
+  - en: A second one.
+    fr: Un deuxième.
 notes:              # optional: editorial remarks for contributors and teachers
   en:
     - Why this node is cut the way it is.
@@ -214,8 +214,10 @@ requires:
 `label`, `description`, `examples` and `requires` are mandatory, in both
 languages. Use `requires: []` for a node with no prerequisite.
 
-A French colon (with a space before it) inside a list item breaks the YAML
-unless the whole item is quoted. The validator reports it.
+Each example is written once, in both languages side by side.
+
+A French colon (with a space before it) inside an example or a list item
+breaks the YAML unless the whole text is quoted. The validator reports it.
 
 `sources` is for claims of fact that come from outside mathematics, such as a
 date or a name in a historical note. A reader cannot check those from the node
@@ -283,8 +285,8 @@ whatever required it requires its prerequisites instead.
 
 - **Languages**: ids, code, and docs are in English. `label`, `description`,
   `examples`, `aliases`, and `notes` are in English and French; write natural
-  French rather than translating word for word. `examples` must match 1-for-1
-  across languages.
+  French rather than translating word for word. Each example carries its text
+  in both languages.
 - **Spelling & formatting**:
   - American English with SI metric units (`meter`, `parentheses`, `percent`,
     `recognize`, `factor`); put British spellings and terms in `aliases`.

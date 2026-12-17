@@ -30,11 +30,9 @@ description:
     que soient les objets. Au début, on trouve la somme en dénombrant la
     collection réunie.
 examples:
-  en:
-    - A bowl holds five apples and three more are put in. Counting all the apples gives eight, so five plus three is eight.
-    - Three and two make five, so three plus two is five.
-  fr:
-    - Une corbeille contient cinq pommes et on en ajoute trois. En dénombrant toutes les pommes on en trouve huit, donc cinq plus trois font huit.
-    - Trois et deux font cinq, donc trois plus deux font cinq.
+  - en: A bowl holds five apples and three more are put in. Counting all the apples gives eight, so five plus three is eight.
+    fr: Une corbeille contient cinq pommes et on en ajoute trois. En dénombrant toutes les pommes on en trouve huit, donc cinq plus trois font huit.
+  - en: Three and two make five, so three plus two is five.
+    fr: Trois et deux font cinq, donc trois plus deux font cinq.
 requires:
   - decomposing-small-numbers

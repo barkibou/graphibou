@@ -18,14 +18,12 @@ description:
     long de la règle un trait droit de cette longueur. Le crayon part du
     repère 0 et s'arrête au repère du nombre donné.
 examples:
-  en:
-    - To draw a line 6 cm long, hold the ruler still, put the pencil at the mark 0 and slide it along the ruler to the mark 6.
-    - A line drawn from the mark 0 to the mark 4 is 4 cm long.
-    - To check a line that should be 9 cm long, measure it again with the ruler.
-  fr:
-    - Pour tracer un trait de 6 cm, tenir la règle immobile, poser le crayon sur le repère 0 et le faire glisser le long de la règle jusqu'au repère 6.
-    - Un trait tracé du repère 0 au repère 4 mesure 4 cm.
-    - Pour vérifier un trait qui devrait mesurer 9 cm, le mesurer de nouveau avec la règle.
+  - en: To draw a line 6 cm long, hold the ruler still, put the pencil at the mark 0 and slide it along the ruler to the mark 6.
+    fr: Pour tracer un trait de 6 cm, tenir la règle immobile, poser le crayon sur le repère 0 et le faire glisser le long de la règle jusqu'au repère 6.
+  - en: A line drawn from the mark 0 to the mark 4 is 4 cm long.
+    fr: Un trait tracé du repère 0 au repère 4 mesure 4 cm.
+  - en: To check a line that should be 9 cm long, measure it again with the ruler.
+    fr: Pour vérifier un trait qui devrait mesurer 9 cm, le mesurer de nouveau avec la règle.
 notes:
   en:
     - Stands to measuring-with-a-ruler as making-a-collection stands to counting-objects. The number comes first and the object is made to fit it.

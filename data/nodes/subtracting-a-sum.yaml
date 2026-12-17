@@ -25,16 +25,14 @@ description:
     à la suite peuvent être remplacées par une seule soustraction de la
     somme.
 examples:
-  en:
-    - Ten birds sit on a wire. Four fly away, then three more. Counting those that left all together or in two groups leaves the same number of birds, so 10 − (4 + 3) = 10 − 4 − 3.
-    - On the left, 4 + 3 = 7 and 10 − 7 = 3. On the right, 10 − 4 = 6 and 6 − 3 = 3.
-    - 15 − (5 + 2) = 15 − 5 − 2. Taking 5 away first gives 10, and then 10 − 2 = 8.
-    - To find 12 − 3 − 7, the two numbers taken away make 10, so it is 12 − (3 + 7), which is 12 − 10 = 2.
-  fr:
-    - Dix oiseaux sont posés sur un fil. Quatre s'envolent, puis trois autres. Compter ceux qui sont partis tous ensemble ou en deux groupes laisse le même nombre d'oiseaux, donc 10 − (4 + 3) = 10 − 4 − 3.
-    - À gauche, 4 + 3 = 7 et 10 − 7 = 3. À droite, 10 − 4 = 6 et 6 − 3 = 3.
-    - 15 − (5 + 2) = 15 − 5 − 2. Retirer 5 d'abord donne 10, puis 10 − 2 = 8.
-    - Pour trouver 12 − 3 − 7, les deux nombres retirés font 10, donc c'est 12 − (3 + 7), soit 12 − 10 = 2.
+  - en: Ten birds sit on a wire. Four fly away, then three more. Counting those that left all together or in two groups leaves the same number of birds, so 10 − (4 + 3) = 10 − 4 − 3.
+    fr: Dix oiseaux sont posés sur un fil. Quatre s'envolent, puis trois autres. Compter ceux qui sont partis tous ensemble ou en deux groupes laisse le même nombre d'oiseaux, donc 10 − (4 + 3) = 10 − 4 − 3.
+  - en: On the left, 4 + 3 = 7 and 10 − 7 = 3. On the right, 10 − 4 = 6 and 6 − 3 = 3.
+    fr: À gauche, 4 + 3 = 7 et 10 − 7 = 3. À droite, 10 − 4 = 6 et 6 − 3 = 3.
+  - en: 15 − (5 + 2) = 15 − 5 − 2. Taking 5 away first gives 10, and then 10 − 2 = 8.
+    fr: 15 − (5 + 2) = 15 − 5 − 2. Retirer 5 d'abord donne 10, puis 10 − 2 = 8.
+  - en: To find 12 − 3 − 7, the two numbers taken away make 10, so it is 12 − (3 + 7), which is 12 − 10 = 2.
+    fr: Pour trouver 12 − 3 − 7, les deux nombres retirés font 10, donc c'est 12 − (3 + 7), soit 12 − 10 = 2.
 notes:
   en:
     - The common mistake is to drop the parentheses and keep the sign, writing 10 − 4 + 3, which is 9.

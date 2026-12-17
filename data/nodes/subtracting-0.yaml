@@ -20,14 +20,12 @@ description:
     une collection laisse tous les objets, donc soustraire zéro à un nombre
     ne le change pas.
 examples:
-  en:
-    - A bowl holds seven apples and none is eaten. Seven apples are left, so seven minus zero is seven.
-    - Nine pencils are in a box and none is taken out. Nine pencils are left, so nine minus zero is nine.
-    - Nothing can be taken out of an empty box, and nothing is left in it, so zero minus zero is zero.
-  fr:
-    - Une corbeille contient sept pommes et aucune n'est mangée. Il reste sept pommes, donc sept moins zéro font sept.
-    - Neuf crayons sont dans une boîte et on n'en sort aucun. Il reste neuf crayons, donc neuf moins zéro font neuf.
-    - On ne peut rien sortir d'une boîte vide, et il n'y reste rien, donc zéro moins zéro font zéro.
+  - en: A bowl holds seven apples and none is eaten. Seven apples are left, so seven minus zero is seven.
+    fr: Une corbeille contient sept pommes et aucune n'est mangée. Il reste sept pommes, donc sept moins zéro font sept.
+  - en: Nine pencils are in a box and none is taken out. Nine pencils are left, so nine minus zero is nine.
+    fr: Neuf crayons sont dans une boîte et on n'en sort aucun. Il reste neuf crayons, donc neuf moins zéro font neuf.
+  - en: Nothing can be taken out of an empty box, and nothing is left in it, so zero minus zero is zero.
+    fr: On ne peut rien sortir d'une boîte vide, et il n'y reste rien, donc zéro moins zéro font zéro.
 notes:
   en:
     - The mirror of adding-0, kept out of subtraction so that a boundary case does not make the main node require zero.

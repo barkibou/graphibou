@@ -23,16 +23,14 @@ description:
     s'écrit 2(n + 1). Le nombre s'écrit toujours en premier. Le signe n'est
     jamais supprimé entre deux nombres, où il formerait un autre nombre.
 examples:
-  en:
-    - 4n is 4 × n. For n = 5 it is 4 × 5 = 20, and not 45.
-    - n × 3 is written 3n, with the number first.
-    - 3n + 2 is 3 × n + 2. For n = 4 it is 12 + 2 = 14.
-    - 2(n + 1) is 2 × (n + 1). For n = 4 it is 2 × 5 = 10.
-  fr:
-    - 4n vaut 4 × n. Pour n = 5, cela fait 4 × 5 = 20, et non 45.
-    - n × 3 s'écrit 3n, le nombre en premier.
-    - 3n + 2 vaut 3 × n + 2. Pour n = 4, cela fait 12 + 2 = 14.
-    - 2(n + 1) vaut 2 × (n + 1). Pour n = 4, cela fait 2 × 5 = 10.
+  - en: 4n is 4 × n. For n = 5 it is 4 × 5 = 20, and not 45.
+    fr: 4n vaut 4 × n. Pour n = 5, cela fait 4 × 5 = 20, et non 45.
+  - en: n × 3 is written 3n, with the number first.
+    fr: n × 3 s'écrit 3n, le nombre en premier.
+  - en: 3n + 2 is 3 × n + 2. For n = 4 it is 12 + 2 = 14.
+    fr: 3n + 2 vaut 3 × n + 2. Pour n = 4, cela fait 12 + 2 = 14.
+  - en: 2(n + 1) is 2 × (n + 1). For n = 4 it is 2 × 5 = 10.
+    fr: 2(n + 1) vaut 2 × (n + 1). Pour n = 4, cela fait 2 × 5 = 10.
 notes:
   en:
     - When a value is put in place of the letter, the sign has to be written again. This is the commonest slip, reading 4n for n = 5 as forty-five.

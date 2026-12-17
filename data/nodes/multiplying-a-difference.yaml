@@ -21,16 +21,14 @@ description:
     du premier. Avec les signes, 3 × (6 − 2) et 3 × 6 − 3 × 2 sont le même
     nombre.
 examples:
-  en:
-    - A sheet has three rows of six stickers. Two stickers are peeled off each row. What is left is three rows of four, and it is also the eighteen stickers of the sheet less the six that were peeled off.
-    - 3 × (6 − 2) = 3 × 6 − 3 × 2. On the left, 3 × 4 = 12. On the right, 18 − 6 = 12.
-    - 2 × (9 − 4) = 2 × 9 − 2 × 4. On the left, 2 × 5 = 10. On the right, 18 − 8 = 10.
-    - 4 × (5 − 2) = 4 × 5 − 4 × 2. On the left, 4 × 3 = 12. On the right, 20 − 8 = 12.
-  fr:
-    - Une planche a trois lignes de six autocollants. On décolle deux autocollants de chaque ligne. Il reste trois lignes de quatre, et ce sont aussi les dix-huit autocollants de la planche moins les six que l'on a décollés.
-    - 3 × (6 − 2) = 3 × 6 − 3 × 2. À gauche, 3 × 4 = 12. À droite, 18 − 6 = 12.
-    - 2 × (9 − 4) = 2 × 9 − 2 × 4. À gauche, 2 × 5 = 10. À droite, 18 − 8 = 10.
-    - 4 × (5 − 2) = 4 × 5 − 4 × 2. À gauche, 4 × 3 = 12. À droite, 20 − 8 = 12.
+  - en: A sheet has three rows of six stickers. Two stickers are peeled off each row. What is left is three rows of four, and it is also the eighteen stickers of the sheet less the six that were peeled off.
+    fr: Une planche a trois lignes de six autocollants. On décolle deux autocollants de chaque ligne. Il reste trois lignes de quatre, et ce sont aussi les dix-huit autocollants de la planche moins les six que l'on a décollés.
+  - en: 3 × (6 − 2) = 3 × 6 − 3 × 2. On the left, 3 × 4 = 12. On the right, 18 − 6 = 12.
+    fr: 3 × (6 − 2) = 3 × 6 − 3 × 2. À gauche, 3 × 4 = 12. À droite, 18 − 6 = 12.
+  - en: 2 × (9 − 4) = 2 × 9 − 2 × 4. On the left, 2 × 5 = 10. On the right, 18 − 8 = 10.
+    fr: 2 × (9 − 4) = 2 × 9 − 2 × 4. À gauche, 2 × 5 = 10. À droite, 18 − 8 = 10.
+  - en: 4 × (5 − 2) = 4 × 5 − 4 × 2. On the left, 4 × 3 = 12. On the right, 20 − 8 = 12.
+    fr: 4 × (5 − 2) = 4 × 5 − 4 × 2. À gauche, 4 × 3 = 12. À droite, 20 − 8 = 12.
 notes:
   en:
     - The idea and its writing are in one node here, unlike distributivity and multiplying-a-sum. The picture of rows is the same, with a part removed where a part was added.

@@ -21,12 +21,10 @@ description:
     change la façon de les ranger. Ainsi trois dizaines et quatorze unités
     sont le même nombre que quatre dizaines et quatre unités.
 examples:
-  en:
-    - There are three bundles of ten pencils and fourteen loose pencils. Ten of the loose pencils are tied into a new bundle. Now there are four bundles and four loose pencils, and still 44 pencils.
-    - Two tens and ten ones are three tens, with no ones left over. That is thirty.
-  fr:
-    - Il y a trois paquets de dix crayons et quatorze crayons seuls. On attache dix des crayons seuls pour faire un nouveau paquet. Il y a maintenant quatre paquets et quatre crayons seuls, et toujours 44 crayons.
-    - Deux dizaines et dix unités font trois dizaines, sans unité restante. C'est trente.
+  - en: There are three bundles of ten pencils and fourteen loose pencils. Ten of the loose pencils are tied into a new bundle. Now there are four bundles and four loose pencils, and still 44 pencils.
+    fr: Il y a trois paquets de dix crayons et quatorze crayons seuls. On attache dix des crayons seuls pour faire un nouveau paquet. Il y a maintenant quatre paquets et quatre crayons seuls, et toujours 44 crayons.
+  - en: Two tens and ten ones are three tens, with no ones left over. That is thirty.
+    fr: Deux dizaines et dix unités font trois dizaines, sans unité restante. C'est trente.
 notes:
   en:
     - Until here a number had a single form in tens and ones. Now the same number takes several forms, and the learner has to hold three tens and fourteen ones and four tens and four ones as one number.

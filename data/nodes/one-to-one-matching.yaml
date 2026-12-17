@@ -20,10 +20,8 @@ description:
     première aille avec exactement un objet de la seconde, et voir s'il reste
     des objets seuls.
 examples:
-  en:
-    - Putting one spoon in each bowl.
-    - Giving one hat to each doll, and finding that one doll has no hat.
-  fr:
-    - Mettre une cuillère dans chaque bol.
-    - Donner un chapeau à chaque poupée, et constater qu'une poupée n'a pas de chapeau.
+  - en: Putting one spoon in each bowl.
+    fr: Mettre une cuillère dans chaque bol.
+  - en: Giving one hat to each doll, and finding that one doll has no hat.
+    fr: Donner un chapeau à chaque poupée, et constater qu'une poupée n'a pas de chapeau.
 requires: []

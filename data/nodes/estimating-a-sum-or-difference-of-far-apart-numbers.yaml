@@ -27,14 +27,12 @@ description:
     pour rien, et l'estimation est le plus grand nombre arrondi. Arrondir le
     plus grand nombre l'a déjà déplacé de plus que ce que vaut le plus petit.
 examples:
-  en:
-    - Four hundred and twelve minus nine. To the nearest hundred, four hundred and twelve rounds to four hundred. Nine is much smaller than a hundred, so the difference is about four hundred.
-    - Six hundred and thirty-eight plus twelve. Rounding to six hundred takes away thirty-eight, which is more than the whole of twelve. So twelve is left out, and the sum is about six hundred.
-    - Sixty-eight plus twelve. Neither number has hundreds, so both are rounded to the nearest ten, and the sum is about seventy plus ten, so about eighty. Here twelve counts.
-  fr:
-    - Quatre cent douze moins neuf. À la centaine près, quatre cent douze s'arrondit à quatre cents. Neuf est bien plus petit que cent, donc la différence fait à peu près quatre cents.
-    - Six cent trente-huit plus douze. Arrondir à six cents enlève trente-huit, ce qui est plus que douze tout entier. On laisse donc douze de côté, et la somme fait à peu près six cents.
-    - Soixante-huit plus douze. Aucun des deux nombres n'a de centaines, donc on arrondit les deux à la dizaine, et la somme fait à peu près soixante-dix plus dix, donc à peu près quatre-vingts. Ici douze compte.
+  - en: Four hundred and twelve minus nine. To the nearest hundred, four hundred and twelve rounds to four hundred. Nine is much smaller than a hundred, so the difference is about four hundred.
+    fr: Quatre cent douze moins neuf. À la centaine près, quatre cent douze s'arrondit à quatre cents. Neuf est bien plus petit que cent, donc la différence fait à peu près quatre cents.
+  - en: Six hundred and thirty-eight plus twelve. Rounding to six hundred takes away thirty-eight, which is more than the whole of twelve. So twelve is left out, and the sum is about six hundred.
+    fr: Six cent trente-huit plus douze. Arrondir à six cents enlève trente-huit, ce qui est plus que douze tout entier. On laisse donc douze de côté, et la somme fait à peu près six cents.
+  - en: Sixty-eight plus twelve. Neither number has hundreds, so both are rounded to the nearest ten, and the sum is about seventy plus ten, so about eighty. Here twelve counts.
+    fr: Soixante-huit plus douze. Aucun des deux nombres n'a de centaines, donc on arrondit les deux à la dizaine, et la somme fait à peu près soixante-dix plus dix, donc à peu près quatre-vingts. Ici douze compte.
 notes:
   en:
     - What is new is that the two numbers are no longer rounded each on its own. The same number, twelve, counts in one sum and not in another.

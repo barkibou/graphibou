@@ -29,16 +29,14 @@ description:
     facteur premier en commun, leur plus petit multiple commun est leur
     produit.
 examples:
-  en:
-    - 4 = 2 × 2 and 6 = 2 × 3. The factor 2 is taken twice, as in 4, and the factor 3 once, so the smallest common multiple is 2 × 2 × 3 = 12.
-    - 12 = 2 × 2 × 3 and 18 = 2 × 3 × 3. Two 2s and two 3s are needed, so the smallest common multiple is 2 × 2 × 3 × 3 = 36.
-    - 6 = 2 × 3 and 15 = 3 × 5. One 2, one 3 and one 5 are needed, so the smallest common multiple is 2 × 3 × 5 = 30.
-    - 4 = 2 × 2 and 9 = 3 × 3 share no prime factor, so their smallest common multiple is 4 × 9 = 36.
-  fr:
-    - 4 = 2 × 2 et 6 = 2 × 3. On prend deux fois le facteur 2, comme dans 4, et une fois le facteur 3, donc le plus petit multiple commun est 2 × 2 × 3 = 12.
-    - 12 = 2 × 2 × 3 et 18 = 2 × 3 × 3. Il faut deux fois 2 et deux fois 3, donc le plus petit multiple commun est 2 × 2 × 3 × 3 = 36.
-    - 6 = 2 × 3 et 15 = 3 × 5. Il faut une fois 2, une fois 3 et une fois 5, donc le plus petit multiple commun est 2 × 3 × 5 = 30.
-    - 4 = 2 × 2 et 9 = 3 × 3 n'ont aucun facteur premier en commun, donc leur plus petit multiple commun est 4 × 9 = 36.
+  - en: 4 = 2 × 2 and 6 = 2 × 3. The factor 2 is taken twice, as in 4, and the factor 3 once, so the smallest common multiple is 2 × 2 × 3 = 12.
+    fr: 4 = 2 × 2 et 6 = 2 × 3. On prend deux fois le facteur 2, comme dans 4, et une fois le facteur 3, donc le plus petit multiple commun est 2 × 2 × 3 = 12.
+  - en: 12 = 2 × 2 × 3 and 18 = 2 × 3 × 3. Two 2s and two 3s are needed, so the smallest common multiple is 2 × 2 × 3 × 3 = 36.
+    fr: 12 = 2 × 2 × 3 et 18 = 2 × 3 × 3. Il faut deux fois 2 et deux fois 3, donc le plus petit multiple commun est 2 × 2 × 3 × 3 = 36.
+  - en: 6 = 2 × 3 and 15 = 3 × 5. One 2, one 3 and one 5 are needed, so the smallest common multiple is 2 × 3 × 5 = 30.
+    fr: 6 = 2 × 3 et 15 = 3 × 5. Il faut une fois 2, une fois 3 et une fois 5, donc le plus petit multiple commun est 2 × 3 × 5 = 30.
+  - en: 4 = 2 × 2 and 9 = 3 × 3 share no prime factor, so their smallest common multiple is 4 × 9 = 36.
+    fr: 4 = 2 × 2 et 9 = 3 × 3 n'ont aucun facteur premier en commun, donc leur plus petit multiple commun est 4 × 9 = 36.
 notes:
   en:
     - A strategy, since listing the multiples, as in common-multiples, finds the same number. This way pays off with larger numbers.

@@ -24,16 +24,14 @@ description:
     est l'aire A de la face du fond, c'est aussi V = A × h. Pour un cube
     d'arête c, le volume est V = c × c × c, noté c³.
 examples:
-  en:
-    - A box has l = 4 cm, w = 3 cm and h = 2 cm. Its volume is V = 4 × 3 × 2 = 24 cm³.
-    - The bottom face of that box has an area of A = 4 × 3 = 12 cm², and V = 12 × 2 = 24 cm³.
-    - A cube has s = 3 cm. Its volume is V = 3³, which is 3 × 3 × 3 = 27 cm³.
-    - A box has a volume of 30 cm³ and a bottom face of 10 cm². In V = A × h this gives 30 = 10h, so h = 3 cm.
-  fr:
-    - Un pavé droit a L = 4 cm, l = 3 cm et h = 2 cm. Son volume est V = 4 × 3 × 2 = 24 cm³.
-    - La face du fond de ce pavé a une aire de A = 4 × 3 = 12 cm², et V = 12 × 2 = 24 cm³.
-    - Un cube a c = 3 cm. Son volume est V = 3³, soit 3 × 3 × 3 = 27 cm³.
-    - Un pavé droit a un volume de 30 cm³ et une face du fond de 10 cm². Dans V = A × h cela donne 30 = 10h, donc h = 3 cm.
+  - en: A box has l = 4 cm, w = 3 cm and h = 2 cm. Its volume is V = 4 × 3 × 2 = 24 cm³.
+    fr: Un pavé droit a L = 4 cm, l = 3 cm et h = 2 cm. Son volume est V = 4 × 3 × 2 = 24 cm³.
+  - en: The bottom face of that box has an area of A = 4 × 3 = 12 cm², and V = 12 × 2 = 24 cm³.
+    fr: La face du fond de ce pavé a une aire de A = 4 × 3 = 12 cm², et V = 12 × 2 = 24 cm³.
+  - en: A cube has s = 3 cm. Its volume is V = 3³, which is 3 × 3 × 3 = 27 cm³.
+    fr: Un cube a c = 3 cm. Son volume est V = 3³, soit 3 × 3 × 3 = 27 cm³.
+  - en: A box has a volume of 30 cm³ and a bottom face of 10 cm². In V = A × h this gives 30 = 10h, so h = 3 cm.
+    fr: Un pavé droit a un volume de 30 cm³ et une face du fond de 10 cm². Dans V = A × h cela donne 30 = 10h, donc h = 3 cm.
 notes:
   en:
     - The form V = A × h is the one that lasts. It holds for any solid with the same shape at every height, which the box is the first case of.

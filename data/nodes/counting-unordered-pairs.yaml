@@ -25,14 +25,12 @@ description:
     même paire. En tenant compte de l'ordre, on compte chaque paire deux
     fois, donc le nombre de paires est la moitié du nombre trouvé.
 examples:
-  en:
-    - Four friends each shake hands once with each of the others. Counted with order, there are four choices for one friend and then three for the other, and four times three is twelve. But Ana with Ben and Ben with Ana are one handshake, so each handshake was counted twice. Half of twelve is six handshakes.
-    - The six handshakes are Ana with Ben, Ana with Cléo, Ana with Dan, Ben with Cléo, Ben with Dan, and Cléo with Dan.
-    - Five teams each play one game against each of the others. Five times four is twenty, and half of twenty is ten, so ten games are played.
-  fr:
-    - Quatre amis se serrent la main, chacun une fois avec chacun des autres. En tenant compte de l'ordre, il y a quatre choix pour un ami puis trois pour l'autre, et quatre fois trois font douze. Mais Ana avec Ben et Ben avec Ana sont une seule poignée de main, donc chaque poignée de main a été comptée deux fois. La moitié de douze est six, donc il y a six poignées de main.
-    - Les six poignées de main sont Ana avec Ben, Ana avec Cléo, Ana avec Dan, Ben avec Cléo, Ben avec Dan, et Cléo avec Dan.
-    - Cinq équipes jouent chacune une partie contre chacune des autres. Cinq fois quatre font vingt, et la moitié de vingt est dix, donc dix parties sont jouées.
+  - en: Four friends each shake hands once with each of the others. Counted with order, there are four choices for one friend and then three for the other, and four times three is twelve. But Ana with Ben and Ben with Ana are one handshake, so each handshake was counted twice. Half of twelve is six handshakes.
+    fr: Quatre amis se serrent la main, chacun une fois avec chacun des autres. En tenant compte de l'ordre, il y a quatre choix pour un ami puis trois pour l'autre, et quatre fois trois font douze. Mais Ana avec Ben et Ben avec Ana sont une seule poignée de main, donc chaque poignée de main a été comptée deux fois. La moitié de douze est six, donc il y a six poignées de main.
+  - en: The six handshakes are Ana with Ben, Ana with Cléo, Ana with Dan, Ben with Cléo, Ben with Dan, and Cléo with Dan.
+    fr: Les six poignées de main sont Ana avec Ben, Ana avec Cléo, Ana avec Dan, Ben avec Cléo, Ben avec Dan, et Cléo avec Dan.
+  - en: Five teams each play one game against each of the others. Five times four is twenty, and half of twenty is ten, so ten games are played.
+    fr: Cinq équipes jouent chacune une partie contre chacune des autres. Cinq fois quatre font vingt, et la moitié de vingt est dix, donc dix parties sont jouées.
 notes:
   en:
     - The new step is to overcount on purpose and then to correct for it. Each pair was counted the same number of times, which is what makes the halving sound.

@@ -22,14 +22,12 @@ description:
     restants disent ensemble combien il y a d'objets. Un groupe de dix
     s'appelle une dizaine, et les objets restants s'appellent des unités.
 examples:
-  en:
-    - 34 pencils make three bundles of ten, with four pencils left over.
-    - Seven bundles of ten pencils and four more pencils are 74 pencils.
-    - Twenty pencils make two bundles of ten, with no pencil left over.
-  fr:
-    - 34 crayons forment trois paquets de dix, et il reste quatre crayons.
-    - Sept paquets de dix crayons et quatre crayons de plus font 74 crayons.
-    - Vingt crayons forment deux paquets de dix, et il ne reste aucun crayon.
+  - en: 34 pencils make three bundles of ten, with four pencils left over.
+    fr: 34 crayons forment trois paquets de dix, et il reste quatre crayons.
+  - en: Seven bundles of ten pencils and four more pencils are 74 pencils.
+    fr: Sept paquets de dix crayons et quatre crayons de plus font 74 crayons.
+  - en: Twenty pencils make two bundles of ten, with no pencil left over.
+    fr: Vingt crayons forment deux paquets de dix, et il ne reste aucun crayon.
 notes:
   en:
     - A group of ten objects becomes a single new unit (a ten) that can itself be counted.

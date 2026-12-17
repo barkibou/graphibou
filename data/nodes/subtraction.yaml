@@ -31,11 +31,9 @@ description:
     quels que soient les objets. Au début, on trouve la différence en
     enlevant les objets et en dénombrant ceux qui restent.
 examples:
-  en:
-    - A bowl holds eight apples and three are eaten. Counting the apples that are left gives five, so eight minus three is five.
-    - Five is three and two, so five minus three is two.
-  fr:
-    - Une corbeille contient huit pommes et trois sont mangées. En dénombrant les pommes qui restent on en trouve cinq, donc huit moins trois font cinq.
-    - Cinq, c'est trois et deux, donc cinq moins trois font deux.
+  - en: A bowl holds eight apples and three are eaten. Counting the apples that are left gives five, so eight minus three is five.
+    fr: Une corbeille contient huit pommes et trois sont mangées. En dénombrant les pommes qui restent on en trouve cinq, donc huit moins trois font cinq.
+  - en: Five is three and two, so five minus three is two.
+    fr: Cinq, c'est trois et deux, donc cinq moins trois font deux.
 requires:
   - decomposing-small-numbers

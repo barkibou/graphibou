@@ -15,13 +15,11 @@ description:
     Les dix signes écrits 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, qui représentent les
     nombres zéro, un, deux, trois, quatre, cinq, six, sept, huit, neuf.
 examples:
-  en:
-    - Reading the sign 7 aloud as "seven".
-    - Writing the sign 4 next to a drawing of four apples.
-    - Writing the sign 0 next to an empty bowl.
-  fr:
-    - Lire le signe 7 à voix haute en disant « sept ».
-    - Écrire le signe 4 à côté d'un dessin de quatre pommes.
-    - Écrire le signe 0 à côté d'une corbeille vide.
+  - en: Reading the sign 7 aloud as "seven".
+    fr: Lire le signe 7 à voix haute en disant « sept ».
+  - en: Writing the sign 4 next to a drawing of four apples.
+    fr: Écrire le signe 4 à côté d'un dessin de quatre pommes.
+  - en: Writing the sign 0 next to an empty bowl.
+    fr: Écrire le signe 0 à côté d'une corbeille vide.
 requires:
   - zero

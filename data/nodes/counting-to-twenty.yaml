@@ -12,12 +12,10 @@ description:
     Continuer à compter après dix avec les mots-nombres onze, douze, treize,
     quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt.
 examples:
-  en:
-    - Reciting "one, two, three, …, twenty" without skipping or swapping a word.
-    - Carrying on from ten, "ten, eleven, twelve, thirteen, fourteen".
-  fr:
-    - Réciter « un, deux, trois, …, vingt » sans oublier ni échanger de mot.
-    - Continuer à partir de dix, « dix, onze, douze, treize, quatorze ».
+  - en: Reciting "one, two, three, …, twenty" without skipping or swapping a word.
+    fr: Réciter « un, deux, trois, …, vingt » sans oublier ni échanger de mot.
+  - en: Carrying on from ten, "ten, eleven, twelve, thirteen, fourteen".
+    fr: Continuer à partir de dix, « dix, onze, douze, treize, quatorze ».
 requires:
   - counting-to-ten
   - before-and-after

@@ -21,14 +21,12 @@ description:
     dizaines restantes et le nombre d'unités restantes disent ensemble
     combien il y a d'objets.
 examples:
-  en:
-    - Ten bundles of ten pencils fill a box, which holds one hundred pencils.
-    - 234 pencils make two boxes of a hundred, three bundles of ten and four loose pencils.
-    - Three boxes of a hundred pencils and five loose pencils, with no bundle, are 305 pencils.
-  fr:
-    - Dix paquets de dix crayons remplissent une boîte, qui contient cent crayons.
-    - 234 crayons forment deux boîtes de cent, trois paquets de dix et quatre crayons seuls.
-    - Trois boîtes de cent crayons et cinq crayons seuls, sans aucun paquet, font 305 crayons.
+  - en: Ten bundles of ten pencils fill a box, which holds one hundred pencils.
+    fr: Dix paquets de dix crayons remplissent une boîte, qui contient cent crayons.
+  - en: 234 pencils make two boxes of a hundred, three bundles of ten and four loose pencils.
+    fr: 234 crayons forment deux boîtes de cent, trois paquets de dix et quatre crayons seuls.
+  - en: Three boxes of a hundred pencils and five loose pencils, with no bundle, are 305 pencils.
+    fr: Trois boîtes de cent crayons et cinq crayons seuls, sans aucun paquet, font 305 crayons.
 notes:
   en:
     - The grouping that made tens out of ones is applied a second time, to the tens. Not flagged as a leap because the new sort of unit was already met in grouping-in-tens, but it is the step where base ten shows itself as a rule that repeats.

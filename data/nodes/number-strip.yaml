@@ -20,12 +20,10 @@ description:
     droite donne le nombre suivant, et reculer d'une case vers la gauche donne
     le nombre précédent.
 examples:
-  en:
-    - Starting at 5 on the strip, moving one box to the right reaches 6 (the next number) and moving one box to the left reaches 4 (the previous number).
-    - Counting the boxes from 1 while saying "one, two, …, seven" lands on the box showing 7.
-  fr:
-    - En partant de 5 sur la bande, avancer d'une case vers la droite mène à 6 (le nombre suivant) et reculer d'une case vers la gauche mène à 4 (le nombre précédent).
-    - En comptant les cases depuis 1 en disant « un, deux, …, sept », on arrive sur la case qui porte 7.
+  - en: Starting at 5 on the strip, moving one box to the right reaches 6 (the next number) and moving one box to the left reaches 4 (the previous number).
+    fr: En partant de 5 sur la bande, avancer d'une case vers la droite mène à 6 (le nombre suivant) et reculer d'une case vers la gauche mène à 4 (le nombre précédent).
+  - en: Counting the boxes from 1 while saying "one, two, …, seven" lands on the box showing 7.
+    fr: En comptant les cases depuis 1 en disant « un, deux, …, sept », on arrive sur la case qui porte 7.
 notes:
   en:
     - Stops at 9 so that it does not depend on two-digit-numbers. Classroom strips usually go on to 10, 20 or 30.

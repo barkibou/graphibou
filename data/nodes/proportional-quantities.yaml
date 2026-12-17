@@ -26,16 +26,14 @@ description:
     moitié. Un seul couple de valeurs qui vont ensemble suffit donc pour en
     trouver d'autres.
 examples:
-  en:
-    - A recipe needs two eggs for six pancakes. Twelve pancakes are twice as many, so they need twice as many eggs, four. Eighteen pancakes are three times as many, so they need six eggs.
-    - Three pancakes are half of six, so they need half of two eggs, one egg.
-    - Every car has four wheels, so the number of wheels is proportional to the number of cars. Five cars have twenty wheels, and ten cars, twice as many, have forty.
-    - Six pancakes need two eggs and twelve pancakes need four. Eighteen pancakes are six and twelve together, so they need two and four eggs together, which is six again.
-  fr:
-    - Une recette demande deux œufs pour six crêpes. Douze crêpes, c'est deux fois plus, donc il faut deux fois plus d'œufs, quatre. Dix-huit crêpes, c'est trois fois plus, donc il faut six œufs.
-    - Trois crêpes, c'est la moitié de six, donc il faut la moitié de deux œufs, un œuf.
-    - Chaque voiture a quatre roues, donc le nombre de roues est proportionnel au nombre de voitures. Cinq voitures ont vingt roues, et dix voitures, deux fois plus, en ont quarante.
-    - Six crêpes demandent deux œufs et douze crêpes en demandent quatre. Dix-huit crêpes, ce sont six et douze réunis, donc il faut deux et quatre œufs réunis, ce qui fait encore six.
+  - en: A recipe needs two eggs for six pancakes. Twelve pancakes are twice as many, so they need twice as many eggs, four. Eighteen pancakes are three times as many, so they need six eggs.
+    fr: Une recette demande deux œufs pour six crêpes. Douze crêpes, c'est deux fois plus, donc il faut deux fois plus d'œufs, quatre. Dix-huit crêpes, c'est trois fois plus, donc il faut six œufs.
+  - en: Three pancakes are half of six, so they need half of two eggs, one egg.
+    fr: Trois crêpes, c'est la moitié de six, donc il faut la moitié de deux œufs, un œuf.
+  - en: Every car has four wheels, so the number of wheels is proportional to the number of cars. Five cars have twenty wheels, and ten cars, twice as many, have forty.
+    fr: Chaque voiture a quatre roues, donc le nombre de roues est proportionnel au nombre de voitures. Cinq voitures ont vingt roues, et dix voitures, deux fois plus, en ont quarante.
+  - en: Six pancakes need two eggs and twelve pancakes need four. Eighteen pancakes are six and twelve together, so they need two and four eggs together, which is six again.
+    fr: Six crêpes demandent deux œufs et douze crêpes en demandent quatre. Dix-huit crêpes, ce sont six et douze réunis, donc il faut deux et quatre œufs réunis, ce qui fait encore six.
 notes:
   en:
     - Until here two quantities were compared by their difference, so many more or so many fewer. Here they are tied by a multiplication, and what stays the same is neither quantity nor their difference but the link between them. A learner who has not made this change reasons by adding, and says that since six pancakes need two eggs, seven pancakes need three.

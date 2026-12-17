@@ -22,12 +22,10 @@ description:
     deux à la somme redonne l'autre. Comme huit plus cinq font treize, treize
     moins cinq font huit et treize moins huit font cinq.
 examples:
-  en:
-    - Asked fifteen minus seven, answering eight straight away, because seven plus eight is fifteen.
-    - Sixteen minus eight is eight, since the double of eight is sixteen.
-  fr:
-    - À la question « quinze moins sept ? », répondre huit tout de suite, parce que sept plus huit font quinze.
-    - Seize moins huit font huit, puisque le double de huit est seize.
+  - en: Asked fifteen minus seven, answering eight straight away, because seven plus eight is fifteen.
+    fr: À la question « quinze moins sept ? », répondre huit tout de suite, parce que sept plus huit font quinze.
+  - en: Sixteen minus eight is eight, since the double of eight is sixteen.
+    fr: Seize moins huit font huit, puisque le double de huit est seize.
 requires:
   - subtraction-facts-within-10
   - addition-facts-within-20

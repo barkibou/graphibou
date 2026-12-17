@@ -35,18 +35,16 @@ description:
     puissance est calculée avant les multiplications et les divisions de la
     ligne.
 examples:
-  en:
-    - 5² is 5 × 5, which is 25.
-    - 2³ is 2 × 2 × 2, which is 8. It is not 2 × 3, which is 6.
-    - 3⁴ is 3 × 3 × 3 × 3, which is 9 × 9 = 81.
-    - 2³ is 8 and 3² is 9. Swapping the number and its exponent changes the result.
-    - To find 2 × 3², the power comes first, 3² = 9, and then 2 × 9 = 18.
-  fr:
-    - 5², c'est 5 × 5, soit 25.
-    - 2³, c'est 2 × 2 × 2, soit 8. Ce n'est pas 2 × 3, qui vaut 6.
-    - 3⁴, c'est 3 × 3 × 3 × 3, soit 9 × 9 = 81.
-    - 2³ vaut 8 et 3² vaut 9. Échanger le nombre et son exposant change le résultat.
-    - Pour trouver 2 × 3², la puissance vient en premier, 3² = 9, puis 2 × 9 = 18.
+  - en: 5² is 5 × 5, which is 25.
+    fr: 5², c'est 5 × 5, soit 25.
+  - en: 2³ is 2 × 2 × 2, which is 8. It is not 2 × 3, which is 6.
+    fr: 2³, c'est 2 × 2 × 2, soit 8. Ce n'est pas 2 × 3, qui vaut 6.
+  - en: 3⁴ is 3 × 3 × 3 × 3, which is 9 × 9 = 81.
+    fr: 3⁴, c'est 3 × 3 × 3 × 3, soit 9 × 9 = 81.
+  - en: 2³ is 8 and 3² is 9. Swapping the number and its exponent changes the result.
+    fr: 2³ vaut 8 et 3² vaut 9. Échanger le nombre et son exposant change le résultat.
+  - en: To find 2 × 3², the power comes first, 3² = 9, and then 2 × 9 = 18.
+    fr: Pour trouver 2 × 3², la puissance vient en premier, 3² = 9, puis 2 × 9 = 18.
 notes:
   en:
     - The common mistake is to read the exponent as a number to multiply by, and to find 6 for 2³.

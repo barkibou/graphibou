@@ -20,12 +20,10 @@ description:
     trois. Cinq dizaines, c'est cinquante, et deux dizaines, c'est vingt,
     donc cinquante moins vingt font trente.
 examples:
-  en:
-    - There are five bundles of ten pencils and two bundles are given away. Three bundles are left, so fifty pencils minus twenty pencils is thirty pencils.
-    - Eight tens minus four tens leave four tens, so eighty minus forty is forty.
-  fr:
-    - Il y a cinq paquets de dix crayons et on en donne deux paquets. Il reste trois paquets, donc cinquante crayons moins vingt crayons font trente crayons.
-    - Huit dizaines moins quatre dizaines font quatre dizaines, donc quatre-vingts moins quarante font quarante.
+  - en: There are five bundles of ten pencils and two bundles are given away. Three bundles are left, so fifty pencils minus twenty pencils is thirty pencils.
+    fr: Il y a cinq paquets de dix crayons et on en donne deux paquets. Il reste trois paquets, donc cinquante crayons moins vingt crayons font trente crayons.
+  - en: Eight tens minus four tens leave four tens, so eighty minus forty is forty.
+    fr: Huit dizaines moins quatre dizaines font quatre dizaines, donc quatre-vingts moins quarante font quarante.
 requires:
   - grouping-in-tens
   - subtraction

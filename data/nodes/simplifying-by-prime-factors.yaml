@@ -27,16 +27,14 @@ description:
     reste de chaque produit donne la fraction la plus simple. Quand rien
     n'est partagé, la fraction ne peut pas être simplifiée.
 examples:
-  en:
-    - To simplify 12/18, write 12 = 2 × 2 × 3 and 18 = 2 × 3 × 3. One 2 and one 3 are in both. Taken out, they leave 2 and 3, so 12/18 = 2/3.
-    - To simplify 15/20, write 15 = 3 × 5 and 20 = 2 × 2 × 5. The 5 is in both. Taken out, it leaves 3 and 2 × 2, so 15/20 = 3/4.
-    - To simplify 24/36, write 24 = 2 × 2 × 2 × 3 and 36 = 2 × 2 × 3 × 3. Two 2s and one 3 are in both. Taken out, they leave 2 and 3, so 24/36 = 2/3.
-    - 9 = 3 × 3 and 10 = 2 × 5 share no prime factor, so 9/10 is already in its simplest form.
-  fr:
-    - Pour simplifier 12/18, on écrit 12 = 2 × 2 × 3 et 18 = 2 × 3 × 3. Un 2 et un 3 sont dans les deux. Une fois retirés, il reste 2 et 3, donc 12/18 = 2/3.
-    - Pour simplifier 15/20, on écrit 15 = 3 × 5 et 20 = 2 × 2 × 5. Le 5 est dans les deux. Une fois retiré, il reste 3 et 2 × 2, donc 15/20 = 3/4.
-    - Pour simplifier 24/36, on écrit 24 = 2 × 2 × 2 × 3 et 36 = 2 × 2 × 3 × 3. Deux 2 et un 3 sont dans les deux. Une fois retirés, il reste 2 et 3, donc 24/36 = 2/3.
-    - 9 = 3 × 3 et 10 = 2 × 5 n'ont aucun facteur premier en commun, donc 9/10 est déjà sous sa forme la plus simple.
+  - en: To simplify 12/18, write 12 = 2 × 2 × 3 and 18 = 2 × 3 × 3. One 2 and one 3 are in both. Taken out, they leave 2 and 3, so 12/18 = 2/3.
+    fr: Pour simplifier 12/18, on écrit 12 = 2 × 2 × 3 et 18 = 2 × 3 × 3. Un 2 et un 3 sont dans les deux. Une fois retirés, il reste 2 et 3, donc 12/18 = 2/3.
+  - en: To simplify 15/20, write 15 = 3 × 5 and 20 = 2 × 2 × 5. The 5 is in both. Taken out, it leaves 3 and 2 × 2, so 15/20 = 3/4.
+    fr: Pour simplifier 15/20, on écrit 15 = 3 × 5 et 20 = 2 × 2 × 5. Le 5 est dans les deux. Une fois retiré, il reste 3 et 2 × 2, donc 15/20 = 3/4.
+  - en: To simplify 24/36, write 24 = 2 × 2 × 2 × 3 and 36 = 2 × 2 × 3 × 3. Two 2s and one 3 are in both. Taken out, they leave 2 and 3, so 24/36 = 2/3.
+    fr: Pour simplifier 24/36, on écrit 24 = 2 × 2 × 2 × 3 et 36 = 2 × 2 × 3 × 3. Deux 2 et un 3 sont dans les deux. Une fois retirés, il reste 2 et 3, donc 24/36 = 2/3.
+  - en: 9 = 3 × 3 and 10 = 2 × 5 share no prime factor, so 9/10 is already in its simplest form.
+    fr: 9 = 3 × 3 et 10 = 2 × 5 n'ont aucun facteur premier en commun, donc 9/10 est déjà sous sa forme la plus simple.
 notes:
   en:
     - A strategy, since dividing both numbers by a common divisor again and again, as in simplifying-fractions, reaches the same fraction.

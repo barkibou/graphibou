@@ -26,14 +26,12 @@ description:
     unité. Il fait à peu près la largeur d'un ongle, et son nom s'écrit cm
     en abrégé.
 examples:
-  en:
-    - Lea finds that her book is three pencils long, and Tom finds that the same book is five pencils long, because his pencil is shorter. With centimeters they both find the same number.
-    - Six small cubes that are each one centimeter long, laid end to end, go from one end of an eraser to the other. The eraser is six centimeters long.
-    - A crayon that is nine centimeters long is longer than one that is seven centimeters long.
-  fr:
-    - Léa trouve que son livre mesure trois crayons, et Tom trouve que le même livre mesure cinq crayons, parce que son crayon est plus court. Avec des centimètres ils trouvent tous les deux le même nombre.
-    - Six petits cubes d'un centimètre de long chacun, posés bout à bout, vont d'un bout à l'autre d'une gomme. La gomme mesure six centimètres.
-    - Un crayon de couleur de neuf centimètres est plus long qu'un autre de sept centimètres.
+  - en: Lea finds that her book is three pencils long, and Tom finds that the same book is five pencils long, because his pencil is shorter. With centimeters they both find the same number.
+    fr: Léa trouve que son livre mesure trois crayons, et Tom trouve que le même livre mesure cinq crayons, parce que son crayon est plus court. Avec des centimètres ils trouvent tous les deux le même nombre.
+  - en: Six small cubes that are each one centimeter long, laid end to end, go from one end of an eraser to the other. The eraser is six centimeters long.
+    fr: Six petits cubes d'un centimètre de long chacun, posés bout à bout, vont d'un bout à l'autre d'une gomme. La gomme mesure six centimètres.
+  - en: A crayon that is nine centimeters long is longer than one that is seven centimeters long.
+    fr: Un crayon de couleur de neuf centimètres est plus long qu'un autre de sept centimètres.
 notes:
   en:
     - The ruler is left to measuring-with-a-ruler. Here the centimeter is still an object laid end to end, like any other unit.

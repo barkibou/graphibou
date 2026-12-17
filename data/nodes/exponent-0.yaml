@@ -29,14 +29,12 @@ description:
     valeur, les règles pour multiplier et pour diviser des puissances d'un
     même nombre restent vraies même quand on divise deux puissances égales.
 examples:
-  en:
-    - 2³ is 8, 2² is 4 and 2¹ is 2. Dividing by 2 once more gives 2⁰ = 2 ÷ 2 = 1.
-    - 2³ ÷ 2³ is 8 ÷ 8, which is 1. The rule for dividing gives the exponent 3 minus 3, which is 0, so 2⁰ = 1.
-    - 5⁰, 7⁰ and 10⁰ are all 1.
-  fr:
-    - 2³ vaut 8, 2² vaut 4 et 2¹ vaut 2. En divisant encore une fois par 2, on obtient 2⁰ = 2 ÷ 2 = 1.
-    - 2³ ÷ 2³, c'est 8 ÷ 8, soit 1. La règle pour diviser donne l'exposant 3 moins 3, soit 0, donc 2⁰ = 1.
-    - 5⁰, 7⁰ et 10⁰ valent tous 1.
+  - en: 2³ is 8, 2² is 4 and 2¹ is 2. Dividing by 2 once more gives 2⁰ = 2 ÷ 2 = 1.
+    fr: 2³ vaut 8, 2² vaut 4 et 2¹ vaut 2. En divisant encore une fois par 2, on obtient 2⁰ = 2 ÷ 2 = 1.
+  - en: 2³ ÷ 2³ is 8 ÷ 8, which is 1. The rule for dividing gives the exponent 3 minus 3, which is 0, so 2⁰ = 1.
+    fr: 2³ ÷ 2³, c'est 8 ÷ 8, soit 1. La règle pour diviser donne l'exposant 3 moins 3, soit 0, donc 2⁰ = 1.
+  - en: 5⁰, 7⁰ and 10⁰ are all 1.
+    fr: 5⁰, 7⁰ et 10⁰ valent tous 1.
 notes:
   en:
     - The leap is that the exponent stops counting anything. Until here it said how many times the number is written in a product, and a number written 0 times is nothing at all. The exponent 0 gets its value from the rules for powers, which are to be kept true, and not from a product that can be written out.

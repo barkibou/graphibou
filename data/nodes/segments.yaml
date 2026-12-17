@@ -23,16 +23,14 @@ description:
     qui se mesure avec la règle, et entre deux points il n'y a qu'un seul
     segment.
 examples:
-  en:
-    - Two crosses are marked on a sheet. The ruler is laid against both, and the pencil runs along it from one cross to the other. The line drawn is a segment.
-    - A line drawn freehand between the two crosses wobbles. It is not a segment, and it is longer than the segment.
-    - A segment whose ends are 7 cm apart is 7 cm long.
-    - A stretched string between two nails shows a segment. A slack string does not.
-  fr:
-    - On marque deux croix sur une feuille. On pose la règle contre les deux, et le crayon la suit d'une croix à l'autre. Le trait tracé est un segment.
-    - Un trait tracé à main levée entre les deux croix ondule. Ce n'est pas un segment, et il est plus long que le segment.
-    - Un segment dont les extrémités sont à 7 cm l'une de l'autre mesure 7 cm.
-    - Une ficelle tendue entre deux clous montre un segment. Une ficelle détendue n'en montre pas.
+  - en: Two crosses are marked on a sheet. The ruler is laid against both, and the pencil runs along it from one cross to the other. The line drawn is a segment.
+    fr: On marque deux croix sur une feuille. On pose la règle contre les deux, et le crayon la suit d'une croix à l'autre. Le trait tracé est un segment.
+  - en: A line drawn freehand between the two crosses wobbles. It is not a segment, and it is longer than the segment.
+    fr: Un trait tracé à main levée entre les deux croix ondule. Ce n'est pas un segment, et il est plus long que le segment.
+  - en: A segment whose ends are 7 cm apart is 7 cm long.
+    fr: Un segment dont les extrémités sont à 7 cm l'une de l'autre mesure 7 cm.
+  - en: A stretched string between two nails shows a segment. A slack string does not.
+    fr: Une ficelle tendue entre deux clous montre un segment. Une ficelle détendue n'en montre pas.
 notes:
   en:
     - The first node of geometry. Until here a line was only something to measure. Here it becomes an object with ends, from which shapes are built.

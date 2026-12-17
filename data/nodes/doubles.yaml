@@ -22,12 +22,10 @@ description:
     vite connus par cœur : deux, quatre, six, huit, dix, douze, quatorze,
     seize, dix-huit, vingt.
 examples:
-  en:
-    - Two hands each show four fingers, which makes eight fingers. The double of four is eight.
-    - A box holds two rows of six eggs. Six plus six is twelve, so the double of six is twelve.
-  fr:
-    - Deux mains montrent chacune quatre doigts, ce qui fait huit doigts. Le double de quatre est huit.
-    - Une boîte contient deux rangées de six œufs. Six plus six font douze, donc le double de six est douze.
+  - en: Two hands each show four fingers, which makes eight fingers. The double of four is eight.
+    fr: Deux mains montrent chacune quatre doigts, ce qui fait huit doigts. Le double de quatre est huit.
+  - en: A box holds two rows of six eggs. Six plus six is twelve, so the double of six is twelve.
+    fr: Une boîte contient deux rangées de six œufs. Six plus six font douze, donc le double de six est douze.
 requires:
   - addition
   - counting-to-twenty

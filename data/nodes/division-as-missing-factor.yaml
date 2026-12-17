@@ -25,14 +25,12 @@ description:
     trouver à partir d'un produit déjà connu, sans rien distribuer. Diviser
     défait ce que multiplier a fait.
 examples:
-  en:
-    - Ten divided by two. Five times two is ten, so ten divided by two is five.
-    - Twelve divided by four. Three times four is twelve, so twelve divided by four is three.
-    - Four times five is twenty. So twenty divided by five is four, and twenty divided by four is five.
-  fr:
-    - Dix divisé par deux. Cinq fois deux font dix, donc dix divisé par deux font cinq.
-    - Douze divisé par quatre. Trois fois quatre font douze, donc douze divisé par quatre font trois.
-    - Quatre fois cinq font vingt. Donc vingt divisé par cinq font quatre, et vingt divisé par quatre font cinq.
+  - en: Ten divided by two. Five times two is ten, so ten divided by two is five.
+    fr: Dix divisé par deux. Cinq fois deux font dix, donc dix divisé par deux font cinq.
+  - en: Twelve divided by four. Three times four is twelve, so twelve divided by four is three.
+    fr: Douze divisé par quatre. Trois fois quatre font douze, donc douze divisé par quatre font trois.
+  - en: Four times five is twenty. So twenty divided by five is four, and twenty divided by four is five.
+    fr: Quatre fois cinq font vingt. Donc vingt divisé par cinq font quatre, et vingt divisé par quatre font cinq.
 notes:
   en:
     - Mirrors subtraction-as-missing-addend. It is what lets the times tables give the quotients.

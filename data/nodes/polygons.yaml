@@ -24,18 +24,16 @@ description:
     et on le nomme d'après ce nombre. Un polygone à trois côtés est un
     triangle, et un polygone à quatre côtés est un quadrilatère.
 examples:
-  en:
-    - Three points are marked, not in a line, and joined two by two with the ruler. The shape has three sides and three vertices. It is a triangle.
-    - A shape drawn with four segments that close up is a quadrilateral, whatever the lengths of its sides.
-    - A shape with five sides has five vertices. Going round it, a side and a vertex come in turn.
-    - A circle is not a polygon, because its edge is curved. A shape whose last side does not reach the first vertex is not a polygon either, because it is open.
-    - A long thin triangle and a small pointed one are both triangles. So is a triangle drawn with a vertex pointing down.
-  fr:
-    - On marque trois points non alignés, et on les joint deux à deux à la règle. La figure a trois côtés et trois sommets. C'est un triangle.
-    - Une figure tracée avec quatre segments qui se referment est un quadrilatère, quelles que soient les longueurs de ses côtés.
-    - Une figure à cinq côtés a cinq sommets. En en faisant le tour, on rencontre tour à tour un côté et un sommet.
-    - Un cercle n'est pas un polygone, parce que son bord est courbe. Une figure dont le dernier côté ne rejoint pas le premier sommet n'en est pas un non plus, parce qu'elle est ouverte.
-    - Un triangle long et mince et un petit triangle pointu sont tous deux des triangles. Un triangle dessiné avec un sommet vers le bas en est un aussi.
+  - en: Three points are marked, not in a line, and joined two by two with the ruler. The shape has three sides and three vertices. It is a triangle.
+    fr: On marque trois points non alignés, et on les joint deux à deux à la règle. La figure a trois côtés et trois sommets. C'est un triangle.
+  - en: A shape drawn with four segments that close up is a quadrilateral, whatever the lengths of its sides.
+    fr: Une figure tracée avec quatre segments qui se referment est un quadrilatère, quelles que soient les longueurs de ses côtés.
+  - en: A shape with five sides has five vertices. Going round it, a side and a vertex come in turn.
+    fr: Une figure à cinq côtés a cinq sommets. En en faisant le tour, on rencontre tour à tour un côté et un sommet.
+  - en: A circle is not a polygon, because its edge is curved. A shape whose last side does not reach the first vertex is not a polygon either, because it is open.
+    fr: Un cercle n'est pas un polygone, parce que son bord est courbe. Une figure dont le dernier côté ne rejoint pas le premier sommet n'en est pas un non plus, parce qu'elle est ouverte.
+  - en: A long thin triangle and a small pointed one are both triangles. So is a triangle drawn with a vertex pointing down.
+    fr: Un triangle long et mince et un petit triangle pointu sont tous deux des triangles. Un triangle dessiné avec un sommet vers le bas en est un aussi.
 notes:
   en:
     - A shape is recognized here by what can be counted and checked on it, not by how it looks. Young learners know a triangle as a picture, with one side flat at the bottom, and refuse it when it is turned or stretched. The last example is there for that.

@@ -18,14 +18,12 @@ description:
     recommence, puis trois cents, quatre cents, et ainsi de suite jusqu'à
     neuf cents. Après neuf cent quatre-vingt-dix-neuf vient mille.
 examples:
-  en:
-    - After one hundred and nine comes one hundred and ten.
-    - Reciting "two hundred and ninety-eight, two hundred and ninety-nine, three hundred, three hundred and one".
-    - After nine hundred and ninety-nine comes one thousand.
-  fr:
-    - Après cent neuf vient cent dix.
-    - Réciter « deux cent quatre-vingt-dix-huit, deux cent quatre-vingt-dix-neuf, trois cents, trois cent un ».
-    - Après neuf cent quatre-vingt-dix-neuf vient mille.
+  - en: After one hundred and nine comes one hundred and ten.
+    fr: Après cent neuf vient cent dix.
+  - en: Reciting "two hundred and ninety-eight, two hundred and ninety-nine, three hundred, three hundred and one".
+    fr: Réciter « deux cent quatre-vingt-dix-huit, deux cent quatre-vingt-dix-neuf, trois cents, trois cent un ».
+  - en: After nine hundred and ninety-nine comes one thousand.
+    fr: Après neuf cent quatre-vingt-dix-neuf vient mille.
 notes:
   en:
     - British usage says "one hundred and one", American usage often drops the "and". The description follows the British form.

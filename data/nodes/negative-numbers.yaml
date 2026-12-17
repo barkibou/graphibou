@@ -34,16 +34,14 @@ description:
     des repères à la même distance les uns des autres, et la droite se
     poursuit donc dans les deux sens.
 examples:
-  en:
-    - A thermometer outside shows two degrees. During the night the temperature goes down five degrees. It passes zero and stops three degrees below, at minus three degrees.
-    - In a building, the floor at street level is floor zero. The floor below it is floor minus one, and the one under that is floor minus two.
-    - Counting backwards from three gives three, two, one, zero, minus one, minus two, minus three.
-    - On a number line, minus four is the mark four units to the left of zero, as far from zero as four is on the right.
-  fr:
-    - Un thermomètre dehors indique deux degrés. Pendant la nuit, la température baisse de cinq degrés. Elle passe par zéro et s'arrête trois degrés en dessous, à moins trois degrés.
-    - Dans un immeuble, le rez-de-chaussée est l'étage zéro. L'étage du dessous est l'étage moins un, et celui d'encore en dessous est l'étage moins deux.
-    - Compter à rebours à partir de trois donne trois, deux, un, zéro, moins un, moins deux, moins trois.
-    - Sur une droite graduée, moins quatre est le repère situé à quatre unités à gauche de zéro, aussi loin de zéro que quatre l'est à droite.
+  - en: A thermometer outside shows two degrees. During the night the temperature goes down five degrees. It passes zero and stops three degrees below, at minus three degrees.
+    fr: Un thermomètre dehors indique deux degrés. Pendant la nuit, la température baisse de cinq degrés. Elle passe par zéro et s'arrête trois degrés en dessous, à moins trois degrés.
+  - en: In a building, the floor at street level is floor zero. The floor below it is floor minus one, and the one under that is floor minus two.
+    fr: Dans un immeuble, le rez-de-chaussée est l'étage zéro. L'étage du dessous est l'étage moins un, et celui d'encore en dessous est l'étage moins deux.
+  - en: Counting backwards from three gives three, two, one, zero, minus one, minus two, minus three.
+    fr: Compter à rebours à partir de trois donne trois, deux, un, zéro, moins un, moins deux, moins trois.
+  - en: On a number line, minus four is the mark four units to the left of zero, as far from zero as four is on the right.
+    fr: Sur une droite graduée, moins quatre est le repère situé à quatre unités à gauche de zéro, aussi loin de zéro que quatre l'est à droite.
 notes:
   en:
     - Until here a number said how many or how much, and nothing could be less than nothing. A negative number does not count a collection. It says where something is from a starting point and on which side, and zero is no longer nothing but that starting point. A learner who has not made this change says that there is no number below zero.

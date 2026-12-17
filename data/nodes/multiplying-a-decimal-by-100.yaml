@@ -21,16 +21,14 @@ description:
     décale chaque chiffre de trois rangs. Quand un rang reste vide entre
     les chiffres et la virgule, on y écrit un 0.
 examples:
-  en:
-    - 10 × 2.35 = 23.5 and 10 × 23.5 = 235, so 100 × 2.35 = 235.
-    - 100 × 0.4 = 40. The 4 moves from the tenths to the tens, and a 0 is written in the place of the ones.
-    - 100 × 1.5 = 150.
-    - 1000 × 2.35 = 2350.
-  fr:
-    - 10 × 2,35 = 23,5 et 10 × 23,5 = 235, donc 100 × 2,35 = 235.
-    - 100 × 0,4 = 40. Le 4 passe des dixièmes aux dizaines, et on écrit un 0 à la place des unités.
-    - 100 × 1,5 = 150.
-    - 1000 × 2,35 = 2350.
+  - en: 10 × 2.35 = 23.5 and 10 × 23.5 = 235, so 100 × 2.35 = 235.
+    fr: 10 × 2,35 = 23,5 et 10 × 23,5 = 235, donc 100 × 2,35 = 235.
+  - en: 100 × 0.4 = 40. The 4 moves from the tenths to the tens, and a 0 is written in the place of the ones.
+    fr: 100 × 0,4 = 40. Le 4 passe des dixièmes aux dizaines, et on écrit un 0 à la place des unités.
+  - en: 100 × 1.5 = 150.
+    fr: 100 × 1,5 = 150.
+  - en: 1000 × 2.35 = 2350.
+    fr: 1000 × 2,35 = 2350.
 notes:
   en:
     - This is what changing meters into centimeters does, 2.35 m being 235 cm.

@@ -28,16 +28,14 @@ description:
     leurs lettres et l'on fait le calcul. Quand une grandeur change, la
     formule dit comment l'autre change avec elle.
 examples:
-  en:
-    - A car has 4 wheels. Writing c for the number of cars and w for the number of wheels, w = 4c. For c = 6, w = 4 × 6 = 24.
-    - Tables are put end to end. Each seats 2 people, and one more sits at each end. Writing t for the number of tables and p for the number of people, p = 2t + 2. For t = 5, p = 2 × 5 + 2 = 12.
-    - With one more table, t = 6 and p = 14. Each table added brings two more people, which the 2t of the formula says.
-    - Léa is 3 years older than Tom. Writing l and t for their ages, l = t + 3. It is true this year, and next year too.
-  fr:
-    - Une voiture a 4 roues. En notant v le nombre de voitures et r le nombre de roues, r = 4v. Pour v = 6, r = 4 × 6 = 24.
-    - On met des tables bout à bout. Chacune accueille 2 personnes, et une personne de plus s'assoit à chaque extrémité. En notant t le nombre de tables et p le nombre de personnes, p = 2t + 2. Pour t = 5, p = 2 × 5 + 2 = 12.
-    - Avec une table de plus, t = 6 et p = 14. Chaque table ajoutée amène deux personnes de plus, ce que dit le 2t de la formule.
-    - Léa a 3 ans de plus que Tom. En notant l et t leurs âges, l = t + 3. C'est vrai cette année, et l'année prochaine aussi.
+  - en: A car has 4 wheels. Writing c for the number of cars and w for the number of wheels, w = 4c. For c = 6, w = 4 × 6 = 24.
+    fr: Une voiture a 4 roues. En notant v le nombre de voitures et r le nombre de roues, r = 4v. Pour v = 6, r = 4 × 6 = 24.
+  - en: Tables are put end to end. Each seats 2 people, and one more sits at each end. Writing t for the number of tables and p for the number of people, p = 2t + 2. For t = 5, p = 2 × 5 + 2 = 12.
+    fr: On met des tables bout à bout. Chacune accueille 2 personnes, et une personne de plus s'assoit à chaque extrémité. En notant t le nombre de tables et p le nombre de personnes, p = 2t + 2. Pour t = 5, p = 2 × 5 + 2 = 12.
+  - en: With one more table, t = 6 and p = 14. Each table added brings two more people, which the 2t of the formula says.
+    fr: Avec une table de plus, t = 6 et p = 14. Chaque table ajoutée amène deux personnes de plus, ce que dit le 2t de la formule.
+  - en: Léa is 3 years older than Tom. Writing l and t for their ages, l = t + 3. It is true this year, and next year too.
+    fr: Léa a 3 ans de plus que Tom. En notant l et t leurs âges, l = t + 3. C'est vrai cette année, et l'année prochaine aussi.
 notes:
   en:
     - This is a third use of the letter. In an expression it was any number, and in an equation an unknown to be found. In a formula the letters are quantities that vary together, and nothing is to be found until some of them are given.

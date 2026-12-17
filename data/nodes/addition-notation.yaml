@@ -21,12 +21,10 @@ description:
     est une façon d'écrire la somme de cinq et trois. Comme cette somme est
     huit, 5 + 3 et 8 sont le même nombre, ce que l'on écrit 5 + 3 = 8.
 examples:
-  en:
-    - The sentence "five plus three equals eight" is written 5 + 3 = 8.
-    - Reading 2 + 4 = 6 aloud as "two plus four equals six".
-  fr:
-    - La phrase « cinq plus trois égale huit » s'écrit 5 + 3 = 8.
-    - Lire 2 + 4 = 6 à voix haute en disant « deux plus quatre égale six ».
+  - en: The sentence "five plus three equals eight" is written 5 + 3 = 8.
+    fr: La phrase « cinq plus trois égale huit » s'écrit 5 + 3 = 8.
+  - en: Reading 2 + 4 = 6 aloud as "two plus four equals six".
+    fr: Lire 2 + 4 = 6 à voix haute en disant « deux plus quatre égale six ».
 requires:
   - equals-sign
   - addition

@@ -25,20 +25,18 @@ description:
     parenthèse, et chaque terme est divisé par lui dans la parenthèse.
     Développer le résultat doit redonner l'expression de départ.
 examples:
-  en:
-    - 3n + 6 = 3(n + 2), since 3n is 3 times n and 6 is 3 times 2.
-    - To check, 3(n + 2) expands to 3n + 6.
-    - 10n − 15 = 5(2n − 3), since 10n is 5 times 2n and 15 is 5 times 3.
-    - 4n + 4 = 4(n + 1). The second term is 4 times 1, and the 1 has to be written.
-    - 8n + 12 = 2(4n + 6) is true, but 4n and 6 still share a factor. Taking out 4 gives 4(2n + 3), where nothing more can be taken out.
-    - In 3n + 7 the two terms share no factor, so the expression stays as it is.
-  fr:
-    - 3n + 6 = 3(n + 2), puisque 3n vaut 3 fois n et que 6 vaut 3 fois 2.
-    - Pour vérifier, 3(n + 2) se développe en 3n + 6.
-    - 10n − 15 = 5(2n − 3), puisque 10n vaut 5 fois 2n et que 15 vaut 5 fois 3.
-    - 4n + 4 = 4(n + 1). Le second terme vaut 4 fois 1, et le 1 doit être écrit.
-    - 8n + 12 = 2(4n + 6) est vrai, mais 4n et 6 ont encore un facteur commun. Mettre 4 en facteur donne 4(2n + 3), où il ne reste rien à mettre en facteur.
-    - Dans 3n + 7 les deux termes n'ont aucun facteur commun, donc l'expression reste telle quelle.
+  - en: 3n + 6 = 3(n + 2), since 3n is 3 times n and 6 is 3 times 2.
+    fr: 3n + 6 = 3(n + 2), puisque 3n vaut 3 fois n et que 6 vaut 3 fois 2.
+  - en: To check, 3(n + 2) expands to 3n + 6.
+    fr: Pour vérifier, 3(n + 2) se développe en 3n + 6.
+  - en: 10n − 15 = 5(2n − 3), since 10n is 5 times 2n and 15 is 5 times 3.
+    fr: 10n − 15 = 5(2n − 3), puisque 10n vaut 5 fois 2n et que 15 vaut 5 fois 3.
+  - en: 4n + 4 = 4(n + 1). The second term is 4 times 1, and the 1 has to be written.
+    fr: 4n + 4 = 4(n + 1). Le second terme vaut 4 fois 1, et le 1 doit être écrit.
+  - en: 8n + 12 = 2(4n + 6) is true, but 4n and 6 still share a factor. Taking out 4 gives 4(2n + 3), where nothing more can be taken out.
+    fr: 8n + 12 = 2(4n + 6) est vrai, mais 4n et 6 ont encore un facteur commun. Mettre 4 en facteur donne 4(2n + 3), où il ne reste rien à mettre en facteur.
+  - en: In 3n + 7 the two terms share no factor, so the expression stays as it is.
+    fr: Dans 3n + 7 les deux termes n'ont aucun facteur commun, donc l'expression reste telle quelle.
 notes:
   en:
     - factoring-out did this with numbers, where the result could also be worked out. Here the product is the answer.

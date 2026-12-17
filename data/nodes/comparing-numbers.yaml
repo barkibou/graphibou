@@ -30,16 +30,14 @@ description:
     l'autre. Ranger des nombres du plus petit au
     plus grand consiste à les mettre dans l'ordre où on les dit en comptant.
 examples:
-  en:
-    - Seven is larger than four, because seven is said after four when counting.
-    - A bowl with six apples has more apples than a bowl with three apples.
-    - Four spoons and four bowls are as many as each other, so the number of spoons and the number of bowls are the same number.
-    - Putting five, two and eight in order from smallest to largest gives two, five, eight.
-  fr:
-    - Sept est plus grand que quatre, parce qu'on dit sept après quatre en comptant.
-    - Une corbeille de six pommes contient plus de pommes qu'une corbeille de trois pommes.
-    - Quatre cuillères et quatre bols, c'est autant de cuillères que de bols, donc le nombre de cuillères et le nombre de bols sont le même nombre.
-    - Ranger cinq, deux et huit du plus petit au plus grand donne deux, cinq, huit.
+  - en: Seven is larger than four, because seven is said after four when counting.
+    fr: Sept est plus grand que quatre, parce qu'on dit sept après quatre en comptant.
+  - en: A bowl with six apples has more apples than a bowl with three apples.
+    fr: Une corbeille de six pommes contient plus de pommes qu'une corbeille de trois pommes.
+  - en: Four spoons and four bowls are as many as each other, so the number of spoons and the number of bowls are the same number.
+    fr: Quatre cuillères et quatre bols, c'est autant de cuillères que de bols, donc le nombre de cuillères et le nombre de bols sont le même nombre.
+  - en: Putting five, two and eight in order from smallest to largest gives two, five, eight.
+    fr: Ranger cinq, deux et huit du plus petit au plus grand donne deux, cinq, huit.
 requires:
   - comparing-collections
   - counting-objects

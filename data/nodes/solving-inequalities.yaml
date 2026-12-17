@@ -26,18 +26,16 @@ description:
     inéquation qui a les mêmes solutions, jusqu'à ce que la lettre soit
     seule.
 examples:
-  en:
-    - 2n + 3 < 11. Taking 3 from both sides gives 2n < 8. Dividing both sides by 2 gives n < 4.
-    - To check, n = 3 gives 9 < 11, which is true, and n = 5 gives 13 < 11, which is false.
-    - n − 5 > 2. Adding 5 to both sides gives n > 7.
-    - 3n > 12. Dividing both sides by 3 gives n > 4.
-    - On a balance that tips to one side, adding the same weight to both pans, or doubling what is on each, leaves it tipping the same way.
-  fr:
-    - 2n + 3 < 11. Retirer 3 des deux côtés donne 2n < 8. Diviser les deux côtés par 2 donne n < 4.
-    - Pour vérifier, n = 3 donne 9 < 11, ce qui est vrai, et n = 5 donne 13 < 11, ce qui est faux.
-    - n − 5 > 2. Ajouter 5 des deux côtés donne n > 7.
-    - 3n > 12. Diviser les deux côtés par 3 donne n > 4.
-    - Sur une balance qui penche d'un côté, ajouter le même poids sur les deux plateaux, ou doubler ce qui se trouve sur chacun, la laisse pencher du même côté.
+  - en: 2n + 3 < 11. Taking 3 from both sides gives 2n < 8. Dividing both sides by 2 gives n < 4.
+    fr: 2n + 3 < 11. Retirer 3 des deux côtés donne 2n < 8. Diviser les deux côtés par 2 donne n < 4.
+  - en: To check, n = 3 gives 9 < 11, which is true, and n = 5 gives 13 < 11, which is false.
+    fr: Pour vérifier, n = 3 donne 9 < 11, ce qui est vrai, et n = 5 donne 13 < 11, ce qui est faux.
+  - en: n − 5 > 2. Adding 5 to both sides gives n > 7.
+    fr: n − 5 > 2. Ajouter 5 des deux côtés donne n > 7.
+  - en: 3n > 12. Dividing both sides by 3 gives n > 4.
+    fr: 3n > 12. Diviser les deux côtés par 3 donne n > 4.
+  - en: On a balance that tips to one side, adding the same weight to both pans, or doubling what is on each, leaves it tipping the same way.
+    fr: Sur une balance qui penche d'un côté, ajouter le même poids sur les deux plateaux, ou doubler ce qui se trouve sur chacun, la laisse pencher du même côté.
 notes:
   en:
     - The boundary is the solution of the equation with the same two sides. Solving 2n + 3 = 11 gives 4, and the inequality then says on which side of 4 the solutions lie.

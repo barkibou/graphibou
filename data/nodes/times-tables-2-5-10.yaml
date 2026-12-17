@@ -31,14 +31,12 @@ description:
     de cinq et de dix sont les nombres que l'on dit en comptant de cinq en
     cinq et de dix en dix, et tant de fois dix, c'est autant de dizaines.
 examples:
-  en:
-    - Asked two times seven, answering fourteen straight away. It is the double of seven.
-    - Counting in fives and saying four numbers, "five, ten, fifteen, twenty", ends on four times five, which is twenty.
-    - Six times ten is six tens, which is sixty. Ten times six is sixty too.
-  fr:
-    - À la question « deux fois sept ? », répondre quatorze tout de suite. C'est le double de sept.
-    - Compter de cinq en cinq en disant quatre nombres, « cinq, dix, quinze, vingt », s'arrête sur quatre fois cinq, qui font vingt.
-    - Six fois dix, ce sont six dizaines, soit soixante. Dix fois six font soixante aussi.
+  - en: Asked two times seven, answering fourteen straight away. It is the double of seven.
+    fr: À la question « deux fois sept ? », répondre quatorze tout de suite. C'est le double de sept.
+  - en: Counting in fives and saying four numbers, "five, ten, fifteen, twenty", ends on four times five, which is twenty.
+    fr: Compter de cinq en cinq en disant quatre nombres, « cinq, dix, quinze, vingt », s'arrête sur quatre fois cinq, qui font vingt.
+  - en: Six times ten is six tens, which is sixty. Ten times six is sixty too.
+    fr: Six fois dix, ce sont six dizaines, soit soixante. Dix fois six font soixante aussi.
 notes:
   en:
     - Stated in words, with no sign ×, so that knowing the tables does not depend on a notation.

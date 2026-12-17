@@ -19,14 +19,12 @@ description:
     d'abord mises au même dénominateur. On soustrait ensuite leurs
     numérateurs, et on garde le dénominateur.
 examples:
-  en:
-    - To find 3/4 − 1/8, write 3/4 as 6/8. Six eighths minus one eighth is five eighths, so 3/4 − 1/8 = 6/8 − 1/8 = 5/8.
-    - 5/6 − 2/3 = 5/6 − 4/6 = 1/6.
-    - To find 3/4 − 2/3, write the two fractions as 9/12 and 8/12. So 3/4 − 2/3 = 1/12.
-  fr:
-    - Pour trouver 3/4 − 1/8, écrire 3/4 sous la forme 6/8. Six huitièmes moins un huitième font cinq huitièmes, donc 3/4 − 1/8 = 6/8 − 1/8 = 5/8.
-    - 5/6 − 2/3 = 5/6 − 4/6 = 1/6.
-    - Pour trouver 3/4 − 2/3, écrire les deux fractions 9/12 et 8/12. Donc 3/4 − 2/3 = 1/12.
+  - en: To find 3/4 − 1/8, write 3/4 as 6/8. Six eighths minus one eighth is five eighths, so 3/4 − 1/8 = 6/8 − 1/8 = 5/8.
+    fr: Pour trouver 3/4 − 1/8, écrire 3/4 sous la forme 6/8. Six huitièmes moins un huitième font cinq huitièmes, donc 3/4 − 1/8 = 6/8 − 1/8 = 5/8.
+  - en: 5/6 − 2/3 = 5/6 − 4/6 = 1/6.
+    fr: 5/6 − 2/3 = 5/6 − 4/6 = 1/6.
+  - en: To find 3/4 − 2/3, write the two fractions as 9/12 and 8/12. So 3/4 − 2/3 = 1/12.
+    fr: Pour trouver 3/4 − 2/3, écrire les deux fractions 9/12 et 8/12. Donc 3/4 − 2/3 = 1/12.
 notes:
   en:
     - The third example shows how close two fractions can be. Three quarters and two thirds differ by one twelfth only.

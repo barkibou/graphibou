@@ -30,18 +30,16 @@ description:
     de quelques-unes de ces parts, et les compter donne son aire comme
     fraction du carré.
 examples:
-  en:
-    - A square of side 1 is cut into 5 equal strips one way and 3 equal strips the other way. It is now in 3 rows of 5 small rectangles, so each is 1/15 of the square.
-    - A rectangle 4/5 long and 2/3 wide is drawn in a corner of that square. It covers 2 rows of 4 small rectangles, which is 8 of them. Its area is 8/15, and 2/3 × 4/5 = 8/15.
-    - A square of side 1 is folded in two one way, then in two the other way. The small square in the corner has sides of 1/2 and is one of four equal parts. Its area is 1/4, and 1/2 × 1/2 = 1/4.
-    - A rectangle 3/4 long and 1/2 wide covers 3 of the 8 parts of a square cut in 4 strips and in 2 strips. Its area is 3/8.
-    - The rectangle of the second example lies inside the square of area 1, and inside the strip 4/5 long as well as the strip 2/3 wide. Its area is smaller than 1, than 4/5 and than 2/3.
-  fr:
-    - On coupe un carré de côté 1 en 5 bandes égales dans un sens et en 3 bandes égales dans l'autre sens. Il est maintenant en 3 lignes de 5 petits rectangles, donc chacun est 1/15 du carré.
-    - On trace dans un coin de ce carré un rectangle de 4/5 de long et de 2/3 de large. Il recouvre 2 lignes de 4 petits rectangles, soit 8 d'entre eux. Son aire est 8/15, et 2/3 × 4/5 = 8/15.
-    - On plie un carré de côté 1 en deux dans un sens, puis en deux dans l'autre sens. Le petit carré du coin a des côtés de 1/2 et c'est l'une des quatre parts égales. Son aire est 1/4, et 1/2 × 1/2 = 1/4.
-    - Un rectangle de 3/4 de long et de 1/2 de large recouvre 3 des 8 parts d'un carré coupé en 4 bandes et en 2 bandes. Son aire est 3/8.
-    - Le rectangle du deuxième exemple est à l'intérieur du carré d'aire 1, et à l'intérieur de la bande de 4/5 de long comme de la bande de 2/3 de large. Son aire est plus petite que 1, que 4/5 et que 2/3.
+  - en: A square of side 1 is cut into 5 equal strips one way and 3 equal strips the other way. It is now in 3 rows of 5 small rectangles, so each is 1/15 of the square.
+    fr: On coupe un carré de côté 1 en 5 bandes égales dans un sens et en 3 bandes égales dans l'autre sens. Il est maintenant en 3 lignes de 5 petits rectangles, donc chacun est 1/15 du carré.
+  - en: A rectangle 4/5 long and 2/3 wide is drawn in a corner of that square. It covers 2 rows of 4 small rectangles, which is 8 of them. Its area is 8/15, and 2/3 × 4/5 = 8/15.
+    fr: On trace dans un coin de ce carré un rectangle de 4/5 de long et de 2/3 de large. Il recouvre 2 lignes de 4 petits rectangles, soit 8 d'entre eux. Son aire est 8/15, et 2/3 × 4/5 = 8/15.
+  - en: A square of side 1 is folded in two one way, then in two the other way. The small square in the corner has sides of 1/2 and is one of four equal parts. Its area is 1/4, and 1/2 × 1/2 = 1/4.
+    fr: On plie un carré de côté 1 en deux dans un sens, puis en deux dans l'autre sens. Le petit carré du coin a des côtés de 1/2 et c'est l'une des quatre parts égales. Son aire est 1/4, et 1/2 × 1/2 = 1/4.
+  - en: A rectangle 3/4 long and 1/2 wide covers 3 of the 8 parts of a square cut in 4 strips and in 2 strips. Its area is 3/8.
+    fr: Un rectangle de 3/4 de long et de 1/2 de large recouvre 3 des 8 parts d'un carré coupé en 4 bandes et en 2 bandes. Son aire est 3/8.
+  - en: The rectangle of the second example lies inside the square of area 1, and inside the strip 4/5 long as well as the strip 2/3 wide. Its area is smaller than 1, than 4/5 and than 2/3.
+    fr: Le rectangle du deuxième exemple est à l'intérieur du carré d'aire 1, et à l'intérieur de la bande de 4/5 de long comme de la bande de 2/3 de large. Son aire est plus petite que 1, que 4/5 et que 2/3.
 notes:
   en:
     - This is where the meaning of a product given by area-of-a-rectangle goes further than groups can. Nobody can take two thirds of a group four fifths of a time, but a rectangle with those sides can be drawn and looked at. The rule of multiplying-fractions, numerators together and denominators together, is read off the drawing. The denominators count the parts of the square and the numerators count the parts covered.

@@ -23,12 +23,10 @@ description:
     huit divisé par deux. Comme ce quotient est quatre, 8 ÷ 2 et 4 sont le
     même nombre, ce que l'on écrit 8 ÷ 2 = 4.
 examples:
-  en:
-    - The sentence "eight divided by two equals four" is written 8 ÷ 2 = 4.
-    - Reading 6 ÷ 3 = 2 aloud as "six divided by three equals two".
-  fr:
-    - La phrase « huit divisé par deux égale quatre » s'écrit 8 ÷ 2 = 4.
-    - Lire 6 ÷ 3 = 2 à voix haute en disant « six divisé par trois égale deux ».
+  - en: The sentence "eight divided by two equals four" is written 8 ÷ 2 = 4.
+    fr: La phrase « huit divisé par deux égale quatre » s'écrit 8 ÷ 2 = 4.
+  - en: Reading 6 ÷ 3 = 2 aloud as "six divided by three equals two".
+    fr: Lire 6 ÷ 3 = 2 à voix haute en disant « six divisé par trois égale deux ».
 notes:
   en:
     - The examples keep to single digits, so that this node does not require two-digit-numbers.

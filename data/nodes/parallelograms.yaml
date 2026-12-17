@@ -22,18 +22,16 @@ description:
     Un parallélogramme qui n'est pas un rectangle penche, avec deux
     angles moins ouverts qu'un angle droit et deux plus ouverts.
 examples:
-  en:
-    - Two strips of paper with parallel edges are laid across each other. The part where they overlap is a parallelogram.
-    - To draw a parallelogram, two parallel lines are drawn, then two other parallel lines that cross them. The four crossing points are its vertices.
-    - Four rods are joined at their ends to make a rectangular frame. Pushed sideways, the frame leans. Its sides keep their lengths and stay parallel two by two, so it is still a parallelogram, but its angles are no longer right angles.
-    - A parallelogram has two sides of 7 cm facing each other and two sides of 5 cm facing each other.
-    - A quadrilateral with two parallel sides and two sides that are not parallel is not a parallelogram.
-  fr:
-    - On pose l'une sur l'autre, en travers, deux bandes de papier aux bords parallèles. La partie où elles se recouvrent est un parallélogramme.
-    - Pour tracer un parallélogramme, on trace deux droites parallèles, puis deux autres droites parallèles qui les coupent. Les quatre points de rencontre sont ses sommets.
-    - On assemble quatre tiges par leurs extrémités pour former un cadre rectangulaire. Poussé de côté, le cadre penche. Ses côtés gardent leurs longueurs et restent parallèles deux à deux, donc c'est toujours un parallélogramme, mais ses angles ne sont plus droits.
-    - Un parallélogramme a deux côtés opposés de 7 cm et deux côtés opposés de 5 cm.
-    - Un quadrilatère qui a deux côtés parallèles et deux côtés qui ne le sont pas n'est pas un parallélogramme.
+  - en: Two strips of paper with parallel edges are laid across each other. The part where they overlap is a parallelogram.
+    fr: On pose l'une sur l'autre, en travers, deux bandes de papier aux bords parallèles. La partie où elles se recouvrent est un parallélogramme.
+  - en: To draw a parallelogram, two parallel lines are drawn, then two other parallel lines that cross them. The four crossing points are its vertices.
+    fr: Pour tracer un parallélogramme, on trace deux droites parallèles, puis deux autres droites parallèles qui les coupent. Les quatre points de rencontre sont ses sommets.
+  - en: Four rods are joined at their ends to make a rectangular frame. Pushed sideways, the frame leans. Its sides keep their lengths and stay parallel two by two, so it is still a parallelogram, but its angles are no longer right angles.
+    fr: On assemble quatre tiges par leurs extrémités pour former un cadre rectangulaire. Poussé de côté, le cadre penche. Ses côtés gardent leurs longueurs et restent parallèles deux à deux, donc c'est toujours un parallélogramme, mais ses angles ne sont plus droits.
+  - en: A parallelogram has two sides of 7 cm facing each other and two sides of 5 cm facing each other.
+    fr: Un parallélogramme a deux côtés opposés de 7 cm et deux côtés opposés de 5 cm.
+  - en: A quadrilateral with two parallel sides and two sides that are not parallel is not a parallelogram.
+    fr: Un quadrilatère qui a deux côtés parallèles et deux côtés qui ne le sont pas n'est pas un parallélogramme.
 notes:
   en:
     - A rectangle is a parallelogram in the way that a square is a rectangle, in squares. Learners sort shapes into separate boxes and refuse to call a rectangle a parallelogram.

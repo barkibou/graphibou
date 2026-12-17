@@ -11,8 +11,6 @@ description:
     Dire à voix haute les mots-nombres un, deux, trois, quatre, cinq, six,
     sept, huit, neuf, dix, toujours dans ce même ordre.
 examples:
-  en:
-    - Reciting "one, two, three, …, ten" without skipping or swapping a word.
-  fr:
-    - Réciter « un, deux, trois, …, dix » sans oublier ni échanger de mot.
+  - en: Reciting "one, two, three, …, ten" without skipping or swapping a word.
+    fr: Réciter « un, deux, trois, …, dix » sans oublier ni échanger de mot.
 requires: []

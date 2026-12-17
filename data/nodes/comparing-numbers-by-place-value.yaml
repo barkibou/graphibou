@@ -23,14 +23,12 @@ description:
     les mêmes, celui qui a le plus de dizaines est le plus grand. Quand les
     dizaines sont aussi les mêmes, ce sont les unités qui décident.
 examples:
-  en:
-    - Three hundred and twelve is larger than two hundred and eighty-nine. It has three hundreds against two, even though it has fewer tens and fewer ones.
-    - Fifty-two is larger than forty-seven, because it has five tens against four.
-    - Three hundred and sixty-eight is larger than three hundred and sixty-four. Both have three hundreds and six tens, and eight ones are more than four.
-  fr:
-    - Trois cent douze est plus grand que deux cent quatre-vingt-neuf. Il a trois centaines contre deux, bien qu'il ait moins de dizaines et moins d'unités.
-    - Cinquante-deux est plus grand que quarante-sept, parce qu'il a cinq dizaines contre quatre.
-    - Trois cent soixante-huit est plus grand que trois cent soixante-quatre. Les deux ont trois centaines et six dizaines, et huit unités sont plus que quatre.
+  - en: Three hundred and twelve is larger than two hundred and eighty-nine. It has three hundreds against two, even though it has fewer tens and fewer ones.
+    fr: Trois cent douze est plus grand que deux cent quatre-vingt-neuf. Il a trois centaines contre deux, bien qu'il ait moins de dizaines et moins d'unités.
+  - en: Fifty-two is larger than forty-seven, because it has five tens against four.
+    fr: Cinquante-deux est plus grand que quarante-sept, parce qu'il a cinq dizaines contre quatre.
+  - en: Three hundred and sixty-eight is larger than three hundred and sixty-four. Both have three hundreds and six tens, and eight ones are more than four.
+    fr: Trois cent soixante-huit est plus grand que trois cent soixante-quatre. Les deux ont trois centaines et six dizaines, et huit unités sont plus que quatre.
 notes:
   en:
     - Covers numbers with tens only as well, since the graph had no node for comparing them by their tens.

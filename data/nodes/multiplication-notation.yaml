@@ -24,12 +24,10 @@ description:
     produit est six, 2 × 3 et 6 sont le même nombre, ce que l'on écrit
     2 × 3 = 6.
 examples:
-  en:
-    - The sentence "two times three equals six" is written 2 × 3 = 6.
-    - Reading 4 × 2 = 8 aloud as "four times two equals eight".
-  fr:
-    - La phrase « deux fois trois égale six » s'écrit 2 × 3 = 6.
-    - Lire 4 × 2 = 8 à voix haute en disant « quatre fois deux égale huit ».
+  - en: The sentence "two times three equals six" is written 2 × 3 = 6.
+    fr: La phrase « deux fois trois égale six » s'écrit 2 × 3 = 6.
+  - en: Reading 4 × 2 = 8 aloud as "four times two equals eight".
+    fr: Lire 4 × 2 = 8 à voix haute en disant « quatre fois deux égale huit ».
 notes:
   en:
     - The examples keep to products below ten, so that this node does not require two-digit-numbers.

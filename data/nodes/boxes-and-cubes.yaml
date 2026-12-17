@@ -28,18 +28,16 @@ description:
     un pavé droit dont les six faces sont des carrés, et il n'a qu'une
     seule longueur, celle de son arête.
 examples:
-  en:
-    - A shoe box, a brick and a book are boxes. A die is a cube.
-    - A box has six faces, a top and a bottom, a front and a back, a left and a right. It has eight vertices and twelve edges.
-    - A box is 8 cm long, 5 cm wide and 3 cm high. Four of its edges measure 8 cm, four measure 5 cm and four measure 3 cm.
-    - A cardboard box cut along some edges and laid flat shows its six rectangles joined together.
-    - A ball and a tin can are not boxes, because they have curved sides.
-  fr:
-    - Une boîte à chaussures, une brique et un livre sont des pavés droits. Un dé est un cube.
-    - Un pavé droit a six faces, le dessus et le dessous, le devant et le derrière, la gauche et la droite. Il a huit sommets et douze arêtes.
-    - Un pavé droit mesure 8 cm de long, 5 cm de large et 3 cm de haut. Quatre de ses arêtes mesurent 8 cm, quatre mesurent 5 cm et quatre mesurent 3 cm.
-    - Une boîte en carton découpée le long de certaines arêtes et mise à plat montre ses six rectangles attachés les uns aux autres.
-    - Une balle et une boîte de conserve ne sont pas des pavés droits, parce qu'elles ont des côtés courbes.
+  - en: A shoe box, a brick and a book are boxes. A die is a cube.
+    fr: Une boîte à chaussures, une brique et un livre sont des pavés droits. Un dé est un cube.
+  - en: A box has six faces, a top and a bottom, a front and a back, a left and a right. It has eight vertices and twelve edges.
+    fr: Un pavé droit a six faces, le dessus et le dessous, le devant et le derrière, la gauche et la droite. Il a huit sommets et douze arêtes.
+  - en: A box is 8 cm long, 5 cm wide and 3 cm high. Four of its edges measure 8 cm, four measure 5 cm and four measure 3 cm.
+    fr: Un pavé droit mesure 8 cm de long, 5 cm de large et 3 cm de haut. Quatre de ses arêtes mesurent 8 cm, quatre mesurent 5 cm et quatre mesurent 3 cm.
+  - en: A cardboard box cut along some edges and laid flat shows its six rectangles joined together.
+    fr: Une boîte en carton découpée le long de certaines arêtes et mise à plat montre ses six rectangles attachés les uns aux autres.
+  - en: A ball and a tin can are not boxes, because they have curved sides.
+    fr: Une balle et une boîte de conserve ne sont pas des pavés droits, parce qu'elles ont des côtés courbes.
 notes:
   en:
     - The first solid of the graph, and the only one. It is here because volume needs it, as the rectangle was for area.

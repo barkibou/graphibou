@@ -27,16 +27,14 @@ description:
     l'autre demande seulement de lire le nombre décimal comme un nombre de
     dixièmes ou de centièmes.
 examples:
-  en:
-    - 0.3 and 3/10 both write three tenths.
-    - 0.07 and 7/100 both write seven hundredths.
-    - 0.25 is two tenths and five hundredths, which is twenty-five hundredths, so it is also written 25/100.
-    - 1.2 is one whole and two tenths, which is twelve tenths, so it is also written 12/10.
-  fr:
-    - 0,3 et 3/10 écrivent tous les deux trois dixièmes.
-    - 0,07 et 7/100 écrivent tous les deux sept centièmes.
-    - 0,25, c'est deux dixièmes et cinq centièmes, soit vingt-cinq centièmes, donc il s'écrit aussi 25/100.
-    - 1,2, c'est une unité et deux dixièmes, soit douze dixièmes, donc il s'écrit aussi 12/10.
+  - en: 0.3 and 3/10 both write three tenths.
+    fr: 0,3 et 3/10 écrivent tous les deux trois dixièmes.
+  - en: 0.07 and 7/100 both write seven hundredths.
+    fr: 0,07 et 7/100 écrivent tous les deux sept centièmes.
+  - en: 0.25 is two tenths and five hundredths, which is twenty-five hundredths, so it is also written 25/100.
+    fr: 0,25, c'est deux dixièmes et cinq centièmes, soit vingt-cinq centièmes, donc il s'écrit aussi 25/100.
+  - en: 1.2 is one whole and two tenths, which is twelve tenths, so it is also written 12/10.
+    fr: 1,2, c'est une unité et deux dixièmes, soit douze dixièmes, donc il s'écrit aussi 12/10.
 notes:
   en:
     - Has no kind. It introduces no new sign and only links two ways of writing that each have their own node.

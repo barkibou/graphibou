@@ -28,14 +28,12 @@ description:
     Un en fait toujours partie. Le plus grand d'entre eux s'appelle le plus
     grand diviseur commun.
 examples:
-  en:
-    - The divisors of twelve are one, two, three, four, six and twelve. Those of eighteen are one, two, three, six, nine and eighteen. Their common divisors are one, two, three and six, and the greatest is six.
-    - The common divisors of eight and twelve are one, two and four.
-    - Eight and fifteen have no common divisor but one.
-  fr:
-    - Les diviseurs de douze sont un, deux, trois, quatre, six et douze. Ceux de dix-huit sont un, deux, trois, six, neuf et dix-huit. Leurs diviseurs communs sont un, deux, trois et six, et le plus grand est six.
-    - Les diviseurs communs à huit et douze sont un, deux et quatre.
-    - Huit et quinze n'ont pas d'autre diviseur commun que un.
+  - en: The divisors of twelve are one, two, three, four, six and twelve. Those of eighteen are one, two, three, six, nine and eighteen. Their common divisors are one, two, three and six, and the greatest is six.
+    fr: Les diviseurs de douze sont un, deux, trois, quatre, six et douze. Ceux de dix-huit sont un, deux, trois, six, neuf et dix-huit. Leurs diviseurs communs sont un, deux, trois et six, et le plus grand est six.
+  - en: The common divisors of eight and twelve are one, two and four.
+    fr: Les diviseurs communs à huit et douze sont un, deux et quatre.
+  - en: Eight and fifteen have no common divisor but one.
+    fr: Huit et quinze n'ont pas d'autre diviseur commun que un.
 notes:
   en:
     - This is what simplifying a fraction needs.
