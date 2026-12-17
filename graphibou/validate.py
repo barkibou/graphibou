@@ -80,8 +80,6 @@ def intro_text(data: dict[str, Any], lang: str) -> str:
 
 def check_examples(value: object, languages: tuple[str, ...]) -> list[str]:
     """Check the examples of one node: a list, each example written in `languages`."""
-    if value is None:
-        return []
     if not isinstance(value, list) or not value:
         return [f"'examples' must be a non-empty list of examples, each with entries by language ({', '.join(LANGUAGES)})"]
     problems: list[str] = []
@@ -104,9 +102,9 @@ def check_fields(data: dict[str, Any], languages: tuple[str, ...], topics: set[s
     """Check the fields of one node, which must be written in `languages`."""
     problems = [f"missing field '{f}'" for f in FIELDS if f not in data]
     for field in ("label", "description"):
-        value = data.get(field)
-        if value is None:
+        if field not in data:
             continue
+        value = data[field]
         if not isinstance(value, dict):
             problems.append(f"'{field}' must have entries by language ({', '.join(LANGUAGES)})")
             continue
@@ -119,7 +117,8 @@ def check_fields(data: dict[str, Any], languages: tuple[str, ...], topics: set[s
                 continue
             if not is_text(value.get(lang)):
                 problems.append(f"'{field}.{lang}' is missing or empty")
-    problems += check_examples(data.get("examples"), languages)
+    if "examples" in data:
+        problems += check_examples(data["examples"], languages)
     # Optional fields may cover any subset of the languages.
     for field in OPTIONAL_TEXT_FIELDS:
         value = data.get(field)
