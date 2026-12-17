@@ -2,6 +2,8 @@ label:
   fr: Compter jusqu'à soixante-neuf
 topics:
   - counting
+flags:
+  - fluency
 description:
   fr: >
     Continuer à compter après vingt. Les dizaines ont leur propre mot, vingt,
