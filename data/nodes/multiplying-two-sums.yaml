@@ -26,6 +26,8 @@ description:
 examples:
   - en: (10 + 3) × (10 + 2) = 10 × 10 + 10 × 2 + 3 × 10 + 3 × 2. The four products are 100, 20, 30 and 6, and their sum is 156. So 13 × 12 = 156.
     fr: (10 + 3) × (10 + 2) = 10 × 10 + 10 × 2 + 3 × 10 + 3 × 2. Les quatre produits sont 100, 20, 30 et 6, et leur somme est 156. Donc 13 × 12 = 156.
+    requires:
+      - three-digit-numbers
   - en: A floor has 13 rows of 12 tiles. One line is drawn after the tenth row and another after the tenth column. The floor is now in four blocks, of 10 rows of 10, 10 rows of 2, 3 rows of 10 and 3 rows of 2.
     fr: Un sol a 13 rangées de 12 carreaux. On trace un trait après la dixième rangée et un autre après la dixième colonne. Le sol est maintenant en quatre blocs, de 10 rangées de 10, 10 rangées de 2, 3 rangées de 10 et 3 rangées de 2.
   - en: In two steps, (10 + 3) × 12 is 10 × 12 + 3 × 12. Then each of these is split again, as 10 × (10 + 2) and 3 × (10 + 2).
@@ -47,4 +49,3 @@ notes:
     - Les sommes de plus de deux nombres, et les différences, ne sont pas traitées.
 requires:
   - multiplying-a-sum
-  - three-digit-numbers
