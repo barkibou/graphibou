@@ -73,6 +73,8 @@ let ideasOnly = false;
 // The graph as seen in the current language (see buildView). `byExamples`
 // holds, for each node, those of its links that only its examples require.
 let ids = [], requires = {}, requiredBy = {}, byExamples = {};
+// Everything below a node in the graph of the ideas, whichever graph is drawn.
+let belowAsIdea = () => new Set();
 // The part of it that is drawn (see shownGraph).
 let shown = [], shownRequires = {};
 
@@ -123,6 +125,7 @@ function buildView() {
   // Skipping nodes can leave a link that is already implied by another one.
   const ideas = linksFrom((id) => NODES[id].requires);
   const belowIdeas = belowIn(ideas);
+  belowAsIdea = belowIdeas;
   requires = {};
   byExamples = {};
   for (const id of ids) {
@@ -368,8 +371,10 @@ function draw() {
       }
       const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
       path.setAttribute("d", d);
-      // Dashed when the link is one that only examples of the node require.
-      const kind = byExamples[id].has(req) ? "edge examples " : "edge ";
+      // Dashed when the link holds through examples only: one that examples of
+      // the node require or, between nodes that a filter keeps, one that
+      // passes through such a link.
+      const kind = belowAsIdea(id).has(req) ? "edge " : "edge examples ";
       path.setAttribute("class", kind);
       svg.append(path);
       edgeEls.push({ path, kind, from: req, to: id });
@@ -728,8 +733,10 @@ milestonesButton.addEventListener("click", () => showFiltered(topic, focused ? t
 ideasButton.addEventListener("click", () => {
   ideasOnly = !ideasOnly;
   buildView();
-  // Redraws, since the two graphs do not have the same links.
-  select(selected);
+  // Redraws, since the two graphs do not have the same links. A selection
+  // that the focused drawing no longer holds goes back to the focused node.
+  const family = focused ? new Set([focused, ...ancestors(focused), ...descendants(focused)]) : null;
+  select(family && selected && !family.has(selected) ? focused : selected);
 });
 document.getElementById("scroll").addEventListener("click", () => select(null));
 // A double click on the background leaves the focused drawing.

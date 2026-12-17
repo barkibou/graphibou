@@ -42,7 +42,8 @@ not drawn. Requiring is transitive, so it is still a true link.
 
 The address records the view, so that it can be shared: `?topic=fractions` for
 a topic, `?view=milestones` for the milestones, both joined by `&`, and
-`#equal-fractions` for the selected concept. The focus is not recorded.
+`#equal-fractions` for the selected concept. The focus and the button
+"Without examples" are not recorded.
 
 ## Scope
 

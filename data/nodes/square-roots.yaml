@@ -45,3 +45,4 @@ notes:
     - Les nombres qui ne sont pas des carrés, comme 20, se trouvent dans square-roots-of-non-squares. Que le carré de −7 soit aussi 49 n'est pas traité.
 requires:
   - square-numbers
+  - times-tables-6-to-9
