@@ -3,7 +3,7 @@
 The validator finds a missing prerequisite only when it shows as a written
 sign. For an idea that a text relies on in words, such as a half or a right
 angle, this answers whether the node already has it below it, and for which
-part of its text: the description, every example, or one example alone.
+part of it: the idea itself, every example, or one example alone.
 """
 from collections import deque
 from typing import Any
@@ -69,7 +69,7 @@ def answer(graph: Graph, by_example: ExampleRequires, node_id: str, idea: str) -
     # From what the node requires, then also through the examples of the nodes below.
     path = shortest_path({**learning, node_id: graph[node_id]}, node_id, idea)
     if path is not None:
-        return f"yes   {chain(graph, path)}  (for every example, not for the description)"
+        return f"yes   {chain(graph, path)}  (for every example, not for the idea itself)"
     # From what one example of the node requires.
     found = [
         (number, path)
@@ -78,7 +78,7 @@ def answer(graph: Graph, by_example: ExampleRequires, node_id: str, idea: str) -
     ]
     if found:
         if len(found) == len(by_example[node_id]):
-            return f"yes   {chain(graph, found[0][1])}  (for every example, not for the description)"
+            return f"yes   {chain(graph, found[0][1])}  (for every example, not for the idea itself)"
         numbers = ", ".join(str(number) for number, _ in found)
         which = "example" if len(found) == 1 else "examples"
         return f"yes   {chain(graph, found[0][1])}  (for {which} {numbers} only)"

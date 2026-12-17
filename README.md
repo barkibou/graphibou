@@ -107,12 +107,18 @@ Rules that follow from it:
   follow every example using only what the node requires and what that
   example requires of its own (next rule).
 - **An example can require what the idea does not.** The `requires` of a node
-  lists what the idea is made of, which is what its `description` needs.
-  Working a concrete case often needs more: the times tables to find
-  5 × 2 × 4, or a way of writing the numbers. Such a node goes in the
-  `requires` of each example that needs it, and not in that of the node.
-  `multiplying-several-numbers` requires the sign × and the two properties it
-  writes down, and its examples require `times-tables-2-5-10`.
+  lists what the idea is made of, in general. Working a concrete case often
+  needs more: the times tables to find 5 × 2 × 4, or a way of writing the
+  numbers. Such a node goes in the `requires` of each example that needs it,
+  and not in that of the node. `multiplying-several-numbers` requires the
+  sign × and the two properties it writes down, and its examples require
+  `times-tables-2-5-10`.
+- **A case inside a description does not count for the node.** A
+  `description` may show the idea on a case, as `division` does with twelve
+  objects shared among three. What only that case needs, here counting up to
+  twelve, is not in the `requires` of the node. It must still be learned
+  first: it is already below the node, or an example of the node requires
+  it, and an example may take up the same case for that.
 - **The same files give two graphs.** The graph of the ideas follows what the
   nodes require. The graph of what is learned first follows what the nodes
   and their examples require. The second gives the order of learning and the
@@ -403,9 +409,9 @@ uv run graphibou requires area-of-a-triangle halves right-angles parallel-lines
 
 Each answer is yes, with the chain of nodes that leads there, or no, in which
 case the node needs an edge or a different example. A yes says when the idea
-is there for the examples and not for the description, or for some examples
-only, and the chain then shows with `~>` each edge that only examples
-require.
+is there for the examples and not for the idea of the node itself, or for
+some examples only, and the chain then shows with `~>` each edge that only
+examples require.
 
 Build the viewer, a single HTML page described in "Browsing the graph" above:
 

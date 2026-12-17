@@ -47,9 +47,10 @@ report.
 1. **Read the files of the nodes your batch `requires`** before writing — do
    not guess what they cover or leave out from their ids alone.
 2. **Write atomic nodes with minimal `requires`** — list only the direct
-   prerequisites strictly needed to read `description` (no loosely related
-   nodes, no redundant transitive edges). What only a concrete case needs,
-   such as the facts to calculate it, goes in the `requires` of that example.
+   prerequisites that the idea needs in general (no loosely related nodes,
+   no redundant transitive edges). What only a concrete case needs, such as
+   the facts to calculate it, goes in the `requires` of that example, and a
+   case shown inside `description` does not count for the node either.
    When in doubt, split rather than bundle (see *Cutting nodes* in
    `README.md`). If the validator asks for a prerequisite edge because of a
    single example, first ask whether the example should change instead.
@@ -58,7 +59,8 @@ report.
    half, a right angle, a perimeter), check that it is available to the node:
    `uv run graphibou requires <node> <idea> [<idea> ...]`. A "no" means an
    edge is missing or the example should change. A "yes" for the examples
-   only is not enough for an idea that the `description` relies on.
+   only is not enough for what the idea itself relies on, and is enough for
+   a case shown inside `description`.
 4. **Update `NOTATION_RULES`** in `graphibou/validate.py` if the batch adds a
    new `kind: notation` symbol that should be enforced across the graph.
 5. **Fix stale notes** in existing nodes (search for *"not covered"*, *"left
