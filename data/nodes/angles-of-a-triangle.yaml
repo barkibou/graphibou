@@ -32,6 +32,8 @@ examples:
       - subtraction-notation
   - en: In a right triangle the right angle takes 90°, so the two other angles make 90° together. If one is 40°, the other is 50°.
     fr: Dans un triangle rectangle, l'angle droit prend 90°, donc les deux autres angles font 90° à eux deux. Si l'un mesure 40°, l'autre mesure 50°.
+    requires:
+      - right-triangles
   - en: A triangle cannot have two obtuse angles, since together they would already be more than 180°.
     fr: Un triangle ne peut pas avoir deux angles obtus, puisqu'à eux deux ils feraient déjà plus de 180°.
 notes:
@@ -42,7 +44,7 @@ notes:
     - Un fait sur tout triangle, qu'aucune mesure ne pourrait établir. Déchirer les coins le montre pour un triangle et convainc. Une démonstration demande les angles qu'une droite forme avec deux droites parallèles, que parallel-lines laisse de côté.
     - Mesurés au rapporteur, les trois angles d'un triangle tracé font rarement exactement 180°. C'est la règle qui est exacte, et les mesures s'en approchent.
 requires:
+  - polygons
   - measuring-angles
-  - right-triangles
   - adding-several-numbers
   - subtraction-as-missing-addend
