@@ -35,6 +35,8 @@ examples:
     fr: Neuf n'est pas premier, parce que trois est un diviseur de neuf. Neuf jetons font trois rangées de trois.
   - en: Two is the only even prime number. Every other even number has two among its divisors.
     fr: Deux est le seul nombre premier pair. Tout autre nombre pair a deux parmi ses diviseurs.
+    requires:
+      - even-and-odd-numbers
   - en: Fifteen is not prime, because three times five is fifteen.
     fr: Quinze n'est pas premier, parce que trois fois cinq font quinze.
 notes:
@@ -48,4 +50,3 @@ notes:
     - Énoncé en mots, sans signes écrits.
 requires:
   - divisors
-  - even-and-odd-numbers

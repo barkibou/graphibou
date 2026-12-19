@@ -43,3 +43,4 @@ notes:
     - Deux figures voisines ont des noms, dont aucun nœud n'a besoin. Un parallélogramme qui a quatre côtés égaux est un losange. Un quadrilatère qui n'a que deux côtés parallèles, comme dans le dernier exemple, est un trapèze.
 requires:
   - parallel-lines
+  - rectangles

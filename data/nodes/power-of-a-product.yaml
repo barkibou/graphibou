@@ -35,6 +35,8 @@ examples:
     fr: (2 × 5)³, c'est 2 × 5 × 2 × 5 × 2 × 5. Le 2 et le 5 sont écrits 3 fois chacun, donc (2 × 5)³ = 2³ × 5³.
   - en: Read the other way, 2² × 5² is (2 × 5)², which is 10² = 100.
     fr: Dans l'autre sens, 2² × 5², c'est (2 × 5)², soit 10² = 100.
+    requires:
+      - three-digit-numbers
   - en: Without parentheses the exponent belongs to one number only. 2 × 3² is 2 × 9 = 18, and (2 × 3)² is 36.
     fr: Sans parenthèses, l'exposant ne porte que sur un seul nombre. 2 × 3² vaut 2 × 9 = 18, et (2 × 3)² vaut 36.
 notes:
