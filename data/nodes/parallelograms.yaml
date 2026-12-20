@@ -11,21 +11,21 @@ topics:
 description:
   en: >
     A parallelogram is a quadrilateral whose facing sides are parallel.
-    Its facing sides then have the same length. A rectangle is a
-    parallelogram, the one whose angles are right angles. A parallelogram
-    that is not a rectangle leans, with two angles less open than a right
+    Its facing sides then have the same length. Its angles need not be
+    right angles. It can lean, with two angles less open than a right
     angle and two more open.
   fr: >
     Un parallélogramme est un quadrilatère dont les côtés opposés sont
-    parallèles. Ses côtés opposés ont alors la même longueur. Un
-    rectangle est un parallélogramme, celui dont les angles sont droits.
-    Un parallélogramme qui n'est pas un rectangle penche, avec deux
-    angles moins ouverts qu'un angle droit et deux plus ouverts.
+    parallèles. Ses côtés opposés ont alors la même longueur. Ses angles
+    ne sont pas forcément droits. Il peut pencher, avec deux angles moins
+    ouverts qu'un angle droit et deux plus ouverts.
 examples:
   - en: Two strips of paper with parallel edges are laid across each other. The part where they overlap is a parallelogram.
     fr: On pose l'une sur l'autre, en travers, deux bandes de papier aux bords parallèles. La partie où elles se recouvrent est un parallélogramme.
   - en: To draw a parallelogram, two parallel lines are drawn, then two other parallel lines that cross them. The four crossing points are its vertices.
     fr: Pour tracer un parallélogramme, on trace deux droites parallèles, puis deux autres droites parallèles qui les coupent. Les quatre points de rencontre sont ses sommets.
+  - en: A rectangle is a parallelogram, since its facing sides are parallel. It is the one whose angles are right angles.
+    fr: Un rectangle est un parallélogramme, puisque ses côtés opposés sont parallèles. C'est celui dont les angles sont droits.
   - en: Four rods are joined at their ends to make a rectangular frame. Pushed sideways, the frame leans. Its sides keep their lengths and stay parallel two by two, so it is still a parallelogram, but its angles are no longer right angles.
     fr: On assemble quatre tiges par leurs extrémités pour former un cadre rectangulaire. Poussé de côté, le cadre penche. Ses côtés gardent leurs longueurs et restent parallèles deux à deux, donc c'est toujours un parallélogramme, mais ses angles ne sont plus droits.
   - en: A parallelogram has two sides of 7 cm facing each other and two sides of 5 cm facing each other.
@@ -43,4 +43,4 @@ notes:
     - Deux figures voisines ont des noms, dont aucun nœud n'a besoin. Un parallélogramme qui a quatre côtés égaux est un losange. Un quadrilatère qui n'a que deux côtés parallèles, comme dans le dernier exemple, est un trapèze.
 requires:
   - parallel-lines
-  - rectangles
+  - polygons
