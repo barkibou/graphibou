@@ -42,9 +42,6 @@ examples:
     fr: Un triangle rectangle a des côtés de 3 cm et 4 cm autour de son angle droit, et une hypoténuse de 5 cm. Les carrés construits sur ses côtés ont pour aires 9 cm², 16 cm² et 25 cm², et 9 + 16 = 25.
     requires:
       - addition-notation
-      - adding-tens-and-ones-separately
-      - exchanging-10-ones-for-a-ten
-      - addition-facts-within-20
   - en: The same fact in one line is 3² + 4² = 5².
     fr: Le même fait en une ligne est 3² + 4² = 5².
     requires:
@@ -54,19 +51,12 @@ examples:
     requires:
       - three-digit-numbers
       - addition-notation
-      - adding-tens-and-ones-separately
-      - exchanging-tens-and-hundreds
-      - addition-facts-within-10
   - en: For the triangle of the first example the large square has a side of 7 cm and an area of 49 cm². The four triangles cover 24 cm² of it wherever they are put, so 25 cm² stay uncovered both times.
     fr: Pour le triangle du premier exemple, le grand carré a un côté de 7 cm et une aire de 49 cm². Les quatre triangles en couvrent 24 cm² où qu'on les place, donc 25 cm² restent à découvert les deux fois.
-    requires:
-      - subtracting-tens-and-ones-separately
-      - subtraction-facts-within-10
   - en: The rule is about the squares, not the sides. 3 + 4 is 7, and the hypotenuse is 5.
     fr: La règle porte sur les carrés, non sur les côtés. 3 + 4 font 7, et l'hypoténuse mesure 5.
     requires:
       - addition-notation
-      - addition-facts-within-10
 notes:
   en:
     - A milestone, and the place where square numbers and the square as a shape, kept apart since square-numbers, are one thing. The square of a length is the area of a square.

@@ -26,24 +26,14 @@ examples:
     fr: Un triangle a des angles de 90°, 60° et 30°. Leur somme est 90 + 60 + 30 = 180.
     requires:
       - addition-notation
-      - adding-tens
-      - addition-facts-within-20
-      - exchanging-tens-and-hundreds
   - en: A triangle has angles of 70° and 50°. Together they make 120°, so the third angle is 180 − 120 = 60°.
     fr: Un triangle a des angles de 70° et 50°. Ensemble ils font 120°, donc le troisième angle mesure 180 − 120 = 60°.
     requires:
       - subtraction-notation
-      - adding-tens
-      - addition-facts-within-20
-      - exchanging-tens-and-hundreds
-      - subtracting-hundreds-tens-and-ones-separately
-      - subtraction-facts-within-10
   - en: In a right triangle the right angle takes 90°, so the two other angles make 90° together. If one is 40°, the other is 50°.
     fr: Dans un triangle rectangle, l'angle droit prend 90°, donc les deux autres angles font 90° à eux deux. Si l'un mesure 40°, l'autre mesure 50°.
     requires:
       - right-triangles
-      - subtracting-tens
-      - subtraction-facts-within-10
   - en: A triangle cannot have two obtuse angles, since together they would already be more than 180°.
     fr: Un triangle ne peut pas avoir deux angles obtus, puisqu'à eux deux ils feraient déjà plus de 180°.
 notes:
