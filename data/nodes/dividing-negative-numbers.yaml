@@ -44,3 +44,4 @@ notes:
     - Les exemples s'en tiennent aux divisions qui tombent juste. Les fractions négatives et les nombres décimaux négatifs se trouvent dans negative-fractions-and-decimals.
 requires:
   - sign-of-a-product
+  - division-as-missing-factor
