@@ -30,7 +30,7 @@ examples:
   - en: Two times thirteen. Thirteen is ten and three. Two times ten is twenty and two times three is six, so two times thirteen is 26.
     fr: Deux fois treize. Treize, c'est dix et trois. Deux fois dix font vingt et deux fois trois font six, donc deux fois treize font 26.
     requires:
-      - two-digit-numbers
+      - grouping-in-tens
   - en: Five plates each hold three apples. Four of the plates hold twelve apples and the last plate holds three, so five times three is fifteen.
     fr: Cinq assiettes contiennent chacune trois pommes. Quatre des assiettes contiennent douze pommes et la dernière en contient trois, donc cinq fois trois font quinze.
 notes:
