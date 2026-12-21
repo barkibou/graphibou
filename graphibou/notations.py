@@ -8,7 +8,7 @@ it cannot, the node needs the edge.
 from graphibou import validate
 
 
-def of_nodes(lines: list[str], node_ids: list[str]) -> list[str]:
+def keep_nodes(lines: list[str], node_ids: list[str]) -> list[str]:
     """Keep the lines of the given nodes, or every line when none is given."""
     return [line for line in lines if not node_ids or line.split(":", 1)[0] in node_ids]
 
@@ -25,7 +25,7 @@ def main(node_ids: list[str]) -> int:
     if unknown:
         print(f"unknown node(s): {', '.join(unknown)}")
         return 1
-    written = of_nodes(validate.written_notations(graph, by_example, nodes, *ancestors), node_ids)
+    written = keep_nodes(validate.written_notations(graph, by_example, nodes, *ancestors), node_ids)
     if not written:
         where = "these nodes" if node_ids else "the graph"
         print(f"No text of {where} writes a notation that its node does not have below it.")
