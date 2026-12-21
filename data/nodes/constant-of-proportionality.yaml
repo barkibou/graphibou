@@ -56,5 +56,4 @@ notes:
     - Le produit est écrit avec le coefficient à la seconde place, contre l'ordre habituel du graphe, parce que la phrase dit « le nombre de voitures multiplié par 4 ».
 requires:
   - proportional-quantities
-  - division-notation
-  - multiplication-notation
+  - division

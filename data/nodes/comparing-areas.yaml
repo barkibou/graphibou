@@ -29,22 +29,21 @@ description:
 examples:
   - en: A small sheet laid on a large sheet leaves some of the large one showing all round. The large sheet has the larger area.
     fr: Une petite feuille posée sur une grande laisse dépasser la grande tout autour. La grande feuille a la plus grande aire.
-  - en: A square sheet is cut in two along a fold, and the two halves are put end to end to make a long rectangle. The rectangle and the square have the same area, since they are made of the same paper.
-    fr: On coupe une feuille carrée en deux le long d'un pli, et l'on met les deux moitiés bout à bout pour former un long rectangle. Le rectangle et le carré ont la même aire, puisqu'ils sont faits du même papier.
-  - en: A long thin strip and a square are laid one on the other, and each sticks out of the other. The strip is cut into pieces that are laid side by side on the square. If they cover it with paper to spare, the strip has the larger area.
-    fr: On pose l'une sur l'autre une longue bande mince et un carré, et chacun dépasse de l'autre. On découpe la bande en morceaux que l'on pose côte à côte sur le carré. S'ils le recouvrent et qu'il reste du papier, la bande a la plus grande aire.
-  - en: Two shapes that look nothing alike can have the same area. A rectangle cut from corner to corner gives two triangles, which can be put together again as one large triangle of the same area.
-    fr: Deux figures qui ne se ressemblent pas peuvent avoir la même aire. Un rectangle coupé d'un coin à l'autre donne deux triangles, que l'on peut réunir en un seul grand triangle de même aire.
+  - en: A sheet of paper is cut in two along a fold, and the two pieces are put end to end to make a long strip. The strip and the sheet have the same area, since they are made of the same paper.
+    fr: On coupe une feuille de papier en deux le long d'un pli, et l'on met les deux morceaux bout à bout pour former une longue bande. La bande et la feuille ont la même aire, puisqu'elles sont faites du même papier.
+  - en: A long thin strip and a sheet are laid one on the other, and each sticks out of the other. The strip is cut into pieces that are laid side by side on the sheet. If they cover it with paper to spare, the strip has the larger area.
+    fr: On pose l'une sur l'autre une longue bande mince et une feuille, et chacune dépasse de l'autre. On découpe la bande en morceaux que l'on pose côte à côte sur la feuille. S'ils la recouvrent et qu'il reste du papier, la bande a la plus grande aire.
+  - en: Two shapes that look nothing alike can have the same area. A sheet cut in two from one corner to the opposite corner gives two pieces, which can be put together again another way. The new shape does not look like the sheet, and it has the same area.
+    fr: Deux figures qui ne se ressemblent pas peuvent avoir la même aire. Une feuille coupée en deux d'un coin au coin opposé donne deux morceaux, que l'on peut réunir d'une autre façon. La nouvelle figure ne ressemble pas à la feuille, et elle a la même aire.
 notes:
   en:
     - Kept free of numbers, as comparing-lengths is for length. The quantity comes before its measure.
-    - Not flagged as a leap, by the same choice as for length. Area is a new quantity, and learners do judge it by the longest side, so that the long strip looks larger than the square. But nothing known before changes its meaning here.
+    - Not flagged as a leap, by the same choice as for length. Area is a new quantity, and learners do judge it by the longest side, so that the long strip looks larger than the sheet. But nothing known before changes its meaning here.
     - That area survives cutting and moving is what every later calculation of area relies on. It is stated here as a fact about paper.
     - The word surface names the shape itself, and area names its size. Both languages mix them in everyday use.
   fr:
     - Ce nœud ne contient aucun nombre, comme comparing-lengths pour la longueur. La grandeur vient avant sa mesure.
-    - Non marqué comme saut conceptuel, par le même choix que pour la longueur. L'aire est une grandeur nouvelle, et les élèves la jugent bien d'après le plus long côté, si bien que la longue bande paraît plus grande que le carré. Mais rien de ce qui était connu ne change de sens ici.
+    - Non marqué comme saut conceptuel, par le même choix que pour la longueur. L'aire est une grandeur nouvelle, et les élèves la jugent bien d'après le plus long côté, si bien que la longue bande paraît plus grande que la feuille. Mais rien de ce qui était connu ne change de sens ici.
     - Que l'aire se conserve quand on découpe et déplace est ce sur quoi repose tout calcul d'aire ultérieur. C'est énoncé ici comme un fait sur le papier.
     - Le mot surface désigne la figure elle-même, et le mot aire sa grandeur. Les deux langues les mélangent dans l'usage courant.
-requires:
-  - rectangles
+requires: []
