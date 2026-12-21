@@ -504,7 +504,8 @@ function render() {
     })),
     el("h3", { textContent: t.requires }), linkList(direct, "before"),
   );
-  if (indirect.length || linked.length > direct.length) panel.append(el("h3", { textContent: t.allBefore }), linkList([...linked, ...indirect], "before"));
+  // `direct` is a part of `before` with nothing twice, so this asks whether there is more.
+  if (before.size > direct.length) panel.append(el("h3", { textContent: t.allBefore }), linkList([...linked, ...indirect], "before"));
   panel.append(el("h3", { textContent: t.requiredBy }), linkList([...requiredBy[selected], ...besideBy[selected]], "after"));
   const notes = node.notes?.[lang];
   if (notes?.length) panel.append(
