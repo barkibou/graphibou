@@ -162,9 +162,11 @@ next begins.
   mastered well before the second.
 - **Separate an idea from the ways of writing it and of carrying it out.**
   `addition` is what adding means, `addition-notation` is the sign +, and
-  `addition-by-counting-on` is one way of finding a sum. Where an idea can be
-  held without writing, its node uses no written signs: `grouping-in-tens`
-  speaks of bundles of ten, and `two-digit-numbers` writes them.
+  `addition-by-counting-on` is one way of finding a sum. The node of an idea
+  does not use the writing that a later node introduces: `addition` writes no
+  +, and `grouping-in-tens` speaks of bundles of ten where `two-digit-numbers`
+  writes them. A node that uses an operation, as opposed to the node that
+  says what it means, writes it with its sign (see *Style and conventions*).
 - **A boundary case must not set the prerequisites of a whole node.** Counting
   backwards stops at one, so `counting-backwards` does not require `zero`.
   Going on to zero is its own node, `zero-in-counting-sequence`.
@@ -356,8 +358,13 @@ whatever required it requires its prerequisites instead.
     `requires`.
   - In an id, a number is written in digits (`adding-1`), except in the
     counting nodes (`counting-to-a-thousand`) and in `zero`.
-  - Idea nodes use no written signs: signs belong in their `kind: notation`
-    node, and a node that does not require a sign writes "plus" or "times".
+  - Each operation has a `kind: notation` node that introduces its sign. A
+    node that uses the operation has that sign below it and writes with it:
+    7 × 8 = 56, not "seven times eight is fifty-six".
+  - Words ("plus", "times") are kept in two places: in the nodes that the
+    notation node itself rests on, such as `multiplication`, and in a sentence
+    that names an operation without working it out (a product is found by
+    multiplying each part).
   - In algebra, use `n` until `several-letters`; afterwards, pick letters that
     recall the quantity (they may differ between EN and FR, e.g. `l`/`w` vs
     `L`/`l`).
