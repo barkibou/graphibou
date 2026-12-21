@@ -137,8 +137,11 @@ Rules that follow from it:
 - **List only direct prerequisites.** Requiring is transitive: if A requires B
   and B requires C, A already requires C and does not list it. A node still
   lists an idea of its own that reaches it only through the examples of
-  another node, since those examples could change. An example does not list
-  what is already learned before the node.
+  another node, since those examples could change. A node may also list an
+  idea beside the notation that writes it, as `multiplication` beside
+  `multiplication-notation`: the first says what the idea is made of, the
+  second how it is written. An example does not list what is already learned
+  before the node.
 - **Everyday words create an edge only when they carry the idea.** "The next
   number is the one said right after it" relies on *after*, so it requires
   `before-and-after`. "Pointing at the apples, then answering" does not.

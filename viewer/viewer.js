@@ -73,6 +73,9 @@ let ideasOnly = false;
 // The graph as seen in the current language (see buildView). `byExamples`
 // holds, for each node, those of its links that only its examples require.
 let ids = [], requires = {}, requiredBy = {}, byExamples = {};
+// An idea that a node lists beside the notation that writes it: the link is
+// not drawn, since the notation implies it, but the panel names it.
+let beside = {}, besideBy = {};
 // Everything below a node in the graph of the ideas, whichever graph is drawn.
 let belowAsIdea = () => new Set();
 // The part of it that is drawn (see shownGraph).
@@ -94,6 +97,11 @@ const descendants = (id) => reach(id, (n) => requiredBy[n]);
 
 // What the examples of a node require on top of the node.
 const exampleRequires = (id) => NODES[id].examples.flatMap((example) => example.requires ?? []);
+
+// Whether a notation node writes an idea: it requires it directly, and the
+// idea is not a notation itself (the validator has the same test).
+const writes = (notation, idea) =>
+  NODES[notation].kind === "notation" && NODES[idea].kind !== "notation" && NODES[notation].requires.includes(idea);
 
 // A node only exists in the languages its label is written in. In the other
 // languages it is skipped, and whatever required it requires its prerequisites
@@ -130,7 +138,9 @@ function buildView() {
   byExamples = {};
   for (const id of ids) {
     const list = ideas[id];
-    requires[id] = list.filter((req) => !list.some((other) => other !== req && belowIdeas(other).has(req)));
+    const implying = (req) => list.filter((other) => other !== req && belowIdeas(other).has(req));
+    requires[id] = list.filter((req) => !implying(req).length);
+    beside[id] = NODES[id].requires.filter((req) => list.includes(req) && implying(req).length && implying(req).every((other) => writes(other, req)));
     byExamples[id] = new Set();
   }
   if (!ideasOnly) {
@@ -146,6 +156,8 @@ function buildView() {
   }
   requiredBy = Object.fromEntries(ids.map((id) => [id, []]));
   for (const id of ids) for (const req of requires[id]) requiredBy[req].push(id);
+  besideBy = Object.fromEntries(ids.map((id) => [id, []]));
+  for (const id of ids) for (const req of beside[id]) besideBy[req].push(id);
 }
 
 const inTopic = (id) => !topic || (NODES[id].topics ?? []).includes(topic);
@@ -464,7 +476,7 @@ function render() {
   }
   const node = NODES[selected];
   const linked = requires[selected];
-  const direct = linked.filter((id) => !byExamples[selected].has(id));
+  const direct = [...linked.filter((id) => !byExamples[selected].has(id)), ...beside[selected]];
   const indirect = [...before].filter((id) => !linked.includes(id));
   panel.append(
     el("h2", { textContent: node.label[lang] }),
@@ -492,8 +504,9 @@ function render() {
     })),
     el("h3", { textContent: t.requires }), linkList(direct, "before"),
   );
-  if (indirect.length || linked.length > direct.length) panel.append(el("h3", { textContent: t.allBefore }), linkList([...linked, ...indirect], "before"));
-  panel.append(el("h3", { textContent: t.requiredBy }), linkList(requiredBy[selected], "after"));
+  // `direct` is a part of `before` with nothing twice, so this asks whether there is more.
+  if (before.size > direct.length) panel.append(el("h3", { textContent: t.allBefore }), linkList([...linked, ...indirect], "before"));
+  panel.append(el("h3", { textContent: t.requiredBy }), linkList([...requiredBy[selected], ...besideBy[selected]], "after"));
   const notes = node.notes?.[lang];
   if (notes?.length) panel.append(
     el("h3", { textContent: t.notes }),
