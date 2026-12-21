@@ -1,0 +1,48 @@
+label:
+  en: The formula for the area of a rectangle
+  fr: La formule de l'aire d'un rectangle
+aliases:
+  en:
+    - Area formula
+    - A = l × w
+  fr:
+    - Formule de l'aire
+    - A = L × l
+topics:
+  - algebra
+  - geometry
+  - measurement
+description:
+  en: >
+    Writing l for the length of a rectangle and w for its width, in the
+    same unit, its area is A = l × w. The formula says in one line what
+    was done by counting rows of squares.
+  fr: >
+    En notant L la longueur d'un rectangle et l sa largeur, dans la même
+    unité, son aire est A = L × l. La formule dit en une ligne ce que
+    l'on faisait en comptant des lignes de carrés.
+examples:
+  - en: A rectangle has l = 6 cm and w = 4 cm. Its area is A = 6 × 4 = 24 cm².
+    fr: Un rectangle a L = 6 cm et l = 4 cm. Son aire est A = 6 × 4 = 24 cm².
+  - en: A rectangle has l = 10 cm and w = 3 cm. Its area is A = 10 × 3 = 30 cm².
+    fr: Un rectangle a L = 10 cm et l = 3 cm. Son aire est A = 10 × 3 = 30 cm².
+  - en: When the length of the first rectangle is doubled and its width kept, l = 12 cm and A = 12 × 4 = 48 cm². The area is doubled too.
+    fr: Quand on double la longueur du premier rectangle en gardant sa largeur, L = 12 cm et A = 12 × 4 = 48 cm². L'aire est doublée elle aussi.
+  - en: A rectangle has an area of 24 cm² and a length of 6 cm. In A = l × w this gives 24 = 6w, so w = 4 cm.
+    fr: Un rectangle a une aire de 24 cm² et une longueur de 6 cm. Dans A = L × l cela donne 24 = 6l, donc l = 4 cm.
+    requires:
+      - finding-a-quantity-from-a-formula
+notes:
+  en:
+    - This formula and that of the perimeter use the same two letters, one with a multiplication and one with an addition, and are easily swapped. The perimeter is in rectangle-perimeter-formula, and distinguishing-area-and-perimeter is about the quantities behind them.
+    - The letters differ between the two languages, since each takes the first letter of its own word. French uses a capital L for the length and a small l for the width.
+    - The formula still holds when the sides are fractions or decimals, as area-of-a-rectangle-with-fractional-sides shows.
+    - The square is in square-area-formula.
+  fr:
+    - Cette formule et celle du périmètre emploient les deux mêmes lettres, l'une avec une multiplication et l'autre avec une addition, et s'échangent facilement. Le périmètre se trouve dans rectangle-perimeter-formula, et distinguishing-area-and-perimeter porte sur les grandeurs qu'elles désignent.
+    - Les lettres diffèrent entre les deux langues, chacune prenant la première lettre de son propre mot. Le français emploie un L majuscule pour la longueur et un l minuscule pour la largeur.
+    - La formule tient encore quand les côtés sont des fractions ou des décimaux, comme le montre area-of-a-rectangle-with-fractional-sides.
+    - Le carré se trouve dans square-area-formula.
+requires:
+  - area-of-a-rectangle
+  - formulas

@@ -41,4 +41,4 @@ notes:
     - Les lettres sont les mêmes dans les deux langues. En France on nomme plus souvent les sommets et l'on écrit les côtés avec deux lettres, ce que le graphe ne traite pas.
 requires:
   - finding-a-side-of-a-right-triangle
-  - perimeter-and-area-formulas
+  - square-area-formula
