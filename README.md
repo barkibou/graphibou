@@ -162,9 +162,12 @@ next begins.
   mastered well before the second.
 - **Separate an idea from the ways of writing it and of carrying it out.**
   `addition` is what adding means, `addition-notation` is the sign +, and
-  `addition-by-counting-on` is one way of finding a sum. Where an idea can be
-  held without writing, its node uses no written signs: `grouping-in-tens`
-  speaks of bundles of ten, and `two-digit-numbers` writes them.
+  `addition-by-counting-on` is one way of finding a sum. An idea that can be
+  understood without writing does not require its notation:
+  `grouping-in-tens` speaks of bundles of ten, and `two-digit-numbers` writes
+  them. Where a written practice builds on an idea, it is a node of its own,
+  and only that node requires the notation: `adding-tens-and-ones-separately`
+  is the idea, and `column-addition` writes it down.
 - **A boundary case must not set the prerequisites of a whole node.** Counting
   backwards stops at one, so `counting-backwards` does not require `zero`.
   Going on to zero is its own node, `zero-in-counting-sequence`.
@@ -351,13 +354,17 @@ whatever required it requires its prerequisites instead.
     written expression (n + 3 is 5 + 3, which is 8), and where the written
     number, a digit or a mark on a line is what is spoken of (it is written
     10, 70 ends in 0, the mark 3).
-  - The text is written for a teacher, not for the learner, so a digit does
-    not create an edge: whether a node needs written numbers is said by its
-    `requires`.
+  - The text is written for a teacher, not for the learner, in ordinary
+    mathematical writing: 7 × 8 = 56, not "seven times eight is fifty-six".
+    A digit or a sign in the text does not create an edge. A node requires a
+    notation node as it requires any other, when its idea cannot be
+    understood without it: `column-addition` is a way of writing, and
+    `addition-by-counting-on` is not.
+  - The nodes that a notation node rests on keep the words for it:
+    `multiplication` says "three times four", and `multiplication-notation`
+    then sets the sign beside those words.
   - In an id, a number is written in digits (`adding-1`), except in the
     counting nodes (`counting-to-a-thousand`) and in `zero`.
-  - Idea nodes use no written signs: signs belong in their `kind: notation`
-    node, and a node that does not require a sign writes "plus" or "times".
   - In algebra, use `n` until `several-letters`; afterwards, pick letters that
     recall the quantity (they may differ between EN and FR, e.g. `l`/`w` vs
     `L`/`l`).
@@ -380,9 +387,8 @@ The tools are a small Python package, `graphibou`, run with
 [uv](https://docs.astral.sh/uv/), which installs what is needed on the first
 run.
 
-Check the graph (schema and bilingual parity, typography and notation
-prerequisites, graph structure — cycles, redundant edges, connectivity —
-strategy rules, and note references):
+Check the graph (schema and bilingual parity, typography, graph structure —
+cycles, redundant edges, connectivity — strategy rules, and note references):
 
 ```
 uv run graphibou validate
@@ -407,10 +413,10 @@ notes name:
 grep -rn "not covered" data/nodes
 ```
 
-Check that the ideas a node relies on are available to it. The validator
-finds a missing prerequisite only when it shows as a written sign, such as ×
-or a decimal point. For an idea used in words, such as a half or a right
-angle, write the node, then ask whether it already has the idea below it:
+Check that the ideas a node relies on are available to it. The validator does
+not read the text for them. For each idea the text uses, such as a half or a
+right angle, write the node, then ask whether it already has the idea below
+it:
 
 ```
 uv run graphibou requires area-of-a-triangle halves right-angles parallel-lines
@@ -424,7 +430,7 @@ examples require.
 
 Check the nodes above an edge that moved. Taking an edge off a node, or
 moving it onto an example, takes it away as an idea from every node above.
-The validator sees this only for written signs. So list the nodes whose ideas
+The validator does not see this. So list the nodes whose ideas
 are no longer those of `origin/main`, each with its description, and read
 whether any of them relied on what it lost:
 
@@ -434,6 +440,20 @@ uv run graphibou changed HEAD
 ```
 
 The revision to compare with is `origin/main` unless another is given.
+
+List the texts that write a notation their node does not have below it, such
+as a × in a node without `multiplication-notation`:
+
+```
+uv run graphibou notations
+uv run graphibou notations distributivity multiplying-a-sum
+```
+
+Node ids keep the list to those nodes, such as the ones of a batch.
+
+No line of that list is an error, since a sign in the text does not create an
+edge. Each is a question: can the idea be understood without that notation?
+If it cannot, the node needs the edge.
 
 Build the viewer, a single HTML page described in "Browsing the graph" above:
 
