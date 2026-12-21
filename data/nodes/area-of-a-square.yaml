@@ -1,0 +1,48 @@
+label:
+  en: The area of a square
+  fr: L'aire d'un carré
+aliases:
+  en:
+    - Side times side
+    - The square of the side
+  fr:
+    - Côté fois côté
+    - Le carré du côté
+topics:
+  - measurement
+  - geometry
+  - powers
+description:
+  en: >
+    A square is a rectangle whose length and width are equal, so its area
+    is the length of its side multiplied by itself. That is the square of
+    the side. This is where the square of a number gets its name. It is
+    the area of a square whose side measures that number of units.
+  fr: >
+    Un carré est un rectangle dont la longueur et la largeur sont égales,
+    donc son aire est la longueur de son côté multipliée par elle-même.
+    C'est le carré du côté. C'est de là que le carré d'un nombre tient son
+    nom. C'est l'aire d'un carré dont le côté mesure ce nombre d'unités.
+examples:
+  - en: On squared paper, a square drawn with four small squares along each side covers four rows of four small squares. Its area is sixteen small squares, and sixteen is the square of four.
+    fr: Sur du papier quadrillé, un carré tracé avec quatre carreaux le long de chaque côté recouvre quatre lignes de quatre carreaux. Son aire est de seize carreaux, et seize est le carré de quatre.
+  - en: A square with a side of 3 cm holds 3 rows of 3 squares. Its area is 3 × 3 = 9 cm², and nine is the square of three.
+    fr: Un carré de 3 cm de côté contient 3 lignes de 3 carrés. Son aire est 3 × 3 = 9 cm², et neuf est le carré de trois.
+  - en: A square has an area of 49 cm². Its side measures 7 cm, since seven times seven is forty-nine.
+    fr: Un carré a une aire de 49 cm². Son côté mesure 7 cm, puisque sept fois sept font quarante-neuf.
+  - en: A square with a side of 6 cm has an area of 36 cm². Its side is twice that of the square of 3 cm, and its area is four times as large, not twice.
+    fr: Un carré de 6 cm de côté a une aire de 36 cm². Son côté est le double de celui du carré de 3 cm, et son aire est quatre fois plus grande, et non deux fois.
+notes:
+  en:
+    - The place where the square of a number and the square as a shape, kept apart since square-numbers, become one thing. The rows of counters there were only a picture. Here the square is a figure, and its area is a square number.
+    - Nothing new is calculated. A square is a rectangle, and area-of-a-rectangle already gives its area. What is new is that a single length gives the area, and that the product has a name.
+    - The common mistakes are to double the side, taking the square of three for six, and to believe that a side twice as long gives an area twice as large. The last example is there for the second.
+    - The same link between the cube as a solid and the third power is only a note in volume-of-a-box.
+  fr:
+    - L'endroit où le carré d'un nombre et le carré comme figure, tenus séparés depuis square-numbers, ne font plus qu'un. Les lignes de jetons n'y étaient qu'une image. Ici le carré est une figure, et son aire est un nombre carré.
+    - Rien de nouveau n'est calculé. Un carré est un rectangle, et area-of-a-rectangle donne déjà son aire. Ce qui est nouveau, c'est qu'une seule longueur donne l'aire, et que le produit a un nom.
+    - Les erreurs courantes sont de doubler le côté, en prenant six pour le carré de trois, et de croire qu'un côté deux fois plus long donne une aire deux fois plus grande. Le dernier exemple est là pour la seconde.
+    - Le même lien entre le cube comme solide et la puissance troisième n'est qu'une note dans volume-of-a-box.
+requires:
+  - area-of-a-rectangle
+  - square-numbers
