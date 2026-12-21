@@ -26,6 +26,8 @@ examples:
     fr: Trente-six jetons disposés en carré forment six rangées de six. La racine carrée de trente-six est six.
   - en: The square root of eighty-one is nine. It is not half of eighty-one.
     fr: La racine carrée de quatre-vingt-un est neuf. Ce n'est pas la moitié de quatre-vingt-un.
+    requires:
+      - halves
   - en: The square root of one hundred is ten, and the square root of one is one.
     fr: La racine carrée de cent est dix, et la racine carrée de un est un.
   - en: No whole number has twenty for its square, since four times four is sixteen and five times five is twenty-five. So twenty has no whole number as its square root.

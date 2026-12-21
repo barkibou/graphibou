@@ -39,4 +39,4 @@ notes:
     - Les lettres sont les mêmes dans les deux langues.
 requires:
   - area-of-a-triangle
-  - perimeter-and-area-formulas
+  - rectangle-area-formula

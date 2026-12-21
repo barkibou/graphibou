@@ -40,29 +40,29 @@ description:
 examples:
   - en: A right triangle has sides of 3 cm and 4 cm round its right angle, and a hypotenuse of 5 cm. The squares on its sides have areas of 9 cm², 16 cm² and 25 cm², and 9 + 16 = 25.
     fr: Un triangle rectangle a des côtés de 3 cm et 4 cm autour de son angle droit, et une hypoténuse de 5 cm. Les carrés construits sur ses côtés ont pour aires 9 cm², 16 cm² et 25 cm², et 9 + 16 = 25.
-  - en: The same fact in one line is 3² + 4² = 5².
-    fr: Le même fait en une ligne est 3² + 4² = 5².
   - en: A right triangle with sides of 6 cm and 8 cm round its right angle has a hypotenuse of 10 cm, and 36 + 64 = 100.
     fr: Un triangle rectangle dont les côtés de l'angle droit mesurent 6 cm et 8 cm a une hypoténuse de 10 cm, et 36 + 64 = 100.
     requires:
       - three-digit-numbers
   - en: For the triangle of the first example the large square has a side of 7 cm and an area of 49 cm². The four triangles cover 24 cm² of it wherever they are put, so 25 cm² stay uncovered both times.
     fr: Pour le triangle du premier exemple, le grand carré a un côté de 7 cm et une aire de 49 cm². Les quatre triangles en couvrent 24 cm² où qu'on les place, donc 25 cm² restent à découvert les deux fois.
+    requires:
+      - area-of-a-right-triangle
   - en: The rule is about the squares, not the sides. 3 + 4 is 7, and the hypotenuse is 5.
     fr: La règle porte sur les carrés, non sur les côtés. 3 + 4 font 7, et l'hypoténuse mesure 5.
 notes:
   en:
-    - A milestone, and the place where square numbers and the square as a shape, kept apart since square-numbers, are one thing. The square of a length is the area of a square.
+    - A milestone. The squares of the three lengths are read as the areas of three squares, which is what area-of-a-square says.
     - A fact about lengths that is reached through areas. No measuring gives it, and it holds for every right triangle and for no other triangle.
     - That the tilted shape left uncovered is a square needs its corners to be right angles. They are, since the two other angles of a right triangle make a right angle together, as angles-of-a-triangle says. The argument is shown here without that step.
     - The common mistake is to add the sides, as in the last example, or to take the wrong side as the hypotenuse.
     - Stated with numbers. The form with letters is in pythagorean-theorem-formula.
   fr:
-    - Une étape clé, et l'endroit où les nombres carrés et le carré comme figure, tenus séparés depuis square-numbers, ne font plus qu'un. Le carré d'une longueur est l'aire d'un carré.
+    - Une étape clé. Les carrés des trois longueurs se lisent comme les aires de trois carrés, ce que dit area-of-a-square.
     - Un fait sur des longueurs auquel on arrive par des aires. Aucune mesure ne le donne, et il vaut pour tout triangle rectangle et pour aucun autre triangle.
     - Que la figure penchée laissée à découvert soit un carré demande que ses coins soient des angles droits. Ils le sont, puisque les deux autres angles d'un triangle rectangle font ensemble un angle droit, comme le dit angles-of-a-triangle. Le raisonnement est montré ici sans cette étape.
     - L'erreur courante est d'ajouter les côtés, comme dans le dernier exemple, ou de se tromper d'hypoténuse.
     - Énoncé avec des nombres. La forme avec des lettres se trouve dans pythagorean-theorem-formula.
 requires:
-  - area-of-a-right-triangle
-  - exponent-notation
+  - right-triangles
+  - area-of-a-square

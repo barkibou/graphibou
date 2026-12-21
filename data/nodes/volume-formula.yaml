@@ -40,5 +40,6 @@ notes:
     - La forme V = A × h est celle qui dure. Elle vaut pour tout solide qui a la même forme à toute hauteur, dont le pavé droit est le premier cas.
     - Les exposants des formules correspondent à ceux des unités. Une longueur est en cm, c² est en cm² et c³ est en cm³.
 requires:
-  - perimeter-and-area-formulas
+  - rectangle-area-formula
+  - exponent-notation
   - volume-of-a-box

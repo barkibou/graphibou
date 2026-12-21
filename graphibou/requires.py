@@ -1,9 +1,9 @@
 """Say whether ideas are available to a node, through what it requires.
 
-The validator finds a missing prerequisite only when it shows as a written
-sign. For an idea that a text relies on in words, such as a half or a right
-angle, this answers whether the node already has it below it, and for which
-part of it: the idea itself, every example, or one example alone.
+The validator does not read the text of a node for what it relies on. For
+an idea that a text uses, such as a half or a right angle, this answers
+whether the node already has it below it, and for which part of it: the idea
+itself, every example, or one example alone.
 """
 from collections import deque
 from typing import Any
