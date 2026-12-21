@@ -52,21 +52,26 @@ report.
    the facts to calculate it, goes in the `requires` of that example, and a
    case shown inside `description` does not count for the node either.
    When in doubt, split rather than bundle (see *Cutting nodes* in
-   `README.md`). If the validator asks for a prerequisite edge because of a
-   single example, first ask whether the example should change instead.
-3. **Check the ideas used in words.** The validator only sees written signs.
-   For each idea a `description` or an example relies on without a sign (a
-   half, a right angle, a perimeter), check that it is available to the node:
+   `README.md`). If a single example is the only reason for an edge, first
+   ask whether the example should change instead. Write the text for a
+   teacher, with digits and signs: a sign in the text does not create an
+   edge, and a notation node is required, as any other, only when the idea
+   cannot be understood without it.
+3. **Check the ideas the text relies on.** The validator does not read the
+   text for them. For each idea a `description` or an example uses (a half,
+   a right angle, a perimeter), check that it is available to the node:
    `uv run graphibou requires <node> <idea> [<idea> ...]`. A "no" means an
    edge is missing or the example should change. A "yes" for the examples
    only is not enough for what the idea itself relies on, and is enough for
-   a case shown inside `description`.
+   a case shown inside `description`. Then run `uv run graphibou written`:
+   for each text of the batch that it lists, ask whether the idea can be
+   understood without that notation, and add the edge if it cannot.
 4. **Check the nodes above an edge you removed or moved onto an example.**
    Run `uv run graphibou changed` and read the description of each node it
    lists: an idea that reached it only through that edge must now be in its
    own `requires`.
 5. **Update `NOTATION_RULES`** in `graphibou/validate.py` if the batch adds a
-   new `kind: notation` symbol that should be enforced across the graph.
+   new `kind: notation` symbol that `graphibou written` should report.
 6. **Fix stale notes** in existing nodes (search for *"not covered"*, *"left
    to"*, *"does not have"*, etc.) and update them in both languages.
 7. **Run all checks** until clean:
@@ -92,6 +97,10 @@ polite (and if everything is clean, say so briefly without inventing nits):
   example — catch missing prerequisites *and* edges of the node that exist
   only because of its examples (suggest changing the example, or moving the
   edge onto the examples that need it).
+- Run `uv run graphibou written` and, for each text of the batch that it
+  lists, ask whether the idea can be understood without that notation. Ask
+  the reverse of each notation the batch requires: an edge to a notation
+  that is there only because the text uses the sign is not minimal.
 - Challenge `leap` (does an *existing* concept change meaning, or is it a
   downstream symptom/application?), `milestone`, and `kind: strategy` (could a
   later node need to require it?).

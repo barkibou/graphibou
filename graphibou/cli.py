@@ -2,7 +2,7 @@
 import argparse
 import sys
 
-from graphibou import changed, listing, requires, validate, viewer
+from graphibou import changed, listing, requires, validate, viewer, written
 
 
 def main() -> int:
@@ -27,6 +27,10 @@ def main() -> int:
         help="list the nodes whose ideas changed since another version, with their descriptions",
     )
     since.add_argument("ref", nargs="?", default="origin/main", help="a git revision to compare with (default: origin/main)")
+    commands.add_parser(
+        "written",
+        help="list the texts that write a notation their node does not have below it",
+    )
     args = parser.parse_args()
     if args.command == "list":
         return listing.main(args.topic, args.aliases)
@@ -34,7 +38,7 @@ def main() -> int:
         return changed.main(args.ref)
     if args.command == "requires":
         return requires.main(args.node, args.idea)
-    run = {"validate": validate.main, "viewer": viewer.main}[args.command]
+    run = {"validate": validate.main, "viewer": viewer.main, "written": written.main}[args.command]
     return run()
 
 

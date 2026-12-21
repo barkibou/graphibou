@@ -38,9 +38,10 @@ QUOTED_WORDS = frozenset({
     "dix-sept", "dix-huit", "dix-neuf", "trente-cinq", "soixante-quatorze", "quatre-vingts",
 })
 
-# Written signs in `description` or `examples` that imply a notation prerequisite.
-# Digits are not among them: numbers are written in digits everywhere, and
-# whether a node needs written numbers is said by its `requires`.
+# Written signs in `description` or `examples`, each with the node of its notation.
+# A sign in the text does not create an edge, since the text is written for a
+# teacher: these are what `graphibou written` reports, for a reader to judge.
+# Digits are not among them: numbers are written in digits everywhere.
 NOTATION_RULES: tuple[tuple[re.Pattern[str], str, str], ...] = (
     (re.compile(r"\+"), "addition-notation", "'+'"),
     (re.compile(r"−"), "subtraction-notation", "'−'"),
@@ -495,23 +496,27 @@ def check_note_references(nodes: Nodes) -> list[str]:
     return errors
 
 
-def check_notation(
-    graph: Graph, by_example: ExampleRequires, nodes: Nodes, ideas: Ancestors, learned: Ancestors,
-) -> list[str]:
-    """Check that written signs have their notation prerequisite.
-
-    A sign in a `description` must come through what the node requires, in
-    the graph of the ideas. A sign in an example may also come through what
-    that example requires, or through the examples of the nodes below.
-    """
-    missing = [
+def check_notation_rules(graph: Graph) -> list[str]:
+    """Check that each notation of NOTATION_RULES has its node."""
+    return [
         f"NOTATION_RULES lists '{req_node}', which has no node file"
         for _, req_node, _ in NOTATION_RULES
         if req_node not in graph
     ]
-    if missing:
-        return missing
-    errors: list[str] = []
+
+
+def written_notations(
+    graph: Graph, by_example: ExampleRequires, nodes: Nodes, ideas: Ancestors, learned: Ancestors,
+) -> list[str]:
+    """List the texts that write a notation their node does not have below it.
+
+    None of them is an error: the text is written for a teacher, and a node
+    requires a notation only when its idea cannot be understood without it.
+    A sign in a `description` is looked for in what the node requires, in the
+    graph of the ideas. A sign in an example is also looked for in what that
+    example requires, and in the examples of the nodes below.
+    """
+    found: list[str] = []
     for node_id, requires in graph.items():
         data = nodes.get(node_id)
         if not data:
@@ -526,13 +531,15 @@ def check_notation(
         for pattern, req_node, what in NOTATION_RULES:
             if node_id == req_node:
                 continue
+            if req_node not in graph:
+                continue
             if req_node not in ideas[node_id] and pattern.search(description):
                 only = " (only examples lead to it)" if req_node in learned[node_id] else ""
-                errors.append(f"{node_id}: the description uses {what} without requiring '{req_node}'{only}")
+                found.append(f"{node_id}: the description writes {what}, and '{req_node}' is not below it{only}")
             for number, (text, available) in enumerate(zip(examples, within), start=1):
                 if req_node not in available and pattern.search(text):
-                    errors.append(f"{node_id}: example {number} uses {what} without requiring '{req_node}'")
-    return errors
+                    found.append(f"{node_id}: example {number} writes {what}, and '{req_node}' is not below it")
+    return found
 
 
 def main() -> int:
@@ -544,7 +551,7 @@ def main() -> int:
     ]
     notations = frozenset(node_id for node_id, data in nodes.items() if data.get("kind") == "notation")
     ancestors, edge_errors = check_graph(graph, by_example, notations)
-    notation_errors = check_notation(graph, by_example, nodes, *ancestors) if ancestors is not None else []
+    written = written_notations(graph, by_example, nodes, *ancestors) if ancestors is not None else []
     learning = learning_graph(graph, by_example)
     errors = (
         topic_errors
@@ -554,7 +561,7 @@ def main() -> int:
         + check_strategies(learning, nodes)
         + check_labels(nodes)
         + check_note_references(nodes)
-        + notation_errors
+        + check_notation_rules(graph)
     )
     if errors:
         print("\n".join(errors))
@@ -563,5 +570,7 @@ def main() -> int:
     edges = sum(len(requires) for requires in learning.values())
     by_examples = edges - sum(len(requires) for requires in graph.values())
     print(f"OK: {len(graph)} nodes, {edges} edges ({by_examples} of them required by examples only), {len(topics)} topics")
+    if written:
+        print(f"{len(written)} text(s) write a notation their node does not have below it: uv run graphibou written")
     return 0
 
