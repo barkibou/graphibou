@@ -42,8 +42,6 @@ examples:
     fr: Un triangle rectangle a des côtés de 3 cm et 4 cm autour de son angle droit, et une hypoténuse de 5 cm. Les carrés construits sur ses côtés ont pour aires 9 cm², 16 cm² et 25 cm², et 9 + 16 = 25.
   - en: The same fact in one line is 3² + 4² = 5².
     fr: Le même fait en une ligne est 3² + 4² = 5².
-    requires:
-      - exponent-notation
   - en: A right triangle with sides of 6 cm and 8 cm round its right angle has a hypotenuse of 10 cm, and 36 + 64 = 100.
     fr: Un triangle rectangle dont les côtés de l'angle droit mesurent 6 cm et 8 cm a une hypoténuse de 10 cm, et 36 + 64 = 100.
     requires:
