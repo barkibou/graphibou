@@ -27,18 +27,21 @@ def main() -> int:
         help="list the nodes whose ideas changed since another version, with their descriptions",
     )
     since.add_argument("ref", nargs="?", default="origin/main", help="a git revision to compare with (default: origin/main)")
-    commands.add_parser(
+    signs = commands.add_parser(
         "notations",
         help="list the texts that write a notation their node does not have below it",
     )
+    signs.add_argument("node", nargs="*", help="keep to these nodes, such as those of a batch")
     args = parser.parse_args()
     if args.command == "list":
         return listing.main(args.topic, args.aliases)
     if args.command == "changed":
         return changed.main(args.ref)
+    if args.command == "notations":
+        return notations.main(args.node)
     if args.command == "requires":
         return requires.main(args.node, args.idea)
-    run = {"validate": validate.main, "viewer": viewer.main, "notations": notations.main}[args.command]
+    run = {"validate": validate.main, "viewer": viewer.main}[args.command]
     return run()
 
 

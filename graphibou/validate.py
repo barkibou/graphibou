@@ -510,11 +510,13 @@ def written_notations(
 ) -> list[str]:
     """List the texts that write a notation their node does not have below it.
 
-    None of them is an error: the text is written for a teacher, and a node
-    requires a notation only when its idea cannot be understood without it.
-    A sign in a `description` is looked for in what the node requires, in the
-    graph of the ideas. A sign in an example is also looked for in what that
-    example requires, and in the examples of the nodes below.
+    One line for each text, a `description` or an example, with every such
+    notation it writes. None of them is an error: the text is written for a
+    teacher, and a node requires a notation only when its idea cannot be
+    understood without it. A sign in a `description` is looked for in what
+    the node requires, in the graph of the ideas. A sign in an example is
+    also looked for in what that example requires, and in the examples of the
+    nodes below.
     """
     found: list[str] = []
     for node_id, requires in graph.items():
@@ -528,17 +530,22 @@ def written_notations(
             set[str]().union(*({req} | learned[req] for req in requires + reqs))
             for reqs in by_example.get(node_id, [])
         ]
-        for pattern, req_node, what in NOTATION_RULES:
-            if node_id == req_node:
-                continue
-            if req_node not in graph:
-                continue
-            if req_node not in ideas[node_id] and pattern.search(description):
-                only = " (only examples lead to it)" if req_node in learned[node_id] else ""
-                found.append(f"{node_id}: the description writes {what}, and '{req_node}' is not below it{only}")
-            for number, (text, available) in enumerate(zip(examples, within), start=1):
-                if req_node not in available and pattern.search(text):
-                    found.append(f"{node_id}: example {number} writes {what}, and '{req_node}' is not below it")
+        rules = [rule for rule in NOTATION_RULES if rule[1] != node_id and rule[1] in graph]
+        in_description = [
+            f"{what} without '{req_node}'" + (" (only examples lead to it)" if req_node in learned[node_id] else "")
+            for pattern, req_node, what in rules
+            if req_node not in ideas[node_id] and pattern.search(description)
+        ]
+        if in_description:
+            found.append(f"{node_id}: the description writes {', '.join(in_description)}")
+        for number, (text, available) in enumerate(zip(examples, within), start=1):
+            in_example = [
+                f"{what} without '{req_node}'"
+                for pattern, req_node, what in rules
+                if req_node not in available and pattern.search(text)
+            ]
+            if in_example:
+                found.append(f"{node_id}: example {number} writes {', '.join(in_example)}")
     return found
 
 

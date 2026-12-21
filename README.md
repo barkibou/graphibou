@@ -360,9 +360,9 @@ whatever required it requires its prerequisites instead.
     notation node as it requires any other, when its idea cannot be
     understood without it: `column-addition` is a way of writing, and
     `addition-by-counting-on` is not.
-  - The nodes that a notation node rests on keep the words: `multiplication`
-    says "three times four", and `multiplication-notation` then sets the sign
-    beside those words.
+  - The nodes that a notation node rests on keep the words for it:
+    `multiplication` says "three times four", and `multiplication-notation`
+    then sets the sign beside those words.
   - In an id, a number is written in digits (`adding-1`), except in the
     counting nodes (`counting-to-a-thousand`) and in `zero`.
   - In algebra, use `n` until `several-letters`; afterwards, pick letters that
@@ -446,7 +446,10 @@ as a × in a node without `multiplication-notation`:
 
 ```
 uv run graphibou notations
+uv run graphibou notations distributivity multiplying-a-sum
 ```
+
+Node ids keep the list to those nodes, such as the ones of a batch.
 
 No line of that list is an error, since a sign in the text does not create an
 edge. Each is a question: can the idea be understood without that notation?
