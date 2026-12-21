@@ -11,6 +11,7 @@ aliases:
 topics:
   - algebra
   - geometry
+  - measurement
   - powers
 description:
   en: >
@@ -26,8 +27,8 @@ description:
 examples:
   - en: A square has s = 5 cm. Its area is A = 5² = 25 cm².
     fr: Un carré a c = 5 cm. Son aire est A = 5² = 25 cm².
-  - en: A square has s = 10 cm. Its area is A = 10² = 100 cm².
-    fr: Un carré a c = 10 cm. Son aire est A = 10² = 100 cm².
+  - en: A square has s = 8 cm. Its area is A = 8² = 64 cm².
+    fr: Un carré a c = 8 cm. Son aire est A = 8² = 64 cm².
   - en: For the first square, the formula of the rectangle with l = 5 cm and w = 5 cm gives A = 5 × 5 = 25 cm², the same area.
     fr: Pour le premier carré, la formule du rectangle avec L = 5 cm et l = 5 cm donne A = 5 × 5 = 25 cm², la même aire.
 notes:

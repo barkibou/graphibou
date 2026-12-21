@@ -5,9 +5,13 @@ aliases:
   en:
     - Perimeter formula
     - Twice the length plus the width
+    - P = 2 × (l + w)
+    - Perimeter of a square
   fr:
     - Formule du périmètre
     - Deux fois la longueur plus la largeur
+    - P = 2 × (L + l)
+    - Périmètre d'un carré
 topics:
   - algebra
   - geometry
