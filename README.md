@@ -165,8 +165,9 @@ next begins.
   `addition-by-counting-on` is one way of finding a sum. The node of an idea
   does not use the writing that a later node introduces: `addition` writes no
   +, and `grouping-in-tens` speaks of bundles of ten where `two-digit-numbers`
-  writes them. A node that uses an operation, as opposed to the node that
-  says what it means, writes it with its sign (see *Style and conventions*).
+  writes them. A node that uses one of the four operations, as opposed to the
+  node that says what it means, writes it with its sign (see *Style and
+  conventions*).
 - **A boundary case must not set the prerequisites of a whole node.** Counting
   backwards stops at one, so `counting-backwards` does not require `zero`.
   Going on to zero is its own node, `zero-in-counting-sequence`.
@@ -358,13 +359,16 @@ whatever required it requires its prerequisites instead.
     `requires`.
   - In an id, a number is written in digits (`adding-1`), except in the
     counting nodes (`counting-to-a-thousand`) and in `zero`.
-  - Each operation has a `kind: notation` node that introduces its sign. A
-    node that uses the operation has that sign below it and writes with it:
-    7 × 8 = 56, not "seven times eight is fifty-six".
-  - Words ("plus", "times") are kept in two places: in the nodes that the
-    notation node itself rests on, such as `multiplication`, and in a sentence
-    that names an operation without working it out (a product is found by
-    multiplying each part).
+  - Each of the four operations has a `kind: notation` node that introduces
+    its sign (+, −, ×, ÷). A node that uses one of them has its sign below it
+    and writes with it: 7 × 8 = 56, not "seven times eight is fifty-six".
+    The rule stops at these four signs: a node may speak of the square of a
+    number without `exponent-notation`.
+  - The word for an operation ("plus", "times") is kept in three places: in
+    the nodes that its notation node rests on (`multiplication` says
+    "times"), in the notation node itself where it says how the sign is read,
+    and in a sentence that names the operation without working it out (a
+    product is found by multiplying each part).
   - In algebra, use `n` until `several-letters`; afterwards, pick letters that
     recall the quantity (they may differ between EN and FR, e.g. `l`/`w` vs
     `L`/`l`).
