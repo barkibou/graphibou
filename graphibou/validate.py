@@ -505,7 +505,7 @@ def check_notation_rules(graph: Graph) -> list[str]:
     ]
 
 
-def written_notations(
+def find_unrequired_notations(
     graph: Graph, by_example: ExampleRequires, nodes: Nodes, ideas: Ancestors, learned: Ancestors,
 ) -> list[str]:
     """List the texts that write a notation their node does not have below it.
@@ -558,7 +558,7 @@ def main() -> int:
     ]
     notations = frozenset(node_id for node_id, data in nodes.items() if data.get("kind") == "notation")
     ancestors, edge_errors = check_graph(graph, by_example, notations)
-    written = written_notations(graph, by_example, nodes, *ancestors) if ancestors is not None else []
+    unrequired_notations = find_unrequired_notations(graph, by_example, nodes, *ancestors) if ancestors is not None else []
     learning = learning_graph(graph, by_example)
     errors = (
         topic_errors
@@ -577,7 +577,7 @@ def main() -> int:
     edges = sum(len(requires) for requires in learning.values())
     by_examples = edges - sum(len(requires) for requires in graph.values())
     print(f"OK: {len(graph)} nodes, {edges} edges ({by_examples} of them required by examples only), {len(topics)} topics")
-    if written:
-        print(f"{len(written)} text(s) write a notation their node does not have below it: uv run graphibou notations")
+    if unrequired_notations:
+        print(f"{len(unrequired_notations)} text(s) write a notation their node does not have below it: uv run graphibou notations")
     return 0
 

@@ -25,11 +25,11 @@ def main(node_ids: list[str]) -> int:
     if unknown:
         print(f"unknown node(s): {', '.join(unknown)}")
         return 1
-    written = keep_nodes(validate.written_notations(graph, by_example, nodes, *ancestors), node_ids)
-    if not written:
+    unrequired_notations = keep_nodes(validate.find_unrequired_notations(graph, by_example, nodes, *ancestors), node_ids)
+    if not unrequired_notations:
         where = "these nodes" if node_ids else "the graph"
         print(f"No text of {where} writes a notation that its node does not have below it.")
         return 0
-    print("\n".join(written))
-    print(f"\n{len(written)} text(s). None is an error: ask of each whether the idea can be understood without the notation.")
+    print("\n".join(unrequired_notations))
+    print(f"\n{len(unrequired_notations)} text(s). None is an error: ask of each whether the idea can be understood without the notation.")
     return 0
