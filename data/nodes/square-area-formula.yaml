@@ -1,0 +1,47 @@
+label:
+  en: The formula for the area of a square
+  fr: La formule de l'aire d'un carré
+aliases:
+  en:
+    - A = s²
+    - Side squared
+  fr:
+    - A = c²
+    - Côté au carré
+topics:
+  - algebra
+  - geometry
+  - powers
+description:
+  en: >
+    A square is a rectangle whose length and width are both its side.
+    Writing s for the side, the formula for the area of a rectangle gives
+    A = s × s, written s². The exponent 2 on a length is read as the area
+    of the square on that length.
+  fr: >
+    Un carré est un rectangle dont la longueur et la largeur sont toutes
+    deux son côté. En notant c le côté, la formule de l'aire d'un
+    rectangle donne A = c × c, noté c². L'exposant 2 sur une longueur se
+    lit comme l'aire du carré construit sur cette longueur.
+examples:
+  - en: A square has s = 5 cm. Its area is A = 5² = 25 cm².
+    fr: Un carré a c = 5 cm. Son aire est A = 5² = 25 cm².
+  - en: A square has s = 10 cm. Its area is A = 10² = 100 cm².
+    fr: Un carré a c = 10 cm. Son aire est A = 10² = 100 cm².
+  - en: For the first square, the formula of the rectangle with l = 5 cm and w = 5 cm gives A = 5 × 5 = 25 cm², the same area.
+    fr: Pour le premier carré, la formule du rectangle avec L = 5 cm et l = 5 cm donne A = 5 × 5 = 25 cm², la même aire.
+notes:
+  en:
+    - area-of-a-square says in words that the area of a square is the square of its side. This node writes it with a letter and an exponent.
+    - The common mistake is to read s² as 2s, twice the side. For s = 5 cm, 2s is 10 cm, a length, and s² is 25 cm², an area.
+    - The exponent of the formula matches that of the unit. A length is in cm and s² is in cm².
+    - Finding the side from the area needs a square root and is not covered here. The perimeter of a square is an example of rectangle-perimeter-formula.
+  fr:
+    - area-of-a-square dit avec des mots que l'aire d'un carré est le carré de son côté. Ce nœud l'écrit avec une lettre et un exposant.
+    - L'erreur courante est de lire c² comme 2c, deux fois le côté. Pour c = 5 cm, 2c vaut 10 cm, une longueur, et c² vaut 25 cm², une aire.
+    - L'exposant de la formule correspond à celui de l'unité. Une longueur est en cm et c² est en cm².
+    - Trouver le côté à partir de l'aire demande une racine carrée et n'est pas traité ici. Le périmètre d'un carré est un exemple de rectangle-perimeter-formula.
+requires:
+  - rectangle-area-formula
+  - area-of-a-square
+  - exponent-notation

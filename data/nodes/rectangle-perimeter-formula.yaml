@@ -1,0 +1,52 @@
+label:
+  en: The formula for the perimeter of a rectangle
+  fr: La formule du périmètre d'un rectangle
+aliases:
+  en:
+    - Perimeter formula
+    - Twice the length plus the width
+  fr:
+    - Formule du périmètre
+    - Deux fois la longueur plus la largeur
+topics:
+  - algebra
+  - geometry
+  - measurement
+description:
+  en: >
+    Writing l for the length of a rectangle and w for its width, in the
+    same unit, its perimeter is P = 2 × (l + w), which is also 2l + 2w.
+    The formula says in one line what was done by going round the shape
+    and adding its four sides.
+  fr: >
+    En notant L la longueur d'un rectangle et l sa largeur, dans la même
+    unité, son périmètre est P = 2 × (L + l), qui est aussi 2L + 2l. La
+    formule dit en une ligne ce que l'on faisait en faisant le tour de la
+    figure et en additionnant ses quatre côtés.
+examples:
+  - en: A rectangle has l = 6 cm and w = 4 cm. Its perimeter is P = 2 × (6 + 4), which is 2 × 10 = 20 cm.
+    fr: Un rectangle a L = 6 cm et l = 4 cm. Son périmètre est P = 2 × (6 + 4), soit 2 × 10 = 20 cm.
+  - en: Going round the same rectangle gives 6 + 4 + 6 + 4. There are two lengths and two widths, which is 2l + 2w, and one length and one width taken twice, which is 2 × (l + w).
+    fr: Faire le tour du même rectangle donne 6 + 4 + 6 + 4. Il y a deux longueurs et deux largeurs, soit 2L + 2l, et une longueur et une largeur prises deux fois, soit 2 × (L + l).
+  - en: A square is a rectangle whose length and width are equal. Writing s for its side, going round it gives four times the side, so P = 4s. For s = 5 cm, P = 4 × 5 = 20 cm.
+    fr: Un carré est un rectangle dont la longueur et la largeur sont égales. En notant c son côté, en faire le tour donne quatre fois le côté, donc P = 4c. Pour c = 5 cm, P = 4 × 5 = 20 cm.
+  - en: A rectangle has a perimeter of 20 cm and a length of 7 cm. In P = 2l + 2w this gives 20 = 14 + 2w. Then 2w = 6, so w = 3 cm.
+    fr: Un rectangle a un périmètre de 20 cm et une longueur de 7 cm. Dans P = 2L + 2l cela donne 20 = 14 + 2l. Alors 2l = 6, donc l = 3 cm.
+    requires:
+      - finding-a-quantity-from-a-formula
+notes:
+  en:
+    - perimeter added the sides one by one and kept multiplication out. This node is where the perimeter gets its short form.
+    - The two forms are equal by expanding-with-a-letter. Each matches a way of going round the rectangle.
+    - This formula and that of the area use the same two letters, one with an addition and one with a multiplication, and are easily swapped. The area is in rectangle-area-formula, and distinguishing-area-and-perimeter is about the quantities behind them.
+    - The letters differ between the two languages, since each takes the first letter of its own word. French uses a capital L for the length and a small l for the width.
+  fr:
+    - perimeter additionnait les côtés un par un et laissait la multiplication de côté. C'est dans ce nœud que le périmètre reçoit sa forme courte.
+    - Les deux formes sont égales d'après expanding-with-a-letter. Chacune correspond à une façon de faire le tour du rectangle.
+    - Cette formule et celle de l'aire emploient les deux mêmes lettres, l'une avec une addition et l'autre avec une multiplication, et s'échangent facilement. L'aire se trouve dans rectangle-area-formula, et distinguishing-area-and-perimeter porte sur les grandeurs qu'elles désignent.
+    - Les lettres diffèrent entre les deux langues, chacune prenant la première lettre de son propre mot. Le français emploie un L majuscule pour la longueur et un l minuscule pour la largeur.
+requires:
+  - perimeter
+  - rectangles
+  - expanding-with-a-letter
+  - formulas
