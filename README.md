@@ -445,7 +445,7 @@ List the texts that write a notation their node does not have below it, such
 as a × in a node without `multiplication-notation`:
 
 ```
-uv run graphibou written
+uv run graphibou notations
 ```
 
 No line of that list is an error, since a sign in the text does not create an

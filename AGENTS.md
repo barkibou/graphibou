@@ -63,7 +63,7 @@ report.
    `uv run graphibou requires <node> <idea> [<idea> ...]`. A "no" means an
    edge is missing or the example should change. A "yes" for the examples
    only is not enough for what the idea itself relies on, and is enough for
-   a case shown inside `description`. Then run `uv run graphibou written`:
+   a case shown inside `description`. Then run `uv run graphibou notations`:
    for each text of the batch that it lists, ask whether the idea can be
    understood without that notation, and add the edge if it cannot.
 4. **Check the nodes above an edge you removed or moved onto an example.**
@@ -71,7 +71,7 @@ report.
    lists: an idea that reached it only through that edge must now be in its
    own `requires`.
 5. **Update `NOTATION_RULES`** in `graphibou/validate.py` if the batch adds a
-   new `kind: notation` symbol that `graphibou written` should report.
+   new `kind: notation` symbol that `graphibou notations` should report.
 6. **Fix stale notes** in existing nodes (search for *"not covered"*, *"left
    to"*, *"does not have"*, etc.) and update them in both languages.
 7. **Run all checks** until clean:
@@ -97,7 +97,7 @@ polite (and if everything is clean, say so briefly without inventing nits):
   example — catch missing prerequisites *and* edges of the node that exist
   only because of its examples (suggest changing the example, or moving the
   edge onto the examples that need it).
-- Run `uv run graphibou written` and, for each text of the batch that it
+- Run `uv run graphibou notations` and, for each text of the batch that it
   lists, ask whether the idea can be understood without that notation. Ask
   the reverse of each notation the batch requires: an edge to a notation
   that is there only because the text uses the sign is not minimal.

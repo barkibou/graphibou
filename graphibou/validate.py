@@ -40,7 +40,7 @@ QUOTED_WORDS = frozenset({
 
 # Written signs in `description` or `examples`, each with the node of its notation.
 # A sign in the text does not create an edge, since the text is written for a
-# teacher: these are what `graphibou written` reports, for a reader to judge.
+# teacher: these are what `graphibou notations` reports, for a reader to judge.
 # Digits are not among them: numbers are written in digits everywhere.
 NOTATION_RULES: tuple[tuple[re.Pattern[str], str, str], ...] = (
     (re.compile(r"\+"), "addition-notation", "'+'"),
@@ -571,6 +571,6 @@ def main() -> int:
     by_examples = edges - sum(len(requires) for requires in graph.values())
     print(f"OK: {len(graph)} nodes, {edges} edges ({by_examples} of them required by examples only), {len(topics)} topics")
     if written:
-        print(f"{len(written)} text(s) write a notation their node does not have below it: uv run graphibou written")
+        print(f"{len(written)} text(s) write a notation their node does not have below it: uv run graphibou notations")
     return 0
 
