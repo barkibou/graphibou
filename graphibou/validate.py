@@ -373,7 +373,18 @@ def check_connected(graph: Graph) -> list[str]:
     ]
 
 
-def check_graph(graph: Graph, by_example: ExampleRequires) -> tuple[tuple[Ancestors, Ancestors] | None, list[str]]:
+def writes(notation: str, idea: str, graph: Graph, notations: frozenset[str]) -> bool:
+    """Tell whether `notation` is a notation node that writes `idea`.
+
+    It does when it requires `idea` directly and `idea` is not a notation
+    itself, as `multiplication-notation` writes `multiplication`.
+    """
+    return notation in notations and idea not in notations and idea in graph[notation]
+
+
+def check_graph(
+    graph: Graph, by_example: ExampleRequires, notations: frozenset[str]
+) -> tuple[tuple[Ancestors, Ancestors] | None, list[str]]:
     """Return the ancestors (or None if broken/cyclic) and problems with the edges.
 
     The ancestors come twice: through what the nodes require alone, which is
@@ -381,6 +392,8 @@ def check_graph(graph: Graph, by_example: ExampleRequires) -> tuple[tuple[Ancest
     require, which is the graph of what is learned before what.
 
     Checks unknown references, cycles, redundant edges, and connectivity.
+    A node may list an idea beside the notation that writes it: the notation
+    does not make the idea redundant.
     """
     errors: list[str] = []
     for node_id, requires in graph.items():
@@ -407,7 +420,11 @@ def check_graph(graph: Graph, by_example: ExampleRequires) -> tuple[tuple[Ancest
     learned = ancestors_of(learning)
     for node_id, requires in graph.items():
         for req in requires:
-            via = [other for other in requires if other != req and req in ideas[other]]
+            via = [
+                other
+                for other in requires
+                if other != req and req in ideas[other] and not writes(other, req, graph, notations)
+            ]
             if via:
                 errors.append(f"{node_id}: '{req}' is redundant, already required through '{via[0]}'")
         # An example lists only what the node does not already bring to it.
@@ -525,7 +542,8 @@ def main() -> int:
         f"{TOPICS_FILE.name}: topic '{topic}' is not used by any node"
         for topic in sorted(topics - used_topics)
     ]
-    ancestors, edge_errors = check_graph(graph, by_example)
+    notations = frozenset(node_id for node_id, data in nodes.items() if data.get("kind") == "notation")
+    ancestors, edge_errors = check_graph(graph, by_example, notations)
     notation_errors = check_notation(graph, by_example, nodes, *ancestors) if ancestors is not None else []
     learning = learning_graph(graph, by_example)
     errors = (
