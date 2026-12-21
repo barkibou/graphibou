@@ -25,18 +25,14 @@ description:
     lignes de cinq et quatre lignes de deux, donc quatre fois sept, c'est
     quatre fois cinq et quatre fois deux réunis.
 examples:
-  - en: A chocolate bar has four rows of seven squares. Cut down its length, it gives a piece with four rows of five squares and a piece with four rows of two. That is twenty squares and eight squares, so four times seven is twenty-eight.
-    fr: Une tablette de chocolat a quatre lignes de sept carrés. Coupée dans sa longueur, elle donne un morceau de quatre lignes de cinq carrés et un morceau de quatre lignes de deux. Cela fait vingt carrés et huit carrés, donc quatre fois sept font vingt-huit.
+  - en: A chocolate bar has two rows of seven squares. Cut down its length, it gives a piece with two rows of five squares and a piece with two rows of two. That is ten squares and four squares, so two times seven is fourteen.
+    fr: Une tablette de chocolat a deux lignes de sept carrés. Coupée dans sa longueur, elle donne un morceau de deux lignes de cinq carrés et un morceau de deux lignes de deux. Cela fait dix carrés et quatre carrés, donc deux fois sept font quatorze.
+  - en: Two times thirteen. Thirteen is ten and three. Two times ten is twenty and two times three is six, so two times thirteen is 26.
+    fr: Deux fois treize. Treize, c'est dix et trois. Deux fois dix font vingt et deux fois trois font six, donc deux fois treize font 26.
     requires:
-      - counting-to-a-hundred
-  - en: Two times thirteen. Thirteen is ten and three. Two times ten is twenty and two times three is six, so two times thirteen is twenty-six.
-    fr: Deux fois treize. Treize, c'est dix et trois. Deux fois dix font vingt et deux fois trois font six, donc deux fois treize font vingt-six.
-    requires:
-      - grouping-in-tens
-  - en: Six plates each hold four apples. Five of the plates hold twenty apples and the last plate holds four, so six times four is twenty-four.
-    fr: Six assiettes contiennent chacune quatre pommes. Cinq des assiettes contiennent vingt pommes et la dernière en contient quatre, donc six fois quatre font vingt-quatre.
-    requires:
-      - counting-to-a-hundred
+      - two-digit-numbers
+  - en: Five plates each hold three apples. Four of the plates hold twelve apples and the last plate holds three, so five times three is fifteen.
+    fr: Cinq assiettes contiennent chacune trois pommes. Quatre des assiettes contiennent douze pommes et la dernière en contient trois, donc cinq fois trois font quinze.
 notes:
   en:
     - This is the idea behind every written multiplication, where a number is split into its hundreds, tens and ones.
