@@ -37,12 +37,12 @@ examples:
     fr: Deux figures qui ne se ressemblent pas peuvent avoir la même aire. Une feuille coupée en deux d'un coin au coin opposé donne deux morceaux, que l'on peut réunir d'une autre façon. La nouvelle figure ne ressemble pas à la feuille, et elle a la même aire.
 notes:
   en:
-    - Kept free of numbers, as comparing-lengths is for length. The quantity comes before its measure.
+    - Kept free of numbers, as the node length is for length. The quantity comes before its measure.
     - Not flagged as a leap, by the same choice as for length. Area is a new quantity, and learners do judge it by the longest side, so that the long strip looks larger than the sheet. But nothing known before changes its meaning here.
     - That area survives cutting and moving is what every later calculation of area relies on. It is stated here as a fact about paper.
     - The word surface names the shape itself, and area names its size. Both languages mix them in everyday use.
   fr:
-    - Ce nœud ne contient aucun nombre, comme comparing-lengths pour la longueur. La grandeur vient avant sa mesure.
+    - Ce nœud ne contient aucun nombre, comme le nœud length pour la longueur. La grandeur vient avant sa mesure.
     - Non marqué comme saut conceptuel, par le même choix que pour la longueur. L'aire est une grandeur nouvelle, et les élèves la jugent bien d'après le plus long côté, si bien que la longue bande paraît plus grande que la feuille. Mais rien de ce qui était connu ne change de sens ici.
     - Que l'aire se conserve quand on découpe et déplace est ce sur quoi repose tout calcul d'aire ultérieur. C'est énoncé ici comme un fait sur le papier.
     - Le mot surface désigne la figure elle-même, et le mot aire sa grandeur. Les deux langues les mélangent dans l'usage courant.

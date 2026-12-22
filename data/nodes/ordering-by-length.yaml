@@ -23,4 +23,4 @@ examples:
   - en: A new straw is added to a row of straws already in order. It goes just where it is longer than one of its neighbors and shorter than the other.
     fr: On ajoute une nouvelle paille à une rangée de pailles déjà rangées. Elle se place juste là où elle est plus longue que l'une de ses voisines et plus courte que l'autre.
 requires:
-  - comparing-lengths
+  - length
