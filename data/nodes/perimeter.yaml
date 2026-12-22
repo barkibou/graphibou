@@ -54,3 +54,4 @@ requires:
   - length-of-a-segment
   - adding-several-numbers
   - adding-lengths
+  - length-of-a-path

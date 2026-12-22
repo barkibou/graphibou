@@ -1,0 +1,47 @@
+label:
+  en: The length of a line that is not straight
+  fr: La longueur d'un trait qui n'est pas droit
+aliases:
+  en:
+    - Length of a path
+    - Length of a curved line
+    - Conservation of length
+  fr:
+    - Longueur d'un chemin
+    - Longueur d'une ligne courbe
+    - Conservation de la longueur
+topics:
+  - measurement
+description:
+  en: >
+    Bending a string does not change its length. Curled, folded or pulled
+    straight, it is the same string. So a line that turns or curves has a
+    length too. It is the length of a string laid along it from one end
+    to the other and then pulled straight.
+  fr: >
+    Plier une ficelle ne change pas sa longueur. Enroulée, pliée ou
+    tendue, c'est la même ficelle. Un trait qui tourne ou qui est courbe
+    a donc lui aussi une longueur. C'est celle d'une ficelle posée le long
+    de ce trait d'un bout à l'autre, puis tendue.
+examples:
+  - en: A string lies in a curl on the table. To compare it with a ribbon it is pulled straight along the ribbon. Curled or straight, it is the same string with the same length.
+    fr: Une ficelle est posée en boucle sur la table. Pour la comparer à un ruban, on la tend le long du ruban. En boucle ou tendue, c'est la même ficelle, avec la même longueur.
+  - en: Two paths lead from the door to the tree, one straight and one that winds. A string is laid along each. Pulled straight side by side, the string of the winding path goes further, so that path is the longer.
+    fr: Deux chemins mènent de la porte à l'arbre, l'un droit et l'autre qui serpente. On pose une ficelle le long de chacun. Tendues côte à côte, la ficelle du chemin qui serpente va plus loin, donc ce chemin est le plus long.
+  - en: A string is laid all the way round a plate and cut where it meets its start. Pulled straight, it shows how long the edge of the plate is.
+    fr: On pose une ficelle tout autour d'une assiette et on la coupe là où elle rejoint son début. Tendue, elle montre la longueur du bord de l'assiette.
+  - en: A necklace laid in a ring and the same necklace laid in a line have the same length.
+    fr: Un collier posé en rond et le même collier posé en ligne ont la même longueur.
+notes:
+  en:
+    - For length, what conservation-of-area is for area. There a shape is cut and its pieces are moved, here a string is bent. Each gives the quantity to things that cannot be compared directly.
+    - Stated as a fact about string, and not proved. The string must not stretch.
+    - A learner who looks only at where a thing ends says that the curled string is shorter than the ribbon, and that two paths between the same places are equally long.
+    - Kept free of numbers. Measuring the straightened string is in measuring-length-with-a-unit, and the length round a shape is in perimeter.
+  fr:
+    - Pour la longueur, ce que conservation-of-area est pour l'aire. Là on découpe une figure et l'on déplace ses morceaux, ici on plie une ficelle. Chacun donne la grandeur à des choses que l'on ne peut pas comparer directement.
+    - Énoncé comme un fait sur la ficelle, et non démontré. La ficelle ne doit pas s'étirer.
+    - Un élève qui ne regarde que l'endroit où une chose s'arrête dit que la ficelle en boucle est plus courte que le ruban, et que deux chemins entre les mêmes endroits ont la même longueur.
+    - Ce nœud ne contient aucun nombre. Mesurer la ficelle tendue se trouve dans measuring-length-with-a-unit, et la longueur du tour d'une figure dans perimeter.
+requires:
+  - length
