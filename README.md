@@ -419,7 +419,7 @@ right angle, write the node, then ask whether it already has the idea below
 it:
 
 ```
-uv run graphibou check requires area-of-a-triangle halves right-angles parallel-lines
+uv run graphibou show requires area-of-a-triangle halves right-angles parallel-lines
 ```
 
 Each answer is yes, with the chain of nodes that leads there, or no, in which
@@ -435,8 +435,8 @@ are no longer those of `origin/main`, each with its description, and read
 whether any of them relied on what it lost:
 
 ```
-uv run graphibou check diff
-uv run graphibou check diff HEAD
+uv run graphibou show diff
+uv run graphibou show diff HEAD
 ```
 
 The revision to compare with is `origin/main` unless another is given.
@@ -451,8 +451,8 @@ List the texts that write a notation their node does not have below it, such
 as a × in a node without `multiplication-notation`:
 
 ```
-uv run graphibou check notations
-uv run graphibou check notations distributivity multiplying-a-sum
+uv run graphibou show notations
+uv run graphibou show notations distributivity multiplying-a-sum
 ```
 
 Node ids keep the list to those nodes, such as the ones of a batch.

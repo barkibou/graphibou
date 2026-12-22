@@ -60,20 +60,20 @@ report.
 3. **Check the ideas the text relies on.** The validator does not read the
    text for them. For each idea a `description` or an example uses (a half,
    a right angle, a perimeter), check that it is available to the node:
-   `uv run graphibou check requires <node> <idea> [<idea> ...]`. A "no" means
+   `uv run graphibou show requires <node> <idea> [<idea> ...]`. A "no" means
    an edge is missing or the example should change. A "yes" for the examples
    only is not enough for what the idea itself relies on, and is enough for
    a case shown inside `description`. Then run
-   `uv run graphibou check notations <node> [<node> ...]` on the nodes of the
+   `uv run graphibou show notations <node> [<node> ...]` on the nodes of the
    batch: for each text that it lists, ask whether the idea can be
    understood without that notation, and add the edge if it cannot.
 4. **Check the nodes above an edge you removed or moved onto an example.**
-   Run `uv run graphibou check diff` and read the description of each node it
+   Run `uv run graphibou show diff` and read the description of each node it
    lists: an idea that reached it only through that edge must now be in its
    own `requires`. Read it for every idea the report names for that node,
    those after "and with it" too, and not only for the nearest.
 5. **Update `NOTATION_RULES`** in `graphibou/check.py` if the batch adds a
-   new `kind: notation` symbol that `graphibou check notations` should report.
+   new `kind: notation` symbol that `graphibou show notations` should report.
 6. **Fix stale notes** in existing nodes (search for *"not covered"*, *"left
    to"*, *"does not have"*, etc.) and update them in both languages.
 7. **Run all checks** until clean:
@@ -99,7 +99,7 @@ polite (and if everything is clean, say so briefly without inventing nits):
   example — catch missing prerequisites *and* edges of the node that exist
   only because of its examples (suggest changing the example, or moving the
   edge onto the examples that need it).
-- Run `uv run graphibou check notations <node> [<node> ...]` on the nodes of
+- Run `uv run graphibou show notations <node> [<node> ...]` on the nodes of
   the batch and, for each text that it lists, ask whether the idea can be
   understood without that notation. Ask
   the reverse of each notation the batch requires: an edge to a notation
