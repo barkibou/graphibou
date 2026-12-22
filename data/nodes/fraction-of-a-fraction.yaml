@@ -34,10 +34,10 @@ examples:
     fr: Pour prendre les deux tiers des quatre cinquièmes d'une bande, on coupe chaque cinquième en trois, ce qui donne des quinzièmes. Quatre cinquièmes font douze quinzièmes, et les deux tiers de douze sont huit. Donc les deux tiers de quatre cinquièmes sont huit quinzièmes.
 notes:
   en:
-    - Brings together two earlier ideas, cutting the parts again from equal-fractions and taking a fraction of a number of things from fraction-of-a-quantity.
+    - Brings together two earlier ideas, cutting the parts again from `equal-fractions` and taking a fraction of a number of things from `fraction-of-a-quantity`.
     - Kept free of written signs. It is what the multiplication of two fractions means.
   fr:
-    - Réunit deux idées antérieures, recouper les parts comme dans equal-fractions et prendre une fraction d'un nombre de choses comme dans fraction-of-a-quantity.
+    - Réunit deux idées antérieures, recouper les parts comme dans `equal-fractions` et prendre une fraction d'un nombre de choses comme dans `fraction-of-a-quantity`.
     - N'utilise aucun signe écrit. C'est ce que veut dire la multiplication de deux fractions.
 requires:
   - fraction-of-a-quantity

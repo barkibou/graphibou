@@ -42,10 +42,10 @@ examples:
       - negative-multiples-of-a-letter
 notes:
   en:
-    - This is the one place where solving an inequality differs from solving an equation, and where "do the same to both sides" is not enough. The reason is in comparing-negative-numbers, where the larger of two negative numbers is the one nearer zero.
+    - This is the one place where solving an inequality differs from solving an equation, and where "do the same to both sides" is not enough. The reason is in `comparing-negative-numbers`, where the larger of two negative numbers is the one nearer zero.
     - The rule is easily forgotten and easily applied where it does not belong, for instance when a negative number is only added. The last example shows that it can always be avoided, by moving the letter to the side where its multiple is positive.
   fr:
-    - C'est le seul endroit où résoudre une inéquation diffère de résoudre une équation, et où « faire la même chose des deux côtés » ne suffit pas. La raison se trouve dans comparing-negative-numbers, où le plus grand de deux nombres négatifs est le plus proche de zéro.
+    - C'est le seul endroit où résoudre une inéquation diffère de résoudre une équation, et où « faire la même chose des deux côtés » ne suffit pas. La raison se trouve dans `comparing-negative-numbers`, où le plus grand de deux nombres négatifs est le plus proche de zéro.
     - La règle s'oublie facilement et s'applique facilement là où elle n'a pas lieu d'être, par exemple quand on ajoute seulement un nombre négatif. Le dernier exemple montre qu'on peut toujours l'éviter, en amenant la lettre du côté où son multiple est positif.
 requires:
   - solving-inequalities

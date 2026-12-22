@@ -41,16 +41,16 @@ examples:
     fr: Sans parenthèses, l'exposant ne porte que sur un seul nombre. 2 × 3² vaut 2 × 9 = 18, et (2 × 3)² vaut 36.
 notes:
   en:
-    - The common mistake is to do the same with a sum, and to write 2² + 3² for (2 + 3)². The first is 4 + 9 = 13 and the second is 5² = 25. An exponent is distributed over a product, not over a sum. The square of a sum is a product of two sums, as in multiplying-two-sums.
+    - The common mistake is to do the same with a sum, and to write 2² + 3² for (2 + 3)². The first is 4 + 9 = 13 and the second is 5² = 25. An exponent is distributed over a product, not over a sum. The square of a sum is a product of two sums, as in `multiplying-two-sums`.
     - The other common mistake is to give the exponent to one number only, and to write 2 × 3² for (2 × 3)².
-    - Changing the order of the numbers in a long product is what multiplying-several-numbers says, and it rests on commutativity-of-multiplication. Both are already below exponent-notation, so neither is listed in requires.
-    - The two numbers are different here, where multiplying-powers-of-the-same-number has one number and two exponents. Neither node needs the other.
+    - Changing the order of the numbers in a long product is what `multiplying-several-numbers` says, and it rests on `commutativity-of-multiplication`. Both are already below `exponent-notation`, so neither is listed in requires.
+    - The two numbers are different here, where `multiplying-powers-of-the-same-number` has one number and two exponents. Neither node needs the other.
     - A product with a letter, such as the square of 3 times n, and the power of a quotient or of a fraction, are not covered.
   fr:
-    - L'erreur courante est de faire de même avec une somme, et d'écrire 2² + 3² pour (2 + 3)². Le premier vaut 4 + 9 = 13 et le second vaut 5² = 25. Un exposant se distribue sur un produit, pas sur une somme. Le carré d'une somme est un produit de deux sommes, comme dans multiplying-two-sums.
+    - L'erreur courante est de faire de même avec une somme, et d'écrire 2² + 3² pour (2 + 3)². Le premier vaut 4 + 9 = 13 et le second vaut 5² = 25. Un exposant se distribue sur un produit, pas sur une somme. Le carré d'une somme est un produit de deux sommes, comme dans `multiplying-two-sums`.
     - L'autre erreur courante est de ne donner l'exposant qu'à un seul nombre, et d'écrire 2 × 3² pour (2 × 3)².
-    - Changer l'ordre des nombres dans un long produit, c'est ce que dit multiplying-several-numbers, qui repose sur commutativity-of-multiplication. Les deux sont déjà en dessous de exponent-notation, donc aucun ne figure dans requires.
-    - Les deux nombres sont différents ici, alors que multiplying-powers-of-the-same-number a un seul nombre et deux exposants. Aucun des deux nœuds n'a besoin de l'autre.
+    - Changer l'ordre des nombres dans un long produit, c'est ce que dit `multiplying-several-numbers`, qui repose sur `commutativity-of-multiplication`. Les deux sont déjà en dessous de `exponent-notation`, donc aucun ne figure dans requires.
+    - Les deux nombres sont différents ici, alors que `multiplying-powers-of-the-same-number` a un seul nombre et deux exposants. Aucun des deux nœuds n'a besoin de l'autre.
     - Un produit avec une lettre, comme le carré de 3 fois n, et la puissance d'un quotient ou d'une fraction, ne sont pas traités.
 requires:
   - exponent-notation

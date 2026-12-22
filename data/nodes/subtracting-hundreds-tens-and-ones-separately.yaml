@@ -28,9 +28,9 @@ examples:
     fr: Sept cent soixante-huit moins quatre cent cinq font trois centaines, six dizaines et trois unités, soit trois cent soixante-trois.
 notes:
   en:
-    - There are enough tens and enough ones to take from in every example. Otherwise a trade is needed, with exchanging-tens-and-hundreds.
+    - There are enough tens and enough ones to take from in every example. Otherwise a trade is needed, with `exchanging-tens-and-hundreds`.
   fr:
-    - Dans tous les exemples il y a assez de dizaines et assez d'unités pour enlever. Sinon il faut un échange, avec exchanging-tens-and-hundreds.
+    - Dans tous les exemples il y a assez de dizaines et assez d'unités pour enlever. Sinon il faut un échange, avec `exchanging-tens-and-hundreds`.
 requires:
   - subtracting-tens-and-ones-separately
   - grouping-in-hundreds

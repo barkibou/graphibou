@@ -343,6 +343,18 @@ function el(tag, props = {}, children = []) {
   return node;
 }
 
+// A note names another node by its id between backticks. The id becomes a
+// link to that node when the node is shown in this language.
+function noteParts(note) {
+  return note.split("`").map((part, index) => {
+    if (index % 2 === 0) return part;
+    if (!ids.includes(part)) return el("code", { textContent: part });
+    const link = el("a", { className: "ref", href: "#" + part, textContent: part, title: NODES[part].label[lang] });
+    link.addEventListener("click", (event) => { event.preventDefault(); select(part); });
+    return link;
+  });
+}
+
 // A layout is worked out once for each graph that gets drawn.
 const layouts = new Map();
 let drawn = null;
@@ -510,7 +522,7 @@ function render() {
   const notes = node.notes?.[lang];
   if (notes?.length) panel.append(
     el("h3", { textContent: t.notes }),
-    el("ul", { className: "notes" }, notes.map((note) => el("li", { textContent: note }))),
+    el("ul", { className: "notes" }, notes.map((note) => el("li", {}, noteParts(note)))),
   );
   if (node.sources?.length) panel.append(
     el("h3", { textContent: t.sources }),

@@ -29,9 +29,9 @@ examples:
     fr: 5/6 est plus grand que 3/4, puisque ce sont 10/12 et 9/12.
 notes:
   en:
-    - Other ways are often quicker, such as comparing both fractions with one half or with one, or using the size of the parts, as in comparing-unit-fractions, when the numerators are the same. This node gives the way that always works.
+    - Other ways are often quicker, such as comparing both fractions with one half or with one, or using the size of the parts, as in `comparing-unit-fractions`, when the numerators are the same. This node gives the way that always works.
   fr:
-    - D'autres moyens sont souvent plus rapides, comme comparer les deux fractions à un demi ou à un, ou s'appuyer sur la taille des parts, comme dans comparing-unit-fractions, quand les numérateurs sont les mêmes. Ce nœud donne le moyen qui marche toujours.
+    - D'autres moyens sont souvent plus rapides, comme comparer les deux fractions à un demi ou à un, ou s'appuyer sur la taille des parts, comme dans `comparing-unit-fractions`, quand les numérateurs sont les mêmes. Ce nœud donne le moyen qui marche toujours.
 requires:
   - common-denominator
   - comparing-fractions-with-the-same-denominator

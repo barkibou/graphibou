@@ -33,10 +33,10 @@ examples:
 notes:
   en:
     - Sums stay below one thousand. A carry out of the hundreds needs four-digit numbers.
-    - The third example is the case left out of column-addition-with-carrying, two-digit numbers whose sum passes one hundred.
+    - The third example is the case left out of `column-addition-with-carrying`, two-digit numbers whose sum passes one hundred.
   fr:
     - Les sommes restent en dessous de mille. Une retenue qui sort des centaines demande les nombres à quatre chiffres.
-    - Le troisième exemple est le cas laissé de côté par column-addition-with-carrying, celui de nombres à deux chiffres dont la somme dépasse cent.
+    - Le troisième exemple est le cas laissé de côté par `column-addition-with-carrying`, celui de nombres à deux chiffres dont la somme dépasse cent.
 requires:
   - column-addition-with-carrying
   - three-digit-numbers

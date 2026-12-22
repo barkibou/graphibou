@@ -38,10 +38,10 @@ examples:
 notes:
   en:
     - Until here an equality was a statement, and writing one that was false was a mistake. An equation is written without knowing whether it is true. It is a condition on the letter, and the work is to find what satisfies it. A learner who has not made this change sees nothing to do in n + 3 = 10 or reads it as n + 3 "makes" 10.
-    - Testing values is not a way of solving that can be relied on, but it is what gives a solution its meaning. The ways of finding one are in solving-one-step-equations.
+    - Testing values is not a way of solving that can be relied on, but it is what gives a solution its meaning. The ways of finding one are in `solving-one-step-equations`.
   fr:
     - Jusqu'ici une égalité était une affirmation, et en écrire une fausse était une erreur. Une équation s'écrit sans savoir si elle est vraie. C'est une condition sur la lettre, et le travail est de trouver ce qui la remplit. L'élève qui n'a pas fait ce changement ne voit rien à faire dans n + 3 = 10, ou le lit comme n + 3 « fait » 10.
-    - Tester des valeurs n'est pas une façon fiable de résoudre, mais c'est ce qui donne son sens à une solution. Les façons d'en trouver une sont dans solving-one-step-equations.
+    - Tester des valeurs n'est pas une façon fiable de résoudre, mais c'est ce qui donne son sens à une solution. Les façons d'en trouver une sont dans `solving-one-step-equations`.
 requires:
   - omitting-the-multiplication-sign
   - reading-equalities-both-ways

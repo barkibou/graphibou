@@ -25,8 +25,8 @@ examples:
     fr: Quatre bols sont sur la table. Compter les bols, puis aller chercher quatre cuillères dans le tiroir en un seul voyage.
 notes:
   en:
-    - Separate from counting-objects because the two are acquired at different times. A child who counts a given collection correctly often keeps taking objects past the number asked for.
+    - Separate from `counting-objects` because the two are acquired at different times. A child who counts a given collection correctly often keeps taking objects past the number asked for.
   fr:
-    - Séparé de counting-objects parce que les deux ne s'acquièrent pas au même moment. Un enfant qui dénombre correctement une collection donnée continue souvent à prendre des objets au-delà du nombre demandé.
+    - Séparé de `counting-objects` parce que les deux ne s'acquièrent pas au même moment. Un enfant qui dénombre correctement une collection donnée continue souvent à prendre des objets au-delà du nombre demandé.
 requires:
   - counting-objects

@@ -24,10 +24,10 @@ examples:
     fr: Quelqu'un trouve que soixante-huit moins vingt-trois font quarante et un. Quarante et un plus vingt-trois font soixante-quatre, et non soixante-huit, donc il y a une erreur.
 notes:
   en:
-    - The counterpart of checking-a-division. Stated in words, with no written signs.
+    - The counterpart of `checking-a-division`. Stated in words, with no written signs.
     - Both examples add tens and ones, which is where a check is worth making, and neither sum takes a ten across.
   fr:
-    - C'est le pendant de checking-a-division. Énoncé en mots, sans signes écrits.
+    - C'est le pendant de `checking-a-division`. Énoncé en mots, sans signes écrits.
     - Les deux exemples additionnent des dizaines et des unités, là où une vérification est utile, et aucune des deux sommes ne franchit de dizaine.
 requires:
   - subtraction-as-missing-addend

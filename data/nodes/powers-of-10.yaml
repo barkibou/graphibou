@@ -35,10 +35,10 @@ examples:
     fr: 4 300, c'est 4 × 10³ + 3 × 10².
 notes:
   en:
-    - Nothing new about numbers here. Grouping in tens, then tens of tens, has been the way of writing numbers since two-digit-numbers, and the exponent only gives the groups a common name.
+    - Nothing new about numbers here. Grouping in tens, then tens of tens, has been the way of writing numbers since `two-digit-numbers`, and the exponent only gives the groups a common name.
     - Writing any number with one power of ten, as in scientific notation, and the powers of ten smaller than one, are not covered.
   fr:
-    - Rien de nouveau ici sur les nombres. Grouper par dix, puis par dizaines de dizaines, est la façon d'écrire les nombres depuis two-digit-numbers, et l'exposant ne fait que donner aux groupes un nom commun.
+    - Rien de nouveau ici sur les nombres. Grouper par dix, puis par dizaines de dizaines, est la façon d'écrire les nombres depuis `two-digit-numbers`, et l'exposant ne fait que donner aux groupes un nom commun.
     - Écrire un nombre quelconque avec une seule puissance de dix, comme dans la notation scientifique, et les puissances de dix plus petites que un, ne sont pas traités.
 requires:
   - exponent-notation

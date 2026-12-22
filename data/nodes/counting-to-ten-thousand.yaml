@@ -28,9 +28,9 @@ examples:
     fr: Après neuf mille neuf cent quatre-vingt-dix-neuf vient dix mille.
 notes:
   en:
-    - Regular in both languages, like counting-to-a-thousand.
+    - Regular in both languages, like `counting-to-a-thousand`.
   fr:
     - « Mille » ne prend jamais de s (deux mille, trois mille).
-    - Régulier dans les deux langues, comme counting-to-a-thousand.
+    - Régulier dans les deux langues, comme `counting-to-a-thousand`.
 requires:
   - counting-to-a-thousand

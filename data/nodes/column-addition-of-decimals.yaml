@@ -41,10 +41,10 @@ examples:
 notes:
   en:
     - Lining the numbers up on the right, as for whole numbers, is the usual mistake. It adds the 7 tenths of 3.7 to the 5 hundredths of 2.85.
-    - The examples keep to three columns, so this node requires column-addition-with-hundreds and not the node for large numbers. More columns change nothing.
+    - The examples keep to three columns, so this node requires `column-addition-with-hundreds` and not the node for large numbers. More columns change nothing.
   fr:
     - Aligner les nombres à droite, comme pour les nombres entiers, est l'erreur habituelle. Elle additionne les 7 dixièmes de 3,7 aux 5 centièmes de 2,85.
-    - Les exemples s'en tiennent à trois colonnes, donc ce nœud requiert column-addition-with-hundreds et non le nœud des grands nombres. Davantage de colonnes ne change rien.
+    - Les exemples s'en tiennent à trois colonnes, donc ce nœud requiert `column-addition-with-hundreds` et non le nœud des grands nombres. Davantage de colonnes ne change rien.
 requires:
   - decimal-notation
   - column-addition-with-hundreds

@@ -51,11 +51,11 @@ examples:
     fr: 2, c'est 20 dixièmes, donc 0,1 est contenu vingt fois dans 2, et 2 ÷ 0,1 = 20.
 notes:
   en:
-    - Not flagged as a leap. That dividing by a number smaller than one gives more, because the question is how many times it fits, is the change of dividing-by-a-unit-fraction, and 0.5 is a half written another way. What this node adds is the way of working it out for any decimal divisor.
-    - The examples keep to quotients that are whole numbers. When the quotient is not whole, the two numbers are changed in the same way and the division is then written, as in column-division-with-a-decimal-quotient.
+    - Not flagged as a leap. That dividing by a number smaller than one gives more, because the question is how many times it fits, is the change of `dividing-by-a-unit-fraction`, and 0.5 is a half written another way. What this node adds is the way of working it out for any decimal divisor.
+    - The examples keep to quotients that are whole numbers. When the quotient is not whole, the two numbers are changed in the same way and the division is then written, as in `column-division-with-a-decimal-quotient`.
   fr:
-    - Non marqué comme saut conceptuel. Que diviser par un nombre plus petit que un donne davantage, parce que la question est combien de fois il est contenu, est le changement de dividing-by-a-unit-fraction, et 0,5 est un demi écrit autrement. Ce que ce nœud ajoute est la façon de le calculer pour un diviseur décimal quelconque.
-    - Les exemples s'en tiennent à des quotients entiers. Quand le quotient n'est pas entier, on change les deux nombres de la même façon et l'on pose ensuite la division, comme dans column-division-with-a-decimal-quotient.
+    - Non marqué comme saut conceptuel. Que diviser par un nombre plus petit que un donne davantage, parce que la question est combien de fois il est contenu, est le changement de `dividing-by-a-unit-fraction`, et 0,5 est un demi écrit autrement. Ce que ce nœud ajoute est la façon de le calculer pour un diviseur décimal quelconque.
+    - Les exemples s'en tiennent à des quotients entiers. Quand le quotient n'est pas entier, on change les deux nombres de la même façon et l'on pose ensuite la division, comme dans `column-division-with-a-decimal-quotient`.
 requires:
   - dividing-by-a-unit-fraction
   - dividing-by-10

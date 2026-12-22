@@ -26,11 +26,11 @@ examples:
     fr: Deux fois trois cent quarante-deux. Deux fois trois centaines font six centaines, deux fois quatre dizaines font huit dizaines, et deux fois deux unités font quatre unités. Le produit est six cent quatre-vingt-quatre.
 notes:
   en:
-    - The ones, the tens and the hundreds each stay below ten in every example. Otherwise a trade is needed, with exchanging-tens-and-hundreds.
-    - Uses no written digits. This is the idea that column-multiplication writes down.
+    - The ones, the tens and the hundreds each stay below ten in every example. Otherwise a trade is needed, with `exchanging-tens-and-hundreds`.
+    - Uses no written digits. This is the idea that `column-multiplication` writes down.
   fr:
-    - Dans tous les exemples les unités, les dizaines et les centaines restent chacune en dessous de dix. Sinon il faut un échange, avec exchanging-tens-and-hundreds.
-    - N'utilise aucun chiffre écrit. C'est l'idée que column-multiplication met par écrit.
+    - Dans tous les exemples les unités, les dizaines et les centaines restent chacune en dessous de dix. Sinon il faut un échange, avec `exchanging-tens-and-hundreds`.
+    - N'utilise aucun chiffre écrit. C'est l'idée que `column-multiplication` met par écrit.
 requires:
   - distributivity
   - multiplying-tens

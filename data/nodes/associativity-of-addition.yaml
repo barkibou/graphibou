@@ -30,19 +30,19 @@ examples:
     fr: Un plus quatre plus deux. Un plus quatre font cinq, et cinq plus deux font sept. Ou bien quatre plus deux font six, et un plus six font sept.
 notes:
   en:
-    - Nothing is swapped. That a sum of two numbers does not depend on which comes first is commutativity-of-addition, a separate idea, and neither of the two needs the other.
-    - With both, the numbers of a sum can be taken in any order and in any grouping. That is what adding-in-a-convenient-order and reordering-additions-and-subtractions use.
-    - adding-several-numbers only says how a sum of three numbers is found, taking the numbers as they come.
+    - Nothing is swapped. That a sum of two numbers does not depend on which comes first is `commutativity-of-addition`, a separate idea, and neither of the two needs the other.
+    - With both, the numbers of a sum can be taken in any order and in any grouping. That is what `adding-in-a-convenient-order` and `reordering-additions-and-subtractions` use.
+    - "`adding-several-numbers` only says how a sum of three numbers is found, taking the numbers as they come."
     - Stated without written signs. Marking a grouping in writing waits for parentheses.
     - Subtraction does not behave this way. Nine minus four minus two is three, while taking away from nine what is left of four minus two leaves seven.
-    - Not flagged as a leap. adding-several-numbers already adds a number to the result of a sum, and a learner can accept the regrouping while still seeing addition as one thing after another. That view changes with the swap, in commutativity-of-addition. associativity-of-multiplication is flagged, because two different products for the same objects are new there, while two different sums for the same number are already met in decomposing-small-numbers.
+    - Not flagged as a leap. `adding-several-numbers` already adds a number to the result of a sum, and a learner can accept the regrouping while still seeing addition as one thing after another. That view changes with the swap, in `commutativity-of-addition`. `associativity-of-multiplication` is flagged, because two different products for the same objects are new there, while two different sums for the same number are already met in `decomposing-small-numbers`.
   fr:
-    - Rien n'est échangé. Qu'une somme de deux nombres ne dépende pas de celui qui vient en premier est commutativity-of-addition, une idée séparée, et aucune des deux n'a besoin de l'autre.
-    - Avec les deux, les nombres d'une somme peuvent être pris dans n'importe quel ordre et regroupés comme on veut. C'est ce qu'utilisent adding-in-a-convenient-order et reordering-additions-and-subtractions.
-    - adding-several-numbers dit seulement comment se trouve une somme de trois nombres, en prenant les nombres comme ils viennent.
+    - Rien n'est échangé. Qu'une somme de deux nombres ne dépende pas de celui qui vient en premier est `commutativity-of-addition`, une idée séparée, et aucune des deux n'a besoin de l'autre.
+    - Avec les deux, les nombres d'une somme peuvent être pris dans n'importe quel ordre et regroupés comme on veut. C'est ce qu'utilisent `adding-in-a-convenient-order` et `reordering-additions-and-subtractions`.
+    - "`adding-several-numbers` dit seulement comment se trouve une somme de trois nombres, en prenant les nombres comme ils viennent."
     - Énoncé sans signes écrits. Marquer un regroupement par écrit attend parentheses.
     - La soustraction ne se comporte pas ainsi. Neuf moins quatre moins deux font trois, alors qu'enlever à neuf ce qui reste de quatre moins deux laisse sept.
-    - Non marqué comme un saut. adding-several-numbers ajoute déjà un nombre au résultat d'une somme, et un élève peut accepter le regroupement tout en voyant encore l'addition comme une chose après l'autre. Cette vision change avec l'échange, dans commutativity-of-addition. associativity-of-multiplication est marqué, parce que deux produits différents pour les mêmes objets y sont nouveaux, alors que deux sommes différentes pour le même nombre se rencontrent déjà dans decomposing-small-numbers.
+    - Non marqué comme un saut. `adding-several-numbers` ajoute déjà un nombre au résultat d'une somme, et un élève peut accepter le regroupement tout en voyant encore l'addition comme une chose après l'autre. Cette vision change avec l'échange, dans `commutativity-of-addition`. `associativity-of-multiplication` est marqué, parce que deux produits différents pour les mêmes objets y sont nouveaux, alors que deux sommes différentes pour le même nombre se rencontrent déjà dans `decomposing-small-numbers`.
 requires:
   - adding-several-numbers
   - counting-in-any-order

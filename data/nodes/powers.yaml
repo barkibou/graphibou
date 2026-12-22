@@ -38,10 +38,10 @@ examples:
     fr: Les puissances de 2 sont 2, 4, 8, 16, 32, 64. Chacune est le double de la précédente, et 2 × 2 × 2 × 2 × 2 × 2 = 64 déjà.
 notes:
   en:
-    - Written out in full with the sign ×. The short writing with a raised number is in exponent-notation.
+    - Written out in full with the sign ×. The short writing with a raised number is in `exponent-notation`.
     - Multiplication was first met as an addition repeated. A power is a multiplication repeated in the same way, but the two numbers no longer play like roles, since the cube of 2 is 8 and the square of 3 is 9.
   fr:
-    - Écrit en entier avec le signe ×. L'écriture courte avec un nombre en hauteur se trouve dans exponent-notation.
+    - Écrit en entier avec le signe ×. L'écriture courte avec un nombre en hauteur se trouve dans `exponent-notation`.
     - La multiplication a d'abord été rencontrée comme une addition répétée. Une puissance est une multiplication répétée de la même façon, mais les deux nombres ne jouent plus des rôles semblables, puisque le cube de 2 est 8 et le carré de 3 est 9.
 requires:
   - square-numbers

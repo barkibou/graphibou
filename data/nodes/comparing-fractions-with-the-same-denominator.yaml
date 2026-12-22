@@ -29,10 +29,10 @@ examples:
     fr: Un quart, deux quarts, trois quarts sont rangés du plus petit au plus grand.
 notes:
   en:
-    - Stated without written signs, so the word denominator, which belongs to fraction-notation, is only an alias.
+    - Stated without written signs, so the word denominator, which belongs to `fraction-notation`, is only an alias.
     - The whole must be the same. Three fifths of a short strip can be less than two fifths of a long one.
   fr:
-    - Énoncé sans signes écrits, donc le mot dénominateur, qui relève de fraction-notation, n'est qu'un alias.
+    - Énoncé sans signes écrits, donc le mot dénominateur, qui relève de `fraction-notation`, n'est qu'un alias.
     - L'unité doit être la même. Trois cinquièmes d'une bande courte peuvent être moins que deux cinquièmes d'une bande longue.
 requires:
   - fractions

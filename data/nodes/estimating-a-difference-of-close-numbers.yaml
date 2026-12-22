@@ -33,14 +33,14 @@ notes:
   en:
     - A sum never has this problem, because adding cannot make the numbers cancel.
     - The common mistake is to read an estimate of nothing as saying that the two numbers are equal. It says only that their difference is too small to be seen at the place rounded to.
-    - With two numbers made of tens and ones there is no smaller place to round to, which is the limit noted in estimating-a-difference.
-    - The opposite case, a number taken away that is much smaller than the other, is estimating-a-sum-or-difference-of-far-apart-numbers.
+    - With two numbers made of tens and ones there is no smaller place to round to, which is the limit noted in `estimating-a-difference`.
+    - The opposite case, a number taken away that is much smaller than the other, is `estimating-a-sum-or-difference-of-far-apart-numbers`.
     - Not flagged as a leap. The estimate stays what it was, and only the choice of the place to round to changes.
   fr:
     - Une somme n'a jamais ce problème, parce qu'additionner ne peut pas faire s'annuler les nombres.
     - L'erreur fréquente est de lire une estimation nulle comme si elle disait que les deux nombres sont égaux. Elle dit seulement que leur différence est trop petite pour se voir au rang auquel on a arrondi.
-    - Avec deux nombres faits de dizaines et d'unités, il n'y a pas de rang plus petit auquel arrondir, ce qui est la limite notée dans estimating-a-difference.
-    - Le cas opposé, un nombre enlevé bien plus petit que l'autre, est estimating-a-sum-or-difference-of-far-apart-numbers.
+    - Avec deux nombres faits de dizaines et d'unités, il n'y a pas de rang plus petit auquel arrondir, ce qui est la limite notée dans `estimating-a-difference`.
+    - Le cas opposé, un nombre enlevé bien plus petit que l'autre, est `estimating-a-sum-or-difference-of-far-apart-numbers`.
     - Non marqué comme saut conceptuel. L'estimation reste ce qu'elle était, et seul le choix du rang auquel arrondir change.
 requires:
   - estimating-a-difference

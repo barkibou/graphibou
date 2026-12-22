@@ -31,8 +31,8 @@ examples:
     fr: À la question « qu'est-ce qui va avec quatre pour faire dix ? », répondre six sans compter.
 notes:
   en:
-    - Stated as ways of splitting ten, so that it only needs decomposing-small-numbers and not addition.
+    - Stated as ways of splitting ten, so that it only needs `decomposing-small-numbers` and not addition.
   fr:
-    - Formulé comme des façons de partager dix, pour ne dépendre que de decomposing-small-numbers et pas de l'addition.
+    - Formulé comme des façons de partager dix, pour ne dépendre que de `decomposing-small-numbers` et pas de l'addition.
 requires:
   - decomposing-small-numbers

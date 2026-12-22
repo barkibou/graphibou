@@ -38,8 +38,8 @@ examples:
     fr: Un enfant de huit ans est deux fois plus âgé qu'un enfant de quatre ans, mais il n'est pas deux fois plus grand. La taille n'est pas proportionnelle à l'âge.
 notes:
   en:
-    - The reverse of the mistake named in proportional-quantities. There a learner adds where they should multiply. Here they multiply where the situation adds.
+    - The reverse of the mistake named in `proportional-quantities`. There a learner adds where they should multiply. Here they multiply where the situation adds.
   fr:
-    - L'inverse de l'erreur nommée dans proportional-quantities. Là, l'élève ajoute quand il faudrait multiplier. Ici, il multiplie alors que la situation ajoute.
+    - L'inverse de l'erreur nommée dans `proportional-quantities`. Là, l'élève ajoute quand il faudrait multiplier. Ici, il multiplie alors que la situation ajoute.
 requires:
   - constant-of-proportionality

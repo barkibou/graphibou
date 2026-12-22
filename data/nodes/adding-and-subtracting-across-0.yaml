@@ -49,12 +49,12 @@ examples:
       - subtraction-facts-within-10
 notes:
   en:
-    - Only positive numbers are added or subtracted here. Adding or subtracting a negative number asks what the operation means, which is in adding-a-negative-number and subtracting-a-negative-number.
-    - A quick way for 3 − 5 is to take the opposite of 5 − 3. It is left out of the examples, so that this node does not require opposite-numbers.
+    - Only positive numbers are added or subtracted here. Adding or subtracting a negative number asks what the operation means, which is in `adding-a-negative-number` and `subtracting-a-negative-number`.
+    - A quick way for 3 − 5 is to take the opposite of 5 − 3. It is left out of the examples, so that this node does not require `opposite-numbers`.
     - Passing zero in two steps is the same move as passing ten in addition and subtraction within twenty.
   fr:
-    - Seuls des nombres positifs sont ajoutés ou soustraits ici. Ajouter ou soustraire un nombre négatif demande ce que veut dire l'opération, ce qui se trouve dans adding-a-negative-number et subtracting-a-negative-number.
-    - Un moyen rapide pour 3 − 5 est de prendre l'opposé de 5 − 3. Il est laissé hors des exemples, pour que ce nœud ne requière pas opposite-numbers.
+    - Seuls des nombres positifs sont ajoutés ou soustraits ici. Ajouter ou soustraire un nombre négatif demande ce que veut dire l'opération, ce qui se trouve dans `adding-a-negative-number` et `subtracting-a-negative-number`.
+    - Un moyen rapide pour 3 − 5 est de prendre l'opposé de 5 − 3. Il est laissé hors des exemples, pour que ce nœud ne requière pas `opposite-numbers`.
     - Passer par zéro en deux étapes est le même geste que le passage par dix dans l'addition et la soustraction jusqu'à vingt.
 requires:
   - negative-number-notation

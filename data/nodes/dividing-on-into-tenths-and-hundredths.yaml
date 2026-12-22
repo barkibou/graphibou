@@ -37,12 +37,12 @@ examples:
     fr: Dix partagé en trois donne trois à chacun, et il reste un. Cela fait dix dixièmes, qui donnent trois dixièmes à chacun, et il reste un dixième. Cela fait dix centièmes, qui donnent trois centièmes à chacun, et il reste un centième. Il reste un à chaque étape, donc ce partage ne se termine jamais.
 notes:
   en:
-    - The same passing down of what is left over as in dividing-hundreds-tens-and-ones-in-turn, carried on below one.
-    - Kept free of written signs. The written method is column-division-with-a-decimal-quotient.
+    - The same passing down of what is left over as in `dividing-hundreds-tens-and-ones-in-turn`, carried on below one.
+    - Kept free of written signs. The written method is `column-division-with-a-decimal-quotient`.
     - The last example is the first meeting with a division that never ends. What to make of it is left for later.
   fr:
-    - C'est le même passage du reste vers les unités plus petites que dans dividing-hundreds-tens-and-ones-in-turn, poursuivi en dessous de un.
-    - N'utilise aucun signe écrit. La méthode écrite est column-division-with-a-decimal-quotient.
+    - C'est le même passage du reste vers les unités plus petites que dans `dividing-hundreds-tens-and-ones-in-turn`, poursuivi en dessous de un.
+    - N'utilise aucun signe écrit. La méthode écrite est `column-division-with-a-decimal-quotient`.
     - Le dernier exemple est la première rencontre avec une division qui ne se termine jamais. Ce qu'il faut en penser est laissé pour plus tard.
 requires:
   - dividing-hundreds-tens-and-ones-in-turn

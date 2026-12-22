@@ -33,11 +33,11 @@ examples:
     fr: Quatre fois cinq font vingt. Donc vingt divisé par cinq font quatre, et vingt divisé par quatre font cinq.
 notes:
   en:
-    - Mirrors subtraction-as-missing-addend. It is what lets the times tables give the quotients.
-    - Requires commutativity-of-multiplication because one product gives two quotients, as in the third example.
+    - Mirrors `subtraction-as-missing-addend`. It is what lets the times tables give the quotients.
+    - Requires `commutativity-of-multiplication` because one product gives two quotients, as in the third example.
   fr:
-    - C'est le pendant de subtraction-as-missing-addend, et ce qui permet de trouver les quotients dans les tables de multiplication.
-    - Requiert commutativity-of-multiplication parce qu'un produit donne deux quotients, comme dans le troisième exemple.
+    - C'est le pendant de `subtraction-as-missing-addend`, et ce qui permet de trouver les quotients dans les tables de multiplication.
+    - Requiert `commutativity-of-multiplication` parce qu'un produit donne deux quotients, comme dans le troisième exemple.
 requires:
   - division
   - commutativity-of-multiplication

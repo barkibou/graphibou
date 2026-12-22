@@ -41,10 +41,10 @@ notes:
   en:
     - Never meeting cannot be checked on a sheet, since only parts of the lines are drawn. The same distance apart, and perpendicular to the same line, are what can be checked. That the three say the same thing is taken as a fact here.
     - Two segments that do not touch are not for that reason parallel. It is the lines that carry them that matter.
-    - The angles that a line makes when it crosses two parallel lines are not covered. They are what a proof of angles-of-a-triangle needs.
+    - The angles that a line makes when it crosses two parallel lines are not covered. They are what a proof of `angles-of-a-triangle` needs.
   fr:
     - Ne jamais se rencontrer ne peut pas se vérifier sur une feuille, puisqu'on ne trace que des parties des droites. La même distance partout, et la perpendicularité à une même droite, sont ce que l'on peut vérifier. Que les trois disent la même chose est admis ici.
     - Deux segments qui ne se touchent pas ne sont pas pour autant parallèles. Ce sont les droites qui les portent qui comptent.
-    - Les angles que forme une droite quand elle coupe deux droites parallèles ne sont pas traités. Ce sont eux que demande une démonstration de angles-of-a-triangle.
+    - Les angles que forme une droite quand elle coupe deux droites parallèles ne sont pas traités. Ce sont eux que demande une démonstration de `angles-of-a-triangle`.
 requires:
   - distance-from-a-point-to-a-line

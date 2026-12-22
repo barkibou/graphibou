@@ -40,11 +40,11 @@ notes:
   en:
     - This is the first use of decimal numbers outside pure numbers, and for many learners the one that gives them meaning.
     - The second example is the usual mistake.
-    - Does not require converting-lengths. Each example goes from two units to a decimal number without passing through a single smaller unit.
+    - Does not require `converting-lengths`. Each example goes from two units to a decimal number without passing through a single smaller unit.
   fr:
     - C'est le premier usage des nombres décimaux en dehors des nombres purs, et pour beaucoup d'élèves celui qui leur donne du sens.
     - Le deuxième exemple est l'erreur habituelle.
-    - Ne requiert pas converting-lengths. Chaque exemple passe de deux unités à un nombre décimal sans passer par une seule unité plus petite.
+    - Ne requiert pas `converting-lengths`. Chaque exemple passe de deux unités à un nombre décimal sans passer par une seule unité plus petite.
 requires:
   - meters-and-centimeters
   - millimeters

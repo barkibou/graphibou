@@ -30,11 +30,11 @@ examples:
     fr: Trois centimètres et quatre millimètres, ce sont trois dizaines de millimètres et quatre de plus, soit trente-quatre millimètres.
 notes:
   en:
-    - A centimeter is a group of ten millimeters, which is why this node requires grouping-in-tens.
-    - A millimeter is also one tenth of a centimeter. That reading needs fractions and is left to lengths-as-decimal-numbers.
+    - A centimeter is a group of ten millimeters, which is why this node requires `grouping-in-tens`.
+    - A millimeter is also one tenth of a centimeter. That reading needs fractions and is left to `lengths-as-decimal-numbers`.
   fr:
-    - Un centimètre est un groupe de dix millimètres, c'est pourquoi ce nœud requiert grouping-in-tens.
-    - Un millimètre est aussi un dixième de centimètre. Cette lecture demande les fractions et est laissée à lengths-as-decimal-numbers.
+    - Un centimètre est un groupe de dix millimètres, c'est pourquoi ce nœud requiert `grouping-in-tens`.
+    - Un millimètre est aussi un dixième de centimètre. Cette lecture demande les fractions et est laissée à `lengths-as-decimal-numbers`.
 requires:
   - measuring-with-a-ruler
   - grouping-in-tens

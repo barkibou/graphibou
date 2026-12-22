@@ -47,15 +47,15 @@ examples:
       - two-digit-numbers
 notes:
   en:
-    - Not flagged as a leap. That the number of times can be a part, so that a product can be smaller, is the change of multiplying-by-a-fraction. It shows here again, since 8/15 is smaller than 2/3 and than 4/5, and a learner who kept "multiplying makes bigger" rejects it.
+    - Not flagged as a leap. That the number of times can be a part, so that a product can be smaller, is the change of `multiplying-by-a-fraction`. It shows here again, since 8/15 is smaller than 2/3 and than 4/5, and a learner who kept "multiplying makes bigger" rejects it.
     - This is the one operation on fractions where the two numerators and the two denominators are treated alike. Carried over to addition, it gives the usual mistake there.
     - The products are not simplified here.
-    - The product can be seen as the area of a rectangle in area-of-a-rectangle-with-fractional-sides, which needs geometry and is kept out of this node.
+    - The product can be seen as the area of a rectangle in `area-of-a-rectangle-with-fractional-sides`, which needs geometry and is kept out of this node.
   fr:
-    - Non marqué comme saut conceptuel. Que le nombre de fois puisse être une part, de sorte qu'un produit puisse être plus petit, est le changement de multiplying-by-a-fraction. Il se montre de nouveau ici, puisque 8/15 est plus petit que 2/3 et que 4/5, et l'élève qui a gardé « multiplier agrandit » le refuse.
+    - Non marqué comme saut conceptuel. Que le nombre de fois puisse être une part, de sorte qu'un produit puisse être plus petit, est le changement de `multiplying-by-a-fraction`. Il se montre de nouveau ici, puisque 8/15 est plus petit que 2/3 et que 4/5, et l'élève qui a gardé « multiplier agrandit » le refuse.
     - C'est la seule opération sur les fractions où les deux numérateurs et les deux dénominateurs sont traités de la même façon. Transportée à l'addition, elle y donne l'erreur habituelle.
     - Les produits ne sont pas simplifiés ici.
-    - Le produit peut se voir comme l'aire d'un rectangle dans area-of-a-rectangle-with-fractional-sides, qui demande de la géométrie et reste hors de ce nœud.
+    - Le produit peut se voir comme l'aire d'un rectangle dans `area-of-a-rectangle-with-fractional-sides`, qui demande de la géométrie et reste hors de ce nœud.
 requires:
   - multiplying-by-a-fraction
   - fraction-of-a-fraction

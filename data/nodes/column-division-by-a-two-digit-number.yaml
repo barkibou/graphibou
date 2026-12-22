@@ -36,12 +36,12 @@ examples:
 notes:
   en:
     - What is new is that a digit of the quotient is a guess to be checked and corrected, where every earlier written method goes straight to its result.
-    - The layout is the one of column-division, in each language.
+    - The layout is the one of `column-division`, in each language.
     - The subtractions of the examples need no trade, so that the node does not depend on one of the two written subtraction methods. In general they do.
     - The products by the divisor are written multiplications by a one-digit number, done on the side.
   fr:
     - Ce qui est nouveau, c'est qu'un chiffre du quotient est une supposition à vérifier et à corriger, alors que toutes les méthodes posées précédentes vont droit au résultat.
-    - La disposition est celle de column-division, dans chaque langue.
+    - La disposition est celle de `column-division`, dans chaque langue.
     - Les soustractions des exemples ne demandent aucun échange, pour que le nœud ne dépende pas de l'une des deux méthodes de soustraction posée. En général elles en demandent.
     - Les produits par le diviseur sont des multiplications posées par un nombre à un chiffre, faites à côté.
 requires:

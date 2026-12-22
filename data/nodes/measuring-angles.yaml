@@ -41,13 +41,13 @@ examples:
     fr: Le coin d'une équerre et le coin d'une porte mesurent tous deux 90°.
 notes:
   en:
-    - An angle is a quantity of its own kind. It is neither a length nor an area, and it does not depend on how long its sides are drawn, as right-angles already showed.
-    - Length and area were built in three nodes, comparing, measuring with any unit, then the standard unit. Angles are done in one, since right-angles already compares an angle with a right angle and no other unit than the degree is in use.
+    - An angle is a quantity of its own kind. It is neither a length nor an area, and it does not depend on how long its sides are drawn, as `right-angles` already showed.
+    - Length and area were built in three nodes, comparing, measuring with any unit, then the standard unit. Angles are done in one, since `right-angles` already compares an angle with a right angle and no other unit than the degree is in use.
     - A protractor has two scales that run opposite ways. Judging first whether the angle is acute or obtuse settles which one to read, as in the third example.
     - Angles of more than 180°, and why a right angle was given 90 degrees, are not covered.
   fr:
-    - Un angle est une grandeur d'une nature propre. Ce n'est ni une longueur ni une aire, et il ne dépend pas de la longueur à laquelle on trace ses côtés, comme right-angles l'a déjà montré.
-    - La longueur et l'aire ont été construites en trois nœuds, comparer, mesurer avec une unité quelconque, puis l'unité usuelle. Les angles le sont en un seul, puisque right-angles compare déjà un angle à un angle droit et qu'aucune autre unité que le degré n'est en usage.
+    - Un angle est une grandeur d'une nature propre. Ce n'est ni une longueur ni une aire, et il ne dépend pas de la longueur à laquelle on trace ses côtés, comme `right-angles` l'a déjà montré.
+    - La longueur et l'aire ont été construites en trois nœuds, comparer, mesurer avec une unité quelconque, puis l'unité usuelle. Les angles le sont en un seul, puisque `right-angles` compare déjà un angle à un angle droit et qu'aucune autre unité que le degré n'est en usage.
     - Un rapporteur porte deux graduations de sens opposés. Juger d'abord si l'angle est aigu ou obtus décide laquelle lire, comme dans le troisième exemple.
     - Les angles de plus de 180°, et la raison pour laquelle un angle droit a reçu 90 degrés, ne sont pas traités.
 requires:
