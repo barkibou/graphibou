@@ -1,6 +1,7 @@
 """Command line: `uv run graphibou <command>`."""
 import argparse
 import sys
+from typing import TypeAlias
 
 from graphibou import changed, listing, notations, requires, validate, viewer
 
@@ -15,8 +16,19 @@ FORMER = {
 }
 
 
-def add_requires(commands: "argparse._SubParsersAction[argparse.ArgumentParser]", name: str, help: str | None = None) -> None:
-    asks = commands.add_parser(name, help=help)
+Commands: TypeAlias = "argparse._SubParsersAction[argparse.ArgumentParser]"
+
+
+def add_command(commands: Commands, name: str, help: str | None) -> argparse.ArgumentParser:
+    """Add a command, without a line in the help when `help` is None: argparse
+    lists a command there as soon as it is given a help, even None."""
+    if help is None:
+        return commands.add_parser(name)
+    return commands.add_parser(name, help=help)
+
+
+def add_requires(commands: Commands, name: str, help: str | None = None) -> None:
+    asks = add_command(commands, name, help)
     asks.add_argument("node", help="the id of a node, such as the one being written")
     asks.add_argument(
         "idea", nargs="+",
@@ -24,13 +36,13 @@ def add_requires(commands: "argparse._SubParsersAction[argparse.ArgumentParser]"
     )
 
 
-def add_diff(commands: "argparse._SubParsersAction[argparse.ArgumentParser]", name: str, help: str | None = None) -> None:
-    since = commands.add_parser(name, help=help)
+def add_diff(commands: Commands, name: str, help: str | None = None) -> None:
+    since = add_command(commands, name, help)
     since.add_argument("ref", nargs="?", default="origin/main", help="a git revision to compare with (default: origin/main)")
 
 
-def add_notations(commands: "argparse._SubParsersAction[argparse.ArgumentParser]", name: str, help: str | None = None) -> None:
-    signs = commands.add_parser(name, help=help)
+def add_notations(commands: Commands, name: str, help: str | None = None) -> None:
+    signs = add_command(commands, name, help)
     signs.add_argument("node", nargs="*", help="keep to these nodes, such as those of a batch")
 
 
