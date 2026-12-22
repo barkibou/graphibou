@@ -441,6 +441,16 @@ uv run graphibou show diff HEAD
 
 The revision to compare with is `origin/main` unless another is given.
 
+The report starts with what changed in the files: the numbers of nodes and
+of edges, the nodes added, removed and renamed, and for each other node
+touched, its edges, its kind, its flags, its topics and the fields whose
+text is no longer the same. Then come the nodes whose depth changed. This
+is the table a batch is reported with, and it answers two questions that a
+reader would otherwise check by hand: whether a change of wording touched
+an edge, and whether a renaming changed anything else. A node renamed is
+followed under its new id, so that the nodes that require it do not show
+as changed.
+
 An edge carries everything below it, so one edge taken away can remove many
 ideas. The report names them all for each node: the nearest first, then,
 after "and with it", those that went with it. It ends with each idea lost

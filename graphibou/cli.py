@@ -28,7 +28,7 @@ def build_parser() -> argparse.ArgumentParser:
     )
     since = reports.add_parser(
         "diff",
-        help="list the nodes whose ideas changed since another version, with their descriptions",
+        help="say what changed since another version: nodes, edges, flags, texts and depths, then the nodes whose ideas changed",
     )
     since.add_argument("ref", nargs="?", default="origin/main", help="a git revision to compare with (default: origin/main)")
     signs = reports.add_parser(
