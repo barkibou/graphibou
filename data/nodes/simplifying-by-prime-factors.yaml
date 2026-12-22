@@ -37,11 +37,11 @@ examples:
     fr: 9 = 3 × 3 et 10 = 2 × 5 n'ont aucun facteur premier en commun, donc 9/10 est déjà sous sa forme la plus simple.
 notes:
   en:
-    - A strategy, since dividing both numbers by a common divisor again and again, as in simplifying-fractions, reaches the same fraction.
+    - A strategy, since dividing both numbers by a common divisor again and again, as in `simplifying-fractions`, reaches the same fraction.
     - The factors taken out multiply to the greatest common divisor of the two numbers, which is why one step is enough.
     - The two products are written on separate lines of text and not as one fraction, which would need parentheses or a long fraction bar.
   fr:
-    - C'est une stratégie, puisque diviser les deux nombres par un diviseur commun, encore et encore, comme dans simplifying-fractions, mène à la même fraction.
+    - C'est une stratégie, puisque diviser les deux nombres par un diviseur commun, encore et encore, comme dans `simplifying-fractions`, mène à la même fraction.
     - Le produit des facteurs retirés est le plus grand diviseur commun aux deux nombres, et c'est pourquoi une seule étape suffit.
     - Les deux produits sont écrits séparément dans le texte et non sous la forme d'une seule fraction, qui demanderait des parenthèses ou une longue barre de fraction.
 requires:

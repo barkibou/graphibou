@@ -34,10 +34,10 @@ examples:
 notes:
   en:
     - The 0 in the middle is the usual difficulty. Three hundred and five written as it is heard gives 3005 or 35.
-    - Not flagged as a leap. The position of a digit carrying value is the leap of two-digit-numbers, and this node extends it by one place.
+    - Not flagged as a leap. The position of a digit carrying value is the leap of `two-digit-numbers`, and this node extends it by one place.
   fr:
     - Le 0 du milieu est la difficulté habituelle. Trois cent cinq écrit comme on l'entend donne 3005 ou 35.
-    - Ce nœud n'est pas marqué comme saut conceptuel. La position d'un chiffre qui porte une valeur est le saut de two-digit-numbers, et ce nœud le prolonge d'un rang.
+    - Ce nœud n'est pas marqué comme saut conceptuel. La position d'un chiffre qui porte une valeur est le saut de `two-digit-numbers`, et ce nœud le prolonge d'un rang.
 requires:
   - two-digit-numbers
   - grouping-in-hundreds

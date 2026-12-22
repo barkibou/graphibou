@@ -34,11 +34,11 @@ examples:
 notes:
   en:
     - Until now dividing made smaller. Dividing by a number smaller than one gives more than the number one started from, because the question is how many small parts fit, not how much each person gets. A learner who keeps "dividing makes smaller" takes five divided by a half to be two and a half.
-    - Uses the grouping meaning of division, from making-equal-groups. Sharing among a quarter of a person means nothing.
+    - Uses the grouping meaning of division, from `making-equal-groups`. Sharing among a quarter of a person means nothing.
     - Kept free of written signs.
   fr:
     - Jusqu'ici diviser rendait plus petit. Diviser par un nombre plus petit que un donne plus que le nombre de départ, parce que la question est combien de petites parts tiennent dans le nombre, et non combien chacun reçoit. L'élève qui garde « diviser rend plus petit » croit que cinq divisé par un demi font deux et demi.
-    - S'appuie sur le sens de groupement de la division, celui de making-equal-groups. Partager entre un quart de personne ne veut rien dire.
+    - S'appuie sur le sens de groupement de la division, celui de `making-equal-groups`. Partager entre un quart de personne ne veut rien dire.
     - N'utilise aucun signe écrit.
 requires:
   - fractions-greater-than-1

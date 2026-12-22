@@ -36,9 +36,9 @@ examples:
     fr: Un cinquième s'écrit 1/5, et deux cinquièmes s'écrit 2/5.
 notes:
   en:
-    - Keeps to single digits so that this node does not require two-digit-numbers.
+    - Keeps to single digits so that this node does not require `two-digit-numbers`.
   fr:
-    - S'en tient aux nombres à un chiffre pour que ce nœud ne requière pas two-digit-numbers.
+    - S'en tient aux nombres à un chiffre pour que ce nœud ne requière pas `two-digit-numbers`.
 requires:
   - fractions
   - digits

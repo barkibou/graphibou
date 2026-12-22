@@ -38,9 +38,9 @@ examples:
     fr: Pour trouver 40 − 16, le 0 de 40 devient 10 et la dizaine de 16 devient 2 dizaines. Pour les unités, 10 − 6 = 4. Pour les dizaines, 4 − 2 = 2. Donc 40 − 16 = 24.
 notes:
   en:
-    - The method long taught in French schools. The other method is column-subtraction-by-trading. Both are written in both languages, since French schools now use either.
+    - The method long taught in French schools. The other method is `column-subtraction-by-trading`. Both are written in both languages, since French schools now use either.
   fr:
-    - La méthode longtemps enseignée dans les écoles françaises. L'autre méthode est column-subtraction-by-trading. Les deux sont écrites dans les deux langues, puisque les écoles françaises utilisent aujourd'hui l'une ou l'autre.
+    - La méthode longtemps enseignée dans les écoles françaises. L'autre méthode est `column-subtraction-by-trading`. Les deux sont écrites dans les deux langues, puisque les écoles françaises utilisent aujourd'hui l'une ou l'autre.
 requires:
   - column-subtraction
   - constant-difference

@@ -56,11 +56,11 @@ examples:
       - two-digit-numbers
 notes:
   en:
-    - A rule of writing, the same as the direction of reading. A line with only additions, or only multiplications, needs no rule, since any order gives the same number, as adding-several-numbers and multiplying-several-numbers say.
-    - One node for both pairs of operations, since the rule is the same. Lines that mix an addition with a multiplication are left to multiplication-before-addition.
+    - A rule of writing, the same as the direction of reading. A line with only additions, or only multiplications, needs no rule, since any order gives the same number, as `adding-several-numbers` and `multiplying-several-numbers` say.
+    - One node for both pairs of operations, since the rule is the same. Lines that mix an addition with a multiplication are left to `multiplication-before-addition`.
   fr:
-    - Une règle d'écriture, la même que le sens de la lecture. Une ligne qui n'a que des additions, ou que des multiplications, n'a pas besoin de règle, puisque tout ordre donne le même nombre, comme le disent adding-several-numbers et multiplying-several-numbers.
-    - Un seul nœud pour les deux paires d'opérations, puisque la règle est la même. Les lignes qui mêlent une addition et une multiplication sont laissées à multiplication-before-addition.
+    - Une règle d'écriture, la même que le sens de la lecture. Une ligne qui n'a que des additions, ou que des multiplications, n'a pas besoin de règle, puisque tout ordre donne le même nombre, comme le disent `adding-several-numbers` et `multiplying-several-numbers`.
+    - Un seul nœud pour les deux paires d'opérations, puisque la règle est la même. Les lignes qui mêlent une addition et une multiplication sont laissées à `multiplication-before-addition`.
 requires:
   - left-and-right
   - addition-notation

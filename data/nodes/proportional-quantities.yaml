@@ -41,11 +41,11 @@ examples:
 notes:
   en:
     - Until here two quantities were compared by their difference, so many more or so many fewer. Here they are tied by a multiplication, and what stays the same is neither quantity nor their difference but the link between them. A learner who has not made this change reasons by adding, and says that since six pancakes need two eggs, seven pancakes need three.
-    - Free of signs. The table that sets the pairs out is in proportionality-table, and the single number that links the two quantities is in constant-of-proportionality.
+    - Free of signs. The table that sets the pairs out is in `proportionality-table`, and the single number that links the two quantities is in `constant-of-proportionality`.
     - The last example adds two pairs. It follows from the definition, and it is often the quickest route.
   fr:
     - Jusqu'ici deux grandeurs se comparaient par leur différence, tant de plus ou tant de moins. Ici elles sont liées par une multiplication, et ce qui reste le même n'est ni l'une ni l'autre, ni leur différence, mais le lien entre elles. L'élève qui n'a pas fait ce changement raisonne en ajoutant, et dit que puisque six crêpes demandent deux œufs, sept crêpes en demandent trois.
-    - Sans signes. Le tableau qui présente les couples se trouve dans proportionality-table, et le nombre unique qui lie les deux grandeurs dans constant-of-proportionality.
+    - Sans signes. Le tableau qui présente les couples se trouve dans `proportionality-table`, et le nombre unique qui lie les deux grandeurs dans `constant-of-proportionality`.
     - Le dernier exemple additionne deux couples. Cela découle de la définition, et c'est souvent le chemin le plus rapide.
 requires:
   - halves

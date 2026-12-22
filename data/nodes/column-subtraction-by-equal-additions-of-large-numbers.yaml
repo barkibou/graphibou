@@ -31,10 +31,10 @@ examples:
 notes:
   en:
     - The last node for this method. The examples keep to four digits, but nothing changes with more.
-    - Zeros in the top number need no special step, unlike in column-subtraction-by-trading-of-large-numbers.
+    - Zeros in the top number need no special step, unlike in `column-subtraction-by-trading-of-large-numbers`.
   fr:
     - C'est le dernier nœud pour cette méthode. Les exemples s'en tiennent à quatre chiffres, mais rien ne change avec davantage.
-    - Les zéros du nombre du haut ne demandent aucune étape particulière, contrairement à column-subtraction-by-trading-of-large-numbers.
+    - Les zéros du nombre du haut ne demandent aucune étape particulière, contrairement à `column-subtraction-by-trading-of-large-numbers`.
 requires:
   - column-subtraction-by-equal-additions-with-hundreds
   - four-digit-numbers

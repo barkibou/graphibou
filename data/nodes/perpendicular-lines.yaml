@@ -41,13 +41,13 @@ examples:
     fr: Deux droites qui se croisent comme les traits de la lettre X, penchées sur la page, peuvent être perpendiculaires. C'est l'équerre qui décide.
 notes:
   en:
-    - right-angles is about one corner. Here the right angle becomes a relation between two lines, which holds wherever they are drawn and however the page is turned.
+    - "`right-angles` is about one corner. Here the right angle becomes a relation between two lines, which holds wherever they are drawn and however the page is turned."
     - Learners take perpendicular to mean one line level and the other upright. The last example is there for that.
-    - The height of a triangle, in height-of-a-triangle, is drawn in this way.
+    - The height of a triangle, in `height-of-a-triangle`, is drawn in this way.
   fr:
-    - right-angles porte sur un seul coin. Ici l'angle droit devient une relation entre deux droites, qui vaut où qu'elles soient tracées et quelle que soit la façon dont on tourne la page.
+    - "`right-angles` porte sur un seul coin. Ici l'angle droit devient une relation entre deux droites, qui vaut où qu'elles soient tracées et quelle que soit la façon dont on tourne la page."
     - Les élèves croient que perpendiculaire veut dire une droite horizontale et l'autre verticale. Le dernier exemple est là pour cela.
-    - La hauteur d'un triangle, dans height-of-a-triangle, se trace de cette façon.
+    - La hauteur d'un triangle, dans `height-of-a-triangle`, se trace de cette façon.
 requires:
   - lines
   - right-angles

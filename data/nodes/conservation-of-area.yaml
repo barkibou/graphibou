@@ -34,14 +34,14 @@ examples:
     fr: Deux figures qui ne se ressemblent pas peuvent avoir la même aire. Une feuille coupée en deux d'un coin au coin opposé donne deux morceaux, que l'on peut réunir d'une autre façon. La nouvelle figure ne ressemble pas à la feuille, et elle a la même aire.
 notes:
   en:
-    - What every calculation of the area of a shape that is not a rectangle relies on. The triangle, the parallelogram and the squares of pythagorean-theorem are all cut and moved to reach a shape whose area is known.
+    - What every calculation of the area of a shape that is not a rectangle relies on. The triangle, the parallelogram and the squares of `pythagorean-theorem` are all cut and moved to reach a shape whose area is known.
     - Stated as a fact about paper, and not proved. The pieces must not overlap and none may be lost.
     - A learner who judges area by the longest side says that the strip of the first example is larger than the sheet it was cut from.
-    - Kept free of numbers. With a unit, the same fact says that the area of the whole is the sum of the areas of the pieces, which area-of-a-rectangle-cut-in-two uses.
+    - Kept free of numbers. With a unit, the same fact says that the area of the whole is the sum of the areas of the pieces, which `area-of-a-rectangle-cut-in-two` uses.
   fr:
-    - Ce sur quoi repose tout calcul de l'aire d'une figure qui n'est pas un rectangle. Le triangle, le parallélogramme et les carrés de pythagorean-theorem sont tous découpés et déplacés pour arriver à une figure dont l'aire est connue.
+    - Ce sur quoi repose tout calcul de l'aire d'une figure qui n'est pas un rectangle. Le triangle, le parallélogramme et les carrés de `pythagorean-theorem` sont tous découpés et déplacés pour arriver à une figure dont l'aire est connue.
     - Énoncé comme un fait sur le papier, et non démontré. Les morceaux ne doivent pas se chevaucher et aucun ne doit être perdu.
     - Un élève qui juge l'aire d'après le plus long côté dit que la bande du premier exemple est plus grande que la feuille dans laquelle elle a été découpée.
-    - Ce nœud ne contient aucun nombre. Avec une unité, le même fait dit que l'aire du tout est la somme des aires des morceaux, ce qu'utilise area-of-a-rectangle-cut-in-two.
+    - Ce nœud ne contient aucun nombre. Avec une unité, le même fait dit que l'aire du tout est la somme des aires des morceaux, ce qu'utilise `area-of-a-rectangle-cut-in-two`.
 requires:
   - area

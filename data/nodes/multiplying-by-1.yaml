@@ -29,11 +29,11 @@ examples:
 notes:
   en:
     - Kept out of multiplication because a single group is hard to see as "several equal groups", so this case comes after the meaning is settled.
-    - Separate from multiplying-by-0, which needs zero. Nodes such as divisors and simple-fractions-as-decimals need products by one without needing zero.
+    - Separate from `multiplying-by-0`, which needs zero. Nodes such as divisors and `simple-fractions-as-decimals` need products by one without needing zero.
     - The common mistake is to confuse multiplying by one with adding one, and to answer six for five times one.
   fr:
     - Séparé de multiplication parce qu'un seul groupe se voit mal comme « plusieurs groupes égaux », ce cas vient donc une fois le sens installé.
-    - Séparé de multiplying-by-0, qui a besoin de zero. Des nœuds comme divisors et simple-fractions-as-decimals ont besoin des produits par un sans avoir besoin de zéro.
+    - Séparé de `multiplying-by-0`, qui a besoin de zero. Des nœuds comme divisors et `simple-fractions-as-decimals` ont besoin des produits par un sans avoir besoin de zéro.
     - L'erreur courante est de confondre multiplier par un avec ajouter un, et de répondre six pour cinq fois un.
 requires:
   - multiplication

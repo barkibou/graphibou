@@ -34,9 +34,9 @@ examples:
 notes:
   en:
     - Nothing changes here in what a multiplication is. The first number still counts how many times the second is taken, as in every written product of the graph, and only the second is negative.
-    - A negative number in the first place cannot be read that way. That case is in multiplying-by-a-negative-number.
+    - A negative number in the first place cannot be read that way. That case is in `multiplying-by-a-negative-number`.
   fr:
     - Rien ne change ici dans ce qu'est une multiplication. Le premier nombre compte toujours combien de fois le second est pris, comme dans tous les produits écrits du graphe, et seul le second est négatif.
-    - Un nombre négatif à la première place ne peut pas se lire ainsi. Ce cas se trouve dans multiplying-by-a-negative-number.
+    - Un nombre négatif à la première place ne peut pas se lire ainsi. Ce cas se trouve dans `multiplying-by-a-negative-number`.
 requires:
   - adding-a-negative-number

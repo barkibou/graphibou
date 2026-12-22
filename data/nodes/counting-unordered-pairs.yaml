@@ -35,15 +35,15 @@ notes:
   en:
     - The new step is to overcount on purpose and then to correct for it. Each pair was counted the same number of times, which is what makes the halving sound.
     - The handshakes can also be counted as three for Ana, two more for Ben and one more for Cléo, which is six as well. That way gives no rule for larger numbers without adding a long list.
-    - Choosing three or more things without order is not covered. Each group is then counted as many times as it has orders, six times for three things, as counting-ordered-choices finds.
+    - Choosing three or more things without order is not covered. Each group is then counted as many times as it has orders, six times for three things, as `counting-ordered-choices` finds.
     - The common mistake is to stop at twelve, or to answer four times four.
-    - These pairs are what is called combinations. The node counting-combinations uses that word in its everyday sense, for one thing from each of two sets.
+    - These pairs are what is called combinations. The node `counting-combinations` uses that word in its everyday sense, for one thing from each of two sets.
   fr:
     - L'idée nouvelle est de compter en trop, exprès, puis de corriger. Chaque paire a été comptée le même nombre de fois, et c'est ce qui justifie de prendre la moitié.
     - On peut aussi compter les poignées de main en en comptant trois pour Ana, deux de plus pour Ben et une de plus pour Cléo, ce qui fait six également. Cette méthode ne donne pas de règle pour les grands nombres sans additionner une longue liste.
-    - Choisir trois choses ou plus sans ordre n'est pas traité. Chaque groupe est alors compté autant de fois qu'il a d'ordres, six fois pour trois choses, comme le trouve counting-ordered-choices.
+    - Choisir trois choses ou plus sans ordre n'est pas traité. Chaque groupe est alors compté autant de fois qu'il a d'ordres, six fois pour trois choses, comme le trouve `counting-ordered-choices`.
     - L'erreur courante est de s'arrêter à douze, ou de répondre quatre fois quatre.
-    - Ces paires sont ce qu'on appelle des combinaisons. Le nœud counting-combinations emploie ce mot dans son sens courant, pour une chose de chacun de deux ensembles.
+    - Ces paires sont ce qu'on appelle des combinaisons. Le nœud `counting-combinations` emploie ce mot dans son sens courant, pour une chose de chacun de deux ensembles.
 requires:
   - counting-ordered-choices
   - halves

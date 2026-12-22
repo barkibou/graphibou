@@ -35,11 +35,11 @@ examples:
     fr: Pour p = 12 la nouvelle formule donne t = 10 ÷ 2 = 5, et pour t = 5 l'ancienne donne p = 12.
 notes:
   en:
-    - The steps are those of finding-a-quantity-from-a-formula, done once for all values and not once for each. What is harder is that nothing can be worked out on the way, so p − 2 stays as it is and needs its parentheses.
+    - The steps are those of `finding-a-quantity-from-a-formula`, done once for all values and not once for each. What is harder is that nothing can be worked out on the way, so p − 2 stays as it is and needs its parentheses.
     - The common mistake in the third example is to write t = p − 2 ÷ 2, where only the 2 is divided.
     - The examples use no geometry. For a rectangle the same step turns A = l × w into w = A ÷ l.
   fr:
-    - Les étapes sont celles de finding-a-quantity-from-a-formula, faites une fois pour toutes les valeurs et non une fois pour chacune. Ce qui est plus difficile est que rien ne se calcule en chemin, de sorte que p − 2 reste tel quel et a besoin de ses parenthèses.
+    - Les étapes sont celles de `finding-a-quantity-from-a-formula`, faites une fois pour toutes les valeurs et non une fois pour chacune. Ce qui est plus difficile est que rien ne se calcule en chemin, de sorte que p − 2 reste tel quel et a besoin de ses parenthèses.
     - L'erreur courante dans le troisième exemple est d'écrire t = p − 2 ÷ 2, où seul le 2 est divisé.
     - Les exemples n'emploient pas de géométrie. Pour un rectangle, la même étape transforme A = L × l en l = A ÷ L.
 requires:

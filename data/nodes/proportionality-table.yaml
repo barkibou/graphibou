@@ -41,10 +41,10 @@ examples:
 notes:
   en:
     - A way of setting out, hence a notation. It is central in French schools, where most problems of proportionality are solved in such a table. English-speaking schools use it less and call it a ratio table.
-    - Going from one row to the other with a single multiplication is in constant-of-proportionality.
+    - Going from one row to the other with a single multiplication is in `constant-of-proportionality`.
   fr:
     - Une façon de présenter, donc une notation. Elle est centrale à l'école en France, où la plupart des problèmes de proportionnalité se résolvent dans un tel tableau. Les écoles anglophones s'en servent moins et l'appellent ratio table.
-    - Passer d'une ligne à l'autre par une seule multiplication se trouve dans constant-of-proportionality.
+    - Passer d'une ligne à l'autre par une seule multiplication se trouve dans `constant-of-proportionality`.
 requires:
   - proportional-quantities
   - division

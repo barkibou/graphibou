@@ -35,13 +35,13 @@ examples:
     fr: On tourne l'une des deux feuilles pour la mettre en travers de l'autre, et chacune dépasse maintenant. On ne lui a rien ajouté ni rien enlevé, et elles ont toujours la même aire.
 notes:
   en:
-    - Where area is first met. It is kept free of numbers, as the node length is for length. The quantity comes before its measure.
+    - Where area is first met. It is kept free of numbers, as `length` is for length. The quantity comes before its measure.
     - Not flagged as a leap, by the same choice as for length. Area is a new quantity, and learners do judge it by the longest side, so that a long strip looks larger than a sheet. But nothing known before changes its meaning here.
-    - Laying one shape on the other does not always decide, as in the third example, or with a long strip and a sheet. Cutting one of them does, and that is in conservation-of-area.
+    - Laying one shape on the other does not always decide, as in the third example, or with a long strip and a sheet. Cutting one of them does, and that is in `conservation-of-area`.
     - The word surface names the shape itself, and area names its size. Both languages mix them in everyday use.
   fr:
-    - L'endroit où l'on rencontre l'aire pour la première fois. Ce nœud ne contient aucun nombre, comme le nœud length pour la longueur. La grandeur vient avant sa mesure.
+    - L'endroit où l'on rencontre l'aire pour la première fois. Ce nœud ne contient aucun nombre, comme `length` pour la longueur. La grandeur vient avant sa mesure.
     - Non marqué comme saut conceptuel, par le même choix que pour la longueur. L'aire est une grandeur nouvelle, et les élèves la jugent bien d'après le plus long côté, si bien qu'une longue bande paraît plus grande qu'une feuille. Mais rien de ce qui était connu ne change de sens ici.
-    - Poser une figure sur l'autre ne permet pas toujours de trancher, comme dans le troisième exemple, ou avec une longue bande et une feuille. Découper l'une d'elles le permet, et cela se trouve dans conservation-of-area.
+    - Poser une figure sur l'autre ne permet pas toujours de trancher, comme dans le troisième exemple, ou avec une longue bande et une feuille. Découper l'une d'elles le permet, et cela se trouve dans `conservation-of-area`.
     - Le mot surface désigne la figure elle-même, et le mot aire sa grandeur. Les deux langues les mélangent dans l'usage courant.
 requires: []

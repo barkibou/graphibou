@@ -22,8 +22,8 @@ examples:
     fr: Dans une rangée de trois cubes, le cube rouge est à gauche du cube bleu et le cube vert est à sa droite.
 notes:
   en:
-    - Separate from position-words because it is acquired much later. In front of and behind are settled years before left and right.
+    - Separate from `position-words` because it is acquired much later. In front of and behind are settled years before left and right.
   fr:
-    - Séparé de position-words parce qu'il s'acquiert bien plus tard. Devant et derrière sont maîtrisés des années avant la gauche et la droite.
+    - Séparé de `position-words` parce qu'il s'acquiert bien plus tard. Devant et derrière sont maîtrisés des années avant la gauche et la droite.
 requires:
   - position-words

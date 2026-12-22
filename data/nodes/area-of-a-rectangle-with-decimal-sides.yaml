@@ -41,14 +41,14 @@ examples:
     fr: Le rectangle du deuxième exemple est à l'intérieur d'un centimètre carré. Son aire est plus petite que 1 cm², bien que ses deux côtés aient été multipliés.
 notes:
   en:
-    - The picture shows why tenths multiplied by tenths give hundredths. Each side is cut in ten, so the square is cut in a hundred. This is the reason behind the counting of decimal places in column-multiplication-of-two-decimals.
-    - It is the same drawing as in area-of-a-rectangle-with-fractional-sides, with both cuts made in ten. Neither node requires the other, as the fraction and decimal paths are kept parallel elsewhere in the graph.
-    - The node sits after multiplying-by-a-decimal, so that the number strand does not depend on geometry.
+    - The picture shows why tenths multiplied by tenths give hundredths. Each side is cut in ten, so the square is cut in a hundred. This is the reason behind the counting of decimal places in `column-multiplication-of-two-decimals`.
+    - It is the same drawing as in `area-of-a-rectangle-with-fractional-sides`, with both cuts made in ten. Neither node requires the other, as the fraction and decimal paths are kept parallel elsewhere in the graph.
+    - The node sits after `multiplying-by-a-decimal`, so that the number strand does not depend on geometry.
     - Sides with hundredths are not covered.
   fr:
-    - L'image montre pourquoi des dixièmes multipliés par des dixièmes donnent des centièmes. Chaque côté est coupé en dix, donc le carré est coupé en cent. C'est la raison du décompte des décimales dans column-multiplication-of-two-decimals.
-    - C'est le même dessin que dans area-of-a-rectangle-with-fractional-sides, avec les deux découpages faits en dix. Aucun des deux nœuds ne requiert l'autre, les chemins des fractions et des décimaux étant gardés parallèles ailleurs dans le graphe.
-    - Ce nœud vient après multiplying-by-a-decimal, afin que le fil des nombres ne dépende pas de la géométrie.
+    - L'image montre pourquoi des dixièmes multipliés par des dixièmes donnent des centièmes. Chaque côté est coupé en dix, donc le carré est coupé en cent. C'est la raison du décompte des décimales dans `column-multiplication-of-two-decimals`.
+    - C'est le même dessin que dans `area-of-a-rectangle-with-fractional-sides`, avec les deux découpages faits en dix. Aucun des deux nœuds ne requiert l'autre, les chemins des fractions et des décimaux étant gardés parallèles ailleurs dans le graphe.
+    - Ce nœud vient après `multiplying-by-a-decimal`, afin que le fil des nombres ne dépende pas de la géométrie.
     - Les côtés avec des centièmes ne sont pas traités.
 requires:
   - area-of-a-rectangle

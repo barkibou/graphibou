@@ -37,11 +37,11 @@ examples:
     fr: Un pas d'enfant est deux fois moins long qu'un pas de géant. Le coefficient qui fait passer des pas de l'enfant à ceux du géant est 0,5, donc 10 pas de l'enfant sont aussi longs que 0,5 × 10 = 5 pas du géant.
 notes:
   en:
-    - The constant is written first here, as the number of times, following the order of the graph and of multiplying-by-a-decimal.
+    - The constant is written first here, as the number of times, following the order of the graph and of `multiplying-by-a-decimal`.
     - The constant 2/3 has no exact decimal writing, which is why fractions are needed and decimals are not enough.
     - The two constants of a situation, one for each direction, are reciprocals of one another.
   fr:
-    - Le coefficient est ici écrit en premier, comme le nombre de fois, selon l'ordre du graphe et de multiplying-by-a-decimal.
+    - Le coefficient est ici écrit en premier, comme le nombre de fois, selon l'ordre du graphe et de `multiplying-by-a-decimal`.
     - Le coefficient 2/3 n'a pas d'écriture décimale exacte, et c'est pourquoi les fractions sont nécessaires et les décimaux ne suffisent pas.
     - Les deux coefficients d'une situation, un pour chaque sens, sont inverses l'un de l'autre.
 requires:

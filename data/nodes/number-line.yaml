@@ -37,12 +37,12 @@ notes:
   en:
     - On the strip a number is a box, and on the line it is a point at a distance from 0. This is what later leaves room for numbers between two whole numbers.
     - Starting at 1, or counting the marks when the units should be counted, is the usual mistake. It is why rulers are so often read one unit off.
-    - The strip starts at 1 and the line starts at 0, the place of zero before one that zero-in-counting-sequence gives.
+    - The strip starts at 1 and the line starts at 0, the place of zero before one that `zero-in-counting-sequence` gives.
     - The examples keep to one-digit numbers.
   fr:
     - Sur la bande un nombre est une case, et sur la droite c'est un point à une certaine distance de 0. C'est ce qui laisse plus tard de la place pour des nombres entre deux nombres entiers.
     - Partir de 1, ou compter les repères là où il faut compter les unités, est l'erreur habituelle. C'est pourquoi les règles sont si souvent lues avec une unité d'écart.
-    - La bande commence à 1 et la droite commence à 0, la place de zéro avant un que donne zero-in-counting-sequence.
+    - La bande commence à 1 et la droite commence à 0, la place de zéro avant un que donne `zero-in-counting-sequence`.
     - Les exemples s'en tiennent aux nombres à un chiffre.
 requires:
   - number-strip

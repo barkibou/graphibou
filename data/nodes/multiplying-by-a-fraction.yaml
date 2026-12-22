@@ -41,15 +41,15 @@ examples:
 notes:
   en:
     - What changes is what multiplying means. Until here it was taking a number several whole times, and the product was never smaller than the number. Here the number of times stops being a count, and the product can be smaller. A learner who keeps "multiplying makes bigger" rejects two thirds times twelve being eight.
-    - The change is made once here, whatever the writing. multiplying-fractions and multiplying-by-a-decimal both rest on it and are not flagged again.
-    - Nothing new is calculated. The numbers are those of fraction-of-a-quantity, and only the word changes, from "of" to "times". That word is the whole step.
-    - multiplying-a-fraction-by-a-whole-number is the other order, a whole number of times a fraction, which is a repeated addition and asks for no change.
+    - The change is made once here, whatever the writing. `multiplying-fractions` and `multiplying-by-a-decimal` both rest on it and are not flagged again.
+    - Nothing new is calculated. The numbers are those of `fraction-of-a-quantity`, and only the word changes, from "of" to "times". That word is the whole step.
+    - "`multiplying-a-fraction-by-a-whole-number` is the other order, a whole number of times a fraction, which is a repeated addition and asks for no change."
     - Kept free of written signs. In writing it is 2/3 × 12 = 8.
   fr:
     - Ce qui change est ce que veut dire multiplier. Jusqu'ici c'était prendre un nombre plusieurs fois entières, et le produit n'était jamais plus petit que ce nombre. Ici le nombre de fois cesse d'être un dénombrement, et le produit peut être plus petit. L'élève qui garde « multiplier agrandit » refuse que deux tiers fois douze fassent huit.
-    - Le changement est fait une seule fois ici, quelle que soit l'écriture. multiplying-fractions et multiplying-by-a-decimal reposent tous deux dessus et ne sont pas marqués de nouveau.
-    - Rien de nouveau n'est calculé. Les nombres sont ceux de fraction-of-a-quantity, et seul le mot change, de « de » à « fois ». Ce mot est tout le pas à franchir.
-    - multiplying-a-fraction-by-a-whole-number est l'autre ordre, un nombre entier de fois une fraction, ce qui est une addition répétée et ne demande aucun changement.
+    - Le changement est fait une seule fois ici, quelle que soit l'écriture. `multiplying-fractions` et `multiplying-by-a-decimal` reposent tous deux dessus et ne sont pas marqués de nouveau.
+    - Rien de nouveau n'est calculé. Les nombres sont ceux de `fraction-of-a-quantity`, et seul le mot change, de « de » à « fois ». Ce mot est tout le pas à franchir.
+    - "`multiplying-a-fraction-by-a-whole-number` est l'autre ordre, un nombre entier de fois une fraction, ce qui est une addition répétée et ne demande aucun changement."
     - N'utilise aucun signe écrit. En écriture, c'est 2/3 × 12 = 8.
 requires:
   - fraction-of-a-quantity

@@ -26,9 +26,9 @@ examples:
     fr: Six moins un font cinq. En ajoutant trois aux deux nombres on obtient neuf moins quatre, qui font cinq aussi.
 notes:
   en:
-    - This is the idea behind column-subtraction-by-equal-additions, the method long taught in French schools.
+    - This is the idea behind `column-subtraction-by-equal-additions`, the method long taught in French schools.
   fr:
-    - C'est l'idée sur laquelle repose column-subtraction-by-equal-additions, la méthode longtemps enseignée dans les écoles françaises.
+    - C'est l'idée sur laquelle repose `column-subtraction-by-equal-additions`, la méthode longtemps enseignée dans les écoles françaises.
 requires:
   - addition
   - subtraction

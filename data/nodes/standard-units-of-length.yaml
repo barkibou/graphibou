@@ -34,10 +34,10 @@ examples:
     fr: Un crayon de couleur de neuf centimètres est plus long qu'un autre de sept centimètres.
 notes:
   en:
-    - The ruler is left to measuring-with-a-ruler. Here the centimeter is still an object laid end to end, like any other unit.
+    - The ruler is left to `measuring-with-a-ruler`. Here the centimeter is still an object laid end to end, like any other unit.
     - Only metric units are used in the graph. Inches and feet are left out.
   fr:
-    - La règle est laissée à measuring-with-a-ruler. Ici le centimètre est encore un objet que l'on reporte bout à bout, comme toute autre unité.
+    - La règle est laissée à `measuring-with-a-ruler`. Ici le centimètre est encore un objet que l'on reporte bout à bout, comme toute autre unité.
     - Le graphe n'utilise que les unités métriques. Les pouces et les pieds sont laissés de côté.
 requires:
   - measuring-length-with-a-unit

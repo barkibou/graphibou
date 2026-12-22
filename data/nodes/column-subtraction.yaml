@@ -36,9 +36,9 @@ examples:
     fr: Pour trouver 76 − 46, écrire 46 sous 76. Pour les unités, 6 − 6 = 0, donc on écrit 0 sous le trait. Pour les dizaines, 7 − 4 = 3. Donc 76 − 46 = 30.
 notes:
   en:
-    - Only covers subtractions where the top number has enough ones. For the other case there are two methods, column-subtraction-by-trading and column-subtraction-by-equal-additions.
+    - Only covers subtractions where the top number has enough ones. For the other case there are two methods, `column-subtraction-by-trading` and `column-subtraction-by-equal-additions`.
   fr:
-    - Ne couvre que les soustractions où le nombre du haut a assez d'unités. Pour l'autre cas il existe deux méthodes, column-subtraction-by-trading et column-subtraction-by-equal-additions.
+    - Ne couvre que les soustractions où le nombre du haut a assez d'unités. Pour l'autre cas il existe deux méthodes, `column-subtraction-by-trading` et `column-subtraction-by-equal-additions`.
 requires:
   - two-digit-numbers
   - subtraction-notation

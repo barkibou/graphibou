@@ -43,18 +43,18 @@ examples:
     fr: Un questionnaire a trois questions, auxquelles on répond par oui ou par non. Deux fois deux font quatre façons de répondre aux deux premières questions, et quatre fois deux font huit façons de répondre aux trois.
 notes:
   en:
-    - The step is to take a pair already chosen as one thing, and to apply counting-combinations again. The count is done two numbers at a time and in words, so the node does not require multiplying-several-numbers, where such a product is written on one line.
-    - The milestone is here and not on counting-combinations, since the rule is complete once it holds for any number of choices.
+    - The step is to take a pair already chosen as one thing, and to apply `counting-combinations` again. The count is done two numbers at a time and in words, so the node does not require `multiplying-several-numbers`, where such a product is written on one line.
+    - The milestone is here and not on `counting-combinations`, since the rule is complete once it holds for any number of choices.
     - A table has room for two choices only, which is why the tree comes in here.
-    - The third example chooses three times from the same two answers. Order matters there, and an answer can be chosen again. Choices from one set where nothing can be chosen twice are in counting-ordered-choices.
+    - The third example chooses three times from the same two answers. Order matters there, and an answer can be chosen again. Choices from one set where nothing can be chosen twice are in `counting-ordered-choices`.
     - The common mistake is to count the things and not the paths, and to answer seven for the meals.
-    - Not flagged as a leap. The product already counts pairs and not things in counting-combinations, where the change is made.
+    - Not flagged as a leap. The product already counts pairs and not things in `counting-combinations`, where the change is made.
   fr:
-    - L'idée consiste à prendre un couple déjà choisi comme une seule chose, et à appliquer de nouveau counting-combinations. Le calcul se fait deux nombres à la fois et en mots, donc le nœud ne requiert pas multiplying-several-numbers, où un tel produit s'écrit sur une ligne.
-    - L'étape clé est ici et non sur counting-combinations, puisque la règle est complète une fois qu'elle vaut pour un nombre quelconque de choix.
+    - L'idée consiste à prendre un couple déjà choisi comme une seule chose, et à appliquer de nouveau `counting-combinations`. Le calcul se fait deux nombres à la fois et en mots, donc le nœud ne requiert pas `multiplying-several-numbers`, où un tel produit s'écrit sur une ligne.
+    - L'étape clé est ici et non sur `counting-combinations`, puisque la règle est complète une fois qu'elle vaut pour un nombre quelconque de choix.
     - Un tableau n'a de place que pour deux choix, c'est pourquoi l'arbre apparaît ici.
-    - Le troisième exemple choisit trois fois parmi les deux mêmes réponses. L'ordre y compte, et une réponse peut être choisie plusieurs fois. Les choix dans un même ensemble où rien ne peut être choisi deux fois sont dans counting-ordered-choices.
+    - Le troisième exemple choisit trois fois parmi les deux mêmes réponses. L'ordre y compte, et une réponse peut être choisie plusieurs fois. Les choix dans un même ensemble où rien ne peut être choisi deux fois sont dans `counting-ordered-choices`.
     - L'erreur courante est de compter les choses et non les chemins, et de répondre sept pour les repas.
-    - Non marqué comme un saut. Le produit compte déjà des couples et non des choses dans counting-combinations, où le changement se fait.
+    - Non marqué comme un saut. Le produit compte déjà des couples et non des choses dans `counting-combinations`, où le changement se fait.
 requires:
   - counting-combinations

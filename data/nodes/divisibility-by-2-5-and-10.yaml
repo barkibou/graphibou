@@ -38,10 +38,10 @@ examples:
     fr: 73 se termine par 3, donc il est impair et ce n'est pas un multiple de 5.
 notes:
   en:
-    - The rule holds for numbers of any length. The examples keep to two digits so that this node requires two-digit-numbers only.
+    - The rule holds for numbers of any length. The examples keep to two digits so that this node requires `two-digit-numbers` only.
     - This is where even numbers and multiples of two become the same thing.
   fr:
-    - La règle vaut pour des nombres de n'importe quelle longueur. Les exemples s'en tiennent à deux chiffres pour que ce nœud ne requière que two-digit-numbers.
+    - La règle vaut pour des nombres de n'importe quelle longueur. Les exemples s'en tiennent à deux chiffres pour que ce nœud ne requière que `two-digit-numbers`.
     - C'est ici que les nombres pairs et les multiples de deux deviennent la même chose.
 requires:
   - multiples

@@ -36,12 +36,12 @@ examples:
     fr: Lire 2 < 7 à voix haute en disant « deux est plus petit que sept ».
 notes:
   en:
-    - The examples keep to single digits, so that this node does not require two-digit-numbers.
+    - The examples keep to single digits, so that this node does not require `two-digit-numbers`.
     - French schools also read these signs "inférieur à" and "supérieur à".
     - The nodes that compare numbers are written in words and do not require this one.
     - Introduced without the sign =. The three signs are often taught side by side, but writing that one number is less than another needs only the digits and the comparison.
   fr:
-    - Les exemples s'en tiennent aux nombres à un chiffre, pour que ce nœud ne requière pas two-digit-numbers.
+    - Les exemples s'en tiennent aux nombres à un chiffre, pour que ce nœud ne requière pas `two-digit-numbers`.
     - À l'école en France, ces signes se lisent aussi « inférieur à » et « supérieur à ».
     - Les nœuds qui comparent des nombres sont écrits en mots et ne requièrent pas celui-ci.
     - Introduit sans le signe =. Les trois signes sont souvent enseignés côte à côte, mais écrire qu'un nombre est plus petit qu'un autre ne demande que les chiffres et la comparaison.

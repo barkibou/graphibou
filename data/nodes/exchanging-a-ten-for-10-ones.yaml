@@ -26,8 +26,8 @@ examples:
     fr: Trois dizaines sans unité sont le même nombre que deux dizaines et dix unités.
 notes:
   en:
-    - Requires exchanging-10-ones-for-a-ten because it is the same idea read backwards, and that node is where a number first takes several forms in tens and ones.
+    - Requires `exchanging-10-ones-for-a-ten` because it is the same idea read backwards, and that node is where a number first takes several forms in tens and ones.
   fr:
-    - Requiert exchanging-10-ones-for-a-ten parce que c'est la même idée lue à l'envers, et que c'est dans ce nœud qu'un nombre prend pour la première fois plusieurs formes en dizaines et unités.
+    - Requiert `exchanging-10-ones-for-a-ten` parce que c'est la même idée lue à l'envers, et que c'est dans ce nœud qu'un nombre prend pour la première fois plusieurs formes en dizaines et unités.
 requires:
   - exchanging-10-ones-for-a-ten
