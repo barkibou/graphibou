@@ -47,3 +47,5 @@ notes:
     - La balance est employée comme un objet de tous les jours. La pesée n'a pas de nœud dans ce graphe.
 requires:
   - equations
+  - subtraction-as-missing-addend
+  - division-as-missing-factor
