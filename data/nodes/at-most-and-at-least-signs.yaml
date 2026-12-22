@@ -42,12 +42,12 @@ notes:
   en:
     - Between two given numbers these signs say less than < or > would, which is why they come with the letter. 5 ≤ 5 looks odd to learners, who read it as claiming that 5 is less than 5.
     - Everyday words hide the boundary. Whether "up to 8", "more than 6" or "under 12" include the number named has to be settled before the sign is chosen.
-    - An inequality with ≤ or ≥ is solved by the same steps as in solving-inequalities, and the sign is turned round in the same case.
+    - An inequality with ≤ or ≥ is solved by the same steps as in `solving-inequalities`, and the sign is turned round in the same case.
     - French schools also read these signs "plus petit ou égal" and "plus grand ou égal".
   fr:
     - Entre deux nombres donnés, ces signes disent moins que < ou >, c'est pourquoi ils viennent avec la lettre. 5 ≤ 5 paraît étrange aux élèves, qui y lisent que 5 serait plus petit que 5.
     - Les mots de tous les jours cachent la frontière. Il faut décider si « jusqu'à 8 », « plus de 6 » ou « moins de 12 » comprennent le nombre cité avant de choisir le signe.
-    - Une inéquation avec ≤ ou ≥ se résout par les mêmes étapes que dans solving-inequalities, et le signe se retourne dans le même cas.
+    - Une inéquation avec ≤ ou ≥ se résout par les mêmes étapes que dans `solving-inequalities`, et le signe se retourne dans le même cas.
     - On lit aussi ces signes « plus petit ou égal » et « plus grand ou égal ».
 requires:
   - inequalities-with-a-letter

@@ -36,12 +36,12 @@ examples:
 notes:
   en:
     - The last node for written addition. The method has no limit on the number of columns, so there is no further node for ten thousands or millions. The examples keep to four digits because that is as far as the graph writes numbers for now.
-    - Has no node in words behind it, and no node for trading hundreds and thousands. Both would repeat adding-hundreds-tens-and-ones-separately and exchanging-tens-and-hundreds one rank up without anything new, and that ten hundreds make a thousand comes from grouping-in-thousands.
-    - The third example is the case left out of column-addition-with-hundreds, three-digit numbers whose sum passes one thousand.
+    - Has no node in words behind it, and no node for trading hundreds and thousands. Both would repeat `adding-hundreds-tens-and-ones-separately` and `exchanging-tens-and-hundreds` one rank up without anything new, and that ten hundreds make a thousand comes from `grouping-in-thousands`.
+    - The third example is the case left out of `column-addition-with-hundreds`, three-digit numbers whose sum passes one thousand.
   fr:
     - C'est le dernier nœud pour l'addition posée. La méthode ne limite pas le nombre de colonnes, et il n'y a donc pas d'autre nœud pour les dizaines de mille ou les millions. Les exemples s'en tiennent à quatre chiffres parce que le graphe n'écrit pas de nombres plus grands pour l'instant.
-    - Ce nœud n'a pas de nœud en mots derrière lui, ni de nœud pour l'échange entre centaines et milliers. Les deux répéteraient adding-hundreds-tens-and-ones-separately et exchanging-tens-and-hundreds un rang plus haut sans rien de nouveau, et le fait que dix centaines font un millier vient de grouping-in-thousands.
-    - Le troisième exemple est le cas laissé de côté par column-addition-with-hundreds, celui de nombres à trois chiffres dont la somme dépasse mille.
+    - Ce nœud n'a pas de nœud en mots derrière lui, ni de nœud pour l'échange entre centaines et milliers. Les deux répéteraient `adding-hundreds-tens-and-ones-separately` et `exchanging-tens-and-hundreds` un rang plus haut sans rien de nouveau, et le fait que dix centaines font un millier vient de `grouping-in-thousands`.
+    - Le troisième exemple est le cas laissé de côté par `column-addition-with-hundreds`, celui de nombres à trois chiffres dont la somme dépasse mille.
 requires:
   - column-addition-with-hundreds
   - four-digit-numbers

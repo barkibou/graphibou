@@ -32,11 +32,8 @@ ASCII_MINUS = re.compile(r"\d\s-\s\d")
 ASCII_TIMES = re.compile(r"\d\s[xX]\s\d")
 # A word written like a node id: lowercase words joined by hyphens.
 ID_LIKE = re.compile(r"(?<![\w-])[a-z0-9]+(?:-[a-z0-9]+)+(?![\w-])")
-# French number words quoted in English notes. They are written like node ids
-# and stand in the notes of both languages, as a reference to a node does.
-QUOTED_WORDS = frozenset({
-    "dix-sept", "dix-huit", "dix-neuf", "trente-cinq", "soixante-quatorze", "quatre-vingts",
-})
+# A reference to a node in a note: its id between backticks.
+NOTE_REFERENCE = re.compile(r"`([^`]*)`")
 
 # Written signs in `description` or `examples`, each with the node of its notation.
 # A sign in the text does not create an edge, since the text is written for a
@@ -473,26 +470,38 @@ def check_labels(nodes: Nodes) -> list[str]:
     return errors
 
 
-def check_note_references(nodes: Nodes) -> list[str]:
-    """Return the notes that name a node which does not exist.
+def check_note(note: str, ids: set[str]) -> list[str]:
+    """Return what is wrong with the references of one note.
 
-    A note refers to a node by its id, in every language alike. So a word
-    written like an id that stands in the notes of all the languages of a
-    node, and is not a node, is taken to be a reference that is out of date.
-    A reference misspelled in one language only is not found.
+    A note names another node by its id between backticks. So what stands
+    between backticks is a node, and the id of a node does not stand
+    without them. An id of one word cannot be told from the word, and is
+    not looked for outside backticks.
     """
+    if note.count("`") % 2:
+        return ["has a backtick that is not closed"]
+    named = NOTE_REFERENCE.findall(note)
+    bare = ID_LIKE.findall(NOTE_REFERENCE.sub(" ", note))
+    return (
+        [f"names `{word}`, which is not a node" for word in named if word not in ids]
+        + [f"names '{word}' without backticks" for word in bare if word in ids]
+    )
+
+
+def check_note_references(nodes: Nodes) -> list[str]:
+    """Return the notes whose references to other nodes are not well written."""
+    ids = set(nodes)
     errors: list[str] = []
     for node_id, data in nodes.items():
         notes = data.get("notes")
-        if not isinstance(notes, dict) or set(notes) != set(LANGUAGES):
+        if not isinstance(notes, dict):
             continue
-        words = [
-            set(ID_LIKE.findall(" ".join(t for t in notes[lang] if is_text(t))))
-            if isinstance(notes[lang], list) else set()
-            for lang in LANGUAGES
-        ]
-        for word in sorted(set.intersection(*words) - set(nodes) - QUOTED_WORDS):
-            errors.append(f"{node_id}: a note names '{word}', which is not a node")
+        for lang, texts in notes.items():
+            if not isinstance(texts, list):
+                continue
+            for text in texts:
+                if is_text(text):
+                    errors.extend(f"{node_id}: a note ({lang}) {problem}" for problem in check_note(text, ids))
     return errors
 
 

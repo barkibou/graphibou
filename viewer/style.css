@@ -130,6 +130,9 @@ aside ul { margin: 0; padding-left: 18px; }
 aside li { margin-bottom: 6px; }
 .id, .aliases, .empty, .notes { color: var(--muted); font-size: 13px; }
 .notes a { color: inherit; }
+.notes .ref, .notes code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+.notes .ref { text-decoration: underline dotted; text-underline-offset: 2px; cursor: pointer; }
+.notes .ref:hover { text-decoration: underline; }
 .id { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
 .links { display: flex; flex-wrap: wrap; gap: 6px; }
 .needs { margin-top: 4px; color: var(--muted); font-size: 13px; }

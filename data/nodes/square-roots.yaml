@@ -34,16 +34,16 @@ examples:
     fr: Aucun nombre entier n'a vingt pour carré, puisque quatre fois quatre font seize et que cinq fois cinq font vingt-cinq. Donc vingt n'a pas de nombre entier pour racine carrée.
 notes:
   en:
-    - Free of signs and of written digits, like square-numbers. The sign √ is in square-root-sign.
-    - A question asked backwards, like subtraction-as-missing-addend and division-as-missing-factor. It is answered from the squares already known.
+    - Free of signs and of written digits, like `square-numbers`. The sign √ is in `square-root-sign`.
+    - A question asked backwards, like `subtraction-as-missing-addend` and `division-as-missing-factor`. It is answered from the squares already known.
     - The common mistake is to halve the number, by confusing the square with the double.
     - With lengths, the square root of an area is the side of the square that has that area.
-    - Numbers that are not squares, such as 20, are in square-roots-of-non-squares. That the square of −7 is also 49 is not covered.
+    - Numbers that are not squares, such as 20, are in `square-roots-of-non-squares`. That the square of −7 is also 49 is not covered.
   fr:
-    - Sans aucun signe ni chiffre écrit, comme square-numbers. Le signe √ se trouve dans square-root-sign.
-    - Une question posée à l'envers, comme subtraction-as-missing-addend et division-as-missing-factor. On y répond à partir des carrés déjà connus.
+    - Sans aucun signe ni chiffre écrit, comme `square-numbers`. Le signe √ se trouve dans `square-root-sign`.
+    - Une question posée à l'envers, comme `subtraction-as-missing-addend` et `division-as-missing-factor`. On y répond à partir des carrés déjà connus.
     - L'erreur courante est de prendre la moitié du nombre, en confondant le carré et le double.
     - Avec des longueurs, la racine carrée d'une aire est le côté du carré qui a cette aire.
-    - Les nombres qui ne sont pas des carrés, comme 20, se trouvent dans square-roots-of-non-squares. Que le carré de −7 soit aussi 49 n'est pas traité.
+    - Les nombres qui ne sont pas des carrés, comme 20, se trouvent dans `square-roots-of-non-squares`. Que le carré de −7 soit aussi 49 n'est pas traité.
 requires:
   - square-numbers

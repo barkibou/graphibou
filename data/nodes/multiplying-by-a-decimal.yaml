@@ -41,13 +41,13 @@ examples:
     fr: 0,1 × 0,1, c'est le dixième d'un dixième, soit un centième. Donc 0,1 × 0,1 = 0,01.
 notes:
   en:
-    - Not flagged as a leap. That the number of times can be a part, so that a product can be smaller, is the change of multiplying-by-a-fraction, and 0.3 is three tenths written another way. A learner who kept "multiplying makes bigger" still rejects 0.3 × 20 = 6, and having accepted it with fractions does not always carry over to decimal numbers.
-    - The method for any two decimal numbers is column-multiplication-of-two-decimals.
-    - The product can be seen as the area of a rectangle in area-of-a-rectangle-with-decimal-sides, which needs geometry and is kept out of this node.
+    - Not flagged as a leap. That the number of times can be a part, so that a product can be smaller, is the change of `multiplying-by-a-fraction`, and 0.3 is three tenths written another way. A learner who kept "multiplying makes bigger" still rejects 0.3 × 20 = 6, and having accepted it with fractions does not always carry over to decimal numbers.
+    - The method for any two decimal numbers is `column-multiplication-of-two-decimals`.
+    - The product can be seen as the area of a rectangle in `area-of-a-rectangle-with-decimal-sides`, which needs geometry and is kept out of this node.
   fr:
-    - Non marqué comme saut conceptuel. Que le nombre de fois puisse être une part, de sorte qu'un produit puisse être plus petit, est le changement de multiplying-by-a-fraction, et 0,3 est trois dixièmes écrits autrement. L'élève qui a gardé « multiplier agrandit » refuse encore 0,3 × 20 = 6, et l'avoir accepté avec les fractions ne se transporte pas toujours aux nombres décimaux.
-    - La méthode pour deux nombres décimaux quelconques est column-multiplication-of-two-decimals.
-    - Le produit peut se voir comme l'aire d'un rectangle dans area-of-a-rectangle-with-decimal-sides, qui demande de la géométrie et reste hors de ce nœud.
+    - Non marqué comme saut conceptuel. Que le nombre de fois puisse être une part, de sorte qu'un produit puisse être plus petit, est le changement de `multiplying-by-a-fraction`, et 0,3 est trois dixièmes écrits autrement. L'élève qui a gardé « multiplier agrandit » refuse encore 0,3 × 20 = 6, et l'avoir accepté avec les fractions ne se transporte pas toujours aux nombres décimaux.
+    - La méthode pour deux nombres décimaux quelconques est `column-multiplication-of-two-decimals`.
+    - Le produit peut se voir comme l'aire d'un rectangle dans `area-of-a-rectangle-with-decimal-sides`, qui demande de la géométrie et reste hors de ce nœud.
 requires:
   - multiplying-by-a-fraction
   - dividing-by-10

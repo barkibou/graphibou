@@ -34,10 +34,10 @@ examples:
 notes:
   en:
     - Kept apart from division so that the main node holds one idea, a single number answering both questions. Here the answer is two numbers.
-    - Leftovers already appear in equal-sharing and making-equal-groups. What is new is naming the remainder and the condition that it is smaller than the divisor.
+    - Leftovers already appear in `equal-sharing` and `making-equal-groups`. What is new is naming the remainder and the condition that it is smaller than the divisor.
   fr:
     - Séparé de division pour que le nœud principal porte une seule idée, un seul nombre qui répond aux deux questions. Ici la réponse est faite de deux nombres.
-    - Les restes apparaissent déjà dans equal-sharing et making-equal-groups. Ce qui est nouveau, c'est de nommer le reste et la condition qu'il soit plus petit que le diviseur.
+    - Les restes apparaissent déjà dans `equal-sharing` et `making-equal-groups`. Ce qui est nouveau, c'est de nommer le reste et la condition qu'il soit plus petit que le diviseur.
 requires:
   - division
   - comparing-numbers

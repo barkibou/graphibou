@@ -27,11 +27,11 @@ examples:
     fr: Quatre cent dix plus deux cent trente-cinq font six centaines, quatre dizaines et cinq unités, soit six cent quarante-cinq.
 notes:
   en:
-    - The tens and the ones each add up to less than ten in every example. Otherwise a trade is needed, with exchanging-tens-and-hundreds.
-    - Adding whole hundreds is not a node of its own, unlike adding-tens, because nothing new is learned between the two.
+    - The tens and the ones each add up to less than ten in every example. Otherwise a trade is needed, with `exchanging-tens-and-hundreds`.
+    - Adding whole hundreds is not a node of its own, unlike `adding-tens`, because nothing new is learned between the two.
   fr:
-    - Dans tous les exemples les dizaines et les unités font chacune moins de dix. Sinon il faut un échange, avec exchanging-tens-and-hundreds.
-    - Additionner des centaines entières n'a pas son propre nœud, contrairement à adding-tens, parce que rien de nouveau ne s'apprend entre les deux.
+    - Dans tous les exemples les dizaines et les unités font chacune moins de dix. Sinon il faut un échange, avec `exchanging-tens-and-hundreds`.
+    - Additionner des centaines entières n'a pas son propre nœud, contrairement à `adding-tens`, parce que rien de nouveau ne s'apprend entre les deux.
 requires:
   - adding-tens-and-ones-separately
   - grouping-in-hundreds

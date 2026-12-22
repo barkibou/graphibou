@@ -39,13 +39,13 @@ examples:
     fr: (2²)³ et (2³)² valent tous les deux 2⁶. En effet 4³ vaut 4 × 4 × 4 = 64, et 8² vaut 64.
 notes:
   en:
-    - The common mistake is to add the exponents and to write 2⁵ for (2³)². The exponents are added when two powers are multiplied together, as in multiplying-powers-of-the-same-number. Here one power is repeated.
-    - These are groups of groups, as in associativity-of-multiplication. 2 groups of 3 numbers are 6 numbers.
+    - The common mistake is to add the exponents and to write 2⁵ for (2³)². The exponents are added when two powers are multiplied together, as in `multiplying-powers-of-the-same-number`. Here one power is repeated.
+    - These are groups of groups, as in `associativity-of-multiplication`. 2 groups of 3 numbers are 6 numbers.
     - Read the other way, a power with an even exponent is a square. 2⁶ is the square of 2³.
     - This is not a leap. The exponent still counts how many times the number is written.
   fr:
-    - L'erreur courante est d'additionner les exposants et d'écrire 2⁵ pour (2³)². On additionne les exposants quand deux puissances sont multipliées entre elles, comme dans multiplying-powers-of-the-same-number. Ici une seule puissance est répétée.
-    - Ce sont des groupes de groupes, comme dans associativity-of-multiplication. 2 groupes de 3 nombres font 6 nombres.
+    - L'erreur courante est d'additionner les exposants et d'écrire 2⁵ pour (2³)². On additionne les exposants quand deux puissances sont multipliées entre elles, comme dans `multiplying-powers-of-the-same-number`. Ici une seule puissance est répétée.
+    - Ce sont des groupes de groupes, comme dans `associativity-of-multiplication`. 2 groupes de 3 nombres font 6 nombres.
     - Dans l'autre sens, une puissance dont l'exposant est pair est un carré. 2⁶ est le carré de 2³.
     - Ce n'est pas un saut. L'exposant compte toujours combien de fois le nombre est écrit.
 requires:

@@ -26,10 +26,10 @@ examples:
 notes:
   en:
     - The two products add up without any trade in every example, so that this node does not depend on a way of adding larger numbers.
-    - Uses no written digits. This is the idea that column-multiplication-by-a-two-digit-number writes down.
+    - Uses no written digits. This is the idea that `column-multiplication-by-a-two-digit-number` writes down.
   fr:
     - Dans tous les exemples les deux produits s'additionnent sans aucun échange, pour que ce nœud ne dépende pas d'une façon d'additionner de plus grands nombres.
-    - N'utilise aucun chiffre écrit. C'est l'idée que column-multiplication-by-a-two-digit-number met par écrit.
+    - N'utilise aucun chiffre écrit. C'est l'idée que `column-multiplication-by-a-two-digit-number` met par écrit.
 requires:
   - multiplying-by-a-multiple-of-10
   - adding-hundreds-tens-and-ones-separately

@@ -34,15 +34,15 @@ examples:
     fr: Un carré de 6 cm de côté a une aire de 36 cm². Son côté est le double de celui du carré de 3 cm de côté, et son aire est quatre fois plus grande, et non deux fois.
 notes:
   en:
-    - The place where the square of a number and the square as a shape, kept apart since square-numbers, become one thing. The rows of counters there were only a picture. Here the square is a figure, and its area is a square number.
-    - Nothing new is calculated. A square is a rectangle, and area-of-a-rectangle already gives its area. What is new is that a single length gives the area, and that the product has a name.
+    - The place where the square of a number and the square as a shape, kept apart since `square-numbers`, become one thing. The rows of counters there were only a picture. Here the square is a figure, and its area is a square number.
+    - Nothing new is calculated. A square is a rectangle, and `area-of-a-rectangle` already gives its area. What is new is that a single length gives the area, and that the product has a name.
     - The common mistakes are to double the side, taking six for the square of three, and to believe that a side twice as long gives an area twice as large. The last example is there for the second.
-    - The same link between the cube as a solid and the third power is only a note in volume-of-a-box.
+    - The same link between the cube as a solid and the third power is only a note in `volume-of-a-box`.
   fr:
-    - L'endroit où le carré d'un nombre et le carré comme figure, tenus séparés depuis square-numbers, ne font plus qu'un. Les lignes de jetons n'y étaient qu'une image. Ici le carré est une figure, et son aire est un nombre carré.
-    - Rien de nouveau n'est calculé. Un carré est un rectangle, et area-of-a-rectangle donne déjà son aire. Ce qui est nouveau, c'est qu'une seule longueur donne l'aire, et que le produit a un nom.
+    - L'endroit où le carré d'un nombre et le carré comme figure, tenus séparés depuis `square-numbers`, ne font plus qu'un. Les lignes de jetons n'y étaient qu'une image. Ici le carré est une figure, et son aire est un nombre carré.
+    - Rien de nouveau n'est calculé. Un carré est un rectangle, et `area-of-a-rectangle` donne déjà son aire. Ce qui est nouveau, c'est qu'une seule longueur donne l'aire, et que le produit a un nom.
     - Les erreurs courantes sont de doubler le côté, en prenant six pour le carré de trois, et de croire qu'un côté deux fois plus long donne une aire deux fois plus grande. Le dernier exemple est là pour la seconde.
-    - Le même lien entre le cube comme solide et la puissance troisième n'est qu'une note dans volume-of-a-box.
+    - Le même lien entre le cube comme solide et la puissance troisième n'est qu'une note dans `volume-of-a-box`.
 requires:
   - area-of-a-rectangle
   - square-numbers

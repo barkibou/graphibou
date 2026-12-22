@@ -40,11 +40,11 @@ notes:
   en:
     - The boundary is the solution of the equation with the same two sides. Solving 2n + 3 = 11 gives 4, and the inequality then says on which side of 4 the solutions lie.
     - A check takes two values, one on each side of the boundary, as in the second example.
-    - Multiplying or dividing by a negative number does not keep the smaller side smaller. That case is in inequalities-and-negative-multipliers.
+    - Multiplying or dividing by a negative number does not keep the smaller side smaller. That case is in `inequalities-and-negative-multipliers`.
   fr:
     - La frontière est la solution de l'équation qui a les deux mêmes côtés. Résoudre 2n + 3 = 11 donne 4, et l'inéquation dit ensuite de quel côté de 4 se trouvent les solutions.
     - Une vérification demande deux valeurs, une de chaque côté de la frontière, comme dans le deuxième exemple.
-    - Multiplier ou diviser par un nombre négatif ne laisse pas le plus petit côté plus petit. Ce cas se trouve dans inequalities-and-negative-multipliers.
+    - Multiplier ou diviser par un nombre négatif ne laisse pas le plus petit côté plus petit. Ce cas se trouve dans `inequalities-and-negative-multipliers`.
 requires:
   - inequalities-with-a-letter
   - solving-two-step-equations

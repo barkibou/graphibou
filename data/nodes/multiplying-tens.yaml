@@ -31,10 +31,10 @@ examples:
     fr: Deux fois quatre centaines font huit centaines, donc deux fois quatre cents font huit cents.
 notes:
   en:
-    - The examples give fewer than ten tens and fewer than ten hundreds. When there are ten or more, a trade is needed, with exchanging-tens-and-hundreds.
+    - The examples give fewer than ten tens and fewer than ten hundreds. When there are ten or more, a trade is needed, with `exchanging-tens-and-hundreds`.
     - Multiplying by ten, by twenty or by a hundred is a different idea, needed for multiplying by a two-digit number, and comes later.
   fr:
-    - Les exemples donnent moins de dix dizaines et moins de dix centaines. Quand il y en a dix ou plus, il faut un échange, avec exchanging-tens-and-hundreds.
+    - Les exemples donnent moins de dix dizaines et moins de dix centaines. Quand il y en a dix ou plus, il faut un échange, avec `exchanging-tens-and-hundreds`.
     - Multiplier par dix, par vingt ou par cent est une autre idée, nécessaire pour multiplier par un nombre à deux chiffres, et vient plus tard.
 requires:
   - multiplication

@@ -28,8 +28,8 @@ examples:
     fr: Réciter « deux cent cinquante mille, deux cent cinquante mille un, deux cent cinquante mille deux ».
 notes:
   en:
-    - The last node for the counting sequence. Beyond a million the same pattern repeats with a new word, which is thousands-and-millions.
+    - The last node for the counting sequence. Beyond a million the same pattern repeats with a new word, which is `thousands-and-millions`.
   fr:
-    - C'est le dernier nœud pour la suite des nombres. Au-delà du million le même schéma se répète avec un nouveau mot, ce qui se trouve dans thousands-and-millions.
+    - C'est le dernier nœud pour la suite des nombres. Au-delà du million le même schéma se répète avec un nouveau mot, ce qui se trouve dans `thousands-and-millions`.
 requires:
   - counting-to-ten-thousand

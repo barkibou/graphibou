@@ -34,13 +34,13 @@ examples:
     fr: Une longue bande faite de cinq carrés de 1 cm alignés et un L fait de cinq de ces carrés ont tous deux une aire de 5 cm².
 notes:
   en:
-    - Marked as notation because the idea is already in measuring-area-with-a-unit. What is new is the agreed unit, its name and its writing.
-    - The small 2 is read here as part of the name of the unit. It is an exponent, since a square of side 1 cm has an area of 1 cm × 1 cm, but exponent-notation comes much later and is not needed.
+    - Marked as notation because the idea is already in `measuring-area-with-a-unit`. What is new is the agreed unit, its name and its writing.
+    - The small 2 is read here as part of the name of the unit. It is an exponent, since a square of side 1 cm has an area of 1 cm × 1 cm, but `exponent-notation` comes much later and is not needed.
     - A square centimeter is an amount of area, not a shape. The strip and the L of the last example both measure 5 cm² and neither is a square.
     - Square meters, and changing the unit of an area, are not covered. A square meter is not a hundred square centimeters, which is a known trap.
   fr:
-    - Marqué comme notation parce que l'idée est déjà dans measuring-area-with-a-unit. Ce qui est nouveau est l'unité convenue, son nom et son écriture.
-    - Le petit 2 se lit ici comme une partie du nom de l'unité. C'est un exposant, puisqu'un carré de 1 cm de côté a une aire de 1 cm × 1 cm, mais exponent-notation vient bien plus tard et n'est pas nécessaire.
+    - Marqué comme notation parce que l'idée est déjà dans `measuring-area-with-a-unit`. Ce qui est nouveau est l'unité convenue, son nom et son écriture.
+    - Le petit 2 se lit ici comme une partie du nom de l'unité. C'est un exposant, puisqu'un carré de 1 cm de côté a une aire de 1 cm × 1 cm, mais `exponent-notation` vient bien plus tard et n'est pas nécessaire.
     - Un centimètre carré est une quantité d'aire, non une forme. La bande et le L du dernier exemple mesurent tous deux 5 cm² et aucun n'est un carré.
     - Les mètres carrés, et le changement d'unité d'une aire, ne sont pas traités. Un mètre carré ne vaut pas cent centimètres carrés, ce qui est un piège connu.
 requires:

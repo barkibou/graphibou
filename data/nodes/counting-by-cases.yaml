@@ -32,13 +32,13 @@ examples:
     fr: Un drapeau a deux bandes, chacune rouge, bleue ou verte. Ou bien les deux bandes ont la même couleur, ce qui donne trois drapeaux. Ou bien elles ont des couleurs différentes, et la liste est rouge bleu, rouge vert, bleu rouge, bleu vert, vert rouge, vert bleu, soit six drapeaux. Trois plus six font neuf drapeaux.
 notes:
   en:
-    - The examples use no product, so that the node does not require counting-combinations. Each case is counted from a list, as in listing-all-possibilities.
-    - With counting-combinations this gives the two rules for counting. Numbers of choices are multiplied when one choice is made and then another, and added when the choice is one or the other. In counting-combinations adding is the common mistake, and here it is the right rule.
+    - The examples use no product, so that the node does not require `counting-combinations`. Each case is counted from a list, as in `listing-all-possibilities`.
+    - With `counting-combinations` this gives the two rules for counting. Numbers of choices are multiplied when one choice is made and then another, and added when the choice is one or the other. In `counting-combinations` adding is the common mistake, and here it is the right rule.
     - Cases that share some possibilities are not covered. A possibility that is in two cases is counted twice, and the sum is too large.
     - The common mistake is to choose cases that leave a possibility out or that count one twice, such as counting the pairs with the apple and then the pairs with the pear.
   fr:
-    - Les exemples n'emploient aucun produit, pour que le nœud ne requière pas counting-combinations. Chaque cas est compté à partir d'une liste, comme dans listing-all-possibilities.
-    - Avec counting-combinations, on a les deux règles pour compter. Les nombres de choix se multiplient quand on fait un choix puis un autre, et s'additionnent quand on choisit l'un ou l'autre. Dans counting-combinations, additionner est l'erreur courante, et ici c'est la bonne règle.
+    - Les exemples n'emploient aucun produit, pour que le nœud ne requière pas `counting-combinations`. Chaque cas est compté à partir d'une liste, comme dans `listing-all-possibilities`.
+    - Avec `counting-combinations`, on a les deux règles pour compter. Les nombres de choix se multiplient quand on fait un choix puis un autre, et s'additionnent quand on choisit l'un ou l'autre. Dans `counting-combinations`, additionner est l'erreur courante, et ici c'est la bonne règle.
     - Les cas qui ont des possibilités en commun ne sont pas traités. Une possibilité qui est dans deux cas est comptée deux fois, et la somme est trop grande.
     - L'erreur courante est de choisir des cas qui oublient une possibilité ou qui en comptent une deux fois, par exemple en comptant les paires avec la pomme puis les paires avec la poire.
 requires:

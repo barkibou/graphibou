@@ -31,10 +31,10 @@ examples:
     fr: Prendre deux fois l'opposé ramène au départ. L'opposé de 4 est −4, et l'opposé de −4 est 4.
 notes:
   en:
-    - Defined by position, without any operation. That a number and its opposite add up to zero comes with adding-a-negative-number.
+    - Defined by position, without any operation. That a number and its opposite add up to zero comes with `adding-a-negative-number`.
     - The distance from zero, which two opposites share, is called the absolute value. It is used here in plain words only.
   fr:
-    - Défini par la position, sans aucune opération. Qu'un nombre et son opposé aient une somme nulle vient avec adding-a-negative-number.
+    - Défini par la position, sans aucune opération. Qu'un nombre et son opposé aient une somme nulle vient avec `adding-a-negative-number`.
     - La distance à zéro, que deux opposés ont en commun, est parfois appelée valeur absolue. Elle n'est employée ici qu'en mots courants.
 requires:
   - negative-number-notation

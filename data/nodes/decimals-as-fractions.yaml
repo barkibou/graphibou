@@ -38,11 +38,11 @@ examples:
 notes:
   en:
     - Has no kind. It introduces no new sign and only links two ways of writing that each have their own node.
-    - Requires three-digit-numbers for the denominator 100.
+    - Requires `three-digit-numbers` for the denominator 100.
     - That 1/2 is also 0.5 is another matter. It needs equal fractions, which come later.
   fr:
     - Ce nœud n'a pas de nature. Il n'introduit aucun signe nouveau et relie seulement deux écritures qui ont chacune leur nœud.
-    - Requiert three-digit-numbers pour le dénominateur 100.
+    - Requiert `three-digit-numbers` pour le dénominateur 100.
     - Que 1/2 soit aussi 0,5 est une autre affaire. Cela demande les fractions égales, qui viennent plus tard.
 requires:
   - decimal-notation

@@ -36,11 +36,11 @@ examples:
       - times-tables-2-5-10
 notes:
   en:
-    - Extends division-as-missing-factor to divisions that leave a remainder.
+    - Extends `division-as-missing-factor` to divisions that leave a remainder.
     - Stated in words, with no written signs.
     - The check multiplies, so the examples require a times table, and they keep to the tables of two, five and ten. Each sum is a round number and a few more, which the name of the number already says.
   fr:
-    - Prolonge division-as-missing-factor aux divisions qui laissent un reste.
+    - Prolonge `division-as-missing-factor` aux divisions qui laissent un reste.
     - Énoncé en mots, sans signes écrits.
     - La vérification multiplie, donc les exemples requièrent une table, et ils s'en tiennent aux tables de deux, de cinq et de dix. Chaque somme est un nombre rond et quelques unités, ce que le nom du nombre dit déjà.
 requires:

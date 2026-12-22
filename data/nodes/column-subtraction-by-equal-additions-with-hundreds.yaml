@@ -35,11 +35,11 @@ examples:
     fr: Pour trouver 302 − 147, le 2 de 302 devient 12 et les 4 dizaines de 147 deviennent 5 dizaines. Pour les unités, 12 − 7 = 5. Puis le 0 de 302 devient 10 et la centaine de 147 devient 2 centaines. Pour les dizaines, 10 − 5 = 5. Pour les centaines, 3 − 2 = 1. Donc 302 − 147 = 155.
 notes:
   en:
-    - A zero in the tens of the top number, as in the third example, needs no special step in this method, unlike in column-subtraction-by-trading-with-hundreds.
-    - Does not require exchanging-tens-and-hundreds. Nothing is traded, and that ten tens are one hundred comes from grouping-in-hundreds.
+    - A zero in the tens of the top number, as in the third example, needs no special step in this method, unlike in `column-subtraction-by-trading-with-hundreds`.
+    - Does not require `exchanging-tens-and-hundreds`. Nothing is traded, and that ten tens are one hundred comes from `grouping-in-hundreds`.
   fr:
-    - Un zéro aux dizaines du nombre du haut, comme dans le troisième exemple, ne demande aucune étape particulière avec cette méthode, contrairement à column-subtraction-by-trading-with-hundreds.
-    - Ne requiert pas exchanging-tens-and-hundreds. Rien n'est échangé, et le fait que dix dizaines font une centaine vient de grouping-in-hundreds.
+    - Un zéro aux dizaines du nombre du haut, comme dans le troisième exemple, ne demande aucune étape particulière avec cette méthode, contrairement à `column-subtraction-by-trading-with-hundreds`.
+    - Ne requiert pas `exchanging-tens-and-hundreds`. Rien n'est échangé, et le fait que dix dizaines font une centaine vient de `grouping-in-hundreds`.
 requires:
   - column-subtraction-by-equal-additions
   - three-digit-numbers

@@ -48,12 +48,12 @@ examples:
     fr: 4/9 ne peut pas être simplifiée, parce que 4 et 9 n'ont pas d'autre diviseur commun que 1.
 notes:
   en:
-    - The reverse of equal-fractions-in-writing, which only multiplies.
-    - The quotients are given as known, which is why the examples require division-facts.
+    - The reverse of `equal-fractions-in-writing`, which only multiplies.
+    - The quotients are given as known, which is why the examples require `division-facts`.
     - Simplifying does not make the fraction smaller. Only its numbers are smaller, and the amount is the same.
   fr:
-    - C'est l'inverse de equal-fractions-in-writing, qui ne fait que multiplier.
-    - Les quotients sont donnés comme connus, c'est pourquoi les exemples requièrent division-facts.
+    - C'est l'inverse de `equal-fractions-in-writing`, qui ne fait que multiplier.
+    - Les quotients sont donnés comme connus, c'est pourquoi les exemples requièrent `division-facts`.
     - Simplifier ne rend pas la fraction plus petite. Seuls ses nombres sont plus petits, et la quantité est la même.
 requires:
   - equal-fractions-in-writing

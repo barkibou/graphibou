@@ -39,11 +39,11 @@ examples:
 notes:
   en:
     - Requires the idea of dividing on, not the written method. A learner may set the division out in columns, but nothing here depends on it.
-    - Agrees with simple-fractions-as-decimals, which reaches 0.5, 0.25 and 0.75 through equal fractions. This way works for every fraction.
+    - Agrees with `simple-fractions-as-decimals`, which reaches 0.5, 0.25 and 0.75 through equal fractions. This way works for every fraction.
     - The last example shows that fractions reach numbers that decimal numbers do not.
   fr:
     - Requiert l'idée de poursuivre la division, et non la méthode posée. L'élève peut poser la division, mais rien ici n'en dépend.
-    - En accord avec simple-fractions-as-decimals, qui atteint 0,5, 0,25 et 0,75 par les fractions égales. Ce moyen-ci vaut pour toute fraction.
+    - En accord avec `simple-fractions-as-decimals`, qui atteint 0,5, 0,25 et 0,75 par les fractions égales. Ce moyen-ci vaut pour toute fraction.
     - Le dernier exemple montre que les fractions atteignent des nombres que les nombres décimaux n'atteignent pas.
 requires:
   - fraction-as-a-quotient

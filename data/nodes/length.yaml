@@ -36,13 +36,13 @@ examples:
     fr: On pousse l'une des deux pailles en avant, si bien qu'elle va maintenant plus loin que l'autre. Elle n'est pas devenue plus longue. À son autre extrémité, elle part de plus loin aussi.
 notes:
   en:
-    - Where length is first met, as what turns out to matter when two objects are compared. The word comes after the comparison. It is kept free of numbers, and measuring comes in measuring-length-with-a-unit.
-    - That moving keeps a length is stated as a fact about objects, as the node area states that moving a shape keeps its area. Comparing already relies on it, since the objects are moved to be laid along each other. That an object cut into pieces keeps its length is in conservation-of-length.
+    - Where length is first met, as what turns out to matter when two objects are compared. The word comes after the comparison. It is kept free of numbers, and measuring comes in `measuring-length-with-a-unit`.
+    - That moving keeps a length is stated as a fact about objects, as `area` states that moving a shape keeps its area. Comparing already relies on it, since the objects are moved to be laid along each other. That an object cut into pieces keeps its length is in `conservation-of-length`.
     - A learner who looks only at where the objects end says that the straw pushed forward has become longer. The fourth example is there for it.
-    - Only straight objects are compared here. A thing that is not straight is in comparing-lengths-with-a-string, and a drawn figure, which cannot be moved, in length-of-a-segment.
+    - Only straight objects are compared here. A thing that is not straight is in `comparing-lengths-with-a-string`, and a drawn figure, which cannot be moved, in `length-of-a-segment`.
   fr:
-    - L'endroit où l'on rencontre la longueur pour la première fois, comme ce qui compte quand on compare deux objets. Le mot vient après la comparaison. Ce nœud ne contient aucun nombre, et la mesure vient dans measuring-length-with-a-unit.
-    - Que déplacer conserve une longueur est énoncé comme un fait sur les objets, de même que le nœud area énonce que déplacer une figure conserve son aire. Comparer s'appuie déjà dessus, puisqu'on déplace les objets pour les poser l'un le long de l'autre. Qu'un objet coupé en morceaux conserve sa longueur se trouve dans conservation-of-length.
+    - L'endroit où l'on rencontre la longueur pour la première fois, comme ce qui compte quand on compare deux objets. Le mot vient après la comparaison. Ce nœud ne contient aucun nombre, et la mesure vient dans `measuring-length-with-a-unit`.
+    - Que déplacer conserve une longueur est énoncé comme un fait sur les objets, de même que `area` énonce que déplacer une figure conserve son aire. Comparer s'appuie déjà dessus, puisqu'on déplace les objets pour les poser l'un le long de l'autre. Qu'un objet coupé en morceaux conserve sa longueur se trouve dans `conservation-of-length`.
     - Un élève qui ne regarde que l'endroit où les objets s'arrêtent dit que la paille poussée en avant est devenue plus longue. Le quatrième exemple est là pour cela.
-    - Seuls des objets droits sont comparés ici. Une chose qui n'est pas droite se trouve dans comparing-lengths-with-a-string, et une figure tracée, que l'on ne peut pas déplacer, dans length-of-a-segment.
+    - Seuls des objets droits sont comparés ici. Une chose qui n'est pas droite se trouve dans `comparing-lengths-with-a-string`, et une figure tracée, que l'on ne peut pas déplacer, dans `length-of-a-segment`.
 requires: []

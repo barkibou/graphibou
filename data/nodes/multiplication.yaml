@@ -42,11 +42,11 @@ notes:
   en:
     - The two numbers stop playing the same role. In an addition both numbers count objects. In three times four, the four counts objects and the three counts groups, so a number now counts things that are themselves collections.
     - Introduced as repeated addition only, the way it is first met. Other meanings, such as "three times as many" or the area of a rectangle, are separate nodes.
-    - Uses no written signs. The sign × is multiplication-notation.
+    - Uses no written signs. The sign × is `multiplication-notation`.
   fr:
     - Les deux nombres cessent de jouer le même rôle. Dans une addition, les deux nombres comptent des objets. Dans trois fois quatre, le quatre compte des objets et le trois compte des groupes. Un nombre compte donc désormais des choses qui sont elles-mêmes des collections.
     - Introduite seulement comme une addition répétée, telle qu'on la rencontre d'abord. Les autres sens, comme « trois fois plus » ou l'aire d'un rectangle, sont des nœuds séparés.
-    - N'utilise aucun signe écrit. Le signe × se trouve dans multiplication-notation.
+    - N'utilise aucun signe écrit. Le signe × se trouve dans `multiplication-notation`.
 requires:
   - equal-groups
   - adding-several-numbers

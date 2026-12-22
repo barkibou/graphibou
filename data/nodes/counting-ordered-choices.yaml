@@ -40,16 +40,16 @@ examples:
 notes:
   en:
     - Choosing some things in order and putting a whole set in order are one idea, the second being the first carried on down to one. They are called arrangements and permutations. The product of all the numbers from a number down to one is its factorial, a name and a sign that are not covered.
-    - The node requires ordinal-numbers because the place of a thing in the line is what is counted. Two orders of the same books differ only by which book is first, second and third. In counting-several-choices the same words only say in which sequence the choices are made, and no such edge is needed.
-    - When a thing can be chosen again, the count is the one of counting-several-choices, with the same number at every step.
+    - The node requires `ordinal-numbers` because the place of a thing in the line is what is counted. Two orders of the same books differ only by which book is first, second and third. In `counting-several-choices` the same words only say in which sequence the choices are made, and no such edge is needed.
+    - When a thing can be chosen again, the count is the one of `counting-several-choices`, with the same number at every step.
     - The common mistake is to let a child be chosen twice, and to answer five times five for the race.
-    - Choices where order does not matter are in counting-unordered-pairs.
+    - Choices where order does not matter are in `counting-unordered-pairs`.
   fr:
     - Choisir quelques choses dans un ordre et ranger tout un ensemble sont une seule idée, la seconde étant la première poursuivie jusqu'à un. On les appelle arrangements et permutations. Le produit de tous les nombres depuis un nombre jusqu'à un est sa factorielle, un nom et un signe qui ne sont pas traités.
-    - Le nœud requiert ordinal-numbers parce que le rang d'une chose dans la file est ce que l'on compte. Deux ordres des mêmes livres ne diffèrent que par le livre qui est premier, deuxième et troisième. Dans counting-several-choices, les mêmes mots disent seulement à quelle étape se fait chaque choix, et aucune arête de ce genre n'est nécessaire.
-    - Quand une chose peut être choisie de nouveau, le compte est celui de counting-several-choices, avec le même nombre à chaque étape.
+    - Le nœud requiert `ordinal-numbers` parce que le rang d'une chose dans la file est ce que l'on compte. Deux ordres des mêmes livres ne diffèrent que par le livre qui est premier, deuxième et troisième. Dans `counting-several-choices`, les mêmes mots disent seulement à quelle étape se fait chaque choix, et aucune arête de ce genre n'est nécessaire.
+    - Quand une chose peut être choisie de nouveau, le compte est celui de `counting-several-choices`, avec le même nombre à chaque étape.
     - L'erreur courante est de laisser un enfant être choisi deux fois, et de répondre cinq fois cinq pour la course.
-    - Les choix où l'ordre ne compte pas sont dans counting-unordered-pairs.
+    - Les choix où l'ordre ne compte pas sont dans `counting-unordered-pairs`.
 requires:
   - counting-several-choices
   - ordinal-numbers

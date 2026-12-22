@@ -33,10 +33,10 @@ examples:
     fr: 0,125 est plus petit que 0,2, puisqu'il a un dixième contre deux.
 notes:
   en:
-    - One node for all the further places, as for large numbers. It holds both the idea and its writing, since neither brings anything new after tenths-and-hundredths and decimal-notation.
+    - One node for all the further places, as for large numbers. It holds both the idea and its writing, since neither brings anything new after `tenths-and-hundredths` and `decimal-notation`.
     - A millimeter is one thousandth of a meter, and a gram one thousandth of a kilogram.
   fr:
-    - Un seul nœud pour tous les rangs suivants, comme pour les grands nombres. Il contient à la fois l'idée et son écriture, puisque ni l'une ni l'autre n'apporte de nouveauté après tenths-and-hundredths et decimal-notation.
+    - Un seul nœud pour tous les rangs suivants, comme pour les grands nombres. Il contient à la fois l'idée et son écriture, puisque ni l'une ni l'autre n'apporte de nouveauté après `tenths-and-hundredths` et `decimal-notation`.
     - Un millimètre est un millième de mètre, et un gramme un millième de kilogramme.
 requires:
   - comparing-decimals

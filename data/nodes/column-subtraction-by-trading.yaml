@@ -35,9 +35,9 @@ examples:
     fr: Pour trouver 40 − 16, on échange une dizaine de 40, donc le 4 devient 3 et le 0 devient 10. Pour les unités, 10 − 6 = 4. Pour les dizaines, 3 − 1 = 2. Donc 40 − 16 = 24.
 notes:
   en:
-    - The usual method in English-speaking schools, and now also taught in France. The other method is column-subtraction-by-equal-additions.
+    - The usual method in English-speaking schools, and now also taught in France. The other method is `column-subtraction-by-equal-additions`.
   fr:
-    - La méthode habituelle dans les écoles anglophones, aujourd'hui enseignée aussi en France. L'autre méthode est column-subtraction-by-equal-additions.
+    - La méthode habituelle dans les écoles anglophones, aujourd'hui enseignée aussi en France. L'autre méthode est `column-subtraction-by-equal-additions`.
 requires:
   - column-subtraction
   - exchanging-a-ten-for-10-ones

@@ -31,10 +31,10 @@ examples:
     fr: 4 × (5 − 2) = 4 × 5 − 4 × 2. À gauche, 4 × 3 = 12. À droite, 20 − 8 = 12.
 notes:
   en:
-    - The idea and its writing are in one node here, unlike distributivity and multiplying-a-sum. The picture of rows is the same, with a part removed where a part was added.
+    - The idea and its writing are in one node here, unlike distributivity and `multiplying-a-sum`. The picture of rows is the same, with a part removed where a part was added.
     - Its main use is multiplying by a number just under ten or a hundred, 6 × 98 being 6 × 100 − 6 × 2. The examples keep to small numbers so that no written subtraction is needed.
   fr:
-    - L'idée et son écriture sont ici dans un seul nœud, à la différence de distributivity et de multiplying-a-sum. L'image des lignes est la même, avec une partie retirée là où une partie était ajoutée.
+    - L'idée et son écriture sont ici dans un seul nœud, à la différence de distributivity et de `multiplying-a-sum`. L'image des lignes est la même, avec une partie retirée là où une partie était ajoutée.
     - Son principal usage est de multiplier par un nombre juste en dessous de dix ou de cent, 6 × 98 étant 6 × 100 − 6 × 2. Les exemples s'en tiennent à de petits nombres pour ne demander aucune soustraction posée.
 requires:
   - multiplying-a-sum

@@ -41,10 +41,10 @@ examples:
 notes:
   en:
     - With this the sign − in front of a number is read in one way only, as part of the number, whether it stood for a subtraction or for a negative number. It is the reading that expressions with letters rely on.
-    - It does not undo calculating-from-left-to-right. That rule still gives the result, and this node says which changes leave the result the same.
+    - It does not undo `calculating-from-left-to-right`. That rule still gives the result, and this node says which changes leave the result the same.
   fr:
     - Avec cela, le signe − placé devant un nombre se lit d'une seule façon, comme une partie du nombre, qu'il ait désigné une soustraction ou un nombre négatif. C'est la lecture sur laquelle reposent les expressions avec des lettres.
-    - Cela n'annule pas calculating-from-left-to-right. Cette règle donne toujours le résultat, et ce nœud dit quels changements laissent le résultat inchangé.
+    - Cela n'annule pas `calculating-from-left-to-right`. Cette règle donne toujours le résultat, et ce nœud dit quels changements laissent le résultat inchangé.
 requires:
   - subtracting-a-negative-number
   - associativity-of-addition

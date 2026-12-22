@@ -38,11 +38,11 @@ examples:
     fr: n ÷ 3 = 4. Multiplier les deux côtés par 3 donne n = 3 × 4, donc n = 12.
 notes:
   en:
-    - These are the questions of subtraction-as-missing-addend and division-as-missing-factor, written with a letter. What is new is doing the same thing to both sides, which goes on working when the equation has several steps.
+    - These are the questions of `subtraction-as-missing-addend` and `division-as-missing-factor`, written with a letter. What is new is doing the same thing to both sides, which goes on working when the equation has several steps.
     - The solution is checked by putting it back in the equation.
     - The balance is used as an everyday object. Weighing has no node in this graph.
   fr:
-    - Ce sont les questions de subtraction-as-missing-addend et de division-as-missing-factor, écrites avec une lettre. Ce qui est nouveau, c'est de faire la même chose des deux côtés, ce qui continue de fonctionner quand l'équation a plusieurs étapes.
+    - Ce sont les questions de `subtraction-as-missing-addend` et de `division-as-missing-factor`, écrites avec une lettre. Ce qui est nouveau, c'est de faire la même chose des deux côtés, ce qui continue de fonctionner quand l'équation a plusieurs étapes.
     - On vérifie la solution en la remettant dans l'équation.
     - La balance est employée comme un objet de tous les jours. La pesée n'a pas de nœud dans ce graphe.
 requires:

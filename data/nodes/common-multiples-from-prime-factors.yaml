@@ -39,11 +39,11 @@ examples:
     fr: 4 = 2 × 2 et 9 = 3 × 3 n'ont aucun facteur premier en commun, donc leur plus petit multiple commun est 4 × 9 = 36.
 notes:
   en:
-    - A strategy, since listing the multiples, as in common-multiples, finds the same number. This way pays off with larger numbers.
-    - The counterpart of common-divisors-from-prime-factors. There each shared factor is taken as few times as the two writings allow, here as many times as either writing asks.
+    - A strategy, since listing the multiples, as in `common-multiples`, finds the same number. This way pays off with larger numbers.
+    - The counterpart of `common-divisors-from-prime-factors`. There each shared factor is taken as few times as the two writings allow, here as many times as either writing asks.
   fr:
-    - C'est une stratégie, puisque la liste des multiples, comme dans common-multiples, donne le même nombre. Cette façon devient avantageuse avec des nombres plus grands.
-    - Le pendant de common-divisors-from-prime-factors. Là, chaque facteur partagé est pris aussi peu de fois que les deux écritures le permettent, ici autant de fois que l'une ou l'autre le demande.
+    - C'est une stratégie, puisque la liste des multiples, comme dans `common-multiples`, donne le même nombre. Cette façon devient avantageuse avec des nombres plus grands.
+    - Le pendant de `common-divisors-from-prime-factors`. Là, chaque facteur partagé est pris aussi peu de fois que les deux écritures le permettent, ici autant de fois que l'une ou l'autre le demande.
 requires:
   - prime-factors
   - common-multiples

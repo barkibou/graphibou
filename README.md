@@ -206,8 +206,8 @@ knows. The first can be fixed in the same change; the others break silently and
 cannot be found from here. So choose the id with care, and rename only for a
 reason that will not come back. A rename is one pull request with nothing else
 in it: the file, every `requires`, and every note in both languages. The
-validator finds a missed `requires` but not always a missed note, so search for
-the old id.
+validator finds a missed `requires` and a missed note, since a note names a
+node between backticks.
 
 ```yaml
 label:
@@ -374,8 +374,12 @@ whatever required it requires its prerequisites instead.
 - **Notes & sources**:
   - Put learner misconceptions in `notes` (*"The common mistake is…"*), never
     in `description` or `examples`.
-  - Refer to other nodes by their exact `id` in both languages (checked by the
-    validator).
+  - In a note, name another node by its exact `id` between backticks, in
+    both languages: *"The line is in `` `lines` ``."* The validator checks
+    that what stands between backticks is a node, and refuses an id of
+    several words written without them. The viewer turns the id into a link.
+    Backticks are for sentences only: `requires`, `topics`, `kind` and
+    `flags` hold bare ids.
   - When a node could look like a `leap` and is left unflagged, explain why in
     `notes` and name where the change is made (*"Not flagged as a leap…"*).
   - History belongs only in `notes` (see *Scope*), and every factual claim

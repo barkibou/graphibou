@@ -34,11 +34,11 @@ examples:
     fr: La longueur d'une salle de classe se mesure en mètres et celle d'un crayon en centimètres.
 notes:
   en:
-    - A meter is a group of a hundred centimeters, which is why this node requires grouping-in-hundreds.
-    - Said in words. Writing 1 m 20 cm = 120 cm is in converting-lengths.
+    - A meter is a group of a hundred centimeters, which is why this node requires `grouping-in-hundreds`.
+    - Said in words. Writing 1 m 20 cm = 120 cm is in `converting-lengths`.
   fr:
-    - Un mètre est un groupe de cent centimètres, c'est pourquoi ce nœud requiert grouping-in-hundreds.
-    - Énoncé en mots. L'écriture 1 m 20 cm = 120 cm se trouve dans converting-lengths.
+    - Un mètre est un groupe de cent centimètres, c'est pourquoi ce nœud requiert `grouping-in-hundreds`.
+    - Énoncé en mots. L'écriture 1 m 20 cm = 120 cm se trouve dans `converting-lengths`.
 requires:
   - standard-units-of-length
   - grouping-in-hundreds

@@ -37,11 +37,11 @@ examples:
     fr: Deux cent cinquante-deux partagé entre six. Deux centaines ne suffisent pas pour en donner une à chacun, donc on les échange et il y a vingt-cinq dizaines. Elles donnent quatre dizaines à chacun, avec une dizaine de reste. Les douze unités donnent deux unités à chacun. Chaque part est quarante-deux.
 notes:
   en:
-    - Uses no written digits. This is the idea that column-division writes down.
-    - Every example comes out with nothing left over at the end. A last remainder changes nothing in the idea and appears in column-division.
+    - Uses no written digits. This is the idea that `column-division` writes down.
+    - Every example comes out with nothing left over at the end. A last remainder changes nothing in the idea and appears in `column-division`.
   fr:
-    - N'utilise aucun chiffre écrit. C'est l'idée que column-division met par écrit.
-    - Dans tous les exemples il ne reste rien à la fin. Un dernier reste ne change rien à l'idée et apparaît dans column-division.
+    - N'utilise aucun chiffre écrit. C'est l'idée que `column-division` met par écrit.
+    - Dans tous les exemples il ne reste rien à la fin. Un dernier reste ne change rien à l'idée et apparaît dans `column-division`.
 requires:
   - division-with-remainder
   - exchanging-tens-and-hundreds

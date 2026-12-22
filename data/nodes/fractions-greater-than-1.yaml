@@ -35,11 +35,11 @@ examples:
 notes:
   en:
     - A fraction stops being only a piece broken off one object and becomes a number that can be equal to or larger than one. A learner who still thinks of a fraction only as part of a single cake rejects five quarters as impossible.
-    - Requires making-equal-groups because turning parts into wholes (such as seven thirds into two wholes and one third) is putting the parts into groups of the size of one whole.
+    - Requires `making-equal-groups` because turning parts into wholes (such as seven thirds into two wholes and one third) is putting the parts into groups of the size of one whole.
     - Kept free of written signs.
   fr:
     - Une fraction cesse d'être seulement un morceau pris dans un objet pour devenir un nombre qui peut être égal ou supérieur à un. Un élève qui ne voit une fraction que comme une part d'un seul gâteau refuse cinq quarts comme impossible.
-    - Requiert making-equal-groups parce que regrouper des parts en unités entières (comme sept tiers en deux unités et un tiers) revient à faire des paquets de la taille d'une unité.
+    - Requiert `making-equal-groups` parce que regrouper des parts en unités entières (comme sept tiers en deux unités et un tiers) revient à faire des paquets de la taille d'une unité.
     - N'utilise aucun signe écrit.
 requires:
   - fractions

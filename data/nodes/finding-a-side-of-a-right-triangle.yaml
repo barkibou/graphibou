@@ -42,12 +42,12 @@ notes:
     - The first step is to say which side is the hypotenuse, since it decides between adding and subtracting. The common mistake is to add the squares whatever side is asked for.
     - The other common mistake is to stop at the square and give 169 cm as the length.
     - √13 cm is the exact answer and 3.6 cm is a rounded one. Which one is wanted depends on the question.
-    - The last example is the length that square-roots-of-non-squares speaks of. It can be drawn exactly and cannot be written in digits.
+    - The last example is the length that `square-roots-of-non-squares` speaks of. It can be drawn exactly and cannot be written in digits.
   fr:
     - La première étape est de dire quel côté est l'hypoténuse, puisque cela décide entre ajouter et retirer. L'erreur courante est d'ajouter les carrés quel que soit le côté demandé.
     - L'autre erreur courante est de s'arrêter au carré et de donner 169 cm pour longueur.
     - √13 cm est la réponse exacte et 3,6 cm une réponse arrondie. Celle que l'on attend dépend de la question.
-    - Le dernier exemple est la longueur dont parle square-roots-of-non-squares. On peut la tracer exactement et on ne peut pas l'écrire en chiffres.
+    - Le dernier exemple est la longueur dont parle `square-roots-of-non-squares`. On peut la tracer exactement et on ne peut pas l'écrire en chiffres.
 requires:
   - pythagorean-theorem
   - square-roots-of-non-squares

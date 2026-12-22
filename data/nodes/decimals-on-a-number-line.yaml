@@ -35,10 +35,10 @@ examples:
 notes:
   en:
     - Between 2.3 and 2.4, which look like neighbors, there are still nine numbers with hundredths. Unlike a whole number, a decimal number has no next number.
-    - The line also shows the comparison of comparing-decimals, since the larger number is the one further to the right.
+    - The line also shows the comparison of `comparing-decimals`, since the larger number is the one further to the right.
   fr:
     - Entre 2,3 et 2,4, qui semblent voisins, il y a encore neuf nombres avec des centièmes. À la différence d'un nombre entier, un nombre décimal n'a pas de suivant.
-    - La droite montre aussi la comparaison de comparing-decimals, puisque le plus grand nombre est celui qui est le plus à droite.
+    - La droite montre aussi la comparaison de `comparing-decimals`, puisque le plus grand nombre est celui qui est le plus à droite.
 requires:
   - fractions-on-a-number-line
   - decimal-notation

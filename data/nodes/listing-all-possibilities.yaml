@@ -39,18 +39,18 @@ examples:
     fr: Léa prend deux fruits parmi une pomme, une poire, une prune et une figue. Avec la pomme elle peut prendre la poire, la prune ou la figue. Avec la poire elle peut prendre la prune ou la figue, la pomme et la poire étant déjà dans la liste. La dernière paire est la prune et la figue. La liste a six paires.
 notes:
   en:
-    - What is counted is not on the table. An outfit or a line of children exists only once it has been thought of, and the list is what turns the ways into things that can be pointed at and counted, as counting-objects does.
-    - Each way is matched with one line of the list, as one-to-one-matching matches objects. Counting a collection by matching it with another that is easier to count is not covered.
-    - Nothing is calculated. The three examples are the ones that counting-combinations, counting-ordered-choices and counting-unordered-pairs later count with a rule, and the list is how each of those rules can be checked.
-    - It is an idea and not a strategy, since later nodes count things that only a list can show, as counting-by-cases does.
+    - What is counted is not on the table. An outfit or a line of children exists only once it has been thought of, and the list is what turns the ways into things that can be pointed at and counted, as `counting-objects` does.
+    - Each way is matched with one line of the list, as `one-to-one-matching` matches objects. Counting a collection by matching it with another that is easier to count is not covered.
+    - Nothing is calculated. The three examples are the ones that `counting-combinations`, `counting-ordered-choices` and `counting-unordered-pairs` later count with a rule, and the list is how each of those rules can be checked.
+    - It is an idea and not a strategy, since later nodes count things that only a list can show, as `counting-by-cases` does.
     - The common mistake is to write the ways as they come to mind, which leaves some out or writes some twice, as with the apple and the pear in the third example.
-    - The leap is that a way is counted and not an object. counting-combinations, which requires this node, is flagged for another change, in what a product counts.
+    - The leap is that a way is counted and not an object. `counting-combinations`, which requires this node, is flagged for another change, in what a product counts.
   fr:
-    - Ce que l'on compte n'est pas sur la table. Une tenue ou une file d'enfants n'existe qu'une fois qu'on y a pensé, et la liste est ce qui transforme les façons en choses que l'on peut montrer et compter, comme le fait counting-objects.
-    - Chaque façon est associée à une ligne de la liste, comme one-to-one-matching associe des objets. Compter une collection en l'associant à une autre plus facile à compter n'est pas traité.
-    - On ne calcule rien. Les trois exemples sont ceux que counting-combinations, counting-ordered-choices et counting-unordered-pairs comptent plus tard par une règle, et la liste est le moyen de vérifier chacune de ces règles.
-    - C'est une idée et non une stratégie, puisque des nœuds ultérieurs comptent des choses que seule une liste peut montrer, comme le fait counting-by-cases.
+    - Ce que l'on compte n'est pas sur la table. Une tenue ou une file d'enfants n'existe qu'une fois qu'on y a pensé, et la liste est ce qui transforme les façons en choses que l'on peut montrer et compter, comme le fait `counting-objects`.
+    - Chaque façon est associée à une ligne de la liste, comme `one-to-one-matching` associe des objets. Compter une collection en l'associant à une autre plus facile à compter n'est pas traité.
+    - On ne calcule rien. Les trois exemples sont ceux que `counting-combinations`, `counting-ordered-choices` et `counting-unordered-pairs` comptent plus tard par une règle, et la liste est le moyen de vérifier chacune de ces règles.
+    - C'est une idée et non une stratégie, puisque des nœuds ultérieurs comptent des choses que seule une liste peut montrer, comme le fait `counting-by-cases`.
     - L'erreur courante est d'écrire les façons comme elles viennent à l'esprit, ce qui fait qu'on en oublie ou qu'on en écrit deux fois, comme la pomme et la poire dans le troisième exemple.
-    - Le saut est que l'on compte une façon et non un objet. counting-combinations, qui requiert ce nœud, est marqué pour un autre changement, dans ce que compte un produit.
+    - Le saut est que l'on compte une façon et non un objet. `counting-combinations`, qui requiert ce nœud, est marqué pour un autre changement, dans ce que compte un produit.
 requires:
   - counting-objects

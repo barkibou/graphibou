@@ -29,10 +29,10 @@ examples:
     fr: Trois élèves sur 8 font de la musique. 3 ÷ 8 = 0,375, soit 37 centièmes et 5 millièmes, donc 37,5 % des élèves font de la musique.
 notes:
   en:
-    - Not a strategy, although finding-a-percentage reaches some of the same results. An equal fraction with the denominator 100 only exists for some wholes, and it cannot give 37.5%. Dividing works for every whole.
+    - Not a strategy, although `finding-a-percentage` reaches some of the same results. An equal fraction with the denominator 100 only exists for some wholes, and it cannot give 37.5%. Dividing works for every whole.
     - When the division does not stop, as for one out of three, the percentage is cut off, 33% or 33.3%.
   fr:
-    - Ce n'est pas une stratégie, bien que finding-a-percentage atteigne une partie des mêmes résultats. Une fraction égale de dénominateur 100 n'existe que pour certains touts, et elle ne peut pas donner 37,5 %. La division fonctionne pour tous les touts.
+    - Ce n'est pas une stratégie, bien que `finding-a-percentage` atteigne une partie des mêmes résultats. Une fraction égale de dénominateur 100 n'existe que pour certains touts, et elle ne peut pas donner 37,5 %. La division fonctionne pour tous les touts.
     - Quand la division ne s'arrête pas, comme pour un sur trois, le pourcentage est coupé, 33 % ou 33,3 %.
 requires:
   - finding-a-percentage
