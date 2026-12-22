@@ -33,14 +33,15 @@ examples:
     fr: Tracé sur du papier quadrillé, le triangle du dernier exemple couvre des carreaux entiers et des morceaux de carreaux, que l'on ne peut pas compter. La moitié du rectangle donne l'aire sans compter.
 notes:
   en:
-    - The first area that cannot be found by counting squares. It is found by a reason, from the fact stated in the node area that cutting and moving pieces keeps the area.
+    - The first area that cannot be found by counting squares. It is found by a reason, from the fact stated in conservation-of-area that cutting and moving pieces keeps the area.
     - The examples keep to rectangles whose area is an even number, so that the half is a whole number.
     - The longest side plays no part. The common mistake is to multiply the two longest sides.
   fr:
-    - La première aire que l'on ne peut pas trouver en comptant des carreaux. On la trouve par un raisonnement, à partir du fait énoncé dans le nœud area que découper et déplacer des morceaux conserve l'aire.
+    - La première aire que l'on ne peut pas trouver en comptant des carreaux. On la trouve par un raisonnement, à partir du fait énoncé dans conservation-of-area que découper et déplacer des morceaux conserve l'aire.
     - Les exemples s'en tiennent à des rectangles dont l'aire est un nombre pair, pour que la moitié soit un nombre entier.
     - Le plus long côté ne joue aucun rôle. L'erreur courante est de multiplier les deux plus longs côtés.
 requires:
   - right-triangles
   - area-of-a-rectangle
   - halves
+  - conservation-of-area

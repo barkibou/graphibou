@@ -1,0 +1,47 @@
+label:
+  en: Cutting and moving keeps the area
+  fr: Découper et déplacer conserve l'aire
+aliases:
+  en:
+    - Conservation of area
+    - Same pieces, same area
+  fr:
+    - Conservation de l'aire
+    - Mêmes morceaux, même aire
+topics:
+  - measurement
+  - geometry
+description:
+  en: >
+    Cutting a shape into pieces and moving the pieces does not change its
+    area. The pieces together cover as much as the shape did. So two
+    shapes made of the same pieces have the same area, however different
+    they look. And when neither of two shapes covers the other, one of
+    them is cut and its pieces are laid on the other to compare them.
+  fr: >
+    Découper une figure en morceaux et déplacer les morceaux ne change pas
+    son aire. Les morceaux couvrent ensemble autant que la figure. Deux
+    figures faites des mêmes morceaux ont donc la même aire, si
+    différentes qu'elles paraissent. Et quand aucune de deux figures ne
+    recouvre l'autre, on découpe l'une d'elles et l'on pose ses morceaux
+    sur l'autre pour les comparer.
+examples:
+  - en: A sheet of paper is cut in two along a fold, and the two pieces are put end to end to make a long strip. The strip and the sheet have the same area, since they are made of the same paper.
+    fr: On coupe une feuille de papier en deux le long d'un pli, et l'on met les deux morceaux bout à bout pour former une longue bande. La bande et la feuille ont la même aire, puisqu'elles sont faites du même papier.
+  - en: A long thin strip and a sheet are laid one on the other, and each sticks out of the other. The strip is cut into pieces that are laid side by side on the sheet. If they cover it with paper to spare, the strip has the larger area.
+    fr: On pose l'une sur l'autre une longue bande mince et une feuille, et chacune dépasse de l'autre. On découpe la bande en morceaux que l'on pose côte à côte sur la feuille. S'ils la recouvrent et qu'il reste du papier, la bande a la plus grande aire.
+  - en: Two shapes that look nothing alike can have the same area. A sheet cut in two from one corner to the opposite corner gives two pieces, which can be put together again another way. The new shape does not look like the sheet, and it has the same area.
+    fr: Deux figures qui ne se ressemblent pas peuvent avoir la même aire. Une feuille coupée en deux d'un coin au coin opposé donne deux morceaux, que l'on peut réunir d'une autre façon. La nouvelle figure ne ressemble pas à la feuille, et elle a la même aire.
+notes:
+  en:
+    - What every calculation of the area of a shape that is not a rectangle relies on. The triangle, the parallelogram and the squares of pythagorean-theorem are all cut and moved to reach a shape whose area is known.
+    - Stated as a fact about paper, and not proved. The pieces must not overlap and none may be lost.
+    - A learner who judges area by the longest side says that the strip of the first example is larger than the sheet it was cut from.
+    - Kept free of numbers. With a unit, the same fact says that the area of the whole is the sum of the areas of the pieces, which area-of-a-rectangle-cut-in-two uses.
+  fr:
+    - Ce sur quoi repose tout calcul de l'aire d'une figure qui n'est pas un rectangle. Le triangle, le parallélogramme et les carrés de pythagorean-theorem sont tous découpés et déplacés pour arriver à une figure dont l'aire est connue.
+    - Énoncé comme un fait sur le papier, et non démontré. Les morceaux ne doivent pas se chevaucher et aucun ne doit être perdu.
+    - Un élève qui juge l'aire d'après le plus long côté dit que la bande du premier exemple est plus grande que la feuille dans laquelle elle a été découpée.
+    - Ce nœud ne contient aucun nombre. Avec une unité, le même fait dit que l'aire du tout est la somme des aires des morceaux, ce qu'utilise area-of-a-rectangle-cut-in-two.
+requires:
+  - area
