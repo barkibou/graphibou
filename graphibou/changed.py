@@ -1,9 +1,9 @@
 """List the nodes whose ideas changed since another version of the graph.
 
-Moving an edge of a node onto its examples takes it out of the graph of the
-ideas, for that node and for every node above it. The validator cannot say
-whether one of those nodes relied on it, since it sees written signs only.
-This lists each node that no longer has, or newly has, an idea below it,
+Removing an edge of a node, or moving it onto its examples, takes it out of
+the graph of the ideas, for that node and for every node above it. The
+validator cannot say whether one of those nodes relied on it, since it does
+not read the text of a node for what it relies on. This lists each node that no longer has, or newly has, an idea below it,
 with its description, so that a reader can check.
 
 An edge carries everything below it. The ideas a node lost are all named:
