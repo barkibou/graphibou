@@ -66,3 +66,4 @@ requires:
   - measuring-area-with-a-unit
   - arrays
   - multiplication
+  - measuring-length-with-a-unit
