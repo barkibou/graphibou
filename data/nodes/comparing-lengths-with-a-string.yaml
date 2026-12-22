@@ -1,0 +1,51 @@
+label:
+  en: Comparing with a string things that are not straight
+  fr: Comparer avec une ficelle des choses qui ne sont pas droites
+aliases:
+  en:
+    - Length of a curved line
+    - Length of a winding path
+    - Measuring round something with a string
+  fr:
+    - Longueur d'une ligne courbe
+    - Longueur d'un chemin qui serpente
+    - Mesurer un tour avec une ficelle
+topics:
+  - measurement
+description:
+  en: >
+    A string can be curled and pulled straight again, and it is the same
+    string. Bending it does not change how long it is. So things that are
+    not straight can be compared too. A string that lies curled is pulled
+    straight along the other object. For a thing that cannot be made
+    straight, such as the edge of a plate or a path that winds, a string
+    is laid along it from one end to the other and then pulled straight.
+  fr: >
+    Une ficelle peut être enroulée puis tendue à nouveau, et c'est la même
+    ficelle. La plier ne change pas sa longueur. On peut donc comparer
+    aussi des choses qui ne sont pas droites. Une ficelle enroulée se tend
+    le long de l'autre objet. Pour une chose que l'on ne peut pas rendre
+    droite, comme le bord d'une assiette ou un chemin qui serpente, on
+    pose une ficelle le long d'elle d'un bout à l'autre, puis on la tend.
+examples:
+  - en: A string lies in a curl on the table. To compare it with a ribbon it is pulled straight along the ribbon. Curled or straight, it is the same string, as long as before.
+    fr: Une ficelle est posée en boucle sur la table. Pour la comparer à un ruban, on la tend le long du ruban. En boucle ou tendue, c'est la même ficelle, aussi longue qu'avant.
+  - en: Two paths lead from the door to the tree, one straight and one that winds. A string is laid along each. Pulled straight side by side, the string of the winding path goes further, so that path is the longer.
+    fr: Deux chemins mènent de la porte à l'arbre, l'un droit et l'autre qui serpente. On pose une ficelle le long de chacun. Tendues côte à côte, la ficelle du chemin qui serpente va plus loin, donc ce chemin est le plus long.
+  - en: A string is laid all the way round a plate and cut where it meets its start. Pulled straight beside a pencil, it goes further. The way round the plate is longer than the pencil.
+    fr: On pose une ficelle tout autour d'une assiette et on la coupe là où elle rejoint son début. Tendue à côté d'un crayon, elle va plus loin. Le tour de l'assiette est plus long que le crayon.
+  - en: A necklace laid in a ring and the same necklace laid in a line are as long as each other.
+    fr: Un collier posé en rond et le même collier posé en ligne sont aussi longs l'un que l'autre.
+notes:
+  en:
+    - The node length compares straight objects by laying one along the other, which cannot be done with a thing that is not straight. The string is a go-between, as the strip of paper is in length-of-a-segment.
+    - Stated as a fact about string, and not proved. The string must not stretch.
+    - A length found in this way is compared, and later measured, and it is never calculated in this graph. Calculating is possible for a path made of straight pieces, which is in conservation-of-length and perimeter. The circle is not covered.
+    - A learner who looks only at where a thing ends says that the curled string is shorter than the ribbon, and that two paths between the same places are as long as each other.
+  fr:
+    - Le nœud length compare des objets droits en posant l'un le long de l'autre, ce que l'on ne peut pas faire avec une chose qui n'est pas droite. La ficelle sert d'intermédiaire, comme la bande de papier dans length-of-a-segment.
+    - Énoncé comme un fait sur la ficelle, et non démontré. La ficelle ne doit pas s'étirer.
+    - Une longueur trouvée de cette façon se compare, et plus tard se mesure, et elle n'est jamais calculée dans ce graphe. Le calcul est possible pour un chemin fait de morceaux droits, ce qui se trouve dans conservation-of-length et perimeter. Le cercle n'est pas traité.
+    - Un élève qui ne regarde que l'endroit où une chose s'arrête dit que la ficelle en boucle est plus courte que le ruban, et que deux chemins entre les mêmes endroits sont aussi longs l'un que l'autre.
+requires:
+  - length

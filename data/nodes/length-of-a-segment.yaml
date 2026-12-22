@@ -32,6 +32,8 @@ examples:
     fr: Les deux marques de la bande tombent exactement sur les deux extrémités d'un autre segment. Les deux segments ont la même longueur, bien que l'un soit tracé en travers de la feuille et l'autre en hauteur.
   - en: A line drawn freehand between two crosses wobbles. A thread laid along it and then pulled straight goes further than the segment between the same crosses, so the wobbling line is the longer.
     fr: Un trait tracé à main levée entre deux croix ondule. Un fil posé le long de ce trait puis tendu va plus loin que le segment entre les mêmes croix, donc le trait qui ondule est le plus long.
+    requires:
+      - comparing-lengths-with-a-string
   - en: A segment is measured with a ruler as a pencil is. The mark 0 is put on one end, and the other end is at the mark 7. The segment is 7 cm long, and its ends are 7 cm apart.
     fr: Un segment se mesure à la règle comme un crayon. On place la graduation 0 sur une extrémité, et l'autre extrémité est à la graduation 7. Le segment mesure 7 cm, et ses extrémités sont à 7 cm l'une de l'autre.
     requires:
