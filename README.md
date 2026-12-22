@@ -441,6 +441,12 @@ uv run graphibou changed HEAD
 
 The revision to compare with is `origin/main` unless another is given.
 
+An edge carries everything below it, so one edge taken away can remove many
+ideas. The report names them all for each node: the nearest first, then,
+after "and with it", those that went with it. It ends with each idea lost
+and the number of nodes that lost it. A node may rely on an idea far down
+that list, such as counting, and not on the nearest.
+
 List the texts that write a notation their node does not have below it, such
 as a × in a node without `multiplication-notation`:
 
