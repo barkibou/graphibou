@@ -350,7 +350,12 @@ function noteParts(note) {
     if (index % 2 === 0) return part;
     if (!ids.includes(part)) return el("code", { textContent: part });
     const link = el("a", { className: "ref", href: "#" + part, textContent: part, title: NODES[part].label[lang] });
-    link.addEventListener("click", (event) => { event.preventDefault(); select(part); });
+    link.addEventListener("click", (event) => {
+      // A click with a modifier key opens the address of the node in a new tab or window.
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+      event.preventDefault();
+      select(part);
+    });
     return link;
   });
 }
