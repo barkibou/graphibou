@@ -51,6 +51,6 @@ notes:
     - Les exemples additionnent les côtés un par un. Écrire le périmètre d'un rectangle comme le double de la somme de sa longueur et de sa largeur, ou celui d'un carré comme quatre fois son côté, demande la multiplication et est laissé à rectangle-perimeter-formula.
 requires:
   - polygons
-  - length-of-a-segment
   - adding-several-numbers
   - adding-lengths
+  - conservation-of-length

@@ -39,12 +39,12 @@ examples:
 notes:
   en:
     - Where length is first met. It is kept free of numbers, and measuring comes in measuring-length-with-a-unit. The quantity comes before its measure.
-    - That moving or bending keeps a length is stated as a fact about objects, as conservation-of-area states that cutting and moving keeps an area. Comparing already relies on it, since the objects are moved to be laid along each other.
+    - That moving or bending keeps a length is stated as a fact about objects, as the node area states that moving a shape keeps its area. Comparing already relies on it, since the objects are moved to be laid along each other. That an object cut into pieces keeps its length is in conservation-of-length.
     - A learner who looks only at where the objects end says that the straw pushed forward has become longer. The fourth example is there for it.
     - The length of a drawn figure, which cannot be moved, is in length-of-a-segment.
   fr:
     - L'endroit où l'on rencontre la longueur pour la première fois. Ce nœud ne contient aucun nombre, et la mesure vient dans measuring-length-with-a-unit. La grandeur vient avant sa mesure.
-    - Que déplacer ou plier conserve une longueur est énoncé comme un fait sur les objets, de même que conservation-of-area énonce que découper et déplacer conserve une aire. Comparer s'appuie déjà dessus, puisqu'on déplace les objets pour les poser l'un le long de l'autre.
+    - Que déplacer ou plier conserve une longueur est énoncé comme un fait sur les objets, de même que le nœud area énonce que déplacer une figure conserve son aire. Comparer s'appuie déjà dessus, puisqu'on déplace les objets pour les poser l'un le long de l'autre. Qu'un objet coupé en morceaux conserve sa longueur se trouve dans conservation-of-length.
     - Un élève qui ne regarde que l'endroit où les objets s'arrêtent dit que la paille poussée en avant est devenue plus longue. Le quatrième exemple est là pour cela.
     - La longueur d'une figure tracée, que l'on ne peut pas déplacer, se trouve dans length-of-a-segment.
 requires: []

@@ -1,0 +1,54 @@
+label:
+  en: Cutting and moving keeps the length
+  fr: Découper et déplacer conserve la longueur
+aliases:
+  en:
+    - Conservation of length
+    - Length of a path made of segments
+    - Same pieces, same length
+  fr:
+    - Conservation de la longueur
+    - Longueur d'une ligne brisée
+    - Mêmes morceaux, même longueur
+topics:
+  - measurement
+  - geometry
+description:
+  en: >
+    A straw cut into pieces has lost nothing. Laid end to end in a line,
+    the pieces are as long as the straw was. They are as long still when
+    the line they make turns at each joint. So a path made of segments
+    has a length, which is that of the one segment its pieces make when
+    they are laid in a line. Cutting, moving and turning the pieces does
+    not change it.
+  fr: >
+    Une paille coupée en morceaux n'a rien perdu. Mis bout à bout en
+    ligne, les morceaux sont aussi longs que l'était la paille. Ils le
+    sont encore quand le trait qu'ils forment tourne à chaque jointure.
+    Un chemin fait de segments a donc une longueur, qui est celle du seul
+    segment que forment ses morceaux mis en ligne. Découper, déplacer et
+    tourner les morceaux ne la change pas.
+examples:
+  - en: A straw is cut in three. The three pieces laid end to end in a line reach exactly as far as another straw of the same kind that has not been cut.
+    fr: On coupe une paille en trois. Les trois morceaux mis bout à bout en ligne vont exactement aussi loin qu'une autre paille de la même sorte que l'on n'a pas coupée.
+  - en: The three pieces are now laid end to end in a zigzag. The zigzag does not reach as far across the table as the straw, and it is as long as the straw. Put back in a line, the pieces show it.
+    fr: On met maintenant les trois morceaux bout à bout en zigzag. Le zigzag ne va pas aussi loin sur la table que la paille, et il est aussi long que la paille. Remis en ligne, les morceaux le montrent.
+  - en: A path of three segments is drawn, each starting where the last one stops. The three segments are marked one after the other along the edge of a strip of paper, each mark starting where the last one stopped. From the first mark to the last, the strip is as long as the whole path.
+    fr: On trace un chemin de trois segments, chacun partant de là où le précédent s'arrête. On reporte les trois segments l'un après l'autre sur le bord d'une bande de papier, chaque report partant de là où le précédent s'arrête. De la première marque à la dernière, la bande est aussi longue que le chemin entier.
+  - en: A folding ruler is as long half folded, bent at its joints, as it is when it is opened out straight.
+    fr: Un mètre pliant est aussi long à moitié plié aux jointures que lorsqu'il est déplié tout droit.
+notes:
+  en:
+    - For length, what conservation-of-area is for area. There a shape is cut and its pieces are moved, here a straw. In both, the pieces together are as much as the whole, however they are set out.
+    - Stated as a fact about objects, and not proved. The pieces must not overlap and none may be lost.
+    - A learner who looks only at where a thing ends says that the zigzag is shorter than the straw. The second example is there for it.
+    - Kept free of numbers. With a unit, the same fact says that the length of the whole is the sum of the lengths of the pieces, which is in adding-lengths. The way round a shape is in perimeter.
+    - Only paths made of straight pieces are covered. A curved line has a length too, shown with a string as the node length says, and it cannot be found by adding segments.
+  fr:
+    - Pour la longueur, ce que conservation-of-area est pour l'aire. Là on découpe une figure et l'on déplace ses morceaux, ici une paille. Dans les deux cas, les morceaux font ensemble autant que le tout, de quelque façon qu'on les dispose.
+    - Énoncé comme un fait sur les objets, et non démontré. Les morceaux ne doivent pas se chevaucher et aucun ne doit être perdu.
+    - Un élève qui ne regarde que l'endroit où une chose s'arrête dit que le zigzag est plus court que la paille. Le deuxième exemple est là pour cela.
+    - Ce nœud ne contient aucun nombre. Avec une unité, le même fait dit que la longueur du tout est la somme des longueurs des morceaux, ce qui se trouve dans adding-lengths. Le tour d'une figure se trouve dans perimeter.
+    - Seuls les chemins faits de morceaux droits sont traités. Une ligne courbe a aussi une longueur, que l'on montre avec une ficelle comme le dit le nœud length, et on ne peut pas la trouver en ajoutant des segments.
+requires:
+  - length-of-a-segment
