@@ -472,7 +472,7 @@ edge. Each is a question: can the idea be understood without that notation?
 If it cannot, the node needs the edge.
 
 List the texts whose numbers in digits are not the same in English and in
-French, in a description, an example or a note:
+French, in a label, a description, an example or a note:
 
 ```
 uv run graphibou show lang-drift
@@ -484,7 +484,9 @@ only is often a slip, such as a calculation corrected in one language. It
 can also be meant, as when one language writes a digit where the other uses
 a word, or sets a calculation out another way. The report says apart the
 texts that write the same numbers in another order, which the order of the
-words often explains. Nodes given in one language only are left out.
+words often explains. An exponent counts as a number of its own, so that 2³
+against 2², or cm² against cm³, is listed. Nodes given in one language only
+are left out.
 
 Build the viewer, a single HTML page described in "Browsing the graph" above:
 
