@@ -471,6 +471,21 @@ No line of that list is an error, since a sign in the text does not create an
 edge. Each is a question: can the idea be understood without that notation?
 If it cannot, the node needs the edge.
 
+List the texts whose numbers in digits are not the same in English and in
+French, in a description, an example or a note:
+
+```
+uv run graphibou show numbers
+uv run graphibou show numbers column-division mixed-numbers
+```
+
+A text says the same thing in each language, so a number that stands in one
+only is often a slip, such as a calculation corrected in one language. It
+can also be meant, as when one language writes a digit where the other uses
+a word, or sets a calculation out another way. The report says apart the
+texts that write the same numbers in another order, which the order of the
+words often explains. Nodes given in one language only are left out.
+
 Build the viewer, a single HTML page described in "Browsing the graph" above:
 
 ```

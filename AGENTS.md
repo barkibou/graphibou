@@ -98,7 +98,10 @@ polite (and if everything is clean, say so briefly without inventing nits):
   author reports: the nodes added, removed and renamed, the edges, flags and
   kinds that changed, and the fields whose text changed.
 - Check atomicity (whether any node bundles two ideas that should be split) and
-  verify all arithmetic and `en`/`fr` parity.
+  verify all arithmetic and `en`/`fr` parity. For the numbers, run
+  `uv run graphibou show numbers <node> [<node> ...]`: it lists the texts
+  whose numbers in digits differ between the two languages. Read each one,
+  since a difference can be meant.
 - Check `requires` minimality and transitive prerequisites against every
   example — catch missing prerequisites *and* edges of the node that exist
   only because of its examples (suggest changing the example, or moving the

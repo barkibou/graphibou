@@ -2,7 +2,7 @@
 import argparse
 import sys
 
-from graphibou import check, diff, listing, notations, requires, viewer
+from graphibou import check, diff, listing, notations, numbers, requires, viewer
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -36,6 +36,11 @@ def build_parser() -> argparse.ArgumentParser:
         help="list the texts that write a notation their node does not have below it",
     )
     signs.add_argument("node", nargs="*", help="keep to these nodes, such as those of a batch")
+    digits = reports.add_parser(
+        "numbers",
+        help="list the texts whose numbers in digits are not the same in the two languages",
+    )
+    digits.add_argument("node", nargs="*", help="keep to these nodes, such as those of a batch")
     index = commands.add_parser("list", help="list the nodes, one per line, by depth")
     index.add_argument("--topic", help="keep to the nodes of one topic, such as fractions")
     index.add_argument("--aliases", action="store_true", help="also give the other names of each node")
@@ -59,6 +64,8 @@ def main() -> int:
         return requires.main(args.node, args.idea)
     if args.report == "diff":
         return diff.main(args.ref)
+    if args.report == "numbers":
+        return numbers.main(args.node)
     return notations.main(args.node)
 
 
