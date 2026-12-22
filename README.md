@@ -321,7 +321,7 @@ dependency.
 
 A few nodes only make sense in one language, such as counting up to
 soixante-neuf before the irregular French numbers. Write them in that language
-only and declare them in `LANGUAGE_SPECIFIC` in `graphibou/validate.py`, with
+only and declare them in `LANGUAGE_SPECIFIC` in `graphibou/check.py`, with
 a comment giving the reason. In the other language the node is skipped, and
 whatever required it requires its prerequisites instead.
 

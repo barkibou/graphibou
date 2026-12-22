@@ -2,13 +2,13 @@
 import argparse
 import sys
 
-from graphibou import changed, listing, notations, requires, validate, viewer
+from graphibou import check, diff, listing, notations, requires, viewer
 
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="graphibou", description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
-    check = commands.add_parser(
+    checks = commands.add_parser(
         "check",
         help="check the nodes, the topics and the edges; or, with a name after it, print one report",
         description=(
@@ -18,7 +18,7 @@ def build_parser() -> argparse.ArgumentParser:
             "A report does not fail on what it lists."
         ),
     )
-    reports = check.add_subparsers(dest="report")
+    reports = checks.add_subparsers(dest="report")
     asks = reports.add_parser(
         "requires",
         help="say whether ideas are available to a node, through all that it requires",
@@ -58,10 +58,10 @@ def main() -> int:
     if args.report == "requires":
         return requires.main(args.node, args.idea)
     if args.report == "diff":
-        return changed.main(args.ref)
+        return diff.main(args.ref)
     if args.report == "notations":
         return notations.main(args.node)
-    return validate.main()
+    return check.main()
 
 
 if __name__ == "__main__":

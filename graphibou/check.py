@@ -134,7 +134,7 @@ def check_examples(value: object, languages: tuple[str, ...]) -> list[str]:
         for lang in LANGUAGES:
             if lang not in languages:
                 if lang in example:
-                    problems.append(f"example {number} is given in '{lang}', but LANGUAGE_SPECIFIC in validate.py lists this node as {'/'.join(languages)} only")
+                    problems.append(f"example {number} is given in '{lang}', but LANGUAGE_SPECIFIC in check.py lists this node as {'/'.join(languages)} only")
             elif not is_text(example.get(lang)):
                 problems.append(f"example {number} is missing or empty in '{lang}'")
     return problems
@@ -155,7 +155,7 @@ def check_fields(data: dict[str, Any], languages: tuple[str, ...], topics: set[s
         for lang in LANGUAGES:
             if lang not in languages:
                 if lang in value:
-                    problems.append(f"'{field}.{lang}' is given, but LANGUAGE_SPECIFIC in validate.py lists this node as {'/'.join(languages)} only")
+                    problems.append(f"'{field}.{lang}' is given, but LANGUAGE_SPECIFIC in check.py lists this node as {'/'.join(languages)} only")
                 continue
             if not is_text(value.get(lang)):
                 problems.append(f"'{field}.{lang}' is missing or empty")

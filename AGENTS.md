@@ -72,7 +72,7 @@ report.
    lists: an idea that reached it only through that edge must now be in its
    own `requires`. Read it for every idea the report names for that node,
    those after "and with it" too, and not only for the nearest.
-5. **Update `NOTATION_RULES`** in `graphibou/validate.py` if the batch adds a
+5. **Update `NOTATION_RULES`** in `graphibou/check.py` if the batch adds a
    new `kind: notation` symbol that `graphibou check notations` should report.
 6. **Fix stale notes** in existing nodes (search for *"not covered"*, *"left
    to"*, *"does not have"*, etc.) and update them in both languages.

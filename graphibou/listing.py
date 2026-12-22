@@ -3,7 +3,7 @@ from typing import Any
 
 from graphibou.loader import LANGUAGES, load_nodes, load_topics
 from graphibou.requires import learning_graph_of
-from graphibou.validate import Graph, find_cycle
+from graphibou.check import Graph, find_cycle
 
 # Marks a node that no other node requires yet.
 END_MARK = "end"

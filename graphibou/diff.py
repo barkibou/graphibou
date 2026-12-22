@@ -19,7 +19,7 @@ import yaml
 
 from graphibou.loader import LANGUAGES, NODES_DIR, ROOT, load_nodes
 from graphibou.requires import graph_of
-from graphibou.validate import Ancestors, Graph, ancestors_of, description_text, find_cycle
+from graphibou.check import Ancestors, Graph, ancestors_of, description_text, find_cycle
 
 
 def nodes_at(ref: str) -> dict[str, Any]:

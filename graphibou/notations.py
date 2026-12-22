@@ -5,7 +5,7 @@ an edge, and no line of this list is an error. Each one is a question for the
 author and the reviewer: can the idea be understood without that notation? If
 it cannot, the node needs the edge.
 """
-from graphibou import validate
+from graphibou import check
 
 
 def keep_nodes(lines: list[str], node_ids: list[str]) -> list[str]:
@@ -14,10 +14,10 @@ def keep_nodes(lines: list[str], node_ids: list[str]) -> list[str]:
 
 
 def main(node_ids: list[str]) -> int:
-    topics, _ = validate.load_topics()
-    graph, by_example, nodes, _, _ = validate.load_graph(topics)
+    topics, _ = check.load_topics()
+    graph, by_example, nodes, _, _ = check.load_graph(topics)
     notations = frozenset(node_id for node_id, data in nodes.items() if data.get("kind") == "notation")
-    ancestors, _ = validate.check_graph(graph, by_example, notations)
+    ancestors, _ = check.check_graph(graph, by_example, notations)
     if ancestors is None:
         print("The graph could not be read: run `uv run graphibou check` first.")
         return 1
@@ -25,7 +25,7 @@ def main(node_ids: list[str]) -> int:
     if unknown:
         print(f"unknown node(s): {', '.join(unknown)}")
         return 1
-    unrequired_notations = keep_nodes(validate.find_unrequired_notations(graph, by_example, nodes, *ancestors), node_ids)
+    unrequired_notations = keep_nodes(check.find_unrequired_notations(graph, by_example, nodes, *ancestors), node_ids)
     if not unrequired_notations:
         where = "these nodes" if node_ids else "the graph"
         print(f"No text of {where} writes a notation that its node does not have below it.")
