@@ -47,3 +47,4 @@ notes:
 requires:
   - comparing-areas
   - squares
+  - comparing-numbers

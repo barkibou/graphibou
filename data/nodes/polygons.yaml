@@ -28,6 +28,8 @@ examples:
     fr: On marque trois points non alignés, et on les joint deux à deux à la règle. La figure a trois côtés et trois sommets. C'est un triangle.
   - en: A shape drawn with four segments that close up is a quadrilateral, whatever the lengths of its sides.
     fr: Une figure tracée avec quatre segments qui se referment est un quadrilatère, quelles que soient les longueurs de ses côtés.
+    requires:
+      - length-of-a-segment
   - en: A shape with five sides has five vertices. Going round it, a side and a vertex come in turn.
     fr: Une figure à cinq côtés a cinq sommets. En en faisant le tour, on rencontre tour à tour un côté et un sommet.
   - en: A circle is not a polygon, because its edge is curved. A shape whose last side does not reach the first vertex is not a polygon either, because it is open.
@@ -43,3 +45,4 @@ notes:
     - Les polygones qui ont plus de côtés ont aussi des noms, dont aucun nœud n'a besoin. Celui qui a cinq côtés est un pentagone, six un hexagone, sept un heptagone, et huit un octogone.
 requires:
   - segments
+  - counting-objects

@@ -1,0 +1,54 @@
+label:
+  en: The length of a segment
+  fr: La longueur d'un segment
+aliases:
+  en:
+    - Distance between two points
+    - Segments of the same length
+  fr:
+    - Distance entre deux points
+    - Segments de même longueur
+topics:
+  - geometry
+  - measurement
+description:
+  en: >
+    A segment has a length, as an object has. It cannot be picked up and
+    laid along another, so its two ends are marked on the edge of a strip
+    of paper, and the strip is carried to the other segment. The length of
+    a segment is also called the distance between its two ends, since the
+    segment is the shortest line from one to the other.
+  fr: >
+    Un segment a une longueur, comme un objet. On ne peut pas le prendre
+    pour le poser le long d'un autre, alors on marque ses deux extrémités
+    sur le bord d'une bande de papier, et on porte la bande sur l'autre
+    segment. La longueur d'un segment s'appelle aussi la distance entre ses
+    deux extrémités, puisque le segment est le plus court des traits qui
+    vont de l'une à l'autre.
+examples:
+  - en: Two segments are drawn in different places on a sheet. The ends of the first are marked on the edge of a strip of paper. Laid along the second with one mark on one end, the strip has its other mark past the other end. The first segment is the longer.
+    fr: Deux segments sont tracés à des endroits différents d'une feuille. On marque les extrémités du premier sur le bord d'une bande de papier. Posée le long du second, une marque sur une extrémité, la bande a son autre marque au-delà de l'autre extrémité. Le premier segment est le plus long.
+  - en: The two marks of the strip fall exactly on the two ends of another segment. The two segments have the same length, although one is drawn across the sheet and the other up it.
+    fr: Les deux marques de la bande tombent exactement sur les deux extrémités d'un autre segment. Les deux segments ont la même longueur, bien que l'un soit tracé en travers de la feuille et l'autre en hauteur.
+  - en: A line drawn freehand between two crosses wobbles. A thread laid along it and then pulled straight goes further than the segment between the same crosses, so the wobbling line is the longer.
+    fr: Un trait tracé à main levée entre deux croix ondule. Un fil posé le long de ce trait puis tendu va plus loin que le segment entre les mêmes croix, donc le trait qui ondule est le plus long.
+  - en: A segment is measured with a ruler as a pencil is. The mark 0 is put on one end, and the other end is at the mark 7. The segment is 7 cm long, and its ends are 7 cm apart.
+    fr: Un segment se mesure à la règle comme un crayon. On place la graduation 0 sur une extrémité, et l'autre extrémité est à la graduation 7. Le segment mesure 7 cm, et ses extrémités sont à 7 cm l'une de l'autre.
+    requires:
+      - measuring-with-a-ruler
+notes:
+  en:
+    - Where length, known since comparing-lengths as something objects have, becomes a property of a drawn figure. The sides of a polygon, a distance and a height are all lengths of segments.
+    - A drawn segment cannot be moved, which is the difference with the ribbons of comparing-lengths. The strip of paper carries the length from one place to another. A compass does the same, and is not covered.
+    - Only comparing is needed for the idea, and that is all that "sides of the same length" asks. Measuring in centimeters is in the last example.
+    - The eye judges a segment drawn up the page to be longer than the same segment drawn across it. The strip, not the eye, decides.
+    - That the segment is the shortest line between two points is shown with a thread and is not proved.
+  fr:
+    - L'endroit où la longueur, connue depuis comparing-lengths comme une chose que les objets ont, devient la propriété d'une figure tracée. Les côtés d'un polygone, une distance et une hauteur sont tous des longueurs de segments.
+    - Un segment tracé ne peut pas être déplacé, ce qui fait la différence avec les rubans de comparing-lengths. La bande de papier porte la longueur d'un endroit à un autre. Un compas fait de même, et n'est pas traité.
+    - L'idée ne demande que de comparer, et « des côtés de même longueur » ne demande rien de plus. La mesure en centimètres se trouve dans le dernier exemple.
+    - L'œil juge un segment tracé en hauteur plus long que le même segment tracé en travers de la feuille. C'est la bande, et non l'œil, qui décide.
+    - Que le segment soit le plus court des traits entre deux points est montré avec un fil et n'est pas démontré.
+requires:
+  - segments
+  - comparing-lengths
