@@ -445,6 +445,16 @@ uv run graphibou show diff HEAD
 
 The revision to compare with is `origin/main` unless another is given.
 
+The report starts with what changed in the files: the numbers of nodes and
+of edges, the nodes added, removed and renamed, and for each other node
+touched, its edges, its kind, its flags, its topics and the fields whose
+text is no longer the same. Then come the nodes whose depth changed. This
+is the table a batch is reported with, and it answers two questions that a
+reader would otherwise check by hand: whether a change of wording touched
+an edge, and whether a renaming changed anything else. A node renamed is
+followed under its new id, so that the nodes that require it do not show
+as changed.
+
 An edge carries everything below it, so one edge taken away can remove many
 ideas. The report names them all for each node: the nearest first, then,
 after "and with it", those that went with it. It ends with each idea lost
@@ -464,6 +474,23 @@ Node ids keep the list to those nodes, such as the ones of a batch.
 No line of that list is an error, since a sign in the text does not create an
 edge. Each is a question: can the idea be understood without that notation?
 If it cannot, the node needs the edge.
+
+List the texts whose numbers in digits are not the same in English and in
+French, in a label, a description, an example or a note:
+
+```
+uv run graphibou show lang-drift
+uv run graphibou show lang-drift column-division mixed-numbers
+```
+
+A text says the same thing in each language, so a number that stands in one
+only is often a slip, such as a calculation corrected in one language. It
+can also be meant, as when one language writes a digit where the other uses
+a word, or sets a calculation out another way. The report says apart the
+texts that write the same numbers in another order, which the order of the
+words often explains. An exponent counts as a number of its own, so that 2³
+against 2², or cm² against cm³, is listed. Nodes given in one language only
+are left out.
 
 Build the viewer, a single HTML page described in "Browsing the graph" above:
 
