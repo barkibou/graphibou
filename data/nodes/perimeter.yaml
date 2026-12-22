@@ -53,4 +53,4 @@ requires:
   - polygons
   - length-of-a-segment
   - adding-several-numbers
-  - measuring-length-with-a-unit
+  - adding-lengths

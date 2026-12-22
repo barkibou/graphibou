@@ -1,0 +1,58 @@
+label:
+  en: Lengths put end to end add up
+  fr: Des longueurs mises bout à bout s'ajoutent
+aliases:
+  en:
+    - Adding lengths
+    - Length of a whole and of its parts
+  fr:
+    - Ajouter des longueurs
+    - Longueur d'un tout et de ses parties
+topics:
+  - measurement
+  - addition
+description:
+  en: >
+    When two objects are put end to end, with no gap and no overlap, the
+    length of the whole is the sum of their two lengths, measured with the
+    same unit. The units laid along the first and those laid along the
+    second are together the units laid along the whole. So the length of
+    the whole is found by adding, without measuring again. It is the same
+    when the two parts do not make a straight line, as along a path that
+    turns.
+  fr: >
+    Quand on met deux objets bout à bout, sans espace et sans
+    chevauchement, la longueur du tout est la somme de leurs deux
+    longueurs, mesurées avec la même unité. Les unités posées le long du
+    premier et celles posées le long du second sont ensemble les unités
+    posées le long du tout. La longueur du tout se trouve donc en
+    additionnant, sans mesurer à nouveau. Il en va de même quand les deux
+    parties ne forment pas un trait droit, comme le long d'un chemin qui
+    tourne.
+examples:
+  - en: A rod is 3 cubes long and another is 4 cubes long. Put end to end, they have 3 cubes and 4 cubes along them, so together they are 3 + 4 = 7 cubes long.
+    fr: Une baguette mesure 3 cubes et une autre 4 cubes. Mises bout à bout, elles ont 3 cubes et 4 cubes le long d'elles, donc ensemble elles mesurent 3 + 4 = 7 cubes.
+  - en: A ribbon of 5 cm and a ribbon of 2 cm are stuck end to end. The whole ribbon is 5 + 2 = 7 cm long.
+    fr: Un ruban de 5 cm et un ruban de 2 cm sont collés bout à bout. Le ruban entier mesure 5 + 2 = 7 cm.
+    requires:
+      - standard-units-of-length
+  - en: An ant walks along one edge of a book, which is 6 cubes long, then turns the corner and walks along the next edge, which is 4 cubes long. It has walked 6 + 4 = 10 cubes.
+    fr: Une fourmi longe un bord d'un livre, qui mesure 6 cubes, puis tourne au coin et longe le bord suivant, qui mesure 4 cubes. Elle a parcouru 6 + 4 = 10 cubes.
+  - en: The two ribbons are stuck with one lying over the end of the other. The whole is then shorter than 7 cm, because the part that overlaps is counted once only.
+    fr: Les deux rubans sont collés en posant l'un sur le bout de l'autre. Le tout est alors plus court que 7 cm, parce que la partie qui se chevauche n'est comptée qu'une fois.
+    requires:
+      - standard-units-of-length
+notes:
+  en:
+    - Counting identical units laid end to end, in measuring-length-with-a-unit, is this fact for equal pieces. Here the pieces can differ, and each is already a number.
+    - Addition was putting two collections together. Here it is two lengths that are joined, and the sum of the numbers still gives the whole. The same holds for area, stated in a note of area-of-a-rectangle-cut-in-two.
+    - That the path may turn rests on a length being kept when it is bent, which is in length. It is what perimeter needs.
+    - Only joining is covered. Finding one part from the whole and the other part, by subtracting, is not.
+  fr:
+    - Dénombrer des unités identiques posées bout à bout, dans measuring-length-with-a-unit, c'est ce fait pour des morceaux égaux. Ici les morceaux peuvent différer, et chacun est déjà un nombre.
+    - Additionner, c'était réunir deux collections. Ici ce sont deux longueurs que l'on joint, et la somme des nombres donne encore le tout. Il en va de même pour l'aire, ce qu'énonce une note de area-of-a-rectangle-cut-in-two.
+    - Que le chemin puisse tourner repose sur le fait qu'une longueur se conserve quand on la plie, qui se trouve dans length. C'est ce dont perimeter a besoin.
+    - Seul le fait de joindre est traité. Trouver une partie à partir du tout et de l'autre partie, en soustrayant, ne l'est pas.
+requires:
+  - measuring-length-with-a-unit
+  - addition

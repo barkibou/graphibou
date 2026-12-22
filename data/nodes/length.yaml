@@ -1,23 +1,30 @@
 label:
-  en: Comparing two lengths
-  fr: Comparer deux longueurs
+  en: Length
+  fr: La longueur
 aliases:
   en:
+    - Comparing two lengths
     - Longer, shorter
   fr:
+    - Comparer deux longueurs
     - Plus long, plus court
 topics:
   - measurement
 description:
   en: >
-    Telling which of two objects is longer and which is shorter, or that they
-    have the same length. The two objects are laid along each other with one
-    end of each at the same place. The one that goes further is the longer.
+    The length of an object is how far it goes from one of its ends to the
+    other. To tell which of two objects is longer, they are laid along each
+    other with one end of each at the same place. The one that goes further
+    is the longer and the other is the shorter, or they have the same
+    length. Moving an object or turning it does not change its length, and
+    neither does bending a string.
   fr: >
-    Dire lequel de deux objets est le plus long et lequel est le plus court,
-    ou qu'ils ont la même longueur. On pose les deux objets l'un le long de
-    l'autre, avec une extrémité de chacun au même endroit. Celui qui va le
-    plus loin est le plus long.
+    La longueur d'un objet, c'est jusqu'où il va d'une de ses extrémités à
+    l'autre. Pour dire lequel de deux objets est le plus long, on les pose
+    l'un le long de l'autre, avec une extrémité de chacun au même endroit.
+    Celui qui va le plus loin est le plus long et l'autre est le plus
+    court, ou bien ils ont la même longueur. Déplacer un objet ou le
+    tourner ne change pas sa longueur, et plier une ficelle non plus.
 examples:
   - en: Two ribbons are laid along each other, starting from the same edge of the table. The red ribbon goes further, so it is longer than the blue ribbon, and the blue ribbon is shorter.
     fr: Deux rubans sont posés l'un le long de l'autre, en partant du même bord de la table. Le ruban rouge va plus loin, il est donc plus long que le ruban bleu, et le ruban bleu est plus court.
@@ -25,4 +32,19 @@ examples:
     fr: Deux crayons sont posés debout sur la table. Celui qui monte le plus haut est le plus long.
   - en: Two straws laid along each other end at the same places. They have the same length.
     fr: Deux pailles posées l'une le long de l'autre s'arrêtent aux mêmes endroits. Elles ont la même longueur.
+  - en: One of the two straws is pushed forward, so that it now goes further than the other. It has not become longer. At its other end it starts further too.
+    fr: On pousse l'une des deux pailles en avant, si bien qu'elle va maintenant plus loin que l'autre. Elle n'est pas devenue plus longue. À son autre extrémité, elle part de plus loin aussi.
+  - en: A string lies in a curl on the table. To compare it with a ribbon it is pulled straight along the ribbon. Curled or straight, it is the same string with the same length.
+    fr: Une ficelle est posée en boucle sur la table. Pour la comparer à un ruban, on la tend le long du ruban. En boucle ou tendue, c'est la même ficelle, avec la même longueur.
+notes:
+  en:
+    - Where length is first met. It is kept free of numbers, and measuring comes in measuring-length-with-a-unit. The quantity comes before its measure.
+    - That moving or bending keeps a length is stated as a fact about objects, as comparing-areas states that cutting and moving keeps an area. Comparing already relies on it, since the objects are moved to be laid along each other.
+    - A learner who looks only at where the objects end says that the straw pushed forward has become longer. The fourth example is there for it.
+    - The length of a drawn figure, which cannot be moved, is in length-of-a-segment.
+  fr:
+    - L'endroit où l'on rencontre la longueur pour la première fois. Ce nœud ne contient aucun nombre, et la mesure vient dans measuring-length-with-a-unit. La grandeur vient avant sa mesure.
+    - Que déplacer ou plier conserve une longueur est énoncé comme un fait sur les objets, de même que comparing-areas énonce que découper et déplacer conserve une aire. Comparer s'appuie déjà dessus, puisqu'on déplace les objets pour les poser l'un le long de l'autre.
+    - Un élève qui ne regarde que l'endroit où les objets s'arrêtent dit que la paille poussée en avant est devenue plus longue. Le quatrième exemple est là pour cela.
+    - La longueur d'une figure tracée, que l'on ne peut pas déplacer, se trouve dans length-of-a-segment.
 requires: []
