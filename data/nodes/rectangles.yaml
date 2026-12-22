@@ -44,3 +44,4 @@ notes:
 requires:
   - polygons
   - right-angles
+  - length-of-a-segment

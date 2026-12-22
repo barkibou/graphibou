@@ -36,6 +36,8 @@ examples:
     fr: On trace deux droites qui ne se croisent pas sur la feuille, mais qui se rapprochent vers la droite. Prolongées sur la table, elles se croiseraient.
   - en: A segment has a length and a line has none, since it has no ends.
     fr: Un segment a une longueur et une droite n'en a pas, puisqu'elle n'a pas d'extrémités.
+    requires:
+      - length-of-a-segment
   - en: The line through two points and the segment that joins them are not the same thing. The segment is the part of the line between the two points.
     fr: La droite qui passe par deux points et le segment qui les joint ne sont pas la même chose. Le segment est la partie de la droite située entre les deux points.
 notes:

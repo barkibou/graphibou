@@ -33,6 +33,8 @@ examples:
     fr: On pose le coin de l'équerre sur un angle, un bord le long d'un côté. Si l'autre côté dépasse de l'autre bord, l'angle est plus ouvert qu'un angle droit. S'il est caché sous l'équerre, l'angle est moins ouvert.
   - en: Two right angles are drawn, one with sides 2 cm long and one with sides 9 cm long. The set square fits both. They are the same angle.
     fr: On trace deux angles droits, l'un avec des côtés de 2 cm et l'autre avec des côtés de 9 cm. L'équerre convient aux deux. C'est le même angle.
+    requires:
+      - length-of-a-segment
   - en: A right angle drawn tilted on the page is still a right angle. The set square is turned to check it.
     fr: Un angle droit dessiné penché sur la page reste un angle droit. On tourne l'équerre pour le vérifier.
 notes:

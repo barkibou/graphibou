@@ -45,3 +45,4 @@ notes:
     - Les mètres carrés, et le changement d'unité d'une aire, ne sont pas traités. Un mètre carré ne vaut pas cent centimètres carrés, ce qui est un piège connu.
 requires:
   - measuring-area-with-a-unit
+  - standard-units-of-length
