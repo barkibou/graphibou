@@ -2,7 +2,7 @@
 import argparse
 import sys
 
-from graphibou import check, diff, listing, notations, numbers, requires, viewer
+from graphibou import check, diff, lang_drift, listing, notations, requires, viewer
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -37,7 +37,7 @@ def build_parser() -> argparse.ArgumentParser:
     )
     signs.add_argument("node", nargs="*", help="keep to these nodes, such as those of a batch")
     digits = reports.add_parser(
-        "numbers",
+        "lang-drift",
         help="list the texts whose numbers in digits are not the same in the two languages",
     )
     digits.add_argument("node", nargs="*", help="keep to these nodes, such as those of a batch")
@@ -64,8 +64,8 @@ def main() -> int:
         return requires.main(args.node, args.idea)
     if args.report == "diff":
         return diff.main(args.ref)
-    if args.report == "numbers":
-        return numbers.main(args.node)
+    if args.report == "lang-drift":
+        return lang_drift.main(args.node)
     return notations.main(args.node)
 
 

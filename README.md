@@ -475,8 +475,8 @@ List the texts whose numbers in digits are not the same in English and in
 French, in a description, an example or a note:
 
 ```
-uv run graphibou show numbers
-uv run graphibou show numbers column-division mixed-numbers
+uv run graphibou show lang-drift
+uv run graphibou show lang-drift column-division mixed-numbers
 ```
 
 A text says the same thing in each language, so a number that stands in one

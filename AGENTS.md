@@ -99,7 +99,7 @@ polite (and if everything is clean, say so briefly without inventing nits):
   kinds that changed, and the fields whose text changed.
 - Check atomicity (whether any node bundles two ideas that should be split) and
   verify all arithmetic and `en`/`fr` parity. For the numbers, run
-  `uv run graphibou show numbers <node> [<node> ...]`: it lists the texts
+  `uv run graphibou show lang-drift <node> [<node> ...]`: it lists the texts
   whose numbers in digits differ between the two languages. Read each one,
   since a difference can be meant.
 - Check `requires` minimality and transitive prerequisites against every
