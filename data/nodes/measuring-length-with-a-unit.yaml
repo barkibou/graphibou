@@ -34,5 +34,5 @@ notes:
   fr:
     - Utilise des objets du quotidien comme unités. Les centimètres et la règle graduée se trouvent dans standard-units-of-length et measuring-with-a-ruler.
 requires:
-  - comparing-lengths
+  - length
   - comparing-numbers

@@ -51,4 +51,4 @@ notes:
     - N'utilise aucun signe écrit. L'écriture avec une barre de fraction se trouve dans fraction-notation.
 requires:
   - counting-objects
-  - comparing-lengths
+  - length

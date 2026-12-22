@@ -38,17 +38,17 @@ examples:
       - measuring-with-a-ruler
 notes:
   en:
-    - Where length, known since comparing-lengths as something objects have, becomes a property of a drawn figure. The sides of a polygon, a distance and a height are all lengths of segments.
-    - A drawn segment cannot be moved, which is the difference with the ribbons of comparing-lengths. The strip of paper carries the length from one place to another. A compass does the same, and is not covered.
+    - Where length, known since the node length as something objects have, becomes a property of a drawn figure. The sides of a polygon, a distance and a height are all lengths of segments.
+    - A drawn segment cannot be moved, which is the difference with the ribbons of the node length. The strip of paper carries the length from one place to another. A compass does the same, and is not covered.
     - Only comparing is needed for the idea, and that is all that "sides of the same length" asks. Measuring in centimeters is in the last example.
     - The eye judges a segment drawn up the page to be longer than the same segment drawn across it. The strip, not the eye, decides.
     - That the segment is the shortest line between two points is shown with a thread and is not proved.
   fr:
-    - L'endroit où la longueur, connue depuis comparing-lengths comme une chose que les objets ont, devient la propriété d'une figure tracée. Les côtés d'un polygone, une distance et une hauteur sont tous des longueurs de segments.
-    - Un segment tracé ne peut pas être déplacé, ce qui fait la différence avec les rubans de comparing-lengths. La bande de papier porte la longueur d'un endroit à un autre. Un compas fait de même, et n'est pas traité.
+    - L'endroit où la longueur, connue depuis le nœud length comme une chose que les objets ont, devient la propriété d'une figure tracée. Les côtés d'un polygone, une distance et une hauteur sont tous des longueurs de segments.
+    - Un segment tracé ne peut pas être déplacé, ce qui fait la différence avec les rubans du nœud length. La bande de papier porte la longueur d'un endroit à un autre. Un compas fait de même, et n'est pas traité.
     - L'idée ne demande que de comparer, et « des côtés de même longueur » ne demande rien de plus. La mesure en centimètres se trouve dans le dernier exemple.
     - L'œil juge un segment tracé en hauteur plus long que le même segment tracé en travers de la feuille. C'est la bande, et non l'œil, qui décide.
     - Que le segment soit le plus court des traits entre deux points est montré avec un fil et n'est pas démontré.
 requires:
   - segments
-  - comparing-lengths
+  - length
