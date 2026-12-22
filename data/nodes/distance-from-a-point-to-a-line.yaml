@@ -14,14 +14,14 @@ description:
     Many segments can be drawn from a point to a line, and they do not
     all have the same length. The shortest is the one that meets the line
     at a right angle. Its length is called the distance from the point to
-    the line. It is found by drawing the perpendicular to the line
-    through the point, as far as the line.
+    the line. It is found by drawing the perpendicular from the point to
+    the line.
   fr: >
     On peut tracer beaucoup de segments d'un point à une droite, et ils
     n'ont pas tous la même longueur. Le plus court est celui qui
     rencontre la droite à angle droit. Sa longueur s'appelle la distance
-    du point à la droite. On la trouve en traçant la perpendiculaire à la
-    droite qui passe par le point, jusqu'à la droite.
+    du point à la droite. On la trouve en traçant depuis le point la
+    perpendiculaire jusqu'à la droite.
 examples:
   - en: A point is marked above a line. The perpendicular through it meets the line 4 cm from the point. The distance from the point to the line is 4 cm.
     fr: On marque un point au-dessus d'une droite. La perpendiculaire qui passe par ce point rencontre la droite à 4 cm du point. La distance du point à la droite est 4 cm.

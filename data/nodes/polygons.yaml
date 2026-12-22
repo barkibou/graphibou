@@ -45,3 +45,4 @@ notes:
     - Les polygones qui ont plus de côtés ont aussi des noms, dont aucun nœud n'a besoin. Celui qui a cinq côtés est un pentagone, six un hexagone, sept un heptagone, et huit un octogone.
 requires:
   - segments
+  - counting-objects
