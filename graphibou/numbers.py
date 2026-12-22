@@ -1,6 +1,6 @@
 """List the texts whose numbers in digits are not the same in the two languages.
 
-A description, an example or a note says the same thing in each language,
+A label, a description, an example or a note says the same thing in each language,
 so the numbers written in digits should be the same, in the same order. A
 difference is often a slip: a number changed in one language only, or a
 calculation corrected in one of them. It can also be meant, as when one
@@ -15,19 +15,28 @@ from graphibou.check import LANGUAGE_SPECIFIC
 from graphibou.loader import LANGUAGES, load_nodes
 
 # A number in digits: groups of three set apart by spaces, as in 12 000, or
-# digits in a row, then a decimal part after a point or a comma.
-NUMBER = re.compile(r"\d{1,3}(?:[ \u00a0\u202f]\d{3})+(?:[.,]\d+)?|\d+(?:[.,]\d+)?")
+# digits in a row, then a decimal part after a point or a comma. An exponent
+# is a number of its own, so that 2³ and 2², or cm² and cm³, are told apart.
+EXPONENTS = "⁰¹²³⁴⁵⁶⁷⁸⁹"
+NUMBER = re.compile(rf"\d{{1,3}}(?:[ \u00a0\u202f]\d{{3}})+(?:[.,]\d+)?|\d+(?:[.,]\d+)?|⁻?[{EXPONENTS}]+")
 SPACES = re.compile(r"[ \u00a0\u202f]")
+RAISED = str.maketrans(EXPONENTS + "⁻", "0123456789-")
 
 
 def numbers_in(text: str) -> list[str]:
-    """The numbers written in digits in a text, in turn, each in one same writing: 12 000,5 gives 12000.5."""
-    return [SPACES.sub("", found).replace(",", ".") for found in NUMBER.findall(text)]
+    """The numbers written in digits in a text, in turn, each in one same writing.
+
+    12 000,5 gives 12000.5, and an exponent is marked as one: 10³ gives 10 and ^3.
+    """
+    return [
+        "^" + found.translate(RAISED) if found[0] in EXPONENTS + "⁻" else SPACES.sub("", found).replace(",", ".")
+        for found in NUMBER.findall(text)
+    ]
 
 
 def texts_of(data: dict[str, Any]) -> list[tuple[str, dict[str, str]]]:
     """Each text of a node that is given in every language, under its name: (name, language -> text)."""
-    found: list[tuple[str, Any]] = [("description", data.get("description"))]
+    found: list[tuple[str, Any]] = [("label", data.get("label")), ("description", data.get("description"))]
     examples = data.get("examples")
     if isinstance(examples, list):
         found += [(f"example {number}", example) for number, example in enumerate(examples, 1)]
@@ -76,11 +85,11 @@ def main(node_ids: list[str]) -> int:
         data = nodes[node_id]
         if not isinstance(data, dict) or node_id in LANGUAGE_SPECIFIC:
             continue
-        lines = [line for name, by_lang in texts_of(data) for line in describe(name, by_lang)]
-        if lines:
-            count += sum(1 for line in lines if line.startswith("  ") and not line.startswith("    "))
+        found = [lines for name, by_lang in texts_of(data) if (lines := describe(name, by_lang))]
+        if found:
+            count += len(found)
             print(node_id)
-            print("\n".join(lines))
+            print("\n".join(line for lines in found for line in lines))
     if count:
         print(f"\n{count} text(s) do not write the same numbers in {' and '.join(LANGUAGES)}.")
     else:

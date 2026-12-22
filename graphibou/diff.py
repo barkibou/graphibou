@@ -61,9 +61,13 @@ def as_text(data: Any) -> str:
     return yaml.safe_dump(data, allow_unicode=True, sort_keys=True)
 
 
-def requirers(nodes: dict[str, Any], node_id: str) -> set[str]:
-    """The nodes that require `node_id`, themselves or through an example."""
-    return {other for other, requires in learning_graph_of(nodes).items() if node_id in requires}
+def requirers(nodes: dict[str, Any]) -> dict[str, set[str]]:
+    """Node id -> the nodes that require it, themselves or through an example."""
+    found: dict[str, set[str]] = {}
+    for node_id, requires in learning_graph_of(nodes).items():
+        for required in requires:
+            found.setdefault(required, set()).add(node_id)
+    return found
 
 
 def find_renames(before: dict[str, Any], now: dict[str, Any]) -> dict[str, str]:
@@ -83,10 +87,11 @@ def find_renames(before: dict[str, Any], now: dict[str, Any]) -> dict[str, str]:
     for ratio, old, new in alike:
         if ratio >= SAME_NODE and old not in renames and new not in renames.values():
             renames[old] = new
+    required_before, required_now = requirers(before), requirers(now)
     for old in removed:
-        kept = requirers(before, old) & set(now)
+        kept = required_before.get(old, set()) & set(now)
         for new in added:
-            if kept and old not in renames and new not in renames.values() and kept <= requirers(now, new):
+            if kept and old not in renames and new not in renames.values() and kept <= required_now.get(new, set()):
                 renames[old] = new
     return renames
 
@@ -129,6 +134,17 @@ def by_examples(data: Any) -> list[str]:
     """What the examples of a node require of their own, each id once."""
     reqs = example_requires(data) if isinstance(data, dict) else []
     return list(dict.fromkeys(r for example in reqs for r in example))
+
+
+def requires_by_place(data: Any) -> dict[int, set[str]]:
+    """The place of each example that requires something of its own -> what it requires."""
+    reqs = example_requires(data) if isinstance(data, dict) else []
+    return {place: set(requires) for place, requires in enumerate(reqs) if requires}
+
+
+def count_examples(data: Any) -> int:
+    """The number of examples of a node. Places are compared only between as many examples."""
+    return len(example_requires(data)) if isinstance(data, dict) else 0
 
 
 def marks(data: Any) -> str:
@@ -178,8 +194,9 @@ def describe_change(before: Any, now: Any) -> list[str]:
     kind_now = now.get("kind") if isinstance(now, dict) else None
     moved = (
         ["    its examples: the same requires, on other examples"]
-        if isinstance(before, dict) and isinstance(now, dict)
-        and example_requires(before) != example_requires(now) and set(by_examples(before)) == set(by_examples(now))
+        if set(by_examples(before)) == set(by_examples(now))
+        and count_examples(before) == count_examples(now)
+        and requires_by_place(before) != requires_by_place(now)
         else []
     )
     return (
@@ -206,9 +223,8 @@ def depth_of(nodes: dict[str, Any]) -> dict[str, int]:
     return {} if find_cycle(known) else depths(known)
 
 
-def describe_structure(ref: str, before: dict[str, Any], now: dict[str, Any]) -> list[str]:
-    """The first part of the report: what changed in the files since `ref`."""
-    renames = find_renames(before, now)
+def describe_structure(ref: str, before: dict[str, Any], now: dict[str, Any], renames: dict[str, str]) -> list[str]:
+    """The first part of the report: what changed in the files since `ref`, given the nodes renamed."""
     old = renamed(before, renames)
     edges_before, examples_before = count_edges(before)
     edges_now, examples_now = count_edges(now)
@@ -270,9 +286,10 @@ def main(ref: str) -> int:
         print(f"cannot read the graph at '{ref}': {error.stderr.strip()}")
         return 1
     now_nodes = load_nodes()
-    print("\n".join(describe_structure(ref, before_nodes, now_nodes)))
+    renames = find_renames(before_nodes, now_nodes)
+    print("\n".join(describe_structure(ref, before_nodes, now_nodes, renames)))
     # From here on a node renamed is one node, compared under its new id.
-    before_nodes = renamed(before_nodes, find_renames(before_nodes, now_nodes))
+    before_nodes = renamed(before_nodes, renames)
     before, now = ideas_below(before_nodes), ideas_below(now_nodes)
     if before is None or now is None:
         print("the graph has a cycle; run `graphibou check`")
