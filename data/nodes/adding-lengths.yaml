@@ -36,10 +36,8 @@ examples:
     fr: Les deux rubans sont collés en posant l'un sur le bout de l'autre. Le tout est alors plus court que 7 cm, parce que la partie qui se chevauche n'est comptée qu'une fois.
     requires:
       - standard-units-of-length
-  - en: A shelf is too long for the stick used to measure it. The stick is laid along it once and its end is marked, and from the mark to the end of the shelf there are six more cubes. The stick is ten cubes long, so the shelf is sixteen cubes long, and 10 + 6 = 16.
-    fr: Une étagère est trop longue pour la baguette qui sert à la mesurer. On pose la baguette une fois le long de l'étagère et l'on marque son bout, et de la marque au bout de l'étagère il y a encore six cubes. La baguette mesure dix cubes, donc l'étagère mesure seize cubes, et 10 + 6 = 16.
-    requires:
-      - counting-to-twenty
+  - en: A shelf is too long for the stick used to measure it. The stick is laid along it once and its end is marked, and from the mark to the end of the shelf there are three more cubes. The stick is six cubes long, so the shelf is nine cubes long, and 6 + 3 = 9.
+    fr: Une étagère est trop longue pour la baguette qui sert à la mesurer. On pose la baguette une fois le long de l'étagère et l'on marque son bout, et de la marque au bout de l'étagère il y a encore trois cubes. La baguette mesure six cubes, donc l'étagère mesure neuf cubes, et 6 + 3 = 9.
 notes:
   en:
     - Counting identical units laid end to end, in measuring-length-with-a-unit, is this fact for equal pieces. Here the pieces can differ, and each is already a number.

@@ -33,10 +33,10 @@ examples:
     fr: On coupe une paille en trois. Les trois morceaux mis bout à bout en ligne vont exactement aussi loin qu'une autre paille de la même sorte que l'on n'a pas coupée.
   - en: The three pieces are now laid end to end in a zigzag. The zigzag does not reach as far across the table as the straw, and it is as long as the straw. Put back in a line, the pieces show it.
     fr: On met maintenant les trois morceaux bout à bout en zigzag. Le zigzag ne va pas aussi loin sur la table que la paille, et il est aussi long que la paille. Remis en ligne, les morceaux le montrent.
-  - en: A triangle is drawn. Its three sides are marked one after the other along the edge of a strip of paper, each starting where the last one stopped. From the first mark to the last, the strip is as long as the way round the triangle.
-    fr: On trace un triangle. On reporte ses trois côtés l'un après l'autre sur le bord d'une bande de papier, chacun partant de là où le précédent s'arrête. De la première marque à la dernière, la bande est aussi longue que le tour du triangle.
-  - en: A folding ruler is as long half folded, with its parts at angles, as it is when it is opened out straight.
-    fr: Un mètre pliant est aussi long à moitié plié, avec ses parties en angle, que lorsqu'il est déplié tout droit.
+  - en: A path of three segments is drawn, each starting where the last one stops. The three segments are marked one after the other along the edge of a strip of paper, each mark starting where the last one stopped. From the first mark to the last, the strip is as long as the whole path.
+    fr: On trace un chemin de trois segments, chacun partant de là où le précédent s'arrête. On reporte les trois segments l'un après l'autre sur le bord d'une bande de papier, chaque report partant de là où le précédent s'arrête. De la première marque à la dernière, la bande est aussi longue que le chemin entier.
+  - en: A folding ruler is as long half folded, bent at its joints, as it is when it is opened out straight.
+    fr: Un mètre pliant est aussi long à moitié plié aux jointures que lorsqu'il est déplié tout droit.
 notes:
   en:
     - For length, what conservation-of-area is for area. There a shape is cut and its pieces are moved, here a straw. In both, the pieces together are as much as the whole, however they are set out.
