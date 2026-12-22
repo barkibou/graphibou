@@ -60,25 +60,25 @@ report.
 3. **Check the ideas the text relies on.** The validator does not read the
    text for them. For each idea a `description` or an example uses (a half,
    a right angle, a perimeter), check that it is available to the node:
-   `uv run graphibou requires <node> <idea> [<idea> ...]`. A "no" means an
-   edge is missing or the example should change. A "yes" for the examples
+   `uv run graphibou check requires <node> <idea> [<idea> ...]`. A "no" means
+   an edge is missing or the example should change. A "yes" for the examples
    only is not enough for what the idea itself relies on, and is enough for
    a case shown inside `description`. Then run
-   `uv run graphibou notations <node> [<node> ...]` on the nodes of the
+   `uv run graphibou check notations <node> [<node> ...]` on the nodes of the
    batch: for each text that it lists, ask whether the idea can be
    understood without that notation, and add the edge if it cannot.
 4. **Check the nodes above an edge you removed or moved onto an example.**
-   Run `uv run graphibou changed` and read the description of each node it
+   Run `uv run graphibou check diff` and read the description of each node it
    lists: an idea that reached it only through that edge must now be in its
    own `requires`. Read it for every idea the report names for that node,
    those after "and with it" too, and not only for the nearest.
-5. **Update `NOTATION_RULES`** in `graphibou/validate.py` if the batch adds a
-   new `kind: notation` symbol that `graphibou notations` should report.
+5. **Update `NOTATION_RULES`** in `graphibou/check.py` if the batch adds a
+   new `kind: notation` symbol that `graphibou check notations` should report.
 6. **Fix stale notes** in existing nodes (search for *"not covered"*, *"left
    to"*, *"does not have"*, etc.) and update them in both languages.
 7. **Run all checks** until clean:
    ```
-   uv run graphibou validate
+   uv run graphibou check
    uv run mypy
    ```
 8. **Report**: a table of new nodes (`id`, `requires`, `kind`/`flags`), any
@@ -92,15 +92,15 @@ report.
 When reviewing another author's or model's batch, be critical rather than
 polite (and if everything is clean, say so briefly without inventing nits):
 
-- Run `uv run graphibou validate` (and `uv run mypy` if Python changed).
+- Run `uv run graphibou check` (and `uv run mypy` if Python changed).
 - Check atomicity (whether any node bundles two ideas that should be split) and
   verify all arithmetic and `en`/`fr` parity.
 - Check `requires` minimality and transitive prerequisites against every
   example — catch missing prerequisites *and* edges of the node that exist
   only because of its examples (suggest changing the example, or moving the
   edge onto the examples that need it).
-- Run `uv run graphibou notations <node> [<node> ...]` on the nodes of the
-  batch and, for each text that it lists, ask whether the idea can be
+- Run `uv run graphibou check notations <node> [<node> ...]` on the nodes of
+  the batch and, for each text that it lists, ask whether the idea can be
   understood without that notation. Ask
   the reverse of each notation the batch requires: an edge to a notation
   that is there only because the text uses the sign is not minimal.
@@ -119,4 +119,4 @@ polite (and if everything is clean, say so briefly without inventing nits):
   arguments (no `errors += ...` on a passed-in list).
 - The viewer (`viewer/`) is plain HTML, CSS, and JS with no build step. Check
   changes with `node --check viewer/viewer.js`, rebuild via
-  `uv run graphibou viewer`, and verify in a browser — not only by reading.
+  `uv run graphibou build`, and verify in a browser — not only by reading.

@@ -19,7 +19,7 @@ import yaml
 
 from graphibou.loader import LANGUAGES, NODES_DIR, ROOT, load_nodes
 from graphibou.requires import graph_of
-from graphibou.validate import Ancestors, Graph, ancestors_of, description_text, find_cycle
+from graphibou.check import Ancestors, Graph, ancestors_of, description_text, find_cycle
 
 
 def nodes_at(ref: str) -> dict[str, Any]:
@@ -74,7 +74,7 @@ def main(ref: str) -> int:
     now_nodes = load_nodes()
     before, now = ideas_below(before_nodes), ideas_below(now_nodes)
     if before is None or now is None:
-        print("the graph has a cycle; run `graphibou validate`")
+        print("the graph has a cycle; run `graphibou check`")
         return 1
     count = 0
     lost_by_node: dict[str, set[str]] = {}

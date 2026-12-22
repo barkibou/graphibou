@@ -187,7 +187,7 @@ next begins.
 ## Contributing
 
 `main` is protected; every change goes through a pull request that passes
-`uv run graphibou validate` and `uv run mypy`. Work in small, focused batches
+`uv run graphibou check` and `uv run mypy`. Work in small, focused batches
 so each node can be reviewed closely. To see where effort is most useful right
 now, check the
 [current focus](https://github.com/barkibou/graphibou/issues/26) issue.
@@ -321,7 +321,7 @@ dependency.
 
 A few nodes only make sense in one language, such as counting up to
 soixante-neuf before the irregular French numbers. Write them in that language
-only and declare them in `LANGUAGE_SPECIFIC` in `graphibou/validate.py`, with
+only and declare them in `LANGUAGE_SPECIFIC` in `graphibou/check.py`, with
 a comment giving the reason. In the other language the node is skipped, and
 whatever required it requires its prerequisites instead.
 
@@ -391,7 +391,7 @@ Check the graph (schema and bilingual parity, typography, graph structure —
 cycles, redundant edges, connectivity — strategy rules, and note references):
 
 ```
-uv run graphibou validate
+uv run graphibou check
 ```
 
 List the nodes, one per line, to see what exists before adding to it. Each
@@ -419,7 +419,7 @@ right angle, write the node, then ask whether it already has the idea below
 it:
 
 ```
-uv run graphibou requires area-of-a-triangle halves right-angles parallel-lines
+uv run graphibou check requires area-of-a-triangle halves right-angles parallel-lines
 ```
 
 Each answer is yes, with the chain of nodes that leads there, or no, in which
@@ -435,8 +435,8 @@ are no longer those of `origin/main`, each with its description, and read
 whether any of them relied on what it lost:
 
 ```
-uv run graphibou changed
-uv run graphibou changed HEAD
+uv run graphibou check diff
+uv run graphibou check diff HEAD
 ```
 
 The revision to compare with is `origin/main` unless another is given.
@@ -451,8 +451,8 @@ List the texts that write a notation their node does not have below it, such
 as a × in a node without `multiplication-notation`:
 
 ```
-uv run graphibou notations
-uv run graphibou notations distributivity multiplying-a-sum
+uv run graphibou check notations
+uv run graphibou check notations distributivity multiplying-a-sum
 ```
 
 Node ids keep the list to those nodes, such as the ones of a batch.
@@ -464,7 +464,7 @@ If it cannot, the node needs the edge.
 Build the viewer, a single HTML page described in "Browsing the graph" above:
 
 ```
-uv run graphibou viewer
+uv run graphibou build
 open build/index.html
 ```
 

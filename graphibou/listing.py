@@ -3,7 +3,7 @@ from typing import Any
 
 from graphibou.loader import LANGUAGES, load_nodes, load_topics
 from graphibou.requires import learning_graph_of
-from graphibou.validate import Graph, find_cycle
+from graphibou.check import Graph, find_cycle
 
 # Marks a node that no other node requires yet.
 END_MARK = "end"
@@ -64,7 +64,7 @@ def main(topic: str | None = None, with_aliases: bool = False) -> int:
     nodes = {n: d for n, d in load_nodes().items() if isinstance(d, dict)}
     graph = learning_graph_of(nodes)
     if find_cycle({n: [r for r in reqs if r in graph] for n, reqs in graph.items()}):
-        print("the graph has a cycle; run `graphibou validate`")
+        print("the graph has a cycle; run `graphibou check`")
         return 1
     depth = depths(graph)
     required = {req for reqs in graph.values() for req in reqs}

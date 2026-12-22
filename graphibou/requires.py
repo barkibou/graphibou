@@ -9,7 +9,7 @@ from collections import deque
 from typing import Any
 
 from graphibou.loader import load_nodes
-from graphibou.validate import ExampleRequires, Graph, example_requires, learning_graph
+from graphibou.check import ExampleRequires, Graph, example_requires, learning_graph
 
 # How an edge is written in an answer: required by the node, or by examples only.
 BY_NODE = "->"
