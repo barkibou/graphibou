@@ -37,11 +37,11 @@ examples:
     fr: 3n = 2n n'est aucun des deux cas. Retirer 2n des deux côtés laisse n = 0, donc elle a une solution, qui est zéro.
 notes:
   en:
-    - Not flagged as a leap. That an equation is a question, true for some values and false for others, is the change made in equations. This node shows the two ends of it, where the answer is none or all.
+    - Not flagged as a leap. That an equation is a question, true for some values and false for others, is the change made in `equations`. This node shows the two ends of it, where the answer is none or all.
     - The common mistake when the letter disappears is to answer n = 0, taking no letter for the value zero. The last example is there to set the two apart.
     - An equation true for every value says that two expressions are equal, which is what `collecting-like-terms` and `expanding-with-a-letter` have been writing with the same sign all along.
   fr:
-    - Non marqué comme saut conceptuel. Qu'une équation soit une question, vraie pour certaines valeurs et fausse pour d'autres, est le changement fait dans equations. Ce nœud en montre les deux extrémités, où la réponse est aucune ou toutes.
+    - Non marqué comme saut conceptuel. Qu'une équation soit une question, vraie pour certaines valeurs et fausse pour d'autres, est le changement fait dans `equations`. Ce nœud en montre les deux extrémités, où la réponse est aucune ou toutes.
     - L'erreur courante quand la lettre disparaît est de répondre n = 0, en prenant l'absence de lettre pour la valeur zéro. Le dernier exemple est là pour distinguer les deux.
     - Une équation vraie pour toute valeur dit que deux expressions sont égales, ce que `collecting-like-terms` et `expanding-with-a-letter` écrivent depuis le début avec le même signe.
 requires:

@@ -33,11 +33,11 @@ examples:
 notes:
   en:
     - Separate from `unit-fraction-of-a-quantity`, which needs division only. This node adds a multiplication.
-    - The products are worked out by adding, so this node requires multiplication and not the times tables.
+    - The products are worked out by adding, so this node requires `multiplication` and not the times tables.
     - Kept free of written signs.
   fr:
     - Séparé de `unit-fraction-of-a-quantity`, qui ne demande que la division. Ce nœud ajoute une multiplication.
-    - Les produits sont trouvés en additionnant, donc ce nœud requiert multiplication et non les tables.
+    - Les produits sont trouvés en additionnant, donc ce nœud requiert `multiplication` et non les tables.
     - N'utilise aucun signe écrit.
 requires:
   - unit-fraction-of-a-quantity

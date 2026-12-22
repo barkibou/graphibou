@@ -40,12 +40,12 @@ examples:
       - finding-a-quantity-from-a-formula
 notes:
   en:
-    - perimeter added the sides one by one and kept multiplication out. This node is where the perimeter gets its short form.
+    - "`perimeter` added the sides one by one and kept multiplication out. This node is where the perimeter gets its short form."
     - The two forms are equal by `expanding-with-a-letter`. Each matches a way of going round the rectangle.
     - This formula and that of the area use the same two letters, one with an addition and one with a multiplication, and are easily swapped. The area is in `rectangle-area-formula`, and `distinguishing-area-and-perimeter` is about the quantities behind them.
     - The letters differ between the two languages, since each takes the first letter of its own word. French uses a capital L for the length and a small l for the width.
   fr:
-    - perimeter additionnait les côtés un par un et laissait la multiplication de côté. C'est dans ce nœud que le périmètre reçoit sa forme courte.
+    - "`perimeter` additionnait les côtés un par un et laissait la multiplication de côté. C'est dans ce nœud que le périmètre reçoit sa forme courte."
     - Les deux formes sont égales d'après `expanding-with-a-letter`. Chacune correspond à une façon de faire le tour du rectangle.
     - Cette formule et celle de l'aire emploient les deux mêmes lettres, l'une avec une addition et l'autre avec une multiplication, et s'échangent facilement. L'aire se trouve dans `rectangle-area-formula`, et `distinguishing-area-and-perimeter` porte sur les grandeurs qu'elles désignent.
     - Les lettres diffèrent entre les deux langues, chacune prenant la première lettre de son propre mot. Le français emploie un L majuscule pour la longueur et un l minuscule pour la largeur.

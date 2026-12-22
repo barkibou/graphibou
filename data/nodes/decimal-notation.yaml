@@ -46,13 +46,13 @@ notes:
   en:
     - The two languages use different signs. English writes a point, 2.35, and French writes a comma, 2,35.
     - The whole parts stay below one hundred so that this node requires `two-digit-numbers` only.
-    - Not flagged as a leap. Parts smaller than one are the leap of fractions, and a digit whose place gives its value is the leap of `two-digit-numbers`.
+    - Not flagged as a leap. Parts smaller than one are the leap of `fractions`, and a digit whose place gives its value is the leap of `two-digit-numbers`.
     - French reads the digits after the comma as one number, "trente-cinq". This invites reading 2,35 as two whole numbers side by side, the mistake that `comparing-decimals` deals with.
     - Thousandths and further places are left out for now.
   fr:
     - Les deux langues n'utilisent pas le même signe. Le français écrit une virgule, 2,35, et l'anglais écrit un point, 2.35.
     - Les parties entières restent en dessous de cent pour que ce nœud ne requière que `two-digit-numbers`.
-    - Ce nœud n'est pas marqué comme saut conceptuel. Les parts plus petites que un sont le saut de fractions, et le chiffre dont la place donne la valeur est celui de `two-digit-numbers`.
+    - Ce nœud n'est pas marqué comme saut conceptuel. Les parts plus petites que un sont le saut de `fractions`, et le chiffre dont la place donne la valeur est celui de `two-digit-numbers`.
     - Le français lit les chiffres après la virgule comme un seul nombre, « trente-cinq ». Cela pousse à voir 2,35 comme deux nombres entiers côte à côte, l'erreur dont traite `comparing-decimals`.
     - Les millièmes et les rangs suivants sont laissés de côté pour l'instant.
 requires:

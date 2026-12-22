@@ -41,12 +41,12 @@ notes:
   en:
     - "`length` compares straight objects by laying one along the other, which cannot be done with a thing that is not straight. The string is a go-between, as the strip of paper is in `length-of-a-segment`."
     - Stated as a fact about string, and not proved. The string must not stretch.
-    - A length found in this way is compared, and later measured, and it is never calculated in this graph. Calculating is possible for a path made of straight pieces, which is in `conservation-of-length` and perimeter. The circle is not covered.
+    - A length found in this way is compared, and later measured, and it is never calculated in this graph. Calculating is possible for a path made of straight pieces, which is in `conservation-of-length` and `perimeter`. The circle is not covered.
     - A learner who looks only at where a thing ends says that the curled string is shorter than the ribbon, and that two paths between the same places are as long as each other.
   fr:
     - "`length` compare des objets droits en posant l'un le long de l'autre, ce que l'on ne peut pas faire avec une chose qui n'est pas droite. La ficelle sert d'intermédiaire, comme la bande de papier dans `length-of-a-segment`."
     - Énoncé comme un fait sur la ficelle, et non démontré. La ficelle ne doit pas s'étirer.
-    - Une longueur trouvée de cette façon se compare, et plus tard se mesure, et elle n'est jamais calculée dans ce graphe. Le calcul est possible pour un chemin fait de morceaux droits, ce qui se trouve dans `conservation-of-length` et perimeter. Le cercle n'est pas traité.
+    - Une longueur trouvée de cette façon se compare, et plus tard se mesure, et elle n'est jamais calculée dans ce graphe. Le calcul est possible pour un chemin fait de morceaux droits, ce qui se trouve dans `conservation-of-length` et `perimeter`. Le cercle n'est pas traité.
     - Un élève qui ne regarde que l'endroit où une chose s'arrête dit que la ficelle en boucle est plus courte que le ruban, et que deux chemins entre les mêmes endroits sont aussi longs l'un que l'autre.
 requires:
   - length

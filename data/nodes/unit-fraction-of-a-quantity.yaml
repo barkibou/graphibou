@@ -37,11 +37,11 @@ examples:
     fr: Dix enfants se rangent en cinq rangées égales de deux. Chaque rangée est un cinquième des enfants, donc le cinquième de dix est deux.
 notes:
   en:
-    - This is where the half of a number, met early in halves, and the half of an object, met in fractions, turn out to be the same idea.
+    - This is where the half of a number, met early in `halves`, and the half of an object, met in `fractions`, turn out to be the same idea.
     - Not every number has a quarter among the whole numbers, just as seven has no half. The examples only use numbers that share out exactly.
     - Kept free of written signs.
   fr:
-    - C'est ici que la moitié d'un nombre, rencontrée tôt dans halves, et la moitié d'un objet, rencontrée dans fractions, se révèlent être la même idée.
+    - C'est ici que la moitié d'un nombre, rencontrée tôt dans `halves`, et la moitié d'un objet, rencontrée dans `fractions`, se révèlent être la même idée.
     - Tous les nombres n'ont pas de quart parmi les nombres entiers, de même que sept n'a pas de moitié. Les exemples n'utilisent que des nombres qui se partagent exactement.
     - N'utilise aucun signe écrit.
 requires:
