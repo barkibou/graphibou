@@ -19,7 +19,7 @@ def main(node_ids: list[str]) -> int:
     notations = frozenset(node_id for node_id, data in nodes.items() if data.get("kind") == "notation")
     ancestors, _ = validate.check_graph(graph, by_example, notations)
     if ancestors is None:
-        print("The graph could not be read: run `uv run graphibou validate` first.")
+        print("The graph could not be read: run `uv run graphibou check` first.")
         return 1
     unknown = [node_id for node_id in node_ids if node_id not in graph]
     if unknown:

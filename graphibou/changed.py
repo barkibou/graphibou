@@ -74,7 +74,7 @@ def main(ref: str) -> int:
     now_nodes = load_nodes()
     before, now = ideas_below(before_nodes), ideas_below(now_nodes)
     if before is None or now is None:
-        print("the graph has a cycle; run `graphibou validate`")
+        print("the graph has a cycle; run `graphibou check`")
         return 1
     count = 0
     lost_by_node: dict[str, set[str]] = {}
