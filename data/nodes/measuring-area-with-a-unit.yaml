@@ -45,6 +45,6 @@ notes:
     - Les carreaux sont comptés un par un. Les compter par lignes est le pas de area-of-a-rectangle, et n'apparaît pas ici.
     - L'unité est un carré parce que des carrés recouvrent une surface sans laisser d'espace. Les figures qui ne couvrent qu'une partie de certains carreaux ne sont pas traitées.
 requires:
-  - comparing-areas
+  - area
   - squares
   - comparing-numbers
