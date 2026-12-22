@@ -8,17 +8,15 @@ from graphibou import check, diff, listing, notations, requires, viewer
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="graphibou", description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
-    checks = commands.add_parser(
+    commands.add_parser(
         "check",
-        help="check the nodes, the topics and the edges; or, with a name after it, print one report",
-        description=(
-            "Alone: check the nodes, the topics and the edges, and fail on any error. "
-            "This is the check that a pull request must pass. "
-            "With a name after it: print one report for a reader to judge. "
-            "A report does not fail on what it lists."
-        ),
+        help="check the nodes, the topics and the edges, and fail on any error",
     )
-    reports = checks.add_subparsers(dest="report")
+    shows = commands.add_parser(
+        "show",
+        help="print one report for a reader to judge (does not fail on what it lists)",
+    )
+    reports = shows.add_subparsers(dest="report", required=True)
     asks = reports.add_parser(
         "requires",
         help="say whether ideas are available to a node, through all that it requires",
@@ -51,6 +49,8 @@ def build_parser() -> argparse.ArgumentParser:
 
 def main() -> int:
     args = build_parser().parse_args()
+    if args.command == "check":
+        return check.main()
     if args.command == "list":
         return listing.main(args.topic, args.aliases)
     if args.command == "build":
@@ -59,9 +59,7 @@ def main() -> int:
         return requires.main(args.node, args.idea)
     if args.report == "diff":
         return diff.main(args.ref)
-    if args.report == "notations":
-        return notations.main(args.node)
-    return check.main()
+    return notations.main(args.node)
 
 
 if __name__ == "__main__":
