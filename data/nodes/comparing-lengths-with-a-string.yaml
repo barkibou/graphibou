@@ -1,5 +1,5 @@
 label:
-  en: Comparing with a string things that are not straight
+  en: Using a string to compare things that are not straight
   fr: Comparer avec une ficelle des choses qui ne sont pas droites
 aliases:
   en:
@@ -26,7 +26,8 @@ description:
     aussi des choses qui ne sont pas droites. Une ficelle enroulée se tend
     le long de l'autre objet. Pour une chose que l'on ne peut pas rendre
     droite, comme le bord d'une assiette ou un chemin qui serpente, on
-    pose une ficelle le long d'elle d'un bout à l'autre, puis on la tend.
+    la suit avec une ficelle d'un bout à l'autre, puis on tend la
+    ficelle.
 examples:
   - en: A string lies in a curl on the table. To compare it with a ribbon it is pulled straight along the ribbon. Curled or straight, it is the same string, as long as before.
     fr: Une ficelle est posée en boucle sur la table. Pour la comparer à un ruban, on la tend le long du ruban. En boucle ou tendue, c'est la même ficelle, aussi longue qu'avant.
