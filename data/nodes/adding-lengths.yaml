@@ -44,12 +44,12 @@ notes:
   en:
     - Counting identical units laid end to end, in measuring-length-with-a-unit, is this fact for equal pieces. Here the pieces can differ, and each is already a number.
     - Addition was putting two collections together. Here it is two lengths that are joined, and the sum of the numbers still gives the whole. The same holds for area, stated in a note of area-of-a-rectangle-cut-in-two.
-    - The two parts are in a line here. Along a line that turns, the same holds because bending keeps a length, which is in length-of-a-path. The two meet in perimeter.
+    - The two parts are in a line here. That the whole keeps its length when the parts turn at the joint is in conservation-of-length. The two meet in perimeter.
     - Only joining is covered. Finding one part from the whole and the other part, by subtracting, is not.
   fr:
     - Dénombrer des unités identiques posées bout à bout, dans measuring-length-with-a-unit, c'est ce fait pour des morceaux égaux. Ici les morceaux peuvent différer, et chacun est déjà un nombre.
     - Additionner, c'était réunir deux collections. Ici ce sont deux longueurs que l'on joint, et la somme des nombres donne encore le tout. Il en va de même pour l'aire, ce qu'énonce une note de area-of-a-rectangle-cut-in-two.
-    - Les deux parties sont ici en ligne. Le long d'un trait qui tourne, il en va de même parce que plier conserve une longueur, ce qui se trouve dans length-of-a-path. Les deux se rejoignent dans perimeter.
+    - Les deux parties sont ici en ligne. Que le tout garde sa longueur quand les parties tournent à la jointure se trouve dans conservation-of-length. Les deux se rejoignent dans perimeter.
     - Seul le fait de joindre est traité. Trouver une partie à partir du tout et de l'autre partie, en soustrayant, ne l'est pas.
 requires:
   - measuring-length-with-a-unit
