@@ -43,12 +43,12 @@ notes:
     - Stated as a fact about objects, and not proved. The pieces must not overlap and none may be lost.
     - A learner who looks only at where a thing ends says that the zigzag is shorter than the straw. The second example is there for it.
     - Kept free of numbers. With a unit, the same fact says that the length of the whole is the sum of the lengths of the pieces, which is in adding-lengths. The way round a shape is in perimeter.
-    - Only paths made of straight pieces are covered. A curved line has a length too, shown with a string as the node length says, and it cannot be found by adding segments.
+    - Only paths made of straight pieces are covered. A curved line has a length too, shown with a string in comparing-lengths-with-a-string, and it cannot be found by adding segments.
   fr:
     - Pour la longueur, ce que conservation-of-area est pour l'aire. Là on découpe une figure et l'on déplace ses morceaux, ici une paille. Dans les deux cas, les morceaux font ensemble autant que le tout, de quelque façon qu'on les dispose.
     - Énoncé comme un fait sur les objets, et non démontré. Les morceaux ne doivent pas se chevaucher et aucun ne doit être perdu.
     - Un élève qui ne regarde que l'endroit où une chose s'arrête dit que le zigzag est plus court que la paille. Le deuxième exemple est là pour cela.
     - Ce nœud ne contient aucun nombre. Avec une unité, le même fait dit que la longueur du tout est la somme des longueurs des morceaux, ce qui se trouve dans adding-lengths. Le tour d'une figure se trouve dans perimeter.
-    - Seuls les chemins faits de morceaux droits sont traités. Une ligne courbe a aussi une longueur, que l'on montre avec une ficelle comme le dit le nœud length, et on ne peut pas la trouver en ajoutant des segments.
+    - Seuls les chemins faits de morceaux droits sont traités. Une ligne courbe a aussi une longueur, que l'on montre avec une ficelle dans comparing-lengths-with-a-string, et on ne peut pas la trouver en ajoutant des segments.
 requires:
   - length-of-a-segment
