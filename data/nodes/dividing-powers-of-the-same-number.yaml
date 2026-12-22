@@ -50,3 +50,5 @@ notes:
     - La division est introduite comme la recherche d'un facteur manquant, à partir de multiplying-powers-of-the-same-number, pour que le nœud n'ait pas besoin des fractions. Beaucoup de manuels écrivent le quotient sous forme de fraction et barrent les nombres qui figurent à la fois en haut et en bas, ce qui est simplifying-fractions.
 requires:
   - multiplying-powers-of-the-same-number
+  - division-as-missing-factor
+  - subtraction-as-missing-addend
