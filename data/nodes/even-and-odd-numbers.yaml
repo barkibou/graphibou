@@ -36,10 +36,10 @@ examples:
     fr: Quatorze est pair, parce que sa moitié est sept. Quinze, le nombre suivant, est impair.
 notes:
   en:
-    - Met long before multiples, so it requires halves only. The even numbers are the ones said when counting in twos, and later they are called the multiples of two.
+    - Met long before multiples, so it requires `halves` only. The even numbers are the ones said when counting in twos, and later they are called the multiples of two.
     - Telling an even number from its last digit is in `divisibility-by-2-5-and-10`.
   fr:
-    - Rencontré bien avant les multiples, ce nœud ne requiert donc que halves. Les nombres pairs sont ceux que l'on dit en comptant de deux en deux, et on les appelle plus tard les multiples de deux.
+    - Rencontré bien avant les multiples, ce nœud ne requiert donc que `halves`. Les nombres pairs sont ceux que l'on dit en comptant de deux en deux, et on les appelle plus tard les multiples de deux.
     - Reconnaître un nombre pair à son dernier chiffre se trouve dans `divisibility-by-2-5-and-10`.
 requires:
   - halves

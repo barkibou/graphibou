@@ -33,10 +33,10 @@ examples:
     fr: Sept fraises partagées entre deux enfants en donnent trois à chacun, et il en reste une.
 notes:
   en:
-    - Met well before division, so it requires only `equal-sharing` and doubles. It is the first case of undoing an operation by knowing its results.
+    - Met well before division, so it requires only `equal-sharing` and `doubles`. It is the first case of undoing an operation by knowing its results.
     - Half of an object, such as half of an apple, is a different idea and belongs with fractions.
   fr:
-    - Rencontré bien avant la division, ce nœud ne requiert donc que `equal-sharing` et doubles. C'est le premier cas où l'on défait une opération en connaissant ses résultats.
+    - Rencontré bien avant la division, ce nœud ne requiert donc que `equal-sharing` et `doubles`. C'est le premier cas où l'on défait une opération en connaissant ses résultats.
     - La moitié d'un objet, comme la moitié d'une pomme, est une autre idée, qui relève des fractions.
 requires:
   - equal-sharing
