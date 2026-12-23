@@ -89,9 +89,11 @@ objects and procedures long before their rigorous definitions or proofs, so
 this graph differs from a formal dependency graph such as mathlib's. Each
 node's `description` and `examples` describe that introduction, for a teacher:
 a learner who has the node's prerequisites should be able to follow what they
-describe without stumbling. Using digits or signs to write the text does not
-by itself make them prerequisites; a notation is required only when what is
-described relies on reading or writing it (see *Style and conventions*).
+describe without stumbling. Writing the text with digits or signs does not by
+itself make them prerequisites: a node requires a notation only when its idea
+cannot be understood without it, and an example requires one in its own
+`requires` when only that example relies on the writing (see *Style and
+conventions*).
 
 Rules that follow from it:
 
@@ -360,8 +362,9 @@ whatever required it requires its prerequisites instead.
     mathematical writing: 7 × 8 = 56, not "seven times eight is fifty-six".
     A digit or a sign in the text does not create an edge. A node requires a
     notation node as it requires any other, when its idea cannot be
-    understood without it: `column-addition` is a way of writing, and
-    `addition-by-counting-on` is not.
+    understood without it (`column-addition` is a way of writing, and
+    `addition-by-counting-on` is not); when only an example relies on the
+    writing, the edge goes in that example's `requires`.
   - The nodes that a notation node rests on keep the words for it:
     `multiplication` says "three times four", and `multiplication-notation`
     then sets the sign beside those words.
@@ -474,8 +477,10 @@ uv run graphibou show notations distributivity multiplying-a-sum
 Node ids keep the list to those nodes, such as the ones of a batch.
 
 No line of that list is an error, since a sign in the text does not create an
-edge. Each is a question: can the idea be understood without that notation?
-If it cannot, the node needs the edge.
+edge. Each is a question: can the idea — or, for an example, what that example
+shows — be understood without that notation? If not, the edge goes in the
+node's `requires`, or in that example's `requires` when only the example
+relies on the writing.
 
 List the texts whose numbers in digits are not the same in English and in
 French, in a label, a description, an example or a note:
