@@ -83,7 +83,8 @@ report.
    ```
 8. **Report**: a table of new nodes (`id`, `requires`, `kind`/`flags`), any
    borderline calls a maintainer may want to revisit, and a commit message
-   (including `Model: <model id>`).
+   (including `Model: <model id>`). The first part of
+   `uv run graphibou show diff` lists what the table needs.
 9. **Commit on the branch**, then push it and open the pull request when
    asked, filling in the template.
 
@@ -93,8 +94,14 @@ When reviewing another author's or model's batch, be critical rather than
 polite (and if everything is clean, say so briefly without inventing nits):
 
 - Run `uv run graphibou check` (and `uv run mypy` if Python changed).
+- Run `uv run graphibou show diff` and compare its first part with what the
+  author reports: the nodes added, removed and renamed, the edges, flags and
+  kinds that changed, and the fields whose text changed.
 - Check atomicity (whether any node bundles two ideas that should be split) and
-  verify all arithmetic and `en`/`fr` parity.
+  verify all arithmetic and `en`/`fr` parity. For the numbers, run
+  `uv run graphibou show lang-drift <node> [<node> ...]`: it lists the texts
+  whose numbers in digits differ between the two languages. Read each one,
+  since a difference can be meant.
 - Check `requires` minimality and transitive prerequisites against every
   example — catch missing prerequisites *and* edges of the node that exist
   only because of its examples (suggest changing the example, or moving the
