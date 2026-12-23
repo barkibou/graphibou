@@ -87,8 +87,11 @@ Not nodes, whatever the field:
 This is about pedagogical familiarity, not logical foundations. Students meet
 objects and procedures long before their rigorous definitions or proofs, so
 this graph differs from a formal dependency graph such as mathlib's. Each
-node's `description` and `examples` serve as that introduction: a learner who
-has the node's prerequisites should be able to follow them without stumbling.
+node's `description` and `examples` describe that introduction, for a teacher:
+a learner who has the node's prerequisites should be able to follow what they
+describe without stumbling. Using digits or signs to write the text does not
+by itself make them prerequisites; a notation is required only when what is
+described relies on reading or writing it (see *Style and conventions*).
 
 Rules that follow from it:
 
@@ -104,8 +107,8 @@ Rules that follow from it:
 - **Rigor is a separate node too.** The ε–N definition of a limit requires the
   intuitive notion of a limit, not the other way round.
 - **Examples stay inside the prerequisites.** A learner should be able to
-  follow every example using only what the node requires and what that
-  example requires of its own (next rule).
+  follow what every example describes using only what the node requires and
+  what that example requires of its own (next rule).
 - **An example can require what the idea does not.** The `requires` of a node
   lists what the idea is made of, in general. Working a concrete case often
   needs more: the times tables to find 5 × 2 × 4, or a way of writing the
@@ -225,11 +228,10 @@ flags:              # optional: milestone, leap or fluency, see below
   - milestone
 description:
   en: >
-    The introduction: what the concept is, in the words a learner first
-    meets it with.
+    The introduction: what the concept is, as a learner first meets it.
   fr: >
-    L'introduction : ce qu'est la notion, dans les mots avec lesquels un
-    élève la rencontre pour la première fois.
+    L'introduction : ce qu'est la notion, telle qu'un élève la rencontre
+    pour la première fois.
 examples:
   - en: A first worked example.
     fr: Un premier exemple traité.
