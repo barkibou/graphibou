@@ -34,10 +34,10 @@ examples:
 notes:
   en:
     - Met well before division, so it requires only `equal-sharing` and `doubles`. It is the first case of undoing an operation by knowing its results.
-    - Half of an object, such as half of an apple, is a different idea and belongs with fractions.
+    - Half of an object, such as half of an apple, is a different idea and is in `fractions`.
   fr:
     - Rencontré bien avant la division, ce nœud ne requiert donc que `equal-sharing` et `doubles`. C'est le premier cas où l'on défait une opération en connaissant ses résultats.
-    - La moitié d'un objet, comme la moitié d'une pomme, est une autre idée, qui relève des fractions.
+    - La moitié d'un objet, comme la moitié d'une pomme, est une autre idée, qui se trouve dans `fractions`.
 requires:
   - equal-sharing
   - doubles

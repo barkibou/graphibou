@@ -118,6 +118,11 @@ polite (and if everything is clean, say so briefly without inventing nits):
   with earlier nodes, misconceptions placed in `examples` instead of `notes`,
   stale *"not covered"* notes in existing files, and `sources` that do not
   match the historical claim.
+- Read the notes for ids of one word written without backticks. The validator
+  refuses a bare id of several words and cannot refuse `zero` or `fractions`,
+  which it cannot tell from the word. The word is the node when the note says
+  where something is, what a node requires or is kept out of, or what a node
+  says; it stays a word when it names the thing itself.
 
 ## Code & viewer
 
