@@ -9,7 +9,10 @@ from graphibou.loader import LANGUAGES, NODES_DIR, TOPICS_FILE, read_yaml
 FIELDS = ("label", "description", "examples", "requires")
 # Optional fields written by language, and the other optional fields.
 OPTIONAL_TEXT_FIELDS = ("aliases", "notes")
-OPTIONAL_FIELDS = OPTIONAL_TEXT_FIELDS + ("kind", "topics", "flags", "sources")
+OPTIONAL_FIELDS = OPTIONAL_TEXT_FIELDS + ("non-examples", "kind", "topics", "flags", "sources")
+# The fields that hold cases, each with the name of one of its cases: the
+# examples, which fit the idea, then the non-examples, which do not.
+CASE_FIELDS = (("examples", "example"), ("non-examples", "non-example"))
 # What a node is, when it is not the idea itself: a way of writing an idea
 # introduced by another node, or one way of carrying it out among others.
 KINDS = ("notation", "strategy")
@@ -57,9 +60,11 @@ NOTATION_RULES: tuple[tuple[re.Pattern[str], str, str], ...] = (
 
 # Node id -> ids of the nodes it requires.
 Graph = dict[str, list[str]]
-# Node id -> for each of its examples in turn, the ids of the nodes that the
-# example requires on top of the node's own.
+# Node id -> for each of its examples in turn, then for each of its
+# non-examples, the ids of the nodes that it requires on top of the node's own.
 ExampleRequires = dict[str, list[list[str]]]
+# Node id -> the name of each of them, in the same order: "example 2", "non-example 1".
+CaseNames = dict[str, list[str]]
 # Node id -> everything it requires, directly or not.
 Ancestors = dict[str, set[str]]
 Nodes = dict[str, dict[str, Any]]
@@ -75,28 +80,43 @@ def description_text(data: dict[str, Any], lang: str) -> str:
     return desc[lang] if isinstance(desc, dict) and is_text(desc.get(lang)) else ""
 
 
+def cases(data: dict[str, Any]) -> list[tuple[str, Any]]:
+    """Return the examples of a node, then its non-examples, each under its name, from an unchecked file."""
+    return [
+        (f"{name} {number}", case)
+        for field, name in CASE_FIELDS
+        if isinstance(data.get(field), list)
+        for number, case in enumerate(data[field], start=1)
+    ]
+
+
+def case_names(data: dict[str, Any]) -> list[str]:
+    """Return the name of each example of a node in turn, then of each non-example."""
+    return [name for name, _ in cases(data)]
+
+
 def example_texts(data: dict[str, Any], lang: str) -> list[str]:
-    """Return the text in `lang` of each example of a node in turn, or nothing for one without it."""
-    exs = data.get("examples")
-    if not isinstance(exs, list):
-        return []
-    return [e[lang] if isinstance(e, dict) and is_text(e.get(lang)) else "" for e in exs]
+    """Return the text in `lang` of each example of a node in turn, then of each non-example.
+
+    Nothing stands for one without a text in `lang`.
+    """
+    return [case[lang] if isinstance(case, dict) and is_text(case.get(lang)) else "" for _, case in cases(data)]
 
 
 def intro_text(data: dict[str, Any], lang: str) -> str:
-    """Return the combined `description` and `examples` of a node in `lang`."""
+    """Return the combined `description`, `examples` and `non-examples` of a node in `lang`."""
     return " ".join(t for t in [description_text(data, lang)] + example_texts(data, lang) if t)
 
 
 def example_requires(data: dict[str, Any]) -> list[list[str]]:
-    """Return what each example of a node requires of its own, in turn, from an unchecked file."""
-    exs = data.get("examples")
-    if not isinstance(exs, list):
-        return []
+    """Return what each example of a node requires of its own, in turn, then each non-example.
+
+    Read from an unchecked file.
+    """
     return [
-        [r for r in e["requires"] if isinstance(r, str)]
-        if isinstance(e, dict) and isinstance(e.get("requires"), list) else []
-        for e in exs
+        [r for r in case["requires"] if isinstance(r, str)]
+        if isinstance(case, dict) and isinstance(case.get("requires"), list) else []
+        for _, case in cases(data)
     ]
 
 
@@ -108,32 +128,32 @@ def learning_graph(graph: Graph, by_example: ExampleRequires) -> Graph:
     }
 
 
-def check_examples(value: object, languages: tuple[str, ...]) -> list[str]:
-    """Check the examples of one node: a list, each example written in `languages`.
+def check_examples(value: object, languages: tuple[str, ...], field: str = "examples", name: str = "example") -> list[str]:
+    """Check the examples of one node, or its non-examples: a list, each one written in `languages`.
 
     An example may list in `requires` the nodes that it needs and the idea does not.
     """
     if not isinstance(value, list) or not value:
-        return [f"'examples' must be a non-empty list of examples, each with entries by language ({', '.join(LANGUAGES)})"]
+        return [f"'{field}' must be a non-empty list of {name}s, each with entries by language ({', '.join(LANGUAGES)})"]
     problems: list[str] = []
     for number, example in enumerate(value, start=1):
         if not isinstance(example, dict):
-            problems.append(f"example {number} must have entries by language ({', '.join(LANGUAGES)})")
+            problems.append(f"{name} {number} must have entries by language ({', '.join(LANGUAGES)})")
             continue
         for key in sorted(str(k) for k in set(example) - set(LANGUAGES) - {"requires"}):
-            problems.append(f"example {number} has unknown entry '{key}'")
+            problems.append(f"{name} {number} has unknown entry '{key}'")
         if "requires" in example:
             requires = example["requires"]
             if not isinstance(requires, list) or not requires or not all(isinstance(r, str) for r in requires):
-                problems.append(f"example {number}: 'requires' must be a non-empty list of node ids, or left out")
+                problems.append(f"{name} {number}: 'requires' must be a non-empty list of node ids, or left out")
             elif len(set(requires)) != len(requires):
-                problems.append(f"example {number}: 'requires' lists a node twice")
+                problems.append(f"{name} {number}: 'requires' lists a node twice")
         for lang in LANGUAGES:
             if lang not in languages:
                 if lang in example:
-                    problems.append(f"example {number} is given in '{lang}', but LANGUAGE_SPECIFIC in check.py lists this node as {'/'.join(languages)} only")
+                    problems.append(f"{name} {number} is given in '{lang}', but LANGUAGE_SPECIFIC in check.py lists this node as {'/'.join(languages)} only")
             elif not is_text(example.get(lang)):
-                problems.append(f"example {number} is missing or empty in '{lang}'")
+                problems.append(f"{name} {number} is missing or empty in '{lang}'")
     return problems
 
 
@@ -156,8 +176,9 @@ def check_fields(data: dict[str, Any], languages: tuple[str, ...], topics: set[s
                 continue
             if not is_text(value.get(lang)):
                 problems.append(f"'{field}.{lang}' is missing or empty")
-    if "examples" in data:
-        problems += check_examples(data["examples"], languages)
+    for field, name in CASE_FIELDS:
+        if field in data:
+            problems += check_examples(data[field], languages, field, name)
     # Optional fields may cover any subset of the languages.
     for field in OPTIONAL_TEXT_FIELDS:
         value = data.get(field)
@@ -182,7 +203,7 @@ def check_fields(data: dict[str, Any], languages: tuple[str, ...], topics: set[s
                 for alias in entry:
                     if is_text(alias) and alias.strip().lower() == low:
                         problems.append(f"'aliases.{lang}' duplicates the label '{label}'")
-    # Operator typography in description and examples.
+    # Operator typography in description, examples and non-examples.
     for lang in languages:
         combined = intro_text(data, lang)
         if ASCII_MINUS.search(combined):
@@ -381,7 +402,7 @@ def writes(notation: str, idea: str, graph: Graph, notations: frozenset[str]) ->
 
 
 def check_graph(
-    graph: Graph, by_example: ExampleRequires, notations: frozenset[str]
+    graph: Graph, by_example: ExampleRequires, names: CaseNames, notations: frozenset[str]
 ) -> tuple[tuple[Ancestors, Ancestors] | None, list[str]]:
     """Return the ancestors (or None if broken/cyclic) and problems with the edges.
 
@@ -400,12 +421,12 @@ def check_graph(
                 errors.append(f"{node_id}: requires itself")
             elif req not in graph:
                 errors.append(f"{node_id}: requires unknown node '{req}'")
-        for number, reqs in enumerate(by_example.get(node_id, []), start=1):
+        for name, reqs in zip(names.get(node_id, []), by_example.get(node_id, [])):
             for req in reqs:
                 if req == node_id:
-                    errors.append(f"{node_id}: example {number} requires the node itself")
+                    errors.append(f"{node_id}: {name} requires the node itself")
                 elif req not in graph:
-                    errors.append(f"{node_id}: example {number} requires unknown node '{req}'")
+                    errors.append(f"{node_id}: {name} requires unknown node '{req}'")
     if errors:
         return None, errors
 
@@ -426,18 +447,18 @@ def check_graph(
             if via:
                 errors.append(f"{node_id}: '{req}' is redundant, already required through '{via[0]}'")
         # An example lists only what the node does not already bring to it.
-        for number, reqs in enumerate(by_example.get(node_id, []), start=1):
+        for name, reqs in zip(names.get(node_id, []), by_example.get(node_id, [])):
             for req in reqs:
                 if req in requires:
-                    errors.append(f"{node_id}: example {number} requires '{req}', which the node already requires")
+                    errors.append(f"{node_id}: {name} requires '{req}', which the node already requires")
                     continue
                 via = [other for other in requires if req in learned[other]]
                 if via:
-                    errors.append(f"{node_id}: example {number} requires '{req}', already required through '{via[0]}' of the node")
+                    errors.append(f"{node_id}: {name} requires '{req}', already required through '{via[0]}' of the node")
                     continue
                 via = [other for other in reqs if other != req and req in learned[other]]
                 if via:
-                    errors.append(f"{node_id}: example {number} requires '{req}', already required through '{via[0]}' of the same example")
+                    errors.append(f"{node_id}: {name} requires '{req}', already required through '{via[0]}' of the same {name.split()[0]}")
     return (ideas, learned), errors + check_connected(learning)
 
 
@@ -519,7 +540,7 @@ def find_unrequired_notations(
 ) -> list[str]:
     """List the texts that write a notation their node does not have below it.
 
-    One line for each text, a `description` or an example, with every such
+    One line for each text, a `description`, an example or a non-example, with every such
     notation it writes. None of them is an error: the text is written for a
     teacher, and a node requires a notation only when its idea cannot be
     understood without it. A sign in a `description` is looked for in what
@@ -547,14 +568,14 @@ def find_unrequired_notations(
         ]
         if in_description:
             found.append(f"{node_id}: the description writes {', '.join(in_description)}")
-        for number, (text, available) in enumerate(zip(examples, within), start=1):
+        for name, text, available in zip(case_names(data), examples, within):
             in_example = [
                 f"{what} without '{req_node}'"
                 for pattern, req_node, what in rules
                 if req_node not in available and pattern.search(text)
             ]
             if in_example:
-                found.append(f"{node_id}: example {number} writes {', '.join(in_example)}")
+                found.append(f"{node_id}: {name} writes {', '.join(in_example)}")
     return found
 
 
@@ -566,7 +587,8 @@ def main() -> int:
         for topic in sorted(topics - used_topics)
     ]
     notations = frozenset(node_id for node_id, data in nodes.items() if data.get("kind") == "notation")
-    ancestors, edge_errors = check_graph(graph, by_example, notations)
+    names = {node_id: case_names(data) for node_id, data in nodes.items()}
+    ancestors, edge_errors = check_graph(graph, by_example, names, notations)
     unrequired_notations = find_unrequired_notations(graph, by_example, nodes, *ancestors) if ancestors is not None else []
     learning = learning_graph(graph, by_example)
     errors = (

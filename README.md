@@ -241,6 +241,9 @@ examples:
     fr: Un deuxième.
     requires:       # optional: what this example needs and the idea does not
       - id-of-a-node-this-example-needs
+non-examples:       # optional: cases that do not fit the idea, see below
+  - en: A case that looks close and is not one.
+    fr: Un cas qui ressemble et qui n'en est pas un.
 notes:              # optional: editorial remarks for contributors and teachers
   en:
     - Why this node is cut the way it is.
@@ -257,6 +260,16 @@ languages. Use `requires: []` for a node with no prerequisite.
 Each example is written once, in both languages side by side. It may list
 under `requires` the nodes that it needs and the idea does not (see *What
 "requires" means*).
+
+`non-examples` holds the cases that do not fit: twelve counters that make
+no square, in `square-numbers`, or five, which is not a divisor of twelve,
+in `divisors`. An idea is known as much by where it stops as by what it
+covers, and a rule by the cases where it does not apply. A non-example is
+written as an example is, in both languages, and may have its own
+`requires`. Every rule about examples holds for it: it stays inside the
+prerequisites, and what it requires counts in the order of learning. The
+field is optional, and many nodes have no use for it. A non-example is a
+true statement about a case; a mistake that learners make goes in `notes`.
 
 A French colon (with a space before it) inside an example or a list item
 breaks the YAML unless the whole text is quoted. The validator reports it.
@@ -378,7 +391,9 @@ whatever required it requires its prerequisites instead.
     books rather than biscuits/cookies or lift/elevator).
 - **Notes & sources**:
   - Put learner misconceptions in `notes` (*"The common mistake is…"*), never
-    in `description` or `examples`.
+    in `description`, `examples` or `non-examples`. A case that does not fit
+    the idea, stated as a fact (*"12 is not a square number"*), goes in
+    `non-examples`.
   - In a note, name another node by its exact `id` between backticks, in
     both languages: *"The line is in `` `lines` ``."* The validator checks
     that what stands between backticks is a node, and refuses an id of
@@ -483,7 +498,7 @@ node's `requires`, or in that example's `requires` when only the example
 relies on the writing.
 
 List the texts whose numbers in digits are not the same in English and in
-French, in a label, a description, an example or a note:
+French, in a label, a description, an example, a non-example or a note:
 
 ```
 uv run graphibou show lang-drift

@@ -35,7 +35,7 @@ from graphibou.requires import graph_of, learning_graph_of
 # Two files this much alike, one removed and one added, are one node renamed.
 SAME_NODE = 0.6
 # The fields whose text is compared, in the order of a node file.
-TEXT_FIELDS = ("label", "aliases", "description", "examples", "notes", "sources")
+TEXT_FIELDS = ("label", "aliases", "description", "examples", "non-examples", "notes", "sources")
 
 
 def nodes_at(ref: str) -> dict[str, Any]:
@@ -169,11 +169,11 @@ def added_and_removed(name: str, before: list[str], now: list[str]) -> list[str]
 
 
 def text_without_requires(data: Any, field: str, lang: str) -> Any:
-    """What a field says in one language. For the examples, their text without what they require."""
+    """What a field says in one language. For the examples and the non-examples, their text without what they require."""
     value = data.get(field) if isinstance(data, dict) else None
     if field == "sources":
         return value
-    if field == "examples":
+    if field in ("examples", "non-examples"):
         return [e.get(lang) if isinstance(e, dict) else e for e in value] if isinstance(value, list) else value
     return value.get(lang) if isinstance(value, dict) else value
 

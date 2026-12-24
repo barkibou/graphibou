@@ -1,6 +1,6 @@
 """List the texts whose numbers in digits are not the same in the two languages.
 
-A label, a description, an example or a note says the same thing in each language,
+A label, a description, an example, a non-example or a note says the same thing in each language,
 so the numbers written in digits should be the same, in the same order. A
 difference is often a slip: a number changed in one language only, or a
 calculation corrected in one of them. It can also be meant, as when one
@@ -11,7 +11,7 @@ import re
 from collections import Counter
 from typing import Any
 
-from graphibou.check import LANGUAGE_SPECIFIC
+from graphibou.check import LANGUAGE_SPECIFIC, cases
 from graphibou.loader import LANGUAGES, load_nodes
 
 # A number in digits: groups of three set apart by spaces, as in 12 000, or
@@ -37,9 +37,7 @@ def numbers_in(text: str) -> list[str]:
 def texts_of(data: dict[str, Any]) -> list[tuple[str, dict[str, str]]]:
     """Each text of a node that is given in every language, under its name: (name, language -> text)."""
     found: list[tuple[str, Any]] = [("label", data.get("label")), ("description", data.get("description"))]
-    examples = data.get("examples")
-    if isinstance(examples, list):
-        found += [(f"example {number}", example) for number, example in enumerate(examples, 1)]
+    found += cases(data)
     notes = data.get("notes")
     if isinstance(notes, dict):
         by_lang: list[list[Any]] = [
