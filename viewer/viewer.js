@@ -30,7 +30,7 @@ const TEXT = {
     legendBefore: "À connaître avant", legendAfter: "S'appuie dessus", legendStrategy: "Stratégie",
     legendMilestone: "Étape clé", legendLeap: "Saut conceptuel", legendFluency: "Automatisme",
     hint: "Sélectionnez une notion pour voir ce qu'elle requiert et ce qui s'appuie dessus. Double-cliquez dessus pour n'afficher que celles-là.",
-    aliases: "Aussi appelé", kind: "Nature", flags: "Repères", topics: "Thèmes", examples: "Exemples", nonExamples: "Contre-exemples", notes: "Notes éditoriales", sources: "Sources",
+    aliases: "Aussi appelé", kind: "Nature", flags: "Repères", topics: "Thèmes", examples: "Exemples", nonExamples: "Non-exemples", notes: "Notes éditoriales", sources: "Sources",
     requires: "Requiert directement", requiredBy: "Directement requis par",
     exampleRequires: "Cet exemple demande aussi",
     legendExamples: "Requis par des exemples seulement",
