@@ -33,6 +33,7 @@ examples:
     fr: Les carrés de deux, trois, quatre et cinq sont quatre, neuf, seize et vingt-cinq.
     requires:
       - times-tables-3-4
+non-examples:
   - en: Twelve counters can be set out in three rows of four, but not in a square. Twelve is not a square number.
     fr: Douze jetons peuvent être disposés en trois lignes de quatre, mais pas en carré. Douze n'est pas un carré.
 notes:

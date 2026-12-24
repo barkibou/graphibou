@@ -17,7 +17,8 @@ def main(node_ids: list[str]) -> int:
     topics, _ = check.load_topics()
     graph, by_example, nodes, _, _ = check.load_graph(topics)
     notations = frozenset(node_id for node_id, data in nodes.items() if data.get("kind") == "notation")
-    ancestors, _ = check.check_graph(graph, by_example, notations)
+    names = {node_id: check.case_names(data) for node_id, data in nodes.items()}
+    ancestors, _ = check.check_graph(graph, by_example, names, notations)
     if ancestors is None:
         print("The graph could not be read: run `uv run graphibou check` first.")
         return 1

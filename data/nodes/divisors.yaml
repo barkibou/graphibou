@@ -31,12 +31,13 @@ description:
 examples:
   - en: Four is a divisor of twelve, because twelve divided by four is three, with no remainder.
     fr: Quatre est un diviseur de douze, parce que douze divisé par quatre font trois, sans reste.
-  - en: Five is not a divisor of twelve, because twelve divided by five is two, remainder two.
-    fr: Cinq n'est pas un diviseur de douze, parce que douze divisé par cinq font deux, reste deux.
   - en: The divisors of twelve are one and twelve, two and six, three and four.
     fr: Les diviseurs de douze sont un et douze, deux et six, trois et quatre.
   - en: The only divisors of seven are one and seven.
     fr: Les seuls diviseurs de sept sont un et sept.
+non-examples:
+  - en: Five is not a divisor of twelve, because twelve divided by five is two, remainder two.
+    fr: Cinq n'est pas un diviseur de douze, parce que douze divisé par cinq font deux, reste deux.
 notes:
   en:
     - English-speaking schools mostly say factor where French schools say diviseur. Divisor is kept in the label because it says what the number does.

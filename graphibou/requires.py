@@ -9,7 +9,7 @@ from collections import deque
 from typing import Any
 
 from graphibou.loader import load_nodes
-from graphibou.check import ExampleRequires, Graph, example_requires, learning_graph
+from graphibou.check import CaseNames, ExampleRequires, Graph, case_names, example_requires, learning_graph
 
 # How an edge is written in an answer: required by the node, or by examples only.
 BY_NODE = "->"
@@ -58,7 +58,7 @@ def chain(graph: Graph, path: list[str]) -> str:
     return " ".join(parts)
 
 
-def answer(graph: Graph, by_example: ExampleRequires, node_id: str, idea: str) -> str:
+def answer(graph: Graph, by_example: ExampleRequires, names: CaseNames, node_id: str, idea: str) -> str:
     """Say in one line whether `idea` is available to `node_id`, and to which part of its text."""
     if idea == node_id:
         return f"same  {idea} is the node itself"
@@ -72,16 +72,14 @@ def answer(graph: Graph, by_example: ExampleRequires, node_id: str, idea: str) -
         return f"yes   {chain(graph, path)}  (for every example, not for the idea itself)"
     # From what one example of the node requires.
     found = [
-        (number, path)
-        for number, reqs in enumerate(by_example.get(node_id, []), start=1)
+        (name, path)
+        for name, reqs in zip(names.get(node_id, []), by_example.get(node_id, []))
         if (path := shortest_path({**learning, node_id: reqs}, node_id, idea)) is not None
     ]
     if found:
         if len(found) == len(by_example[node_id]):
             return f"yes   {chain(graph, found[0][1])}  (for every example, not for the idea itself)"
-        numbers = ", ".join(str(number) for number, _ in found)
-        which = "example" if len(found) == 1 else "examples"
-        return f"yes   {chain(graph, found[0][1])}  (for {which} {numbers} only)"
+        return f"yes   {chain(graph, found[0][1])}  (for {', '.join(name for name, _ in found)} only)"
     return f"no    {idea} is not available to {node_id}"
 
 
@@ -93,7 +91,8 @@ def main(node_id: str, ideas: list[str]) -> int:
     if unknown:
         print(f"unknown node(s): {', '.join(unknown)}")
         return 1
-    answers = [answer(graph, by_example, node_id, idea) for idea in ideas]
+    names = {n: case_names(data) for n, data in nodes.items() if isinstance(data, dict)}
+    answers = [answer(graph, by_example, names, node_id, idea) for idea in ideas]
     print("\n".join(answers))
     if any(f" {BY_EXAMPLES} " in line for line in answers):
         print(f"\n{BY_EXAMPLES} marks an edge that only examples require.")
