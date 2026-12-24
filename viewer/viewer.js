@@ -8,6 +8,7 @@ const TEXT = {
     aliases: "Also called", kind: "Kind", flags: "Flags", topics: "Topics", examples: "Examples", nonExamples: "Non-examples", notes: "Editorial notes", sources: "Sources",
     requires: "Requires directly", requiredBy: "Directly required by",
     exampleRequires: "This example also needs",
+    nonExampleRequires: "This non-example also needs",
     legendExamples: "Needed by examples only",
     ideas: "Without examples", ideasTitle: "Leave out what only the examples need (the dashed links)", ideasLeave: "Show again what the examples need",
     allBefore: "Everything needed first", none: "Nothing",
@@ -33,6 +34,7 @@ const TEXT = {
     aliases: "Aussi appelé", kind: "Nature", flags: "Repères", topics: "Thèmes", examples: "Exemples", nonExamples: "Non-exemples", notes: "Notes éditoriales", sources: "Sources",
     requires: "Requiert directement", requiredBy: "Directement requis par",
     exampleRequires: "Cet exemple demande aussi",
+    nonExampleRequires: "Ce non-exemple demande aussi",
     legendExamples: "Requis par des exemples seulement",
     ideas: "Sans les exemples", ideasTitle: "Retirer ce que seuls les exemples demandent (les liens en pointillés)", ideasLeave: "Afficher de nouveau ce que les exemples demandent",
     allBefore: "Tout ce qu'il faut connaître avant", none: "Rien",
@@ -433,13 +435,12 @@ function linkList(list, cls) {
 }
 
 // The examples of a node, or its non-examples, each with what it requires of its own.
-function caseList(list) {
-  const t = TEXT[lang];
+function caseList(list, label) {
   return el("ul", {}, list.map((example) => {
     // What the example requires of its own, among the nodes of this language.
     const needs = (example.requires ?? []).filter((id) => ids.includes(id));
     return el("li", { textContent: example[lang] }, needs.length ? [
-      el("div", { className: "needs" }, [el("span", { textContent: t.exampleRequires }), linkList(needs, "before")]),
+      el("div", { className: "needs" }, [el("span", { textContent: label }), linkList(needs, "before")]),
     ] : []);
   }));
 }
@@ -525,9 +526,9 @@ function render() {
   if (after.size) panel.append(el("p", { className: "aliases", textContent: t.buildOn(after.size) }));
   panel.append(
     el("p", { textContent: node.description[lang], style: "margin-top: 12px" }),
-    el("h3", { textContent: t.examples }), caseList(node.examples),
+    el("h3", { textContent: t.examples }), caseList(node.examples, t.exampleRequires),
   );
-  if (node["non-examples"]?.length) panel.append(el("h3", { textContent: t.nonExamples }), caseList(node["non-examples"]));
+  if (node["non-examples"]?.length) panel.append(el("h3", { textContent: t.nonExamples }), caseList(node["non-examples"], t.nonExampleRequires));
   panel.append(el("h3", { textContent: t.requires }), linkList(direct, "before"));
   // `direct` is a part of `before` with nothing twice, so this asks whether there is more.
   if (before.size > direct.length) panel.append(el("h3", { textContent: t.allBefore }), linkList([...linked, ...indirect], "before"));
