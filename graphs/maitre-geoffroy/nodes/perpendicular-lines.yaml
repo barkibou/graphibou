@@ -12,6 +12,7 @@ examples:
   fr: Deux rues qui se croisent à angle droit sont perpendiculaires.
 requires:
 - geometry-vocabulary
+- use-a-set-square
 notes:
   en:
   - The third-grade lesson `perpendicular-and-parallel-lines` is about the same idea, but this one explains everything again.

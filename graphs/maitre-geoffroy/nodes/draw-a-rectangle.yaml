@@ -13,7 +13,8 @@ examples:
 - en: A figure with only two right angles is not a rectangle.
   fr: Une figure qui n'a que deux angles droits n'est pas un rectangle.
 requires:
-- right-angles
+- use-a-set-square
+- plane-shapes
 - measure-with-a-ruler
 notes:
   en:

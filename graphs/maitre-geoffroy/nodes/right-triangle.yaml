@@ -13,5 +13,6 @@ examples:
 - en: Check with a set square which of these triangles is a right triangle.
   fr: Vérifier avec l'équerre lequel de ces triangles est rectangle.
 requires:
-- right-angles
+- use-a-set-square
+- plane-shapes
 - measure-with-a-ruler

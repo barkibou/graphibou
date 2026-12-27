@@ -13,4 +13,5 @@ examples:
 - en: A circle is not a polygon.
   fr: Un cercle n'est pas un polygone.
 requires:
+- plane-shapes
 - angles

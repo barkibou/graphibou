@@ -15,5 +15,6 @@ examples:
   requires:
   - multiply-decimals
 requires:
+- plane-shapes
 - proportionality
 - angles

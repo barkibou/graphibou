@@ -14,4 +14,3 @@ examples:
   fr: Un triangle rectangle isocèle a un angle droit et 2 côtés égaux.
 requires:
 - polygons
-- line-symmetry

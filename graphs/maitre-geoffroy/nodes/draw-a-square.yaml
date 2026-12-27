@@ -13,5 +13,6 @@ examples:
 - en: A figure with 4 equal sides and no right angle is not a square.
   fr: Une figure à 4 côtés égaux sans angle droit n'est pas un carré.
 requires:
-- right-angles
+- use-a-set-square
+- plane-shapes
 - measure-with-a-ruler

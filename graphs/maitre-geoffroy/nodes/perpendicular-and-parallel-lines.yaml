@@ -14,3 +14,4 @@ examples:
   fr: 'Les deux rails d''une voie droite sont parallèles : leur écart ne change pas.'
 requires:
 - geometry-vocabulary
+- use-a-set-square

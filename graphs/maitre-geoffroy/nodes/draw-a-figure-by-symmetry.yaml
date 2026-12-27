@@ -11,7 +11,6 @@ examples:
 - en: On a grid, a point 4 squares from the axis has its image 4 squares away on the other side.
   fr: Sur un quadrillage, un point à 4 carreaux de l'axe a son symétrique à 4 carreaux de l'autre côté.
 requires:
-- line-symmetry
 - perpendicular-lines
 notes:
   en:

@@ -1,0 +1,21 @@
+label:
+  en: Using a set square
+  fr: Utiliser l'équerre
+topics:
+- ce1
+- space-and-geometry
+description:
+  en: The set square is a right angle ready to use. Lay its corner on an angle to check whether it is right, or along a line to draw a right angle. Mark the right angle with a small square.
+  fr: L'équerre est un angle droit tout prêt. Poser son coin sur un angle pour vérifier s'il est droit, ou le long d'une droite pour tracer un angle droit. Marquer l'angle droit par un petit carré.
+examples:
+- en: A sheet folded once, then folded again so that the first fold lands on itself, makes a set square out of paper.
+  fr: Une feuille pliée une fois, puis pliée encore pour que le premier pli tombe sur lui-même, donne une équerre en papier.
+- en: 'A tilted right angle is still a right angle: the set square is turned to check it.'
+  fr: 'Un angle droit penché reste un angle droit : on tourne l''équerre pour le vérifier.'
+requires:
+- right-angles
+notes:
+  en:
+  - On a set square, the right angle is the corner opposite the longest side. A common mistake is to use one of the two other corners.
+  fr:
+  - Sur une équerre, l'angle droit est le coin en face du plus grand côté. Une erreur fréquente est d'utiliser l'un des deux autres coins.
