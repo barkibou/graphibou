@@ -1,0 +1,20 @@
+label:
+  en: Comparing capacities by pouring
+  fr: Comparer des contenances en transvasant
+topics:
+- cp
+- measurement
+description:
+  en: Fill one container and pour it into another. If it overflows, the first holds more. If there is room left, the second holds more. If it is just full, they hold the same.
+  fr: Remplir un récipient et le verser dans un autre. Si ça déborde, le premier contient plus. S'il reste de la place, le second contient plus. S'il est juste plein, les deux contiennent autant.
+examples:
+- en: 'A full jug is poured into a bowl. The bowl is full and there is water left in the jug: the jug holds more.'
+  fr: 'On verse une carafe pleine dans un bol. Le bol est plein et il reste de l''eau dans la carafe : la carafe contient plus.'
+- en: A tall narrow bottle can hold less than a low wide bowl. Pouring settles it, not looking.
+  fr: Une bouteille haute et étroite peut contenir moins qu'un saladier bas et large. On le sait en versant, pas en regardant.
+requires: []
+notes:
+  en:
+  - No number and no unit is needed. A common mistake is to say that the tallest container holds the most.
+  fr:
+  - On n'a besoin d'aucun nombre ni d'aucune unité. Une erreur fréquente est de dire que le récipient le plus haut contient le plus.

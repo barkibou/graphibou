@@ -16,8 +16,3 @@ examples:
   - add-and-subtract-tens
 requires:
 - the-litre
-notes:
-  en:
-  - The lesson speaks of an amount of liquid, without saying what a volume is, as in `the-litre`.
-  fr:
-  - La leçon parle de quantité de liquide, sans dire ce qu'est un volume, comme `the-litre`.

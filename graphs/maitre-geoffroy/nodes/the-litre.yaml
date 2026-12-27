@@ -5,18 +5,14 @@ topics:
 - ce1
 - measurement
 description:
-  en: The litre (L) is a unit of volume. Estimate and compare how much containers hold.
-  fr: Le litre (L) est une unité de volume. Estimer et comparer ce que contiennent des récipients.
+  en: The litre (L) is a unit of volume that everyone shares. Estimate and compare how much containers hold.
+  fr: Le litre (L) est une unité de volume commune à tous. Estimer et comparer ce que contiennent des récipients.
 examples:
 - en: '7 bottles of 2 L fill a watering can: it holds 7 × 2 = 14 L.'
   fr: '7 bouteilles de 2 L remplissent un arrosoir : sa contenance est de 7 × 2 = 14 L.'
 - en: An aquarium holds 60 L, not 3 L or 3000 L.
   fr: Un aquarium contient 60 L, et non 3 L ni 3000 L.
 requires:
+- measure-volume-with-a-chosen-unit
 - compare-numbers-to-nine-hundred-ninety-nine
 - multiplication-as-equal-groups
-notes:
-  en:
-  - 'To be reworked: the lesson presents the litre as what measures liquid, and no earlier lesson explains what a volume is.'
-  fr:
-  - 'À retravailler : la leçon présente le litre comme ce qui mesure du liquide, et aucune leçon antérieure n''explique ce qu''est un volume.'

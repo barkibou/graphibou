@@ -1,0 +1,23 @@
+label:
+  en: Measuring a volume with a chosen unit
+  fr: Mesurer un volume en comptant des verres
+topics:
+- ce1
+- measurement
+description:
+  en: Choose a glass as the unit and count how many full glasses it takes to fill a container. With a smaller glass, it takes more of them.
+  fr: Choisir un verre comme unité et compter combien de verres pleins il faut pour remplir un récipient. Avec un verre plus petit, il en faut plus.
+examples:
+- en: 'It takes 6 glasses to fill the jug and 9 to fill the bottle, with the same glass: the bottle holds more.'
+  fr: 'Il faut 6 verres pour remplir la carafe et 9 pour remplir la bouteille, avec le même verre : la bouteille contient plus.'
+- en: 'One pupil counts 6 glasses for a jug, another counts 12 for the same jug. The volume has not changed: the second glass is smaller.'
+  fr: 'Un élève compte 6 verres pour une carafe, un autre en compte 12 pour la même carafe. Le volume n''a pas changé : le deuxième verre est plus petit.'
+requires:
+- volume
+- numbers-to-twenty
+- compare-numbers-to-ten
+notes:
+  en:
+  - 'Two measurements can only be compared if they were made with the same glass. This is why a unit shared by everyone is needed: `the-litre`.'
+  fr:
+  - 'On ne peut comparer deux mesures que si elles sont faites avec le même verre. C''est pour cela qu''il faut une unité commune à tous : `the-litre`.'

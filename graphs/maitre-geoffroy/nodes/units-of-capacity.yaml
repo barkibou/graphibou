@@ -19,8 +19,3 @@ examples:
 requires:
 - litres-decilitres-centilitres
 - multiply-by-ten-hundred-thousand
-notes:
-  en:
-  - This is the first lesson to say that capacity is a volume, without explaining the word. To be reworked with `the-litre`.
-  fr:
-  - C'est la première leçon qui dit que la contenance est un volume, sans expliquer ce mot. À retravailler avec `the-litre`.
