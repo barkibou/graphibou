@@ -1,0 +1,18 @@
+label:
+  en: Adding 3 numbers
+  fr: Additionner 3 nombres
+topics:
+- cp
+- calculation
+description:
+  en: Add three numbers in the easiest order, looking for a double or for two numbers that make 10.
+  fr: Additionner trois nombres dans l'ordre le plus facile, en cherchant un double ou deux nombres qui font 10.
+examples:
+- en: '3 + 2 + 3: 3 + 3 = 6, then 6 + 2 = 8.'
+  fr: '3 + 2 + 3 : 3 + 3 = 6, puis 6 + 2 = 8.'
+- en: '7 + 4 + 3: 7 + 3 = 10, then 10 + 4 = 14.'
+  fr: '7 + 4 + 3 : 7 + 3 = 10, puis 10 + 4 = 14.'
+requires:
+- doubles-to-ten
+- addition-houses
+- numbers-to-twenty

@@ -6,6 +6,7 @@ author and the reviewer: can the idea be understood without that notation? If
 it cannot, the node needs the edge.
 """
 from graphibou import check
+from graphibou.loader import Source
 
 
 def keep_nodes(lines: list[str], node_ids: list[str]) -> list[str]:
@@ -13,12 +14,12 @@ def keep_nodes(lines: list[str], node_ids: list[str]) -> list[str]:
     return [line for line in lines if not node_ids or line.split(":", 1)[0] in node_ids]
 
 
-def main(node_ids: list[str]) -> int:
-    topics, _ = check.load_topics()
-    graph, by_example, nodes, _, _ = check.load_graph(topics)
+def main(source: Source, node_ids: list[str]) -> int:
+    topics, _ = check.load_topics(source)
+    graph, by_example, nodes, _, _ = check.load_graph(source, topics)
     notations = frozenset(node_id for node_id, data in nodes.items() if data.get("kind") == "notation")
     names = {node_id: check.case_names(data) for node_id, data in nodes.items()}
-    ancestors, _ = check.check_graph(graph, by_example, names, notations)
+    ancestors, _ = check.check_graph(graph, by_example, names, notations, source.gathering)
     if ancestors is None:
         print("The graph could not be read: run `uv run graphibou check` first.")
         return 1

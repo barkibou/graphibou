@@ -1,0 +1,22 @@
+label:
+  en: Subtractions to 20
+  fr: Soustractions en ligne jusqu'à 20
+topics:
+- cp
+- calculation
+description:
+  en: Work out a subtraction up to 20 by keeping the larger number in the head and counting back, on fingers or on the number track.
+  fr: Calculer une soustraction jusqu'à 20 en gardant le plus grand nombre dans sa tête et en reculant, sur ses doigts ou sur la frise.
+examples:
+- en: '16 − 5: 15, 14, 13, 12, 11. The answer is 11.'
+  fr: '16 − 5 : 15, 14, 13, 12, 11. La réponse est 11.'
+- en: 13 − 6 = 7
+  fr: 13 − 6 = 7
+requires:
+- start-subtracting
+- additions-to-twenty
+notes:
+  en:
+  - '`additions-to-twenty` is required because the lesson takes up its technique, counting back instead of on.'
+  fr:
+  - '`additions-to-twenty` est requis parce que la leçon reprend sa technique, en reculant au lieu d''avancer.'

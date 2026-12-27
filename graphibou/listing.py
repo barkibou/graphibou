@@ -1,7 +1,7 @@
 """List the nodes, one per line, from the first ones learned to the deepest."""
 from typing import Any
 
-from graphibou.loader import LANGUAGES, load_nodes, load_topics
+from graphibou.loader import LANGUAGES, Source, load_nodes, load_topics
 from graphibou.requires import learning_graph_of
 from graphibou.check import Graph, find_cycle
 
@@ -56,12 +56,12 @@ def line(node_id: str, data: dict[str, Any], depth: int, is_end: bool, with_alia
     return "  ".join(parts)
 
 
-def main(topic: str | None = None, with_aliases: bool = False) -> int:
-    topics = load_topics()
+def main(source: Source, topic: str | None = None, with_aliases: bool = False) -> int:
+    topics = load_topics(source)
     if topic is not None and topic not in topics:
         print(f"unknown topic '{topic}'; the topics are: {', '.join(topics)}")
         return 1
-    nodes = {n: d for n, d in load_nodes().items() if isinstance(d, dict)}
+    nodes = {n: d for n, d in load_nodes(source).items() if isinstance(d, dict)}
     graph = learning_graph_of(nodes)
     if find_cycle({n: [r for r in reqs if r in graph] for n, reqs in graph.items()}):
         print("the graph has a cycle; run `graphibou check`")

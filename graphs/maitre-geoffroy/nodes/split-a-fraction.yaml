@@ -1,0 +1,17 @@
+label:
+  en: Splitting a fraction into a whole part and a fraction
+  fr: Décomposer une fraction
+topics:
+- cm1
+- numbers
+description:
+  en: Split a fraction into a whole part and a fraction smaller than 1, and do the reverse.
+  fr: Séparer une fraction en une partie entière et une fraction plus petite que 1, et faire l'inverse.
+examples:
+- en: 11/4 = 4/4 + 4/4 + 3/4 = 2 + 3/4
+  fr: 11/4 = 4/4 + 4/4 + 3/4 = 2 + 3/4
+- en: 3 + 1/4 = 13/4
+  fr: 3 + 1/4 = 13/4
+requires:
+- fraction-between-two-whole-numbers
+- add-and-subtract-fractions

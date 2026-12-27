@@ -1,0 +1,18 @@
+label:
+  en: Following construction steps
+  fr: Suivre un programme de construction
+topics:
+- ce1
+- space-and-geometry
+description:
+  en: Read instructions, make a freehand sketch, then draw the figure step by step with the right tools.
+  fr: Lire des instructions, faire un schéma à main levée, puis tracer la figure étape par étape avec les bons outils.
+examples:
+- en: Draw a segment AB of 10 cm, place C at its midpoint, draw the circle with centre C and diameter AB.
+  fr: Tracer un segment AB de 10 cm, placer C au milieu, tracer le cercle de centre C et de diamètre AB.
+- en: Draw a square, then a circle inside it, then a straight line through both.
+  fr: Tracer un carré, puis un cercle dans le carré, puis une ligne droite qui passe par les deux.
+requires:
+- geometry-vocabulary
+- draw-a-circle
+- draw-a-square

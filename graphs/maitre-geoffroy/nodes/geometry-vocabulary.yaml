@@ -1,0 +1,18 @@
+label:
+  en: Geometry vocabulary
+  fr: Le vocabulaire géométrique
+topics:
+- ce1
+- space-and-geometry
+description:
+  en: Know the point, the segment, the midpoint, the line and points in line, and the marks for equal lengths or a right angle.
+  fr: Connaître le point, le segment, le milieu, la droite et les points alignés, et les signes qui marquent des longueurs égales ou un angle droit.
+examples:
+- en: Joining points A and B gives a segment. A line goes on at both ends.
+  fr: Relier les points A et B donne un segment. La droite, elle, continue des deux côtés.
+- en: Mark the midpoint of a segment and the two equal halves.
+  fr: Marquer le milieu d'un segment et coder les deux moitiés égales.
+requires:
+- right-angles
+- check-alignment
+- measure-with-a-ruler

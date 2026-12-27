@@ -1,0 +1,22 @@
+label:
+  en: Numbers from 70 to 99
+  fr: Les nombres de 70 à 99
+topics:
+- cp
+- numbers
+description:
+  en: Say, read and write the numbers from 70 to 99, whose French names are built on 60 or on 80.
+  fr: Dire, lire et écrire les nombres de 70 à 99, dont le nom français se construit sur 60 ou sur 80.
+examples:
+- en: 74, “soixante-quatorze”, is 60 + 14.
+  fr: 74, soixante-quatorze, c'est 60 + 14.
+- en: 92, “quatre-vingt-douze”, is 80 + 12.
+  fr: 92, quatre-vingt-douze, c'est 80 + 12.
+requires:
+- tens-and-ones
+- additions-to-ten
+notes:
+  en:
+  - 'The lesson takes the numbers up to 69 as known. No first-grade lesson introduces those from 20 to 69: a gap in the course.'
+  fr:
+  - 'La leçon suppose connus les nombres jusqu''à 69. Aucune leçon de CP ne présente ceux de 20 à 69 : c''est un manque du cours.'

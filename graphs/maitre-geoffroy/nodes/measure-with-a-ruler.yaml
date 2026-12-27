@@ -1,0 +1,18 @@
+label:
+  en: Measure with a ruler (cm, mm)
+  fr: Mesurer avec une règle (cm, mm)
+topics:
+- cp
+- measurement
+description:
+  en: Place the zero of the ruler at one end of the object and read the length at the other end.
+  fr: Placer le zéro de la règle au bout de l'objet et lire la longueur à l'autre bout.
+examples:
+- en: 'The pen goes from 0 to 10: it is 10 cm long.'
+  fr: 'Le stylo va de 0 à 10 : il mesure 10 cm.'
+- en: The scissors, starting from zero, are 15 cm long.
+  fr: Les ciseaux, en partant de zéro, mesurent 15 cm.
+requires:
+- units-of-length
+- use-a-ruler
+- numbers-to-twenty

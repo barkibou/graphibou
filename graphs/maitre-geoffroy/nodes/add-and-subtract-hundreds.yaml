@@ -1,0 +1,18 @@
+label:
+  en: Adding and subtracting whole hundreds
+  fr: Additionner et soustraire des centaines entières
+topics:
+- ce1
+- calculation
+description:
+  en: Calculate with whole hundreds by counting how many hundreds there are, as is done with tens.
+  fr: Calculer avec des centaines entières en comptant le nombre de centaines, comme on le fait avec les dizaines.
+examples:
+- en: '400 + 200: 4 hundreds + 2 hundreds = 6 hundreds, so 600.'
+  fr: '400 + 200 : 4 centaines + 2 centaines = 6 centaines, donc 600.'
+- en: Half of 600 is 300, because half of 6 is 3.
+  fr: La moitié de 600 est 300, car la moitié de 6 est 3.
+requires:
+- add-and-subtract-tens
+- hundreds-tens-ones
+- halves-to-ten

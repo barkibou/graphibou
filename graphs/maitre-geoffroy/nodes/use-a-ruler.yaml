@@ -1,0 +1,15 @@
+label:
+  en: Using a ruler
+  fr: Utiliser la règle
+topics:
+- cp
+- space-and-geometry
+description:
+  en: Draw a straight line holding the ruler firmly, fingers away from the edge and the pencil on the right side.
+  fr: Tracer un trait droit en tenant bien la règle, les doigts loin du bord et le crayon du bon côté.
+examples:
+- en: Join two points with a straight line.
+  fr: Relier deux points par un trait droit.
+- en: The fingers do not stick out past the ruler.
+  fr: Les doigts ne dépassent pas de la règle.
+requires: []

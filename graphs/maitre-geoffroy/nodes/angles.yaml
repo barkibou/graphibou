@@ -1,0 +1,16 @@
+label:
+  en: Angles
+  fr: Les angles
+topics:
+- cm1
+- space-and-geometry
+description:
+  en: Understand an angle as the opening between two rays with the same origin, compare two angles and recognise acute, right and obtuse angles.
+  fr: Comprendre un angle comme l'ouverture entre deux demi-droites de même origine, comparer deux angles et reconnaître les angles aigus, droits et obtus.
+examples:
+- en: Making the sides of an angle longer does not make it larger.
+  fr: Prolonger les côtés d'un angle ne le rend pas plus grand.
+- en: Two angles are compared by tracing one over the other.
+  fr: On compare deux angles en décalquant l'un sur l'autre.
+requires:
+- geometry-vocabulary

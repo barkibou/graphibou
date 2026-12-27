@@ -1,0 +1,16 @@
+label:
+  en: Estimating an answer
+  fr: Trouver un ordre de grandeur
+topics:
+- cm1
+- calculation
+description:
+  en: Round the numbers in a calculation to the nearest round number to know roughly what it makes and spot a mistake.
+  fr: Arrondir les nombres d'un calcul au nombre rond le plus proche pour savoir à peu près combien il fait et repérer une erreur.
+examples:
+- en: 6781 − 2117 is roughly 7000 − 2000 = 5000.
+  fr: 6781 − 2117, c'est à peu près 7000 − 2000 = 5000.
+- en: '604 807 + 174 231 cannot be 7 790 380: it is roughly 800 000.'
+  fr: '604 807 + 174 231 ne peut pas faire 7 790 380 : c''est à peu près 800 000.'
+requires:
+- place-numbers-between-round-numbers

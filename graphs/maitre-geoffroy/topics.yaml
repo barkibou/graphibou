@@ -1,0 +1,27 @@
+cp:
+  en: First grade (CP)
+  fr: CP
+ce1:
+  en: Second grade (CE1)
+  fr: CE1
+ce2:
+  en: Third grade (CE2)
+  fr: CE2
+cm1:
+  en: CM1 (fourth grade)
+  fr: CM1
+numbers:
+  en: Numbers and fractions
+  fr: Nombres et fractions
+calculation:
+  en: Calculation
+  fr: Calcul
+measurement:
+  en: Measurement
+  fr: Grandeurs et mesures
+space-and-geometry:
+  en: Space and geometry
+  fr: Espace et géométrie
+data:
+  en: Data
+  fr: Données

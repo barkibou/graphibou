@@ -1,0 +1,16 @@
+label:
+  en: Even and odd
+  fr: Pair et impair
+topics:
+- cp
+- numbers
+description:
+  en: A number is even when everything can be paired up. It then ends in 0, 2, 4, 6 or 8. Otherwise it is odd.
+  fr: Un nombre est pair quand on peut tout ranger deux par deux. Il se termine alors par 0, 2, 4, 6 ou 8. Sinon il est impair.
+examples:
+- en: '54 ends in 4: it is even.'
+  fr: '54 se termine par 4 : il est pair.'
+- en: 'A class lines up in twos and one pupil is left: the number of pupils is odd.'
+  fr: 'Une classe se range par deux et un élève reste seul : le nombre d''élèves est impair.'
+requires:
+- number-sequences

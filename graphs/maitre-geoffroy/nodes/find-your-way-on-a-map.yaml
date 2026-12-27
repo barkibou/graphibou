@@ -1,0 +1,17 @@
+label:
+  en: Finding your way on a map
+  fr: Se repérer sur un plan
+topics:
+- cm1
+- space-and-geometry
+description:
+  en: Find a square on a map with a grid, follow a route turning right or left as if you were there, and use the compass points.
+  fr: Trouver une case sur un plan quadrillé, suivre un trajet en tournant à droite ou à gauche comme si l'on y était, et utiliser les points cardinaux.
+examples:
+- en: 'The treasure is in C6: column C, row 6.'
+  fr: 'Le trésor est en C6 : colonne C, ligne 6.'
+- en: Africa is south of Europe.
+  fr: L'Afrique est au sud de l'Europe.
+requires:
+- grid-cells
+- left-and-right

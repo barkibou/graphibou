@@ -1,0 +1,15 @@
+label:
+  en: Numbers to 5
+  fr: Les nombres jusqu'à 5
+topics:
+- cp
+- numbers
+description:
+  en: Recognise, count and show quantities from 0 to 5, on a die, with marbles or with fingers.
+  fr: Reconnaître, compter et montrer les quantités de 0 à 5, sur un dé, avec des billes ou avec ses doigts.
+examples:
+- en: 4 dots on the die is 1 more than 3.
+  fr: 4 points sur le dé, c'est 1 de plus que 3.
+- en: You can raise 4 fingers on one hand or on two.
+  fr: On peut lever 4 doigts sur une main ou sur deux.
+requires: []

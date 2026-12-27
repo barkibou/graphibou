@@ -1,0 +1,18 @@
+label:
+  en: Describing a figure
+  fr: Décrire une figure
+topics:
+- cm1
+- space-and-geometry
+description:
+  en: Describe a figure with the right words, so that someone can recognise it or draw it without seeing it.
+  fr: Décrire une figure avec les mots exacts, pour que quelqu'un puisse la reconnaître ou la tracer sans la voir.
+examples:
+- en: 'Four equal sides and no right angle: it is a rhombus.'
+  fr: 'Quatre côtés égaux et aucun angle droit : c''est un losange.'
+- en: A circle inside a square, whose centre is where the diagonals of the square cross.
+  fr: Un cercle dans un carré, dont le centre est au croisement des diagonales du carré.
+requires:
+- triangles
+- quadrilaterals
+- draw-a-circle

@@ -1,0 +1,16 @@
+label:
+  en: Comparing and ordering decimals
+  fr: Comparer et ranger des nombres décimaux
+topics:
+- cm1
+- numbers
+description:
+  en: Compare the whole parts first, then the tenths, the hundredths, and so on. Adding zeros at the end of the decimal part does not change the number.
+  fr: Comparer d'abord les parties entières, puis les dixièmes, les centièmes, etc. Ajouter des zéros à la fin de la partie décimale ne change pas le nombre.
+examples:
+- en: 9.54 > 9.487, because 5 tenths is more than 4 tenths.
+  fr: 9,54 > 9,487, car 5 dixièmes, c'est plus que 4 dixièmes.
+- en: 3.2 = 3.20
+  fr: 3,2 = 3,20
+requires:
+- decimal-numbers

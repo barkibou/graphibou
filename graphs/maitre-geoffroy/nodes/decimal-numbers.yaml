@@ -1,0 +1,21 @@
+label:
+  en: Decimal numbers and decimal fractions
+  fr: Nombres décimaux et fractions décimales
+topics:
+- cm1
+- numbers
+description:
+  en: Write a fraction with denominator 10, 100 or 1000 as a decimal number, and know the value of each digit after the decimal point.
+  fr: Écrire une fraction de dénominateur 10, 100 ou 1000 comme un nombre à virgule, et connaître la valeur de chaque chiffre après la virgule.
+examples:
+- en: 2/10 = 0.2 and 6/100 = 0.06.
+  fr: 2/10 = 0,2 et 6/100 = 0,06.
+- en: 4.58 = 4 + 5/10 + 8/100
+  fr: 4,58 = 4 + 5/10 + 8/100
+- en: A line of 4 cm and 6 small marks measures 4.6 cm.
+  fr: Un trait de 4 cm et 6 petites graduations mesure 4,6 cm.
+  requires:
+  - measure-with-a-ruler
+requires:
+- fractions-of-a-whole
+- thousands

@@ -1,0 +1,17 @@
+label:
+  en: Multiplying decimals
+  fr: Multiplier des nombres décimaux
+topics:
+- cm1
+- calculation
+description:
+  en: Set out the multiplication ignoring the decimal points, then put as many digits after the decimal point in the answer as there are in the two numbers together.
+  fr: Poser la multiplication sans tenir compte des virgules, puis mettre dans le résultat autant de chiffres après la virgule qu'il y en a en tout dans les deux nombres.
+examples:
+- en: '3.45 × 16: 345 × 16 = 5520, so 55.20, that is 55.2.'
+  fr: '3,45 × 16 : 345 × 16 = 5520, donc 55,20, c''est-à-dire 55,2.'
+- en: 586 × 5.3 = 3105.8
+  fr: 586 × 5,3 = 3105,8
+requires:
+- long-multiplication
+- decimal-numbers

@@ -1,0 +1,23 @@
+label:
+  en: Measure masses
+  fr: Mesurer des masses
+topics:
+- cp
+- measurement
+description:
+  en: Measure a mass in grams or kilograms by balancing scales, and choose the unit that suits.
+  fr: Mesurer une masse en grammes ou en kilogrammes en équilibrant une balance, et choisir l'unité qui convient.
+examples:
+- en: A cow weighs 500 kg, not 500 g.
+  fr: Une vache pèse 500 kg, et non 500 g.
+- en: 'A bag of flour balances the 1 kg mass: it weighs 1 kg.'
+  fr: 'Un paquet de farine équilibre la masse de 1 kg : il pèse 1 kg.'
+requires:
+- compare-masses
+- compare-numbers-to-ninety-nine
+- hundreds-tens-ones
+notes:
+  en:
+  - 'The exercises use numbers such as 500 and 750, and ask to order masses: hence the two prerequisites on numbers.'
+  fr:
+  - 'Les exercices emploient des nombres comme 500 et 750, et demandent de ranger des masses : d''où les deux prérequis sur les nombres.'

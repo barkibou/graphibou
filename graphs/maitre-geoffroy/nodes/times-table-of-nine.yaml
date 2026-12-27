@@ -1,0 +1,16 @@
+label:
+  en: 9 times table
+  fr: La table de 9
+topics:
+- ce2
+- calculation
+description:
+  en: Know the 9 times table by heart. Up to 10 × 9, the tens go up by 1 when the ones go down by 1. Only 9 × 9 is left to learn.
+  fr: Savoir par cœur la table de 9. Jusqu'à 10 × 9, les dizaines augmentent de 1 quand les unités diminuent de 1. Il ne reste que 9 × 9 à apprendre.
+examples:
+- en: '4 × 9: fold down the fourth finger, 3 fingers are left on one side and 6 on the other, so 36.'
+  fr: '4 × 9 : on baisse le quatrième doigt, il reste 3 doigts à gauche et 6 à droite, donc 36.'
+- en: 9 × 9 = 81, and 8 + 1 = 9.
+  fr: 9 × 9 = 81, et 8 + 1 = 9.
+requires:
+- times-table-of-eight

@@ -1,0 +1,18 @@
+label:
+  en: Adding and subtracting whole tens
+  fr: Additionner et soustraire des dizaines entières
+topics:
+- cp
+- calculation
+description:
+  en: Calculate with whole tens by counting how many tens there are.
+  fr: Calculer avec des dizaines entières en comptant le nombre de dizaines.
+examples:
+- en: '40 + 20: 4 tens + 2 tens = 6 tens, so 60.'
+  fr: '40 + 20 : 4 dizaines + 2 dizaines = 6 dizaines, donc 60.'
+- en: '50 − 30: 5 − 3 = 2, so 20.'
+  fr: '50 − 30 : 5 − 3 = 2, donc 20.'
+requires:
+- number-sequences
+- start-subtracting
+- doubles-to-ten

@@ -1,0 +1,22 @@
+label:
+  en: Relations between units of time
+  fr: Relations entre les unités de temps
+topics:
+- ce1
+- measurement
+description:
+  en: Know the links between year, month, week, day, hour and minute, choose the right unit and compare durations.
+  fr: Connaître les liens entre année, mois, semaine, jour, heure et minute, choisir la bonne unité et comparer des durées.
+examples:
+- en: 1 day = 24 h, 1 week = 7 days, 1 year = 12 months or 365 days.
+  fr: 1 jour = 24 h, 1 semaine = 7 jours, 1 année = 12 mois ou 365 jours.
+- en: 40 minutes is shorter than 1 hour, because 1 hour = 60 minutes.
+  fr: 40 minutes est plus court que 1 heure, car 1 heure = 60 minutes.
+requires:
+- compare-numbers-to-ninety-nine
+- hundreds-tens-ones
+notes:
+  en:
+  - The lesson itself recalls that an hour is 60 minutes. Reading a clock is not needed to follow it.
+  fr:
+  - La leçon rappelle elle-même qu'une heure fait 60 minutes. Il n'est pas nécessaire de savoir lire l'heure pour la suivre.

@@ -1,0 +1,16 @@
+label:
+  en: Random experiments
+  fr: Expériences aléatoires
+topics:
+- cm1
+- data
+description:
+  en: Recognise an experiment whose possible results are all known without being able to tell which will come up, and list its outcomes.
+  fr: Reconnaître une expérience dont on connaît tous les résultats possibles sans pouvoir prévoir lequel sortira, et lister ses issues.
+examples:
+- en: 'Rolling a die has 6 outcomes: 1, 2, 3, 4, 5 and 6.'
+  fr: 'Lancer un dé a 6 issues : 1, 2, 3, 4, 5 et 6.'
+- en: 'A bag with 5 red marbles and 3 blue ones: 2 outcomes, and red is more likely to come up.'
+  fr: 'Un sac de 5 billes rouges et 3 bleues : 2 issues, et le rouge a plus de chances de sortir.'
+requires:
+- compare-numbers-to-ten

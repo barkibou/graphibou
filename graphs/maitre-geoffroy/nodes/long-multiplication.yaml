@@ -1,0 +1,19 @@
+label:
+  en: Long multiplication
+  fr: Les multiplications posées à plusieurs chiffres
+topics:
+- cm1
+- calculation
+description:
+  en: Multiply by the ones, then by the tens starting with a 0, then by the hundreds with two 0s, and add the results.
+  fr: Multiplier par les unités, puis par les dizaines en commençant par un 0, puis par les centaines avec deux 0, et additionner les résultats.
+examples:
+- en: 5423 × 56 = 32 538 + 271 150 = 303 688
+  fr: 5423 × 56 = 32 538 + 271 150 = 303 688
+  requires:
+  - thousands-class
+- en: '45 × 23: 45 × 3 = 135 and 45 × 20 = 900, so 1035.'
+  fr: '45 × 23 : 45 × 3 = 135 et 45 × 20 = 900, donc 1035.'
+requires:
+- column-multiplication-by-one-digit
+- multiply-by-tens-and-hundreds

@@ -1,0 +1,23 @@
+label:
+  en: Mental calculation training
+  fr: S'entraîner au calcul mental
+kind: strategy
+topics:
+- cp
+- calculation
+description:
+  en: Practise calculating in the head for 5 minutes, check the answers and follow one's progress.
+  fr: S'entraîner en 5 minutes à calculer de tête, vérifier ses réponses et suivre ses progrès.
+examples:
+- en: Do a sheet of additions and subtractions in 5 minutes, then correct it oneself.
+  fr: Faire une fiche d'additions et de soustractions en 5 minutes, puis la corriger soi-même.
+- en: As a bonus, compare two numbers with < or >.
+  fr: En bonus, comparer deux nombres avec < ou >.
+requires:
+- subtractions-to-twenty
+- compare-numbers-to-ninety-nine
+notes:
+  en:
+  - This is a training method from first to fifth grade, not a concept. The node is therefore marked as a strategy and nothing depends on it. Its prerequisites are a choice made for first grade.
+  fr:
+  - C'est une méthode d'entraînement du CP au CM2, et non une notion. Le nœud est donc marqué « stratégie » et rien n'en dépend. Ses prérequis sont un choix pour le niveau CP.

@@ -1,0 +1,18 @@
+label:
+  en: 'Units of measurement: mm, cm, dm and m'
+  fr: 'Unités de mesure : mm, cm, dm et m'
+topics:
+- ce1
+- measurement
+description:
+  en: 'Convert a length with a conversion table: 1 m = 10 dm, 1 dm = 10 cm, 1 cm = 10 mm. Convert before comparing.'
+  fr: 'Convertir une longueur avec un tableau de conversion : 1 m = 10 dm, 1 dm = 10 cm, 1 cm = 10 mm. Convertir avant de comparer.'
+examples:
+- en: 3 dm = 30 cm, so 3 dm is longer than 28 cm.
+  fr: 3 dm = 30 cm, donc 3 dm est plus long que 28 cm.
+- en: 35 cm = 3 dm 5 cm
+  fr: 35 cm = 3 dm 5 cm
+requires:
+- measure-with-a-ruler
+- compare-numbers-to-ninety-nine
+- hundreds-tens-ones

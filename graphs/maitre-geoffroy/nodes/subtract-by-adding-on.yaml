@@ -1,0 +1,17 @@
+label:
+  en: Subtracting by adding on
+  fr: Soustraire avec une addition à trous
+topics:
+- ce1
+- calculation
+description:
+  en: Replace a subtraction by looking for what is missing, jumping from ten to ten. Without borrowing, take away the ones, then the tens.
+  fr: Remplacer une soustraction par la recherche de ce qui manque, en avançant par sauts d'une dizaine à l'autre. Sans retenue, enlever les unités puis les dizaines.
+examples:
+- en: '74 − 36 is 36 + ? = 74: + 4, + 30, + 4, so 38.'
+  fr: '74 − 36, c''est 36 + ? = 74 : + 4, + 30, + 4, donc 38.'
+- en: '64 − 43: 64 − 3 = 61, then 61 − 40 = 21.'
+  fr: '64 − 43 : 64 − 3 = 61, puis 61 − 40 = 21.'
+requires:
+- add-and-subtract-tens
+- addition-houses

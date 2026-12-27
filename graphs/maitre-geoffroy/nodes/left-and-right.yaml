@@ -1,0 +1,15 @@
+label:
+  en: Left and right
+  fr: Distinguer droite et gauche
+topics:
+- cp
+- space-and-geometry
+description:
+  en: Tell one's own right and left, then those of a person seen from behind or from the front.
+  fr: Reconnaître sa droite et sa gauche, puis celles d'une personne vue de dos ou de face.
+examples:
+- en: 'Sacha is seen from behind: the right hand is on the same side as mine.'
+  fr: 'Sacha est de dos : sa main droite est du même côté que la mienne.'
+- en: 'Sacha faces me: the left hand is on the side of my right hand.'
+  fr: 'Sacha est de face : sa main gauche est du côté de ma main droite.'
+requires: []

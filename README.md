@@ -521,6 +521,29 @@ uv run graphibou build
 open build/index.html
 ```
 
+The repository can hold other graphs, each in its own folder `graphs/<name>/`.
+Every command reads the graph of `data/` unless `--graph` names another one:
+
+```
+uv run graphibou check --graph maitre-geoffroy
+uv run graphibou build --graph maitre-geoffroy
+open build/maitre-geoffroy/index.html
+```
+
+The graphs share the tools, the viewer and the format of the nodes, but no
+nodes: a node can only require nodes of its own graph. The `config.yaml` of a
+graph gives the `title` of its page and, if needed, `gathering`: the nodes
+that gather a whole progression and keep every step of it in `requires`, where
+the validator would otherwise refuse the redundant edges. The checks that name
+nodes of the main graph (`NOTATION_RULES` and `LANGUAGE_SPECIFIC` in
+`graphibou/check.py`) apply to that graph only.
+
+`graphs/maitre-geoffroy/` is the graph of the lessons of Maître Geoffroy:
+mathematics for French primary school, from CP to CM2, with one node per
+lesson. `requires` lists what a pupil needs in order to understand the lesson
+and do its exercises. The first topic of a node is the first level where the
+lesson is given. *Scope* and *Cutting nodes* above are about the main graph.
+
 Type-check the code:
 
 ```
@@ -529,13 +552,15 @@ uv run mypy
 
 On GitHub, every pull request and every push to `main` is validated and
 type-checked, and every push to `main` also publishes the viewer
-(`.github/workflows/pages.yml`).
+(`.github/workflows/pages.yml`), with the page of the graph `maitre-geoffroy`
+under `maitre-geoffroy/`.
 
 ## Layout
 
 ```
 data/nodes/      one YAML file per node
 data/topics.yaml the list of topics
+graphs/<name>/   another graph: nodes/, topics.yaml and config.yaml
 graphibou/       the Python tools
 viewer/          the HTML, CSS and JavaScript of the viewer
 ```

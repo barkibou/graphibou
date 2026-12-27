@@ -1,0 +1,19 @@
+label:
+  en: Proportionality
+  fr: La proportionnalité
+topics:
+- cm1
+- calculation
+description:
+  en: Recognise a situation where the value of one unit does not change, and find a value by multiplying or adding.
+  fr: Reconnaître une situation où la valeur d'une unité ne change pas, et trouver une valeur en multipliant ou en additionnant.
+examples:
+- en: 4 eggs for 5 people, so 20 eggs for 25 people.
+  fr: 4 œufs pour 5 personnes, donc 20 œufs pour 25 personnes.
+- en: 4 packets cost €6, so 24 packets cost 6 × 6 = €36.
+  fr: 4 paquets coûtent 6 €, donc 24 paquets coûtent 6 × 6 = 36 €.
+- en: A child's height is not proportional to their age.
+  fr: La taille d'un enfant n'est pas proportionnelle à son âge.
+requires:
+- times-table-of-six
+- doubles-and-halves-to-one-hundred

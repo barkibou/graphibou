@@ -1,0 +1,22 @@
+label:
+  en: Multiplying decimals by multiples of 10
+  fr: Multiplier et diviser un décimal par multiple de 10
+topics:
+- cm1
+- calculation
+description:
+  en: 'Multiply a decimal number by 20, 300 or 2000 in two steps: by 10, 100 or 1000, then by the digit.'
+  fr: 'Multiplier un nombre décimal par 20, 300 ou 2000 en deux temps : par 10, 100 ou 1000, puis par le chiffre.'
+examples:
+- en: '4.3 × 20: 4.3 × 10 = 43, then 43 × 2 = 86.'
+  fr: '4,3 × 20 : 4,3 × 10 = 43, puis 43 × 2 = 86.'
+- en: '2.4 × 300: 2.4 × 100 = 240, then 240 × 3 = 720.'
+  fr: '2,4 × 300 : 2,4 × 100 = 240, puis 240 × 3 = 720.'
+requires:
+- multiply-and-divide-by-ten-hundred-thousand
+- multiply-by-tens-and-hundreds
+notes:
+  en:
+  - The lesson only divides by 10, 100 and 1000, despite its title.
+  fr:
+  - La leçon ne divise que par 10, 100 et 1000, malgré son titre.

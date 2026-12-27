@@ -1,0 +1,18 @@
+label:
+  en: Converting durations
+  fr: Convertir des mesures de durées
+topics:
+- cm1
+- measurement
+description:
+  en: Multiply by 60 to go from hours to minutes or from minutes to seconds, and find how many times 60 to do the reverse.
+  fr: Multiplier par 60 pour passer des heures aux minutes ou des minutes aux secondes, et chercher combien de fois 60 pour faire l'inverse.
+examples:
+- en: 3 h 47 min = 180 min + 47 min = 227 min
+  fr: 3 h 47 min = 180 min + 47 min = 227 min
+- en: 236 = (60 × 3) + 56, so 236 s = 3 min 56 s.
+  fr: 236 = (60 × 3) + 56, donc 236 s = 3 min 56 s.
+requires:
+- short-durations
+- divide-in-a-line-with-remainder
+- multiply-by-tens-and-hundreds

@@ -1,0 +1,16 @@
+label:
+  en: Comparing large numbers
+  fr: Comparer des grands nombres
+topics:
+- cm1
+- numbers
+description:
+  en: Compare how many digits there are first. If it is the same, compare the digits one by one from the left.
+  fr: Comparer d'abord le nombre de chiffres. S'il est le même, comparer les chiffres un par un en partant de la gauche.
+examples:
+- en: '4 525 358 > 652 314: 7 digits is more than 6.'
+  fr: '4 525 358 > 652 314 : 7 chiffres, c''est plus que 6.'
+- en: 870 000 > 522 000, because 8 > 5.
+  fr: 870 000 > 522 000, car 8 > 5.
+requires:
+- millions-class

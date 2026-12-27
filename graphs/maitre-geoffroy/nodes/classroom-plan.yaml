@@ -1,0 +1,18 @@
+label:
+  en: Classroom plan
+  fr: Plan de la classe
+topics:
+- cp
+- space-and-geometry
+description:
+  en: A plan shows a place seen from above. Recognise the objects on it and find one's way.
+  fr: Un plan montre un lieu vu d'au-dessus. Y reconnaître les objets et se repérer.
+examples:
+- en: 'On the plan, the board on the wall is only a thick line: only its edge is seen.'
+  fr: 'Sur le plan, le tableau accroché au mur n''est qu''un trait épais : on ne voit que sa tranche.'
+- en: A table seen from above becomes a rectangle.
+  fr: Une table vue d'au-dessus devient un rectangle.
+  requires:
+  - plane-shapes
+requires:
+- left-and-right

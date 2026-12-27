@@ -1,0 +1,16 @@
+label:
+  en: Numbers to 10
+  fr: Les nombres jusqu'à 10
+topics:
+- cp
+- numbers
+description:
+  en: Recognise, count and write the numbers from 6 to 10, each being 1 more than the one before.
+  fr: Reconnaître, compter et écrire les nombres de 6 à 10, chacun étant 1 de plus que le précédent.
+examples:
+- en: Count the dots in a box and write how many there are.
+  fr: Compter les points d'une case et noter leur nombre.
+- en: 'Raise 7 fingers: 5 on one hand and 2 on the other.'
+  fr: 'Lever 7 doigts : 5 sur une main et 2 sur l''autre.'
+requires:
+- numbers-to-five

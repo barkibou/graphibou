@@ -1,0 +1,17 @@
+label:
+  en: Right angles
+  fr: Les angles droits
+topics:
+- ce1
+- space-and-geometry
+description:
+  en: Recognise a right angle and check it with a set square, draw it and mark it with a small square.
+  fr: Reconnaître un angle droit et le vérifier avec une équerre, le tracer et le marquer par un petit carré.
+examples:
+- en: The four corners of a sheet of paper are right angles.
+  fr: Les quatre coins d'une feuille sont des angles droits.
+- en: An angle smaller than a right angle is acute, a larger one is obtuse.
+  fr: Un angle plus petit qu'un angle droit est aigu, un angle plus grand est obtus.
+requires:
+- plane-shapes
+- use-a-ruler

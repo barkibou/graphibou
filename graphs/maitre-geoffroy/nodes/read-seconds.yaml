@@ -1,0 +1,16 @@
+label:
+  en: Read hours, minutes and seconds
+  fr: Lire les heures, les minutes et les secondes
+topics:
+- ce1
+- measurement
+description:
+  en: 'Read the seconds on the thinnest hand: one turn is 60 seconds, which is one minute.'
+  fr: 'Lire les secondes sur l''aiguille la plus fine : un tour fait 60 secondes, soit une minute.'
+examples:
+- en: 5 hours 35 minutes and 50 seconds is written 5 h 35 m 50 s.
+  fr: 5 heures 35 minutes et 50 secondes s'écrit 5 h 35 m 50 s.
+- en: 60 seconds = 1 minute
+  fr: 60 secondes = 1 minute
+requires:
+- read-minutes

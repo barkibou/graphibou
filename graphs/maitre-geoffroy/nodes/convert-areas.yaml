@@ -1,0 +1,24 @@
+label:
+  en: Converting areas
+  fr: Convertir des aires
+topics:
+- cm1
+- measurement
+description:
+  en: 'Go from one unit of area to the next by multiplying or dividing by 100: the table has two columns for each unit.'
+  fr: 'Passer d''une unité d''aire à la suivante en multipliant ou en divisant par 100 : le tableau a deux colonnes par unité.'
+examples:
+- en: 1 m² = 100 dm²
+  fr: 1 m² = 100 dm²
+- en: 30 000 m² = 300 dam²
+  fr: 30 000 m² = 300 dam²
+  requires:
+  - thousands-class
+- en: 3 dam² 52 m² = 3 520 000 cm²
+  fr: 3 dam² 52 m² = 3 520 000 cm²
+  requires:
+  - millions-class
+requires:
+- area
+- metric-units-of-length
+- multiply-by-ten-hundred-thousand

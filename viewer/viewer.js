@@ -1,4 +1,7 @@
-const { nodes: NODES, topics: TOPICS } = "__GRAPH_DATA__";
+const { nodes: NODES, topics: TOPICS, gathering } = "__GRAPH_DATA__";
+// Nodes that gather a whole progression: every step they require is drawn,
+// even when a step already leads to another.
+const GATHERING = new Set(gathering);
 
 const TEXT = {
   en: {
@@ -143,7 +146,7 @@ function buildView() {
   for (const id of ids) {
     const list = ideas[id];
     const implying = (req) => list.filter((other) => other !== req && belowIdeas(other).has(req));
-    requires[id] = list.filter((req) => !implying(req).length);
+    requires[id] = list.filter((req) => GATHERING.has(id) || !implying(req).length);
     beside[id] = NODES[id].requires.filter((req) => list.includes(req) && implying(req).length && implying(req).every((other) => writes(other, req)));
     byExamples[id] = new Set();
   }

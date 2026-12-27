@@ -1,0 +1,18 @@
+label:
+  en: Read hours and minutes
+  fr: Lire les heures et les minutes
+topics:
+- ce1
+- measurement
+description:
+  en: 'Read the minutes on the long hand, counting by fives: one turn is 60 minutes, which is one hour.'
+  fr: 'Lire les minutes sur la grande aiguille, en comptant de 5 en 5 : un tour fait 60 minutes, soit une heure.'
+examples:
+- en: 'Short hand just before 5, long hand on 11: it is 4:55.'
+  fr: 'Petite aiguille juste avant 5, grande sur 11 : il est 4 h 55.'
+- en: 10:15 is also “quarter past 10”, and 10:30 “half past 10”.
+  fr: 10 h 15 se dit aussi « 10 heures et quart », et 10 h 30 « 10 heures et demie ».
+requires:
+- read-afternoon-hours
+- number-sequences
+- half-and-quarter

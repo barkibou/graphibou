@@ -1,0 +1,17 @@
+label:
+  en: Two methods for column subtraction
+  fr: Revoir les soustractions posées
+topics:
+- cm1
+- calculation
+description:
+  en: Set out a subtraction by adding 10 on top and 1 at the bottom of the next column, or by breaking a ten, then check with an addition.
+  fr: Poser une soustraction en ajoutant 10 en haut et 1 en bas de la colonne suivante, ou en cassant une dizaine, puis vérifier avec une addition.
+examples:
+- en: 425 − 268 = 157, with either method.
+  fr: 425 − 268 = 157, avec l'une ou l'autre méthode.
+- en: 'Check: 157 + 268 = 425.'
+  fr: 'On vérifie : 157 + 268 = 425.'
+requires:
+- column-subtraction-with-borrowing
+- column-addition-with-carrying

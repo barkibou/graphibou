@@ -1,0 +1,22 @@
+label:
+  en: Units of mass
+  fr: Les unités de mesure de masses
+topics:
+- ce2
+- measurement
+description:
+  en: Know the units of mass, from the milligram to the tonne, and change from one to another with a conversion table.
+  fr: Connaître les unités de masse, du milligramme à la tonne, et passer de l'une à l'autre avec un tableau de conversion.
+examples:
+- en: 1 kg = 1000 g
+  fr: 1 kg = 1000 g
+- en: 4 kg > 3000 g, because 4 kg = 4000 g.
+  fr: 4 kg > 3000 g, car 4 kg = 4000 g.
+requires:
+- measure-masses
+- multiply-by-ten-hundred-thousand
+notes:
+  en:
+  - The symbol of the decagram is dag. It is easily confused with dg, the symbol of the decigram.
+  fr:
+  - Le symbole du décagramme est dag. On le confond facilement avec dg, le symbole du décigramme.

@@ -1,0 +1,17 @@
+label:
+  en: Compare and order numbers to 19
+  fr: Comparer et ranger les nombres jusqu'à 19
+topics:
+- cp
+- numbers
+description:
+  en: Compare two numbers up to 19 by their ten and then their ones, and write the result with the signs < and >.
+  fr: Comparer deux nombres jusqu'à 19 par leur dizaine puis leurs unités, et écrire le résultat avec les signes < et >.
+examples:
+- en: '15 < 16: the ten is the same, and 5 is smaller than 6.'
+  fr: '15 < 16 : la dizaine est la même, et 5 est plus petit que 6.'
+- en: '12 > 8: 12 has a ten, 8 has none.'
+  fr: '12 > 8 : 12 a une dizaine, 8 n''en a pas.'
+requires:
+- compare-numbers-to-ten
+- numbers-to-twenty

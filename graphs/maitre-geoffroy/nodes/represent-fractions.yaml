@@ -1,0 +1,17 @@
+label:
+  en: Representing fractions
+  fr: Représenter les fractions
+topics:
+- ce1
+- numbers
+description:
+  en: 'Read, write and shade a fraction: the denominator says into how many equal parts the whole is split, the numerator how many are taken.'
+  fr: 'Lire, écrire et colorier une fraction : le dénominateur dit en combien de parts égales on partage le tout, le numérateur combien on en prend.'
+examples:
+- en: 'A strip split into 8, with 3 parts shaded: 3/8.'
+  fr: 'Une bande partagée en 8, avec 3 parts coloriées : 3/8.'
+- en: 'Fold a strip in two, three times in a row: each part is 1/8.'
+  fr: 'Plier une bande en deux, trois fois de suite : chaque part est 1/8.'
+requires:
+- half-and-quarter
+- numbers-to-ten

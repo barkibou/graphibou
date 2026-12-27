@@ -1,0 +1,21 @@
+label:
+  en: Short durations
+  fr: Mesurer le temps court
+topics:
+- ce2
+- measurement
+description:
+  en: 'Convert and compare durations in hours, minutes and seconds: 1 h = 60 min and 1 min = 60 s.'
+  fr: 'Convertir et comparer des durées en heures, minutes et secondes : 1 h = 60 min et 1 min = 60 s.'
+examples:
+- en: 150 min = 2 h 30 min, because 2 × 60 = 120.
+  fr: 150 min = 2 h 30 min, car 2 × 60 = 120.
+- en: A quarter of an hour is 15 min, and half an hour 30 min.
+  fr: Un quart d'heure, c'est 15 min, et une demi-heure 30 min.
+- en: 68 s is more than 1 min.
+  fr: 68 s, c'est plus que 1 min.
+requires:
+- units-of-time
+- multiply-by-ten-hundred-thousand
+- times-table-of-six
+- half-and-quarter

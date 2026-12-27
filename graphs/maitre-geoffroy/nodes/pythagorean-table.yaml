@@ -1,0 +1,24 @@
+label:
+  en: Multiplication grid
+  fr: La table de Pythagore
+topics:
+- cm1
+- calculation
+description:
+  en: Read and fill in the grid that gathers all the times tables, and spot what saves learning the same answer twice.
+  fr: Lire et remplir le tableau qui rassemble toutes les tables, et y repérer ce qui évite d'apprendre deux fois le même résultat.
+examples:
+- en: '5 × 6 and 6 × 5 both give 30: the two squares face each other across the diagonal.'
+  fr: '5 × 6 et 6 × 5 donnent 30 : les deux cases sont face à face de chaque côté de la diagonale.'
+- en: '4 × 6: 2 × 6 = 12, then 12 × 2 = 24.'
+  fr: '4 × 6 : 2 × 6 = 12, puis 12 × 2 = 24.'
+requires:
+- times-tables-of-two-and-four
+- times-table-of-five
+- times-table-of-ten
+- grid-cells
+notes:
+  en:
+  - 'The grid is used to learn the tables not known yet: so the tables from 6 to 9 are not required.'
+  fr:
+  - 'Le tableau sert à apprendre les tables que l''on ne connaît pas encore : les tables de 6 à 9 ne sont donc pas demandées.'

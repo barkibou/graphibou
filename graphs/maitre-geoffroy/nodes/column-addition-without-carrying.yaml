@@ -1,0 +1,24 @@
+label:
+  en: Column addition without carrying
+  fr: Les additions posées sans retenue
+topics:
+- cp
+- calculation
+description:
+  en: Set out an addition with ones under ones and tens under tens, then add each column.
+  fr: Poser une addition en alignant les unités sous les unités et les dizaines sous les dizaines, puis additionner chaque colonne.
+examples:
+- en: '13 + 54: 3 + 4 = 7 ones and 1 + 5 = 6 tens, so 67.'
+  fr: '13 + 54 : 3 + 4 = 7 unités et 1 + 5 = 6 dizaines, donc 67.'
+- en: 65 + 24 = 89
+  fr: 65 + 24 = 89
+  requires:
+  - numbers-seventy-to-ninety-nine
+requires:
+- tens-and-ones
+- additions-to-ten
+notes:
+  en:
+  - 'The numbers from 70 to 99 are used in exercises, not to understand the technique: so the example carries the link.'
+  fr:
+  - 'Les nombres de 70 à 99 servent dans des exercices, et non pour comprendre la technique : le lien est donc porté par l''exemple.'

@@ -1,0 +1,21 @@
+label:
+  en: Units of mass with decimals
+  fr: Les unités de masse et leurs relations
+topics:
+- cm1
+- measurement
+description:
+  en: Convert masses, even with decimal numbers, to compare them or calculate with them.
+  fr: Convertir des masses, même avec des nombres à virgule, pour les comparer ou les calculer.
+examples:
+- en: 7.56 kg = 7560 g, so it is less than 7780 g.
+  fr: 7,56 kg = 7560 g, donc c'est moins que 7780 g.
+- en: 1 quintal = 100 kg
+  fr: 1 quintal = 100 kg
+- en: 3000 mg − 2.4 g = 3 g − 2.4 g = 0.6 g
+  fr: 3000 mg − 2,4 g = 3 g − 2,4 g = 0,6 g
+  requires:
+  - add-and-subtract-decimals
+requires:
+- units-of-mass
+- multiply-and-divide-by-ten-hundred-thousand

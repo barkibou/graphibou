@@ -1,0 +1,17 @@
+label:
+  en: Column subtraction with borrowing
+  fr: Soustractions posées avec retenue
+topics:
+- ce1
+- calculation
+description:
+  en: When there are not enough ones, break a ten into 10 ones. Do the same with a hundred if tens are missing.
+  fr: Quand il n'y a pas assez d'unités, casser une dizaine en 10 unités. Faire de même avec une centaine s'il manque des dizaines.
+examples:
+- en: '94 − 56: break a ten, 14 − 6 = 8, then 8 − 5 = 3, so 38.'
+  fr: '94 − 56 : on casse une dizaine, 14 − 6 = 8, puis 8 − 5 = 3, donc 38.'
+- en: 62 − 39 = 23
+  fr: 62 − 39 = 23
+requires:
+- column-subtraction-without-borrowing
+- subtractions-to-twenty

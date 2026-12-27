@@ -1,0 +1,20 @@
+label:
+  en: Radius and diameter of a circle
+  fr: Décrire et tracer des cercles
+topics:
+- cm1
+- space-and-geometry
+description:
+  en: Know that the diameter is twice the radius, draw a circle of a given size, and name the disc, the semicircle and the arc.
+  fr: Savoir que le diamètre est le double du rayon, tracer un cercle de taille donnée, et nommer le disque, le demi-cercle et l'arc.
+examples:
+- en: For a diameter of 6 cm, open the compass to 3 cm.
+  fr: Pour un diamètre de 6 cm, on ouvre le compas à 3 cm.
+- en: A radius of 3.5 cm gives a diameter of 7 cm.
+  fr: Un rayon de 3,5 cm donne un diamètre de 7 cm.
+  requires:
+  - mental-calculation-with-decimals
+requires:
+- draw-a-circle
+- geometry-vocabulary
+- doubles-and-halves-to-one-hundred

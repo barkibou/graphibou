@@ -1,0 +1,22 @@
+label:
+  en: Long division by two digits
+  fr: Poser une division à 2 chiffres
+topics:
+- cm1
+- calculation
+description:
+  en: Set out a division whose divisor has two digits, writing the divisor's table first.
+  fr: Poser une division dont le diviseur a deux chiffres, en écrivant d'abord la table du diviseur.
+examples:
+- en: 5498 = (23 × 239) + 1
+  fr: 5498 = (23 × 239) + 1
+- en: 23 goes 3 times into 89, because 23 × 3 = 69 and 23 × 4 = 92 is too much.
+  fr: Dans 89, il y a 3 fois 23, car 23 × 3 = 69 et 23 × 4 = 92 dépasse.
+requires:
+- long-division-by-one-digit
+- column-subtraction-with-borrowing
+notes:
+  en:
+  - 'The lesson checks 23 × 239 with a calculator: so `long-multiplication` is not required.'
+  fr:
+  - 'La leçon vérifie 23 × 239 à la calculatrice : `long-multiplication` n''est donc pas demandée.'

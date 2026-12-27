@@ -1,0 +1,16 @@
+label:
+  en: 7 times table
+  fr: La table de 7
+topics:
+- ce2
+- calculation
+description:
+  en: Know the 7 times table by heart. With the tables already learnt, only 7 × 7, 7 × 8 and 7 × 9 are left.
+  fr: Savoir par cœur la table de 7. Avec les tables déjà apprises, il ne reste que 7 × 7, 7 × 8 et 7 × 9.
+examples:
+- en: 7 × 6 = 42, the same as 6 × 7.
+  fr: 7 × 6 = 42, comme 6 × 7.
+- en: 7 × 7 = 49
+  fr: 7 × 7 = 49
+requires:
+- times-table-of-six

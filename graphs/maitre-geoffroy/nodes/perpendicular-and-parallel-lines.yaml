@@ -1,0 +1,16 @@
+label:
+  en: Perpendicular and parallel lines
+  fr: Droites perpendiculaires et parallèles
+topics:
+- ce2
+- space-and-geometry
+description:
+  en: Recognise two lines that cross at a right angle, and two lines that never meet.
+  fr: Reconnaître deux droites qui se coupent à angle droit, et deux droites qui ne se croisent jamais.
+examples:
+- en: A set square shows whether two lines are perpendicular.
+  fr: On vérifie avec l'équerre que deux droites sont perpendiculaires.
+- en: 'The two rails of a straight track are parallel: the gap between them does not change.'
+  fr: 'Les deux rails d''une voie droite sont parallèles : leur écart ne change pas.'
+requires:
+- geometry-vocabulary

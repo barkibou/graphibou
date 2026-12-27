@@ -1,0 +1,15 @@
+label:
+  en: Telling area from perimeter
+  fr: Différencier l'aire et le périmètre
+topics:
+- cm1
+- measurement
+description:
+  en: Know that area measures the inside and perimeter the outline, and that one can grow without the other.
+  fr: Savoir que l'aire mesure l'intérieur et le périmètre le contour, et que l'un peut grandir sans l'autre.
+examples:
+- en: 'One pool has an area of 22 squares and an outline of 22, the other 24 squares and an outline of 20: the second has the larger area.'
+  fr: 'Une piscine a 22 carreaux d''aire et un contour de 22, l''autre 24 carreaux et un contour de 20 : la seconde a l''aire la plus grande.'
+requires:
+- area
+- perimeter

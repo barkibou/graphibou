@@ -1,0 +1,6 @@
+title: Graphe des leçons de Maître Geoffroy
+# Nodes that keep every step of a progression in `requires`, even when a step
+# already leads to another.
+gathering:
+- tell-the-time
+- long-division

@@ -1,0 +1,26 @@
+label:
+  en: Doubles and halves to 100
+  fr: Doubles et moitiés jusqu'à 100
+topics:
+- ce1
+- calculation
+description:
+  en: Double or halve the tens and the ones separately, when there is no carrying. Know by heart the doubles of 15, 25 and 35.
+  fr: Doubler ou partager en deux les dizaines et les unités séparément, quand il n'y a pas de retenue. Connaître par cœur les doubles de 15, 25 et 35.
+examples:
+- en: 'The double of 24 is 48: the double of 4 is 8 and the double of 2 is 4.'
+  fr: 'Le double de 24 est 48 : le double de 4 est 8 et le double de 2 est 4.'
+- en: Half of 68 is 34, because both digits are even.
+  fr: La moitié de 68 est 34, car ses deux chiffres sont pairs.
+- en: Half of 864 is 432.
+  fr: La moitié de 864 est 432.
+  requires:
+  - hundreds-tens-ones
+requires:
+- halves-to-ten
+- even-and-odd-numbers
+notes:
+  en:
+  - 'The lesson says that doubles up to 20 have been seen. No lesson covers the doubles of 6 to 9: `doubles-to-ten` stops at 5 + 5.'
+  fr:
+  - 'La leçon dit que les doubles jusqu''à 20 ont déjà été vus. Aucune leçon ne porte sur les doubles de 6 à 9 : `doubles-to-ten` s''arrête à 5 + 5.'

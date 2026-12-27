@@ -1,0 +1,18 @@
+label:
+  en: Multiplying by 20, 30, 40, 200, 300, 400
+  fr: Multiplier par 20, 30, 40, 200, 300, 400
+topics:
+- ce2
+- calculation
+description:
+  en: Multiply by the digit first, then by 10 or by 100.
+  fr: Multiplier d'abord par le chiffre, puis par 10 ou par 100.
+examples:
+- en: '6 × 30: 6 × 3 = 18, then 18 × 10 = 180.'
+  fr: '6 × 30 : 6 × 3 = 18, puis 18 × 10 = 180.'
+- en: '8 × 300: 8 × 3 = 24, then 24 × 100 = 2400.'
+  fr: '8 × 300 : 8 × 3 = 24, puis 24 × 100 = 2400.'
+requires:
+- multiply-by-ten-hundred-thousand
+- times-tables-of-two-and-four
+- times-table-of-three

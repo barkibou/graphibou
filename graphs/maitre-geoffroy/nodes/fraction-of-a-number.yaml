@@ -1,0 +1,17 @@
+label:
+  en: Fraction of a number
+  fr: Calculer la fraction d'un nombre
+topics:
+- cm1
+- numbers
+description:
+  en: Divide the number by the denominator to find one part, then multiply by the numerator.
+  fr: Diviser le nombre par le dénominateur pour trouver une part, puis multiplier par le numérateur.
+examples:
+- en: '2/3 of 24: 24 : 3 = 8, then 8 × 2 = 16.'
+  fr: '2/3 de 24 : 24 : 3 = 8, puis 8 × 2 = 16.'
+- en: '4/5 of 45: 45 : 5 = 9, then 9 × 4 = 36.'
+  fr: '4/5 de 45 : 45 : 5 = 9, puis 9 × 4 = 36.'
+requires:
+- fractions-of-a-whole
+- start-dividing-in-a-line

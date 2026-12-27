@@ -1,0 +1,22 @@
+label:
+  en: Giving change
+  fr: Rendre la monnaie
+topics:
+- ce1
+- measurement
+description:
+  en: Find the difference between the money given and the price, first making up to the next euro or the next ten.
+  fr: Trouver la différence entre la somme donnée et le prix, en complétant d'abord à l'euro ou à la dizaine qui suit.
+examples:
+- en: 'Price 67 €, 100 € given: + 3 up to 70, + 30 up to 100, so 33 €.'
+  fr: 'Prix 67 €, on donne 100 € : + 3 jusqu''à 70, + 30 jusqu''à 100, donc 33 €.'
+- en: 'Price 26 € 65 c, 30 € given: + 35 c, then + 3 €, so 3 € 35 c.'
+  fr: 'Prix 26 € 65 c, on donne 30 € : + 35 c, puis + 3 €, donc 3 € 35 c.'
+requires:
+- euros-and-cents
+- subtract-by-adding-on
+notes:
+  en:
+  - The lesson writes prices as decimals, such as 2.40 €, and says that it will not explain decimal numbers.
+  fr:
+  - La leçon écrit des prix avec une virgule, comme 2,40 €, en disant qu'elle n'expliquera pas les nombres à virgule.

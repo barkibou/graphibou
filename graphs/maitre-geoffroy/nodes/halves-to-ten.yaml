@@ -1,0 +1,16 @@
+label:
+  en: Halves to 10
+  fr: Les moitiés jusqu'à 10
+topics:
+- cp
+- calculation
+description:
+  en: 'Half is the reverse of the double: split a number into two equal parts.'
+  fr: 'La moitié est l''inverse du double : partager un nombre en deux parts égales.'
+examples:
+- en: Half of 10 is 5, because 5 + 5 = 10.
+  fr: La moitié de 10 est 5, car 5 + 5 = 10.
+- en: Half of 4 is 2.
+  fr: La moitié de 4 est 2.
+requires:
+- doubles-to-ten

@@ -1,0 +1,17 @@
+label:
+  en: Using euros
+  fr: Manipuler les euros
+topics:
+- cp
+- measurement
+description:
+  en: Recognise the coins and notes up to 20 €, know that each has a value, and make up an amount.
+  fr: Reconnaître les pièces et les billets jusqu'à 20 €, savoir que chacun a une valeur, et composer une somme.
+examples:
+- en: '2 coins of 2 € and 1 coin of 1 €: 2 + 2 + 1 = 5 €.'
+  fr: '2 pièces de 2 € et 1 pièce de 1 € : 2 + 2 + 1 = 5 €.'
+- en: One 10 € note is worth as much as 10 coins of 1 €.
+  fr: Un billet de 10 € vaut autant que 10 pièces de 1 €.
+requires:
+- additions-to-ten
+- numbers-to-twenty

@@ -1,0 +1,21 @@
+label:
+  en: Adding through 10
+  fr: Addition en passant par 10
+topics:
+- cp
+- calculation
+description:
+  en: Split the smaller number to make 10 first, then add what is left.
+  fr: Couper le plus petit nombre pour compléter d'abord à 10, puis ajouter ce qui reste.
+examples:
+- en: '9 + 5: 9 + 1 = 10, then 10 + 4 = 14.'
+  fr: '9 + 5 : 9 + 1 = 10, puis 10 + 4 = 14.'
+- en: '7 + 5: 7 + 3 = 10, then 10 + 2 = 12.'
+  fr: '7 + 5 : 7 + 3 = 10, puis 10 + 2 = 12.'
+requires:
+- additions-to-twenty
+notes:
+  en:
+  - The house of 10, seen in `addition-houses`, must be known by heart.
+  fr:
+  - Il faut savoir par cœur la maison du 10, vue dans `addition-houses`.

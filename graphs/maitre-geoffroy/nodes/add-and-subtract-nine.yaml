@@ -1,0 +1,16 @@
+label:
+  en: Adding and subtracting 9
+  fr: Ajouter et soustraire 9
+topics:
+- ce1
+- calculation
+description:
+  en: To add 9, add 10 then take 1 away. To take away 9, take away 10 then add 1.
+  fr: Pour ajouter 9, ajouter 10 puis enlever 1. Pour enlever 9, enlever 10 puis ajouter 1.
+examples:
+- en: '45 + 9: 45 + 10 = 55, then 55 − 1 = 54.'
+  fr: '45 + 9 : 45 + 10 = 55, puis 55 − 1 = 54.'
+- en: '63 − 9: 63 − 10 = 53, then 53 + 1 = 54.'
+  fr: '63 − 9 : 63 − 10 = 53, puis 53 + 1 = 54.'
+requires:
+- add-and-subtract-tens

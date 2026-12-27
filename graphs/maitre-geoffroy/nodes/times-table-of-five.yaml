@@ -1,0 +1,17 @@
+label:
+  en: Times table of 5
+  fr: La table de 5
+topics:
+- ce1
+- calculation
+description:
+  en: Know by heart the table of 5, whose answers go up by fives and end in 0 or 5.
+  fr: Savoir par cœur la table de 5, dont les résultats vont de 5 en 5 et se terminent par 0 ou 5.
+examples:
+- en: '7 tickets at 5 €: 7 × 5 = 35 €.'
+  fr: '7 entrées à 5 € : 7 × 5 = 35 €.'
+- en: 4 × 5 = 20
+  fr: 4 × 5 = 20
+requires:
+- multiplication-in-rows-and-columns
+- number-sequences

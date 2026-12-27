@@ -1,0 +1,17 @@
+label:
+  en: Solving problems with an unknown
+  fr: Résoudre des problèmes algébriques
+topics:
+- cm1
+- calculation
+description:
+  en: Stand for the unknown number with a symbol or a letter, write an equality, find the number and check.
+  fr: Représenter le nombre cherché par un symbole ou une lettre, écrire une égalité, trouver le nombre et vérifier.
+examples:
+- en: 'Three boxes weigh 21 kg: 3 × □ = 21, so □ = 7.'
+  fr: 'Trois boîtes pèsent 21 kg : 3 × □ = 21, donc □ = 7.'
+- en: '□ + □ = 10 and △ = □ × 3: □ = 5, so △ = 15.'
+  fr: '□ + □ = 10 et △ = □ × 3 : □ = 5, donc △ = 15.'
+requires:
+- equality-and-the-equals-sign
+- start-dividing-in-a-line

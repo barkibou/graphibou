@@ -1,0 +1,21 @@
+label:
+  en: Numbers to 20
+  fr: Les nombres jusqu'à 20
+topics:
+- cp
+- numbers
+description:
+  en: Read, write and count the numbers from 11 to 20, seen as one ten and some ones.
+  fr: Lire, écrire et compter les nombres de 11 à 20, vus comme une dizaine et des unités.
+examples:
+- en: '12 is 10 + 2: one ten and 2 ones.'
+  fr: '12, c''est 10 + 2 : une dizaine et 2 unités.'
+- en: '20 is 10 + 10: two tens.'
+  fr: '20, c''est 10 + 10 : deux dizaines.'
+requires:
+- numbers-to-ten
+notes:
+  en:
+  - The lesson writes 10 + 2 before the plus sign is introduced in `additions-to-ten`. It is there to show the ten and is not counted as a prerequisite.
+  fr:
+  - La leçon écrit 10 + 2 avant que le signe + soit présenté dans `additions-to-ten`. Il y sert à montrer la dizaine et n'est pas compté comme un prérequis.

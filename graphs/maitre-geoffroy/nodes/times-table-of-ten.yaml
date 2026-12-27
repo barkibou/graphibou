@@ -1,0 +1,17 @@
+label:
+  en: Times table of 10
+  fr: La table de 10
+topics:
+- ce1
+- calculation
+description:
+  en: Know by heart the table of 10, whose answers go up by tens and end in 0.
+  fr: Savoir par cœur la table de 10, dont les résultats vont de 10 en 10 et se terminent par 0.
+examples:
+- en: 4 × 10 = 40
+  fr: 4 × 10 = 40
+- en: 45 is not in the table of 10, because it does not end in 0.
+  fr: 45 n'est pas dans la table de 10, car il ne se termine pas par 0.
+requires:
+- multiplication-in-rows-and-columns
+- number-sequences

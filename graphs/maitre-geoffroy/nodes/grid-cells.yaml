@@ -1,0 +1,16 @@
+label:
+  en: Find a cell on a grid
+  fr: Se repérer sur un quadrillage
+topics:
+- cp
+- space-and-geometry
+description:
+  en: Name a cell by its column, a letter, then its row, a number.
+  fr: Désigner une case par sa colonne, une lettre, puis sa ligne, un nombre.
+examples:
+- en: Cell (C, 3) is in column C and row 3.
+  fr: La case (C, 3) est dans la colonne C et la ligne 3.
+- en: 'The dog is in column E and row 5: it is at (E, 5).'
+  fr: 'Le chien est dans la colonne E et la ligne 5 : il est en (E, 5).'
+requires:
+- numbers-to-five

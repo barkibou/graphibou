@@ -1,0 +1,19 @@
+label:
+  en: Perimeter
+  fr: Le périmètre
+topics:
+- cm1
+- measurement
+description:
+  en: Measure the length around a figure by adding its sides, or with a formula for the rectangle, the square and the equilateral triangle.
+  fr: Mesurer la longueur du tour d'une figure en additionnant ses côtés, ou avec une formule pour le rectangle, le carré et le triangle équilatéral.
+examples:
+- en: 'A rectangle 105 m by 70 m: (105 + 70) × 2 = 350 m.'
+  fr: 'Un rectangle de 105 m sur 70 m : (105 + 70) × 2 = 350 m.'
+- en: 'A square with 5 cm sides: 5 × 4 = 20 cm.'
+  fr: 'Un carré de 5 cm de côté : 5 × 4 = 20 cm.'
+requires:
+- draw-a-rectangle
+- draw-a-square
+- column-addition-with-carrying
+- times-tables-of-two-and-four

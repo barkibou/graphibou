@@ -1,0 +1,16 @@
+label:
+  en: Doubles to 10
+  fr: Les doubles jusqu'à 10
+topics:
+- cp
+- calculation
+description:
+  en: The double of a number is that number twice.
+  fr: Le double d'un nombre, c'est deux fois ce nombre.
+examples:
+- en: The double of 4 is 8, because 4 + 4 = 8.
+  fr: Le double de 4 est 8, car 4 + 4 = 8.
+- en: 'Two dice each showing 2: it is a double.'
+  fr: 'Deux dés qui montrent chacun 2 : c''est un double.'
+requires:
+- additions-to-ten

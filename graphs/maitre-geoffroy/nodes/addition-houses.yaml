@@ -1,0 +1,16 @@
+label:
+  en: Addition houses
+  fr: Les maisons d'additions
+topics:
+- cp
+- calculation
+description:
+  en: Find all the additions that give the same number, and memorise them.
+  fr: Trouver toutes les additions qui donnent un même nombre, et les mémoriser.
+examples:
+- en: 'The house of 8: 0 + 8, 1 + 7, 2 + 6, 3 + 5, 4 + 4…'
+  fr: 'La maison du 8 : 0 + 8, 1 + 7, 2 + 6, 3 + 5, 4 + 4…'
+- en: 2 + 6 and 6 + 2 live in the same house.
+  fr: 2 + 6 et 6 + 2 habitent la même maison.
+requires:
+- additions-to-ten

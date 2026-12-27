@@ -1,0 +1,20 @@
+label:
+  en: Learning the times tables
+  fr: Les tables de multiplication
+kind: strategy
+topics:
+- ce2
+- calculation
+description:
+  en: 'Know why and how to learn the tables by heart: practise often and build on the answers already known.'
+  fr: 'Savoir pourquoi et comment apprendre les tables par cœur : s''entraîner souvent et s''appuyer sur les résultats que l''on connaît déjà.'
+examples:
+- en: '3 × 8 and 8 × 3 have the same answer: only one of them has to be learnt.'
+  fr: '3 × 8 et 8 × 3 ont le même résultat : une seule des deux est à apprendre.'
+requires:
+- times-table-of-nine
+notes:
+  en:
+  - This lesson gives ways to practise, not a new idea.
+  fr:
+  - Cette leçon donne des méthodes pour s'entraîner, pas une notion nouvelle.

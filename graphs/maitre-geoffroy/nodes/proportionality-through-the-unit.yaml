@@ -1,0 +1,20 @@
+label:
+  en: 'Proportionality: finding the value of one'
+  fr: La proportionnalité et passage à l'unité
+topics:
+- cm1
+- calculation
+description:
+  en: First find the value of a single unit with a division, then multiply.
+  fr: Trouver d'abord la valeur d'une seule unité avec une division, puis multiplier.
+examples:
+- en: 5 cards cost €15, so 1 card costs €3 and 9 cards €27.
+  fr: 5 cartes coûtent 15 €, donc 1 carte coûte 3 € et 9 cartes 27 €.
+- en: 6 novels cost €41.10, so 1 novel costs €6.85 and 15 novels €102.75.
+  fr: 6 romans coûtent 41,10 €, donc 1 roman coûte 6,85 € et 15 romans 102,75 €.
+  requires:
+  - divide-a-decimal-by-a-whole-number
+  - multiply-decimals
+requires:
+- proportionality
+- start-dividing-in-a-line

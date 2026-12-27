@@ -1,0 +1,16 @@
+label:
+  en: Polygons
+  fr: Les polygones
+topics:
+- cm1
+- space-and-geometry
+description:
+  en: Recognise a closed figure with straight sides, name it from its number of sides, and spot its diagonals.
+  fr: Reconnaître une figure fermée aux côtés droits, la nommer d'après son nombre de côtés, et repérer ses diagonales.
+examples:
+- en: A hexagon has 6 sides.
+  fr: Un hexagone a 6 côtés.
+- en: A circle is not a polygon.
+  fr: Un cercle n'est pas un polygone.
+requires:
+- angles

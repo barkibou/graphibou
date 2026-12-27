@@ -1,0 +1,26 @@
+label:
+  en: First divisions written in a line
+  fr: Débuter la division en ligne
+topics:
+- ce2
+- calculation
+description:
+  en: Write sharing or grouping with the sign ÷, and work it out with a missing-number multiplication. If there is a remainder, it is smaller than the divisor.
+  fr: Écrire un partage ou un groupement avec le signe ÷, et le calculer avec une multiplication à trous. S'il y a un reste, il est plus petit que le diviseur.
+examples:
+- en: 12 ÷ 3 = 4, because 3 × 4 = 12.
+  fr: 12 ÷ 3 = 4, car 3 × 4 = 12.
+- en: '34 = (6 × 5) + 4: 5 groups of 6 are made and 4 are left.'
+  fr: '34 = (6 × 5) + 4 : on fait 5 groupes de 6 et il reste 4.'
+- en: 72 ÷ 9 = 8
+  fr: 72 ÷ 9 = 8
+  requires:
+  - times-table-of-nine
+requires:
+- division-by-grouping
+- division-by-sharing
+notes:
+  en:
+  - 'The exercises go up to the 10 times table. The idea can be understood with the first tables: so `times-table-of-nine` is only required by an example.'
+  fr:
+  - 'Les exercices vont jusqu''à la table de 10. L''idée se comprend avec les premières tables : `times-table-of-nine` n''est donc demandé que par un exemple.'

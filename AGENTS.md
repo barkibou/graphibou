@@ -25,6 +25,9 @@ agent workflow and code conventions.
   make a real difference. Record the model used as `Model: <model id>`, in
   the pull request description (the template has the line) and as a commit
   trailer, so any part of the graph can be revisited as models improve.
+- **Other graphs**: the instructions below are written for the graph of
+  `data/`. For a graph of `graphs/<name>/`, add `--graph <name>` to every
+  `graphibou` command, and read what `README.md` says of it in *Tools*.
 - **Independent review**: every batch passes the validator and is reviewed by a
   maintainer or by a model session that did not write it. What matters is a
   reader without the author's context; the same model in a new session counts.

@@ -1,0 +1,22 @@
+label:
+  en: Placing large numbers on a graduated line
+  fr: Encadrer un nombre sur une ligne graduée
+topics:
+- cm1
+- numbers
+description:
+  en: Find the step between the marks, then place or read a large number between two of them.
+  fr: Trouver de combien en combien vont les graduations, puis placer ou lire un grand nombre entre deux d'entre elles.
+examples:
+- en: 12 431 is between 12 400 and 12 500, closer to 12 400.
+  fr: 12 431 est entre 12 400 et 12 500, plus près de 12 400.
+- en: '290 000 < 297 000 < 300 000: with a 9, the next round number changes the digit beside it too.'
+  fr: '290 000 < 297 000 < 300 000 : avec un 9, le nombre rond suivant change aussi le chiffre d''à côté.'
+requires:
+- millions-class
+- use-a-number-line
+notes:
+  en:
+  - This lesson and `place-numbers-between-round-numbers` cover almost the same thing, and each explains everything again. So neither is a prerequisite of the other.
+  fr:
+  - Cette leçon et `place-numbers-between-round-numbers` portent presque sur la même chose, et chacune réexplique tout. Aucune des deux n'est donc un prérequis de l'autre.
