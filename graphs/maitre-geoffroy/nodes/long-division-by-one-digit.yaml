@@ -1,0 +1,18 @@
+label:
+  en: Long division by one digit
+  fr: Poser une division à un chiffre
+topics:
+- cm1
+- calculation
+description:
+  en: 'Divide digit by digit from the left: find how many times, multiply, subtract, bring down the next digit. Check with a multiplication.'
+  fr: 'Diviser chiffre par chiffre en partant de la gauche : chercher combien de fois, multiplier, soustraire, abaisser le chiffre suivant. Vérifier avec une multiplication.'
+examples:
+- en: '632 : 4 = 158, and 158 × 4 = 632.'
+  fr: '632 : 4 = 158, et 158 × 4 = 632.'
+- en: '365 = (60 × 6) + 5: the remainder is 5, smaller than 6.'
+  fr: '365 = (60 × 6) + 5 : le reste est 5, plus petit que 6.'
+requires:
+- divide-in-a-line-with-remainder
+- column-subtraction-without-borrowing
+- column-multiplication-by-one-digit

@@ -1,0 +1,18 @@
+label:
+  en: Using a calculator
+  fr: Utiliser la calculatrice
+topics:
+- ce1
+- calculation
+description:
+  en: Type a calculation on a calculator, and use it to check a written calculation.
+  fr: Taper un calcul sur la calculatrice, et s'en servir pour vérifier un calcul posé.
+examples:
+- en: '365 + 257 was worked out as 623. The calculator gives 622: look for the mistake.'
+  fr: 'On a posé 365 + 257 et trouvé 623. La calculatrice donne 622 : on cherche l''erreur.'
+- en: Type 256 × 54 =, too hard to do in the head.
+  fr: Taper 256 × 54 =, un calcul trop difficile de tête.
+requires:
+- column-addition-with-carrying
+- multiplication-as-equal-groups
+- hundreds-tens-ones

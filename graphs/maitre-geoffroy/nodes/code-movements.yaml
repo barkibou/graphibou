@@ -1,0 +1,16 @@
+label:
+  en: Coding movements
+  fr: Coder des déplacements
+topics:
+- ce2
+- space-and-geometry
+description:
+  en: 'Write a path on a grid with a code: arrows, then orders such as go forward one square or turn right.'
+  fr: 'Écrire un trajet sur un quadrillage avec un code : des flèches, puis des ordres comme avancer d''une case ou tourner à droite.'
+examples:
+- en: 'AV1, TD, AV1: go forward one square, turn right, go forward one square.'
+  fr: 'AV1, TD, AV1 : avancer d''une case, tourner à droite, avancer d''une case.'
+- en: Turning left changes the direction, but not the square you are on.
+  fr: Tourner à gauche change la direction, mais pas la case où l'on est.
+requires:
+- move-on-a-grid

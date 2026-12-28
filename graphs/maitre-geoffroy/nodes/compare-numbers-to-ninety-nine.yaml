@@ -1,0 +1,17 @@
+label:
+  en: Compare and order whole numbers
+  fr: Comparer et ranger des nombres entiers
+topics:
+- cp
+- numbers
+description:
+  en: 'Compare two two-digit numbers: the tens first, then the ones if the tens are equal. Order them up or down.'
+  fr: 'Comparer deux nombres à deux chiffres : d''abord les dizaines, puis les unités si les dizaines sont égales. Ranger en ordre croissant ou décroissant.'
+examples:
+- en: '92 > 29: 9 tens is more than 2 tens.'
+  fr: '92 > 29 : 9 dizaines, c''est plus que 2 dizaines.'
+- en: '50 + 9 > 50 + 8: the tens are equal and 9 is larger than 8.'
+  fr: '50 + 9 > 50 + 8 : les dizaines sont égales et 9 est plus grand que 8.'
+requires:
+- compare-numbers-to-nineteen
+- numbers-seventy-to-ninety-nine

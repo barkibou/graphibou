@@ -1,0 +1,22 @@
+label:
+  en: Dividing whole numbers with a decimal answer
+  fr: Division décimale de 2 entiers
+topics:
+- cm1
+- calculation
+description:
+  en: Carry on a division past the decimal point when there is a remainder, adding zeros to the dividend. Stop at the hundredths if it does not end.
+  fr: Continuer une division après la virgule quand il y a un reste, en ajoutant des zéros au dividende. S'arrêter au centième si elle ne finit pas.
+examples:
+- en: '435 : 4 = 108.75'
+  fr: '435 : 4 = 108,75'
+- en: '10 : 3 never ends: 3.33 is an approximate value.'
+  fr: '10 : 3 ne finit jamais : 3,33 est une valeur approchée.'
+requires:
+- long-division-by-one-digit
+- compare-decimals
+notes:
+  en:
+  - The lesson refers to divisions by two digits, but its examples have only one digit in the divisor. So `long-division-by-two-digits` is not a prerequisite.
+  fr:
+  - La leçon renvoie aux divisions à deux chiffres, mais ses exemples n'ont qu'un chiffre au diviseur. `long-division-by-two-digits` n'est donc pas un prérequis.

@@ -1,0 +1,18 @@
+label:
+  en: Right triangle
+  fr: Le triangle rectangle
+topics:
+- ce1
+- space-and-geometry
+description:
+  en: Recognise and draw a triangle that has a right angle.
+  fr: Reconnaître et tracer un triangle qui a un angle droit.
+examples:
+- en: Draw two sides of 5 cm and 3 cm at a right angle, then join their ends.
+  fr: Tracer deux côtés de 5 cm et 3 cm à angle droit, puis relier leurs extrémités.
+- en: Check with a set square which of these triangles is a right triangle.
+  fr: Vérifier avec l'équerre lequel de ces triangles est rectangle.
+requires:
+- use-a-set-square
+- plane-shapes
+- measure-with-a-ruler

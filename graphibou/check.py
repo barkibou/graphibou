@@ -4,7 +4,7 @@ from typing import Any, TypeGuard
 
 import yaml
 
-from graphibou.loader import LANGUAGES, NODES_DIR, TOPICS_FILE, read_yaml
+from graphibou.loader import LANGUAGES, MAIN, Source, read_yaml
 
 FIELDS = ("label", "description", "examples", "requires")
 # Optional fields written by language, and the other optional fields.
@@ -68,6 +68,11 @@ CaseNames = dict[str, list[str]]
 # Node id -> everything it requires, directly or not.
 Ancestors = dict[str, set[str]]
 Nodes = dict[str, dict[str, Any]]
+
+
+def language_specific(source: Source) -> dict[str, tuple[str, ...]]:
+    """LANGUAGE_SPECIFIC for the main graph, whose nodes it names, and nothing for the others."""
+    return LANGUAGE_SPECIFIC if source == MAIN else {}
 
 
 def is_text(value: object) -> TypeGuard[str]:
@@ -243,18 +248,18 @@ def check_fields(data: dict[str, Any], languages: tuple[str, ...], topics: set[s
                 problems.append("'topics' lists a topic twice")
             for topic in tagged:
                 if topic not in topics:
-                    problems.append(f"unknown topic '{topic}', not in {TOPICS_FILE.name}")
+                    problems.append(f"unknown topic '{topic}', not in topics.yaml")
     requires = data.get("requires")
     if isinstance(requires, list) and len(set(map(str, requires))) != len(requires):
         problems.append("'requires' lists a node twice")
     return problems
 
 
-def load_topics() -> tuple[set[str], list[str]]:
+def load_topics(source: Source) -> tuple[set[str], list[str]]:
     """Read the topics file. Return the topic ids and the problems found in it."""
-    name = TOPICS_FILE.name
+    name = source.topics_file.name
     try:
-        data = read_yaml(TOPICS_FILE)
+        data = read_yaml(source.topics_file)
     except FileNotFoundError:
         return set(), [f"{name}: file not found"]
     except yaml.YAMLError as exc:
@@ -270,7 +275,7 @@ def load_topics() -> tuple[set[str], list[str]]:
     return {str(topic) for topic in data}, errors
 
 
-def load_graph(topics: set[str]) -> tuple[Graph, ExampleRequires, Nodes, set[str], list[str]]:
+def load_graph(source: Source, topics: set[str]) -> tuple[Graph, ExampleRequires, Nodes, set[str], list[str]]:
     """Read every node file.
 
     Return the graph of what the nodes require, what their examples require,
@@ -282,7 +287,8 @@ def load_graph(topics: set[str]) -> tuple[Graph, ExampleRequires, Nodes, set[str
     nodes: Nodes = {}
     used_topics: set[str] = set()
     errors: list[str] = []
-    for path in sorted(NODES_DIR.glob("*")):
+    specific = language_specific(source)
+    for path in sorted(source.nodes_dir.glob("*")):
         node_id = path.stem
         if path.suffix != ".yaml":
             errors.append(f"{path.name}: node files must end in .yaml")
@@ -300,7 +306,7 @@ def load_graph(topics: set[str]) -> tuple[Graph, ExampleRequires, Nodes, set[str
         nodes[node_id] = data
         for field in sorted(set(data) - set(FIELDS) - set(OPTIONAL_FIELDS)):
             errors.append(f"{path.name}: unknown field '{field}'")
-        languages = LANGUAGE_SPECIFIC.get(node_id, LANGUAGES)
+        languages = specific.get(node_id, LANGUAGES)
         errors.extend(f"{path.name}: {p}" for p in check_fields(data, languages, topics))
         tagged = data.get("topics")
         if isinstance(tagged, list):
@@ -311,8 +317,8 @@ def load_graph(topics: set[str]) -> tuple[Graph, ExampleRequires, Nodes, set[str
             by_example[node_id] = example_requires(data)
         elif "requires" in data:
             errors.append(f"{path.name}: 'requires' must be a list of node ids")
-    for node_id, languages in LANGUAGE_SPECIFIC.items():
-        if not (NODES_DIR / f"{node_id}.yaml").exists():
+    for node_id, languages in specific.items():
+        if not (source.nodes_dir / f"{node_id}.yaml").exists():
             errors.append(f"LANGUAGE_SPECIFIC lists '{node_id}', which has no node file")
         if not languages or set(languages) - set(LANGUAGES) or set(languages) == set(LANGUAGES):
             errors.append(f"LANGUAGE_SPECIFIC['{node_id}'] must be a strict, non-empty subset of {LANGUAGES}")
@@ -402,7 +408,8 @@ def writes(notation: str, idea: str, graph: Graph, notations: frozenset[str]) ->
 
 
 def check_graph(
-    graph: Graph, by_example: ExampleRequires, names: CaseNames, notations: frozenset[str]
+    graph: Graph, by_example: ExampleRequires, names: CaseNames, notations: frozenset[str],
+    gathering: frozenset[str] = frozenset(),
 ) -> tuple[tuple[Ancestors, Ancestors] | None, list[str]]:
     """Return the ancestors (or None if broken/cyclic) and problems with the edges.
 
@@ -412,7 +419,7 @@ def check_graph(
 
     Checks unknown references, cycles, redundant edges, and connectivity.
     A node may list an idea beside the notation that writes it: the notation
-    does not make the idea redundant.
+    does not make the idea redundant. A node of `gathering` keeps all its edges.
     """
     errors: list[str] = []
     for node_id, requires in graph.items():
@@ -444,7 +451,7 @@ def check_graph(
                 for other in requires
                 if other != req and req in ideas[other] and not writes(other, req, graph, notations)
             ]
-            if via:
+            if via and node_id not in gathering:
                 errors.append(f"{node_id}: '{req}' is redundant, already required through '{via[0]}'")
         # An example lists only what the node does not already bring to it.
         for name, reqs in zip(names.get(node_id, []), by_example.get(node_id, [])):
@@ -579,16 +586,20 @@ def find_unrequired_notations(
     return found
 
 
-def main() -> int:
-    topics, topic_errors = load_topics()
-    graph, by_example, nodes, used_topics, file_errors = load_graph(topics)
+def main(source: Source) -> int:
+    topics, topic_errors = load_topics(source)
+    graph, by_example, nodes, used_topics, file_errors = load_graph(source, topics)
     unused_errors = [
-        f"{TOPICS_FILE.name}: topic '{topic}' is not used by any node"
+        f"{source.topics_file.name}: topic '{topic}' is not used by any node"
         for topic in sorted(topics - used_topics)
+    ]
+    gathering_errors = [
+        f"config.yaml: 'gathering' lists '{node_id}', which has no node file"
+        for node_id in sorted(source.gathering - set(nodes))
     ]
     notations = frozenset(node_id for node_id, data in nodes.items() if data.get("kind") == "notation")
     names = {node_id: case_names(data) for node_id, data in nodes.items()}
-    ancestors, edge_errors = check_graph(graph, by_example, names, notations)
+    ancestors, edge_errors = check_graph(graph, by_example, names, notations, source.gathering)
     unrequired_notations = find_unrequired_notations(graph, by_example, nodes, *ancestors) if ancestors is not None else []
     learning = learning_graph(graph, by_example)
     errors = (
@@ -599,7 +610,8 @@ def main() -> int:
         + check_strategies(learning, nodes)
         + check_labels(nodes)
         + check_note_references(nodes)
-        + check_notation_rules(graph)
+        + (check_notation_rules(graph) if source == MAIN else [])
+        + gathering_errors
     )
     if errors:
         print("\n".join(errors))

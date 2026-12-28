@@ -1,0 +1,21 @@
+label:
+  en: Units of capacity
+  fr: Les contenances L, cL, mL
+topics:
+- cm1
+- measurement
+description:
+  en: Know the units of capacity, from the hectolitre to the millilitre, and convert them to compare.
+  fr: Connaître les unités de contenance, de l'hectolitre au millilitre, et les convertir pour comparer.
+examples:
+- en: 1 L = 10 dL = 100 cL = 1000 mL
+  fr: 1 L = 10 dL = 100 cL = 1000 mL
+- en: 4 L > 300 cL, because 4 L = 400 cL.
+  fr: 4 L > 300 cL, car 4 L = 400 cL.
+- en: 352 L = 352 000 mL
+  fr: 352 L = 352 000 mL
+  requires:
+  - thousands-class
+requires:
+- litres-decilitres-centilitres
+- multiply-by-ten-hundred-thousand

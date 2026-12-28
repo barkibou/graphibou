@@ -1,0 +1,21 @@
+label:
+  en: Axes of symmetry of a figure
+  fr: Reconnaître les axes de symétrie
+topics:
+- cm1
+- space-and-geometry
+description:
+  en: Find all the lines that split a figure into two parts that match when folded.
+  fr: Trouver toutes les droites qui partagent une figure en deux parties superposables par pliage.
+examples:
+- en: 'A rectangle that is not a square has 2 axes: its diagonals are not axes.'
+  fr: 'Un rectangle non carré a 2 axes : ses diagonales n''en sont pas.'
+- en: A square has 4 axes, a circle has infinitely many.
+  fr: Un carré a 4 axes, un cercle une infinité.
+- en: 'A rhombus that is not a square has 2 axes: its diagonals.'
+  fr: 'Un losange non carré a 2 axes : ses diagonales.'
+  requires:
+  - quadrilaterals
+requires:
+- line-symmetry
+- plane-shapes

@@ -1,0 +1,20 @@
+label:
+  en: Thousands
+  fr: Les milliers
+topics:
+- ce2
+- numbers
+description:
+  en: Read, write and break up numbers to 9999. One thousand is 10 hundreds.
+  fr: Lire, écrire et décomposer les nombres jusqu'à 9999. Un millier, c'est 10 centaines.
+examples:
+- en: 3254 is 3 thousands, 2 hundreds, 5 tens and 4 ones.
+  fr: 3254, c'est 3 milliers, 2 centaines, 5 dizaines et 4 unités.
+- en: In 3254 there are 32 hundreds in all, or 325 tens.
+  fr: Dans 3254, il y a 32 centaines en tout, ou 325 dizaines.
+- en: 4574 = (4 × 1000) + (5 × 100) + (7 × 10) + 4
+  fr: 4574 = (4 × 1000) + (5 × 100) + (7 × 10) + 4
+  requires:
+  - multiplication-as-equal-groups
+requires:
+- number-one-thousand

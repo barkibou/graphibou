@@ -1,0 +1,19 @@
+label:
+  en: Fractions greater than 1
+  fr: Les fractions supérieures à 1
+topics:
+- cm1
+- numbers
+description:
+  en: Recognise a fraction greater than 1 by its numerator, larger than the denominator, and write it with whole units and a fraction.
+  fr: Reconnaître une fraction plus grande que 1 à son numérateur, plus grand que le dénominateur, et l'écrire avec des unités entières et une fraction.
+examples:
+- en: 13/3 = 3/3 + 3/3 + 3/3 + 3/3 + 1/3 = 4 + 1/3
+  fr: 13/3 = 3/3 + 3/3 + 3/3 + 3/3 + 1/3 = 4 + 1/3
+- en: On a line split into fifths, 14/5 is at 2 + 4/5.
+  fr: Sur une droite partagée en cinquièmes, 14/5 est à 2 + 4/5.
+  requires:
+  - use-a-number-line
+requires:
+- fractions-of-a-whole
+- add-and-subtract-fractions

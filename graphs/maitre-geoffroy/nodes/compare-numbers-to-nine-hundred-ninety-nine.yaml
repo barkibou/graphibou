@@ -1,0 +1,17 @@
+label:
+  en: Compare and order numbers to 999
+  fr: Comparer et ranger les nombres jusqu'à 999
+topics:
+- ce1
+- numbers
+description:
+  en: Compare the hundreds first, then the tens if the hundreds are equal, then the ones.
+  fr: Comparer d'abord les centaines, puis les dizaines si les centaines sont égales, puis les unités.
+examples:
+- en: '402 > 396: 4 hundreds is more than 3 hundreds.'
+  fr: '402 > 396 : 4 centaines, c''est plus que 3 centaines.'
+- en: '563 > 548: the hundreds are equal, and 6 tens is more than 4.'
+  fr: '563 > 548 : les centaines sont égales, et 6 dizaines, c''est plus que 4.'
+requires:
+- compare-numbers-to-ninety-nine
+- hundreds-tens-ones

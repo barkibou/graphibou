@@ -1,0 +1,23 @@
+label:
+  en: Division by grouping
+  fr: La division pour grouper
+topics:
+- ce1
+- calculation
+description:
+  en: Find how many equal groups can be made, adding groups until as close as possible to the total.
+  fr: Chercher combien de groupes égaux on peut former, en ajoutant des groupes jusqu'à s'approcher le plus possible du total.
+examples:
+- en: '20 sweets in bags of 5: 4 bags are filled.'
+  fr: '20 bonbons par sachets de 5 : on remplit 4 sachets.'
+- en: '50 eggs in boxes of 12: 4 full boxes, 48 eggs, and 2 are left.'
+  fr: '50 œufs en boîtes de 12 : 4 boîtes pleines, soit 48 œufs, et il en reste 2.'
+  requires:
+  - column-addition-with-carrying
+requires:
+- multiplication-as-equal-groups
+notes:
+  en:
+  - The division sign does not appear in this lesson.
+  fr:
+  - Le signe de la division n'apparaît pas dans cette leçon.

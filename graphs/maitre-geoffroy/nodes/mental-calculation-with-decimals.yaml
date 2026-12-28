@@ -1,0 +1,18 @@
+label:
+  en: Mental addition and subtraction with decimals
+  fr: Opérations en ligne sur les décimaux
+topics:
+- cm1
+- calculation
+description:
+  en: 'Add or subtract mentally by changing only the digits in the right place: ones with ones, tenths with tenths.'
+  fr: 'Ajouter ou soustraire de tête en ne changeant que les chiffres du bon rang : les unités avec les unités, les dixièmes avec les dixièmes.'
+examples:
+- en: 6.5 + 3 = 9.5
+  fr: 6,5 + 3 = 9,5
+- en: 42.61 − 0.4 = 42.21
+  fr: 42,61 − 0,4 = 42,21
+- en: 0.8 + 1/10 = 0.9
+  fr: 0,8 + 1/10 = 0,9
+requires:
+- decimal-numbers

@@ -1,0 +1,21 @@
+label:
+  en: 'Fractions: half and quarter'
+  fr: 'Fraction : demi et quart'
+topics:
+- cp
+- numbers
+description:
+  en: 'Split a whole into 2 or 4 equal parts: each part is a half or a quarter.'
+  fr: 'Partager un tout en 2 ou 4 parts égales : chaque part est un demi ou un quart.'
+examples:
+- en: 'Fold a paper strip in four and colour one part: it is 1/4 of the strip.'
+  fr: 'Plier une bande de papier en quatre et colorier une part : c''est 1/4 de la bande.'
+- en: Two quarters together make a half.
+  fr: Deux quarts réunis font un demi.
+requires:
+- numbers-to-five
+notes:
+  en:
+  - 'The lesson explains the half itself, by cutting a cake: it does not rely on `halves-to-ten`, which is about half of a number.'
+  fr:
+  - 'La leçon explique elle-même la moitié, en coupant un gâteau : elle ne s''appuie pas sur `halves-to-ten`, qui parle de la moitié d''un nombre.'

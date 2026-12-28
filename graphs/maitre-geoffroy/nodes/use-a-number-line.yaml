@@ -1,0 +1,17 @@
+label:
+  en: Using a number line
+  fr: Utiliser une droite graduée
+topics:
+- ce1
+- numbers
+description:
+  en: Find the step between two marks, then read or place a number on the line.
+  fr: Trouver l'écart entre deux graduations, puis lire ou placer un nombre sur la droite.
+examples:
+- en: 'Between 60 and 70, the marks go by ones: 68 is two marks before 70.'
+  fr: 'Entre 60 et 70, les graduations vont de 1 en 1 : 68 est deux graduations avant 70.'
+- en: 'The marks go by tens: after 60 comes 70.'
+  fr: 'Les graduations vont de 10 en 10 : après 60 vient 70.'
+requires:
+- number-sequences
+- compare-numbers-to-ninety-nine

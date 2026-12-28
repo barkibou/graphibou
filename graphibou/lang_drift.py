@@ -11,8 +11,8 @@ import re
 from collections import Counter
 from typing import Any
 
-from graphibou.check import LANGUAGE_SPECIFIC, cases
-from graphibou.loader import LANGUAGES, load_nodes
+from graphibou.check import cases, language_specific
+from graphibou.loader import LANGUAGES, Source, load_nodes
 
 # A number in digits: groups of three set apart by spaces, as in 12 000, or
 # digits in a row, then a decimal part after a point or a comma. An exponent
@@ -72,8 +72,9 @@ def describe(name: str, by_lang: dict[str, str]) -> list[str]:
     ]
 
 
-def main(node_ids: list[str]) -> int:
-    nodes = load_nodes()
+def main(source: Source, node_ids: list[str]) -> int:
+    nodes = load_nodes(source)
+    specific = language_specific(source)
     unknown = [node_id for node_id in node_ids if node_id not in nodes]
     if unknown:
         print(f"unknown node(s): {', '.join(unknown)}")
@@ -81,7 +82,7 @@ def main(node_ids: list[str]) -> int:
     count = 0
     for node_id in node_ids or sorted(nodes):
         data = nodes[node_id]
-        if not isinstance(data, dict) or node_id in LANGUAGE_SPECIFIC:
+        if not isinstance(data, dict) or node_id in specific:
             continue
         found = [lines for name, by_lang in texts_of(data) if (lines := describe(name, by_lang))]
         if found:

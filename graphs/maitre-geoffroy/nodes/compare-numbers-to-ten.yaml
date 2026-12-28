@@ -1,0 +1,16 @@
+label:
+  en: Compare and order numbers to 10
+  fr: Comparer et ranger les nombres jusqu'à 10
+topics:
+- cp
+- numbers
+description:
+  en: Find the larger and the smaller of two numbers by taking one cube away from each side, then order several numbers.
+  fr: Trouver le plus grand et le plus petit de deux nombres en retirant un cube de chaque côté, puis ranger plusieurs nombres.
+examples:
+- en: '5 is larger than 3: cubes are left on the side of the 5.'
+  fr: '5 est plus grand que 3 : il reste des cubes du côté du 5.'
+- en: 'From smallest to largest: 2, 4, 7, 9.'
+  fr: 'Du plus petit au plus grand : 2, 4, 7, 9.'
+requires:
+- numbers-to-ten

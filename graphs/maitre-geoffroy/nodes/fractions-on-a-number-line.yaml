@@ -1,0 +1,17 @@
+label:
+  en: Fractions on a number line
+  fr: Fractions et mesures de grandeurs
+topics:
+- cm1
+- numbers
+description:
+  en: Split a unit of length into equal parts to place a fraction on it, or read the fraction at a point.
+  fr: Partager une unité de longueur en parts égales pour y placer une fraction, ou lire la fraction d'un point.
+examples:
+- en: 'A route is split into 10: at 5/10 you are at the fifth mark.'
+  fr: 'Un parcours est partagé en 10 : à 5/10, on est à la cinquième graduation.'
+- en: '1/4 = 2/8: the two fractions fall at the same place.'
+  fr: '1/4 = 2/8 : les deux fractions tombent au même endroit.'
+requires:
+- fractions-of-a-whole
+- use-a-number-line

@@ -1,0 +1,17 @@
+label:
+  en: Converting to compare lengths
+  fr: Convertir pour comparer des longueurs
+topics:
+- cm1
+- measurement
+description:
+  en: Put two lengths in the same unit before comparing them, multiplying or dividing by 10 for each column of the table.
+  fr: Mettre deux longueurs dans la même unité avant de les comparer, en multipliant ou en divisant par 10 à chaque colonne du tableau.
+examples:
+- en: 1750 m < 2 km, because 2 km = 2000 m.
+  fr: 1750 m < 2 km, car 2 km = 2000 m.
+- en: 5000 mm = 5 m
+  fr: 5000 mm = 5 m
+requires:
+- metric-units-of-length
+- multiply-by-ten-hundred-thousand

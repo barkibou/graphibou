@@ -1,0 +1,22 @@
+label:
+  en: Dividing a decimal by a whole number
+  fr: Division d'un décimal par un entier
+topics:
+- cm1
+- calculation
+description:
+  en: Divide the whole part, put the decimal point in the quotient, then carry on with the tenths and the hundredths.
+  fr: Diviser la partie entière, mettre la virgule au quotient, puis continuer avec les dixièmes et les centièmes.
+examples:
+- en: '56.37 : 3 = 18.79'
+  fr: '56,37 : 3 = 18,79'
+- en: Three boxes cost €56.37, so one box costs €18.79.
+  fr: Trois boîtes coûtent 56,37 €, donc une boîte coûte 18,79 €.
+requires:
+- long-division-by-one-digit
+- decimal-numbers
+notes:
+  en:
+  - The lesson mentions the three other division lessons, but its examples have only one digit in the divisor and it explains the decimal point in the quotient again.
+  fr:
+  - La leçon cite les trois autres leçons sur la division, mais ses exemples n'ont qu'un chiffre au diviseur et elle réexplique la virgule au quotient.

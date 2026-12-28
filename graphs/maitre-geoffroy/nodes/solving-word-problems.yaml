@@ -1,0 +1,26 @@
+label:
+  en: Solving word problems
+  fr: Résoudre des problèmes
+kind: strategy
+topics:
+- cm1
+- calculation
+description:
+  en: Sort the information in a problem, make a diagram, choose the operation, then check that the answer is possible.
+  fr: Trier les informations d'un énoncé, faire un schéma, choisir l'opération, puis vérifier que la réponse est possible.
+examples:
+- en: 'Ben spent €5 and €5 and has €20 left: he had €30 to start with.'
+  fr: 'Ben a dépensé 5 € et 5 €, et il lui reste 20 € : il avait 30 € au départ.'
+- en: 46 laps of 2.65 km make 121.9 km.
+  fr: 46 tours de 2,65 km font 121,9 km.
+  requires:
+  - multiply-decimals
+requires:
+- column-addition-with-carrying
+- column-subtraction-with-borrowing
+- start-dividing-in-a-line
+notes:
+  en:
+  - 'This is a method, not an idea: no lesson depends on it. It is very close to `steps-for-solving-problems`.'
+  fr:
+  - 'C''est une méthode, pas une notion : aucune leçon n''en dépend. Elle est très proche de `steps-for-solving-problems`.'

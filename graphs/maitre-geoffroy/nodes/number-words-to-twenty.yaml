@@ -1,0 +1,17 @@
+label:
+  en: Number words to 20
+  fr: Les nombres en lettres jusqu'à 20
+topics:
+- cp
+- numbers
+description:
+  en: Read the words from eleven to twenty (in French) and match them with the digits.
+  fr: Lire les mots de onze à vingt et les relier au nombre en chiffres.
+examples:
+- en: '“vingt” ends with two silent letters: it is 20.'
+  fr: '« vingt » a deux lettres muettes à la fin : c''est 20.'
+- en: Match “quinze” with 15.
+  fr: Relier « quinze » à 15.
+requires:
+- number-words-to-ten
+- numbers-to-twenty

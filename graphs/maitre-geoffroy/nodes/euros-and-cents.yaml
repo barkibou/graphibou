@@ -1,0 +1,19 @@
+label:
+  en: Euros and cents
+  fr: Euros et centimes
+topics:
+- ce1
+- measurement
+description:
+  en: 1 euro is worth 100 cents. Go from cents to euros by separating the hundreds, and make up the same amount in several ways.
+  fr: 1 euro vaut 100 centimes. Passer des centimes aux euros en séparant les centaines, et composer une même somme de plusieurs façons.
+examples:
+- en: 754 c = 700 c + 54 c = 7 € 54 c
+  fr: 754 c = 700 c + 54 c = 7 € 54 c
+- en: '8 € 75 c + 2 € 45 c: 75 + 45 = 120 cents, so 11 € 20 c.'
+  fr: '8 € 75 c + 2 € 45 c : 75 + 45 = 120 centimes, donc 11 € 20 c.'
+  requires:
+  - column-addition-with-carrying
+requires:
+- euro-coins-and-notes
+- hundreds-tens-ones

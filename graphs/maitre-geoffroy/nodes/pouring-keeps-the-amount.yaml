@@ -1,0 +1,21 @@
+label:
+  en: Pouring keeps the amount
+  fr: Transvaser ne change pas la quantité
+topics:
+- cp
+- measurement
+description:
+  en: When all the water of one container is poured into another, its shape changes and its level can change, but there is as much water as before.
+  fr: Quand on verse toute l'eau d'un récipient dans un autre, sa forme change et son niveau peut changer, mais il y a autant d'eau qu'avant.
+examples:
+- en: Water from a wide glass is poured into a narrow glass. It rises higher, but there is no more of it. Poured back, it reaches the same level as at the start.
+  fr: On verse l'eau d'un verre large dans un verre étroit. Elle monte plus haut, mais il n'y en a pas plus. Reversée dans le premier verre, elle revient au même niveau qu'au début.
+- en: The water of one bottle is shared between several glasses. Together, the glasses hold as much water as the bottle did.
+  fr: On répartit l'eau d'une bouteille dans plusieurs verres. À eux tous, les verres contiennent autant d'eau que la bouteille au départ.
+requires:
+- compare-capacities-by-pouring
+notes:
+  en:
+  - The amount stays the same as long as nothing is spilled or added. A common mistake is to judge by the height of the water alone.
+  fr:
+  - La quantité reste la même tant qu'on ne renverse et n'ajoute rien. Une erreur fréquente est de ne regarder que la hauteur de l'eau.

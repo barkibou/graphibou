@@ -1,0 +1,22 @@
+label:
+  en: Six steps for solving problems
+  fr: Les étapes pour résoudre des problèmes
+kind: strategy
+topics:
+- cm1
+- calculation
+description:
+  en: Read, imagine the story, draw, choose the operation, answer in a sentence and check.
+  fr: Lire, imaginer l'histoire, dessiner, choisir l'opération, répondre par une phrase et vérifier.
+examples:
+- en: '136 pupils, 26 go on a trip: 136 − 26 = 110 pupils stay at school.'
+  fr: '136 élèves, 26 partent en sortie : 136 − 26 = 110 élèves restent à l''école.'
+requires:
+- column-addition-with-carrying
+- column-subtraction-without-borrowing
+- start-dividing-in-a-line
+notes:
+  en:
+  - 'This is a method, not an idea: no lesson depends on it. It asks pupils to choose between the four operations, hence its prerequisites.'
+  fr:
+  - 'C''est une méthode, pas une notion : aucune leçon n''en dépend. Elle demande de choisir entre les quatre opérations, d''où ses prérequis.'

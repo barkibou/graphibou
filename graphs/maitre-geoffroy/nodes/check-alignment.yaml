@@ -1,0 +1,16 @@
+label:
+  en: Spot alignments
+  fr: Repérer des alignements
+topics:
+- cp
+- space-and-geometry
+description:
+  en: Check with a ruler that points or objects are on the same straight line.
+  fr: Vérifier avec une règle que des points ou des objets sont sur une même ligne droite.
+examples:
+- en: 'The ruler goes through the 4 points: they are aligned.'
+  fr: 'La règle passe par les 4 points : ils sont alignés.'
+- en: For pencils, the ruler must touch them all at the same place, for example the eraser.
+  fr: Pour des crayons, la règle doit les toucher tous au même endroit, par exemple sur la gomme.
+requires:
+- use-a-ruler

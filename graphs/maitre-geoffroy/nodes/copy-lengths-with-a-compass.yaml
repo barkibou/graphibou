@@ -1,0 +1,14 @@
+label:
+  en: Copying lengths with a compass
+  fr: Reporter avec un compas
+topics:
+- cm1
+- space-and-geometry
+description:
+  en: Compare two segments, or draw a segment of the same length, by keeping the compass open at the same width.
+  fr: Comparer deux segments, ou tracer un segment de même longueur, en gardant l'écartement du compas.
+examples:
+- en: Marking the length AB twice along a line gives a segment twice as long.
+  fr: Reporter deux fois la longueur AB sur une droite donne un segment deux fois plus long.
+requires:
+- geometry-vocabulary

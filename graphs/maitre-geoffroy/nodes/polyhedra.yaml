@@ -1,0 +1,17 @@
+label:
+  en: Polyhedra
+  fr: Les polyèdres
+topics:
+- cm1
+- space-and-geometry
+description:
+  en: Recognise a solid whose faces are all polygons, and describe it by its faces, edges and vertices.
+  fr: Reconnaître un solide dont toutes les faces sont des polygones, et le décrire par ses faces, ses arêtes et ses sommets.
+examples:
+- en: 'The cube is a polyhedron: 6 square faces, 12 edges and 8 vertices.'
+  fr: 'Le cube est un polyèdre : 6 faces carrées, 12 arêtes et 8 sommets.'
+- en: The cylinder is not a polyhedron, because it has a curved surface.
+  fr: Le cylindre n'est pas un polyèdre, car il a une surface courbe.
+requires:
+- faces-edges-and-vertices-of-solids
+- polygons

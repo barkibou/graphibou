@@ -1,0 +1,16 @@
+label:
+  en: Times tables of 2 and 4
+  fr: La table de 2 et la table de 4
+topics:
+- ce1
+- calculation
+description:
+  en: Multiplying by 2 is doubling. Multiplying by 4 is doubling twice. Know both tables by heart.
+  fr: Multiplier par 2, c'est prendre le double. Multiplier par 4, c'est prendre le double du double. Savoir les deux tables par cœur.
+examples:
+- en: '4 × 5: the double of 5 is 10, the double of 10 is 20.'
+  fr: '4 × 5 : le double de 5 est 10, le double de 10 est 20.'
+- en: '9 burgers with 2 patties each: 2 × 9 = 18 patties.'
+  fr: '9 hamburgers avec 2 steaks chacun : 2 × 9 = 18 steaks.'
+requires:
+- multiplication-in-rows-and-columns

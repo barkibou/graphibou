@@ -1,0 +1,21 @@
+label:
+  en: Multiplication in rows and columns
+  fr: Débuter les multiplications
+topics:
+- ce1
+- calculation
+description:
+  en: Count objects set out in rows and columns. The two numbers can be swapped without changing the answer.
+  fr: Compter des objets rangés en lignes et en colonnes. On peut inverser les deux nombres sans changer le résultat.
+examples:
+- en: A bar with 3 rows of 5 squares has 3 × 5 = 15 squares. Turned, it has 5 × 3 = 15.
+  fr: Une tablette de 3 lignes de 5 carreaux a 3 × 5 = 15 carreaux. Tournée, elle en a 5 × 3 = 15.
+- en: 4 + 4 + 4 = 3 × 4
+  fr: 4 + 4 + 4 = 3 × 4
+requires:
+- multiplication-as-equal-groups
+notes:
+  en:
+  - 'Despite its French title, “Starting multiplication”, this lesson comes after `multiplication-as-equal-groups`: it begins by recalling it.'
+  fr:
+  - 'Malgré son titre, cette leçon vient après « Les multiplications » : elle commence par la rappeler.'

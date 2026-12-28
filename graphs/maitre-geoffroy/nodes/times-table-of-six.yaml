@@ -1,0 +1,19 @@
+label:
+  en: 6 times table
+  fr: La table de 6
+topics:
+- ce2
+- calculation
+description:
+  en: Know the 6 times table by heart. Multiplying by 6 is multiplying by 3 then doubling, and many answers are already in the earlier tables.
+  fr: Savoir par cœur la table de 6. Multiplier par 6, c'est multiplier par 3 puis doubler, et beaucoup de résultats sont déjà dans les tables précédentes.
+examples:
+- en: 4 × 6 = 4 × 3 × 2 = 12 × 2 = 24
+  fr: 4 × 6 = 4 × 3 × 2 = 12 × 2 = 24
+- en: '5 × 6 = 30: it is also 6 × 5, in the 5 times table.'
+  fr: '5 × 6 = 30 : c''est aussi 6 × 5, dans la table de 5.'
+requires:
+- times-tables-of-two-and-four
+- times-table-of-three
+- times-table-of-five
+- times-table-of-ten

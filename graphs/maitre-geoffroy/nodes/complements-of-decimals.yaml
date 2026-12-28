@@ -1,0 +1,16 @@
+label:
+  en: Complements of a decimal number
+  fr: Les compléments d'un nombre décimal
+topics:
+- cm1
+- calculation
+description:
+  en: Find what a decimal number needs to reach 1 or 10, going through a round number.
+  fr: Trouver ce qui manque à un nombre décimal pour aller à 1 ou à 10, en passant par un nombre rond.
+examples:
+- en: 'From 0.27 to 1: + 0.03, then + 0.70, so 0.73.'
+  fr: 'De 0,27 à 1 : + 0,03, puis + 0,70, donc 0,73.'
+- en: 1 − 0.36 = 0.64, because 0.36 + 0.64 = 1.
+  fr: 1 − 0,36 = 0,64, car 0,36 + 0,64 = 1.
+requires:
+- mental-calculation-with-decimals

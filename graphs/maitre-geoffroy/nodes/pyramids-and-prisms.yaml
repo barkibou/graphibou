@@ -1,0 +1,22 @@
+label:
+  en: Pyramids and prisms
+  fr: Pyramide et prisme
+topics:
+- cm1
+- space-and-geometry
+description:
+  en: Tell the pyramid, with one base and triangular faces, from the right prism, with two identical bases and rectangular faces.
+  fr: Distinguer la pyramide, qui a une base et des faces en triangle, du prisme droit, qui a deux bases identiques et des faces en rectangle.
+examples:
+- en: A triangular prism has 5 faces, 9 edges and 6 vertices.
+  fr: Un prisme à base triangulaire a 5 faces, 9 arêtes et 6 sommets.
+- en: The cube is a special right prism.
+  fr: Le cube est un prisme droit particulier.
+requires:
+- faces-edges-and-vertices-of-solids
+- polygons
+notes:
+  en:
+  - 'The lesson introduces the pyramid and the prism without the word polyhedron: so `polyhedra` is not a prerequisite.'
+  fr:
+  - 'La leçon présente la pyramide et le prisme sans parler de polyèdre : `polyhedra` n''est donc pas un prérequis.'

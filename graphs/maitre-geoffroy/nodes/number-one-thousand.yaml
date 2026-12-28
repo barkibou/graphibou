@@ -1,0 +1,17 @@
+label:
+  en: The number 1000
+  fr: Le nombre 1000
+topics:
+- ce1
+- numbers
+description:
+  en: 1000 is 10 hundreds, 100 tens or 1000 ones. Find what a number needs to reach 1000.
+  fr: 1000, c'est 10 centaines, 100 dizaines ou 1000 unités. Trouver ce qui manque à un nombre pour aller jusqu'à 1000.
+examples:
+- en: '900 + 100 = 1000: 9 hundreds need one more hundred.'
+  fr: '900 + 100 = 1000 : il manque une centaine à 9 centaines.'
+- en: 'From 863 to 1000: + 7, then + 30, then + 100, so 137.'
+  fr: 'De 863 à 1000 : + 7, puis + 30, puis + 100, donc 137.'
+requires:
+- add-and-subtract-hundreds
+- subtract-by-adding-on

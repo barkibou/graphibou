@@ -1,0 +1,17 @@
+label:
+  en: Large numbers in words
+  fr: Les grands nombres en lettres
+topics:
+- cm1
+- numbers
+description:
+  en: Write a large number in French words, class by class. “Mille” never takes an s, “million” does, “cent” and “vingt” take one if they are multiplied and nothing follows them.
+  fr: Écrire un grand nombre en lettres, classe par classe. Mille ne prend jamais de s, million en prend un, cent et vingt en prennent un s'ils sont multipliés et que rien ne les suit.
+examples:
+- en: 400 is written “quatre-cents”, but 410 is written “quatre-cent-dix”.
+  fr: 400 s'écrit « quatre-cents », mais 410 s'écrit « quatre-cent-dix ».
+- en: 2 501 300 is written “deux-millions-cinq-cent-un-mille-trois-cents”.
+  fr: 2 501 300 s'écrit « deux-millions-cinq-cent-un-mille-trois-cents ».
+requires:
+- millions-class
+- number-words-to-twenty

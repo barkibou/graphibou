@@ -1,0 +1,24 @@
+label:
+  en: Using decimals to express a measurement
+  fr: Utiliser les nombres décimaux pour exprimer une mesure
+topics:
+- cm1
+- measurement
+description:
+  en: Write the same measurement in several units with a whole or a decimal number.
+  fr: Écrire une même mesure dans plusieurs unités avec un nombre entier ou décimal.
+examples:
+- en: 1500 g = 1.5 kg
+  fr: 1500 g = 1,5 kg
+- en: 450 cm = 4.5 m
+  fr: 450 cm = 4,5 m
+- en: €4.80 and €6.35 make €11.15. From €20, the change is €8.85.
+  fr: 4,80 € et 6,35 € font 11,15 €. Sur 20 €, on rend 8,85 €.
+  requires:
+  - add-and-subtract-decimals
+  - give-change
+requires:
+- metric-units-of-length
+- units-of-mass
+- units-of-capacity
+- multiply-and-divide-by-ten-hundred-thousand

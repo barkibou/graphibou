@@ -1,0 +1,26 @@
+label:
+  en: Right angles
+  fr: Les angles droits
+topics:
+- ce1
+- space-and-geometry
+description:
+  en: 'Draw a straight line on a sheet and cut along it. Fold the piece so that the cut edge lands exactly on itself: the fold and the edge make a right angle. The fold makes two angles with the edge, and they are equal.'
+  fr: 'Tracer une droite sur une feuille et couper le long de cette droite. Plier le morceau pour que le bord coupé tombe exactement sur lui-même : le pli et le bord forment un angle droit. Le pli forme deux angles avec le bord, et ils sont égaux.'
+examples:
+- en: Two lines cross on a sheet. To check the angle, cut along the first line, then fold along the second. If the two parts of the cut edge land on each other, the angle is right. If not, it is not a right angle.
+  fr: Deux droites se coupent sur une feuille. Pour vérifier l'angle, on découpe le long de la première droite, puis on plie le long de la deuxième. Si les deux parties du bord coupé se superposent, l'angle est droit. Sinon, ce n'est pas un angle droit.
+- en: When the two parts of the edge do not land on each other, one angle is smaller than a right angle, and is called acute. The other is larger, and is called obtuse.
+  fr: 'Quand les deux parties du bord ne se superposent pas, l''un des angles est plus petit qu''un angle droit : on dit qu''il est aigu. L''autre est plus grand : on dit qu''il est obtus.'
+- en: 'The corners of a sheet of paper are right angles: the folded piece fits them exactly.'
+  fr: 'Les coins d''une feuille de papier sont des angles droits : le morceau plié s''y ajuste exactement.'
+requires:
+- line-symmetry
+- use-a-ruler
+notes:
+  en:
+  - It is the cut edge that must land on itself, not the outline of the whole piece. The sheet can have any shape.
+  - No set square is needed. The folded piece can then be used as one, in `use-a-set-square`.
+  fr:
+  - C'est le bord coupé qui doit tomber sur lui-même, et non tout le contour du morceau. La feuille peut avoir n'importe quelle forme.
+  - On n'a pas besoin d'équerre. Le morceau plié peut ensuite servir d'équerre, dans `use-a-set-square`.

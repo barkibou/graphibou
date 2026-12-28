@@ -1,0 +1,17 @@
+label:
+  en: Reading charts and tables
+  fr: Lire un graphique ou un tableau
+topics:
+- ce1
+- data
+description:
+  en: Find information in a table, where a row and a column cross, and in a line, bar or pie chart.
+  fr: Trouver une information dans un tableau, en croisant une ligne et une colonne, et dans un graphique linéaire, en barres ou circulaire.
+examples:
+- en: 'The bar for Tuesday goes up to 700: there were 700 admissions that day.'
+  fr: 'La barre du mardi monte jusqu''à 700 : il y a eu 700 entrées ce jour-là.'
+- en: 'The largest slice of the pie is for picture books: there are more of them than of any other kind.'
+  fr: 'La plus grande part du camembert est celle des albums : ce sont les livres les plus nombreux.'
+requires:
+- grid-cells
+- compare-numbers-to-nine-hundred-ninety-nine

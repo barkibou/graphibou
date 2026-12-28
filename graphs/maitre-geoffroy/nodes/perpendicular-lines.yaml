@@ -1,0 +1,20 @@
+label:
+  en: Drawing perpendicular lines
+  fr: Les droites perpendiculaires
+topics:
+- cm1
+- space-and-geometry
+description:
+  en: Check with a set square that two lines cross at a right angle, and draw a line perpendicular to another.
+  fr: Vérifier avec l'équerre que deux droites se coupent à angle droit, et tracer une droite perpendiculaire à une autre.
+examples:
+- en: Two streets that cross at a right angle are perpendicular.
+  fr: Deux rues qui se croisent à angle droit sont perpendiculaires.
+requires:
+- geometry-vocabulary
+- use-a-set-square
+notes:
+  en:
+  - The third-grade lesson `perpendicular-and-parallel-lines` is about the same idea, but this one explains everything again.
+  fr:
+  - La leçon de CE2 `perpendicular-and-parallel-lines` porte sur la même idée, mais celle-ci réexplique tout.

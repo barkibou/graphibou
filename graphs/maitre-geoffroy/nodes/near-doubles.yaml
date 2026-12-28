@@ -1,0 +1,22 @@
+label:
+  en: Near doubles
+  fr: Les presque doubles
+topics:
+- cp
+- calculation
+description:
+  en: Add two consecutive numbers by using the double of the smaller, then adding 1.
+  fr: Calculer la somme de deux nombres qui se suivent en utilisant le double du plus petit, puis en ajoutant 1.
+examples:
+- en: 6 + 7 = 6 + 6 + 1 = 13
+  fr: 6 + 7 = 6 + 6 + 1 = 13
+- en: 8 + 9 = 8 + 8 + 1 = 17
+  fr: 8 + 9 = 8 + 8 + 1 = 17
+requires:
+- doubles-to-ten
+- numbers-to-twenty
+notes:
+  en:
+  - The lesson needs the doubles up to 9 + 9, while the first-grade lesson on doubles stops at 5 + 5. To be reviewed with the second-grade lesson on doubles and halves to 100.
+  fr:
+  - La leçon demande les doubles jusqu'à 9 + 9, alors que la leçon de CP sur les doubles s'arrête à 5 + 5. À revoir avec « Doubles et moitiés jusqu'à 100 » du CE1.

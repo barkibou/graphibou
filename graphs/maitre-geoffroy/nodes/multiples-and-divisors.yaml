@@ -1,0 +1,21 @@
+label:
+  en: Multiples and divisors
+  fr: Multiples et diviseurs
+topics:
+- cm1
+- calculation
+description:
+  en: Know that a number is a multiple of another when the division is exact, and recognise the multiples of 2, 3, 5, 9 and 10.
+  fr: Savoir qu'un nombre est un multiple d'un autre quand la division tombe juste, et reconnaître les multiples de 2, 3, 5, 9 et 10.
+examples:
+- en: '5 × 4 = 20: 20 is a multiple of 5 and of 4, and 5 and 4 are divisors of 20.'
+  fr: '5 × 4 = 20 : 20 est un multiple de 5 et de 4, et 5 et 4 sont des diviseurs de 20.'
+- en: 636 is a multiple of 3, because 6 + 3 + 6 = 15.
+  fr: 636 est un multiple de 3, car 6 + 3 + 6 = 15.
+- en: 35 625 is a multiple of 5, because it ends in 5.
+  fr: 35 625 est un multiple de 5, car il se termine par 5.
+  requires:
+  - thousands-class
+requires:
+- divide-in-a-line-with-remainder
+- even-and-odd-numbers

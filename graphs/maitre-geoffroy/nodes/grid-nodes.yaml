@@ -1,0 +1,16 @@
+label:
+  en: Grid nodes
+  fr: 'Quadrillage : les nœuds'
+topics:
+- cp
+- space-and-geometry
+description:
+  en: A node is the point where two lines of the grid cross. It is named by the letter and the number of those lines.
+  fr: Un nœud est le point où deux traits du quadrillage se croisent. On le désigne par la lettre et le nombre de ces traits.
+examples:
+- en: Node (B, 2) is where line B and line 2 cross.
+  fr: Le nœud (B, 2) est au croisement du trait B et du trait 2.
+- en: The cat is in a cell, the ladybird is on a node.
+  fr: Le chat est dans une case, la coccinelle est sur un nœud.
+requires:
+- grid-cells

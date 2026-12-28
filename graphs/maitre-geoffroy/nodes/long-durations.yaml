@@ -1,0 +1,17 @@
+label:
+  en: Long durations
+  fr: Mesurer le temps long
+topics:
+- ce2
+- measurement
+description:
+  en: Measure time in days, weeks, months, years, centuries and millennia, and find the century of a date.
+  fr: Mesurer le temps avec le jour, la semaine, le mois, l'année, le siècle et le millénaire, et trouver le siècle d'une date.
+examples:
+- en: A century is 100 years and a millennium 1000 years.
+  fr: Un siècle fait 100 ans et un millénaire 1000 ans.
+- en: 1789 is in the 18th century, 2001 in the 21st century.
+  fr: 1789 est au 18e siècle, 2001 au 21e siècle.
+requires:
+- units-of-time
+- thousands

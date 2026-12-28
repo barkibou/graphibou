@@ -1,0 +1,21 @@
+label:
+  en: 'Fractions: numerator and denominator'
+  fr: Les fractions
+topics:
+- cm1
+- numbers
+description:
+  en: Name a fraction, recognise two equal fractions and know that a fraction can be worth 1 or more.
+  fr: Nommer une fraction, reconnaître deux fractions égales et savoir qu'une fraction peut valoir 1 ou plus.
+examples:
+- en: '2/4 = 1/2: two quarters of a pizza make half a pizza.'
+  fr: '2/4 = 1/2 : deux quarts de pizza font une demi-pizza.'
+- en: 4/4 = 1, and 9/4 is 2 pizzas and a quarter.
+  fr: 4/4 = 1, et 9/4, c'est 2 pizzas et un quart.
+requires:
+- represent-fractions
+notes:
+  en:
+  - The lesson starts fractions again from the beginning. `represent-fractions` is kept as a prerequisite because this continues the second-grade lesson.
+  fr:
+  - La leçon reprend les fractions depuis le début. `represent-fractions` est gardé comme prérequis parce que c'est la suite de la leçon de CE1.

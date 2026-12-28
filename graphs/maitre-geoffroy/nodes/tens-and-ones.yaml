@@ -1,0 +1,16 @@
+label:
+  en: Tens and ones
+  fr: Les unités et les dizaines
+topics:
+- cp
+- numbers
+description:
+  en: 'Group objects by 10: one ten is 10 ones. In a two-digit number, one digit counts the tens and the other the ones left over.'
+  fr: 'Grouper des objets par 10 : une dizaine, c''est 10 unités. Dans un nombre à deux chiffres, l''un compte les dizaines et l''autre les unités qui restent.'
+examples:
+- en: 43 is 4 tens and 3 single ones.
+  fr: 43, c'est 4 dizaines et 3 unités seules.
+- en: 3 packs of 10 cubes and 5 single cubes make 35 cubes.
+  fr: 3 paquets de 10 cubes et 5 cubes seuls font 35 cubes.
+requires:
+- numbers-to-twenty

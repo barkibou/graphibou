@@ -1,0 +1,16 @@
+label:
+  en: The millions class
+  fr: La classe des millions
+topics:
+- cm1
+- numbers
+description:
+  en: Read and write numbers to 999 999 999, arranged in classes of three digits, and find the place of a digit.
+  fr: Lire et écrire les nombres jusqu'à 999 999 999, rangés en classes de trois chiffres, et trouver le rang d'un chiffre.
+examples:
+- en: 16 208 412 is read 16 million 208 thousand 412.
+  fr: 16 208 412 se lit 16 millions 208 mille 412.
+- en: In 48 692 305, the hundred thousands digit is 6.
+  fr: Dans 48 692 305, le chiffre des centaines de mille est 6.
+requires:
+- thousands-class

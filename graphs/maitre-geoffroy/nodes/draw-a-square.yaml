@@ -1,0 +1,18 @@
+label:
+  en: Drawing a square
+  fr: Construire un carré
+topics:
+- ce1
+- space-and-geometry
+description:
+  en: 'Draw a square with a ruler and a set square: four sides of the same length and four right angles.'
+  fr: 'Tracer un carré avec la règle et l''équerre : quatre côtés de même longueur et quatre angles droits.'
+examples:
+- en: 'A square with 7 cm sides: draw one side, then two right angles, then close the figure.'
+  fr: 'Un carré de 7 cm de côté : tracer un côté, puis deux angles droits, puis fermer la figure.'
+- en: A figure with 4 equal sides and no right angle is not a square.
+  fr: Une figure à 4 côtés égaux sans angle droit n'est pas un carré.
+requires:
+- use-a-set-square
+- plane-shapes
+- measure-with-a-ruler

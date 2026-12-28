@@ -1,0 +1,16 @@
+label:
+  en: Additions to 10
+  fr: Additions jusqu'à 10
+topics:
+- cp
+- calculation
+description:
+  en: Write an addition with the signs + and =, and work it out with fingers, cubes, the number track or in the head.
+  fr: Écrire une addition avec les signes + et =, et la calculer avec les doigts, des cubes, la frise ou de tête.
+examples:
+- en: '5 + 2 = 7: 5 + 2 is the same as 7.'
+  fr: '5 + 2 = 7 : 5 + 2, c''est la même chose que 7.'
+- en: 3 + 5 and 5 + 3 give the same result, 8.
+  fr: 3 + 5 et 5 + 3 donnent le même résultat, 8.
+requires:
+- start-adding

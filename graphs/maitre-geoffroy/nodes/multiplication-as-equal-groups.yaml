@@ -1,0 +1,17 @@
+label:
+  en: Multiplication as equal groups
+  fr: Les multiplications
+topics:
+- ce1
+- calculation
+description:
+  en: With several equal groups, replace the repeated addition by a multiplication, written with the sign ×.
+  fr: Quand on a plusieurs groupes égaux, remplacer l'addition répétée par une multiplication, écrite avec le signe ×.
+examples:
+- en: '3 groups of 7: 7 + 7 + 7 = 21, so 3 × 7 = 21.'
+  fr: '3 groupes de 7 : 7 + 7 + 7 = 21, donc 3 × 7 = 21.'
+- en: '5 groups of 2 make 10: 5 × 2 = 10.'
+  fr: '5 groupes de 2 font 10 : 5 × 2 = 10.'
+requires:
+- add-three-numbers
+- tens-and-ones

@@ -1,0 +1,17 @@
+label:
+  en: Multiplying a whole number by 10, 100, 1000
+  fr: Multiplier un nombre entier par 10, 100, 1000
+topics:
+- ce2
+- calculation
+description:
+  en: 'Multiplying by 10, 100 or 1000 turns ones into tens, hundreds or thousands: write one, two or three zeros to the right of the whole number.'
+  fr: 'Multiplier par 10, 100 ou 1000 change les unités en dizaines, en centaines ou en milliers : on écrit un, deux ou trois zéros à droite du nombre entier.'
+examples:
+- en: 5 × 100 is 5 hundreds, so 500.
+  fr: 5 × 100, c'est 5 centaines, donc 500.
+- en: 7 × 1000 = 7000
+  fr: 7 × 1000 = 7000
+requires:
+- times-table-of-ten
+- thousands

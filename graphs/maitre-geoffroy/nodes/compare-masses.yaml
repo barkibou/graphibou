@@ -1,0 +1,15 @@
+label:
+  en: Compare masses
+  fr: Comparer des masses
+topics:
+- cp
+- measurement
+description:
+  en: 'Find the heavier of two objects with a balance: the pan of the heavier one goes down. If they are level, the masses are equal.'
+  fr: 'Trouver le plus lourd de deux objets avec une balance : le plateau du plus lourd descend. S''ils sont au même niveau, les masses sont égales.'
+examples:
+- en: 'The pan with the books goes down: they are heavier than the bottle.'
+  fr: 'Le plateau des livres descend : ils sont plus lourds que la bouteille.'
+- en: 'The kiwi is lighter than the banana, and the banana than the orange: the kiwi is the lightest of the three.'
+  fr: 'Le kiwi est plus léger que la banane, et la banane que l''orange : le kiwi est le plus léger des trois.'
+requires: []

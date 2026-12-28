@@ -1,0 +1,21 @@
+label:
+  en: Volume
+  fr: Le volume
+topics:
+- ce1
+- measurement
+description:
+  en: The volume of an object is how much space it takes up. Solids have a volume, as liquids do. The capacity of a container is the volume that it can hold.
+  fr: Le volume d'un objet, c'est la place qu'il occupe. Les solides ont un volume, comme les liquides. La contenance d'un récipient, c'est le volume qu'il peut contenir.
+examples:
+- en: 'A stone is lowered into a glass of water and the level rises: the stone takes the place of some water. A bigger stone, also under water, makes the level rise more.'
+  fr: 'On plonge un caillou dans un verre d''eau et le niveau monte : le caillou prend la place de l''eau. Un caillou plus gros, plongé lui aussi en entier, fait monter le niveau plus haut.'
+- en: 'A ball of clay is rolled into a sausage. Its shape changes, but under water it makes the level rise as much as before: its volume is the same.'
+  fr: 'On roule une boule de pâte à modeler en boudin. Sa forme change, mais plongée dans l''eau, elle fait monter le niveau autant qu''avant : son volume est le même.'
+requires:
+- pouring-keeps-the-amount
+notes:
+  en:
+  - To compare two objects by the rise of the water, use the same glass with the same amount of water, and put each object fully under.
+  fr:
+  - Pour comparer deux objets par la montée de l'eau, on prend le même verre avec la même quantité d'eau, et on plonge chaque objet en entier.

@@ -1,0 +1,16 @@
+label:
+  en: Read o'clock times
+  fr: Lire les heures pleines
+topics:
+- cp
+- measurement
+description:
+  en: When the long hand is on 12, read the hour shown by the short hand.
+  fr: Quand la grande aiguille est sur le 12, lire l'heure que montre la petite aiguille.
+examples:
+- en: 'Short hand on 4, long hand on 12: it is 4 o''clock.'
+  fr: 'Petite aiguille sur 4, grande sur 12 : il est 4 heures pile.'
+- en: 'Both hands are on 12: it is noon or midnight.'
+  fr: 'Les deux aiguilles sont sur 12 : il est midi ou minuit.'
+requires:
+- numbers-to-twenty

@@ -1,0 +1,16 @@
+label:
+  en: Starting to add
+  fr: Débuter les additions
+topics:
+- cp
+- calculation
+description:
+  en: Adding is putting one quantity with another and finding how many there are in all, with fingers, cubes or a number track.
+  fr: Additionner, c'est ajouter une quantité à une autre et chercher combien il y en a en tout, avec les doigts, des cubes ou une frise numérique.
+examples:
+- en: '2 cakes eaten, then 3 more: 5 cakes in all.'
+  fr: '2 gâteaux mangés, puis encore 3 : 5 gâteaux en tout.'
+- en: 'On the number track, start at 4 and move on 2: you land on 6.'
+  fr: 'Sur la frise, partir de 4 et avancer de 2 : on arrive sur 6.'
+requires:
+- numbers-to-ten

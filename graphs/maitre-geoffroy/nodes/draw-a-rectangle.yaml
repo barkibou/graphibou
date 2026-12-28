@@ -1,0 +1,23 @@
+label:
+  en: Drawing a rectangle
+  fr: Construire un rectangle
+topics:
+- ce1
+- space-and-geometry
+description:
+  en: 'Draw a rectangle with a ruler and a set square: opposite sides of the same length and four right angles.'
+  fr: 'Tracer un rectangle avec la règle et l''équerre : des côtés opposés de même longueur et quatre angles droits.'
+examples:
+- en: A rectangle 6 cm by 7 cm.
+  fr: Un rectangle de 6 cm sur 7 cm.
+- en: A figure with only two right angles is not a rectangle.
+  fr: Une figure qui n'a que deux angles droits n'est pas un rectangle.
+requires:
+- use-a-set-square
+- plane-shapes
+- measure-with-a-ruler
+notes:
+  en:
+  - 'The lesson comes after the one on the square but explains the whole construction again: so `draw-a-square` is not a prerequisite.'
+  fr:
+  - 'La leçon vient après « Le carré » mais réexplique toute la construction : `draw-a-square` n''est donc pas un prérequis.'

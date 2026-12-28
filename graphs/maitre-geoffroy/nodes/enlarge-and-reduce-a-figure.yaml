@@ -1,0 +1,20 @@
+label:
+  en: Enlarging and reducing a figure
+  fr: Agrandir et réduire une figure
+topics:
+- cm1
+- space-and-geometry
+description:
+  en: Multiply or divide all the lengths of a figure by the same number, without changing its angles.
+  fr: Multiplier ou diviser toutes les longueurs d'une figure par le même nombre, sans changer ses angles.
+examples:
+- en: A rectangle 3 squares by 2, enlarged 2 times, is 6 squares by 4.
+  fr: Un rectangle de 3 carreaux sur 2, agrandi 2 fois, fait 6 carreaux sur 4.
+- en: A square with sides of 6 squares, enlarged 1.5 times, has sides of 9 squares.
+  fr: Un carré de 6 carreaux de côté, agrandi 1,5 fois, a 9 carreaux de côté.
+  requires:
+  - multiply-decimals
+requires:
+- plane-shapes
+- proportionality
+- angles

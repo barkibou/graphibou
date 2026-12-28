@@ -1,0 +1,25 @@
+label:
+  en: Tell the time
+  fr: Lire l'heure
+topics:
+- ce2
+- measurement
+description:
+  en: 'Read and say the time on a clock with hands, in every way: o''clock, afternoon, minutes, seconds, quarter to.'
+  fr: 'Lire et dire l''heure sur une horloge à aiguilles, de toutes les façons : heures pleines, après-midi, minutes, secondes, moins le quart.'
+examples:
+- en: 14:50 is also “10 to 3”.
+  fr: 14 h 50, c'est aussi « 3 heures moins 10 ».
+- en: 12 hours 0 minutes and 0 seconds is noon or midnight.
+  fr: 12 heures 0 minute et 0 seconde, c'est midi ou minuit.
+requires:
+- read-oclock-times
+- read-afternoon-hours
+- read-minutes
+- read-seconds
+- read-minutes-to-the-hour
+notes:
+  en:
+  - This node gathers the whole progression, from first to fifth grade. It keeps its five prerequisites, even though some already lead to others. It is placed in third grade, the first level by which its five lessons have all been seen.
+  fr:
+  - Ce nœud rassemble toute la progression, du CP au CM2. Il garde ses cinq prérequis, même si certains mènent déjà aux autres. Il est placé au CE2, premier niveau où ses cinq leçons sont toutes vues.

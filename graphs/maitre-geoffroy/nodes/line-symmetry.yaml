@@ -1,0 +1,17 @@
+label:
+  en: Line symmetry
+  fr: La symétrie axiale
+topics:
+- cp
+- space-and-geometry
+description:
+  en: Two drawings are symmetrical if they land exactly on each other when the sheet is folded. The fold is the line of symmetry.
+  fr: Deux dessins sont symétriques s'ils tombent exactement l'un sur l'autre quand on plie la feuille. Le pli est l'axe de symétrie.
+examples:
+- en: 'Fold a heart down its middle: both sides match exactly.'
+  fr: 'Plier un cœur en son milieu : les deux côtés se touchent exactement.'
+- en: Look for the lines of symmetry of a triangle.
+  fr: Chercher les axes de symétrie d'un triangle.
+  requires:
+  - plane-shapes
+requires: []

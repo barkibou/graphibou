@@ -1,0 +1,17 @@
+label:
+  en: Read afternoon hours
+  fr: Lire les heures de l'après-midi
+topics:
+- cp
+- measurement
+description:
+  en: 'After noon, the count goes on from 13 to 24: add 12 to the hour shown by the short hand.'
+  fr: 'Après midi, on continue de 13 à 24 : ajouter 12 à l''heure que montre la petite aiguille.'
+examples:
+- en: 4 in the afternoon is 4 + 12 = 16:00.
+  fr: 4 heures de l'après-midi, c'est 4 + 12 = 16 h.
+- en: 9 in the evening is 9 + 12 = 21:00.
+  fr: 9 h du soir, c'est 9 + 12 = 21 h.
+requires:
+- read-oclock-times
+- additions-to-twenty

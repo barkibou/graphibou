@@ -1,0 +1,24 @@
+label:
+  en: Long division
+  fr: Poser une division
+topics:
+- cm1
+- calculation
+description:
+  en: 'Set out every division of primary school: by a number with one or two digits, with a decimal quotient or a decimal dividend.'
+  fr: 'Poser toutes les divisions de l''école primaire : par un nombre d''un ou de deux chiffres, avec un quotient ou un dividende décimal.'
+examples:
+- en: 6324 = (16 × 395) + 4
+  fr: 6324 = (16 × 395) + 4
+- en: '51.07 : 7 gives 7.29, and 4 hundredths are left.'
+  fr: '51,07 : 7 donne 7,29, et il reste 4 centièmes.'
+requires:
+- long-division-by-one-digit
+- long-division-by-two-digits
+- decimal-quotient-of-whole-numbers
+- divide-a-decimal-by-a-whole-number
+notes:
+  en:
+  - This lesson gathers four lessons on division. Like `tell-the-time`, it keeps its four prerequisites, even though one already leads to another.
+  fr:
+  - Cette leçon rassemble quatre leçons sur la division. Comme `tell-the-time`, elle garde ses quatre prérequis, même si l'un mène déjà à un autre.

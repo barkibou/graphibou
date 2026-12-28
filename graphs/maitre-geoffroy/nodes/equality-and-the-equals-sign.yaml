@@ -1,0 +1,27 @@
+label:
+  en: Equality and the equals sign
+  fr: L'égalité et le signe égal
+topics:
+- cm1
+- calculation
+description:
+  en: Understand that the sign = says both sides have the same value, like a balanced scale, and find the missing number in an equality.
+  fr: Comprendre que le signe = dit que les deux côtés ont la même valeur, comme une balance en équilibre, et trouver le nombre qui manque dans une égalité.
+examples:
+- en: 12 = 5 + 7 is as true as 5 + 7 = 12.
+  fr: 12 = 5 + 7 est aussi vrai que 5 + 7 = 12.
+- en: '6 × 7 = 50 − 7 is false: 42 on one side, 43 on the other.'
+  fr: '6 × 7 = 50 − 7 est faux : 42 d''un côté, 43 de l''autre.'
+  requires:
+  - times-table-of-six
+- en: '3.5 × ? = 35: the missing number is 10.'
+  fr: '3,5 × ? = 35 : le nombre qui manque est 10.'
+  requires:
+  - multiply-and-divide-by-ten-hundred-thousand
+- en: '1 − ? = 1/4: 3/4 is missing.'
+  fr: '1 − ? = 1/4 : il manque 3/4.'
+  requires:
+  - add-and-subtract-fractions
+requires:
+- compare-masses
+- parentheses-in-calculations

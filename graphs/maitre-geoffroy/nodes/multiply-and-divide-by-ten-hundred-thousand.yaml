@@ -1,0 +1,22 @@
+label:
+  en: Multiplying and dividing by 10, 100 or 1000
+  fr: Multiplier et diviser par 10, 100 ou 1000
+topics:
+- cm1
+- calculation
+description:
+  en: 'Multiply or divide a whole or decimal number by 10, 100 or 1000: each digit changes place, and the decimal point shifts relative to them.'
+  fr: 'Multiplier ou diviser un nombre entier ou décimal par 10, 100 ou 1000 : chaque chiffre change de rang, et la virgule se décale par rapport à eux.'
+examples:
+- en: 2.5 × 100 = 250
+  fr: 2,5 × 100 = 250
+- en: '5263 : 100 = 52.63'
+  fr: '5263 : 100 = 52,63'
+- en: '250 000 : 1000 = 250'
+  fr: '250 000 : 1000 = 250'
+  requires:
+  - thousands-class
+requires:
+- multiply-by-ten-hundred-thousand
+- decimal-numbers
+- start-dividing-in-a-line

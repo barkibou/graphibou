@@ -1,0 +1,16 @@
+label:
+  en: Starting to subtract
+  fr: Débuter les soustractions
+topics:
+- cp
+- calculation
+description:
+  en: Subtracting is taking a quantity away and finding what is left. It is written with the sign −.
+  fr: Soustraire, c'est enlever une quantité et chercher ce qui reste. On l'écrit avec le signe −.
+examples:
+- en: '5 cards, 2 are lost: 5 − 2 = 3.'
+  fr: '5 cartes, on en perd 2 : 5 − 2 = 3.'
+- en: 'On the number track, start at 7 and move back 4: you land on 3.'
+  fr: 'Sur la frise, partir de 7 et reculer de 4 : on arrive sur 3.'
+requires:
+- additions-to-ten

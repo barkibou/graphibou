@@ -1,0 +1,17 @@
+label:
+  en: Placing whole numbers between round numbers
+  fr: Encadrer des nombres entiers
+topics:
+- cm1
+- numbers
+description:
+  en: Find the two round numbers a number lies between, to the ten, the thousand or the million, then place it on a number line.
+  fr: Trouver les deux nombres ronds entre lesquels se trouve un nombre, à la dizaine, au millier ou au million près, puis le placer sur une droite graduée.
+examples:
+- en: 58 000 < 58 745 < 59 000
+  fr: 58 000 < 58 745 < 59 000
+- en: 990 < 999 < 1000
+  fr: 990 < 999 < 1000
+requires:
+- millions-class
+- use-a-number-line

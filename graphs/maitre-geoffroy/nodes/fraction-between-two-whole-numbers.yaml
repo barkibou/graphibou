@@ -1,0 +1,22 @@
+label:
+  en: Placing a fraction between two whole numbers
+  fr: Encadrer une fraction entre deux entiers
+topics:
+- cm1
+- numbers
+description:
+  en: Place a fraction on a number line and find the two whole numbers around it.
+  fr: Placer une fraction sur une demi-droite graduée et trouver les deux nombres entiers qui l'entourent.
+examples:
+- en: 2 < 9/4 < 3, because 8/4 = 2.
+  fr: 2 < 9/4 < 3, car 8/4 = 2.
+- en: '0 < 4/5 < 1: the numerator is smaller than the denominator.'
+  fr: '0 < 4/5 < 1 : le numérateur est plus petit que le dénominateur.'
+requires:
+- fractions-of-a-whole
+- use-a-number-line
+notes:
+  en:
+  - 'The lesson itself shows how to place a fraction on the line: so `fractions-on-a-number-line` is not a prerequisite.'
+  fr:
+  - 'La leçon montre elle-même comment placer une fraction sur la droite : `fractions-on-a-number-line` n''est donc pas un prérequis.'

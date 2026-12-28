@@ -1,0 +1,16 @@
+label:
+  en: Kinds of triangles
+  fr: Les triangles
+topics:
+- cm1
+- space-and-geometry
+description:
+  en: Recognise an isosceles, equilateral, right or right isosceles triangle from its sides, angles and axes of symmetry.
+  fr: Reconnaître un triangle isocèle, équilatéral, rectangle, ou rectangle et isocèle, à ses côtés, ses angles et ses axes de symétrie.
+examples:
+- en: An equilateral triangle has 3 equal sides and 3 axes of symmetry.
+  fr: Un triangle équilatéral a 3 côtés égaux et 3 axes de symétrie.
+- en: A right isosceles triangle has a right angle and 2 equal sides.
+  fr: Un triangle rectangle isocèle a un angle droit et 2 côtés égaux.
+requires:
+- polygons

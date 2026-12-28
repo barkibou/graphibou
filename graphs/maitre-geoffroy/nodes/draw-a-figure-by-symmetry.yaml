@@ -1,0 +1,19 @@
+label:
+  en: Drawing the mirror image of a figure
+  fr: Tracer une figure par symétrie axiale
+topics:
+- cm1
+- space-and-geometry
+description:
+  en: 'Draw the mirror image of a figure point by point: each point and its image are the same distance from the axis, on a line perpendicular to it.'
+  fr: 'Tracer le symétrique d''une figure point par point : chaque point et son symétrique sont à la même distance de l''axe, sur une perpendiculaire à l''axe.'
+examples:
+- en: On a grid, a point 4 squares from the axis has its image 4 squares away on the other side.
+  fr: Sur un quadrillage, un point à 4 carreaux de l'axe a son symétrique à 4 carreaux de l'autre côté.
+requires:
+- perpendicular-lines
+notes:
+  en:
+  - 'The distance is carried over with a ruler or with a compass: so `copy-lengths-with-a-compass` is not essential.'
+  fr:
+  - 'On reporte la distance avec la règle ou avec le compas : `copy-lengths-with-a-compass` n''est donc pas indispensable.'

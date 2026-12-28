@@ -1,0 +1,22 @@
+label:
+  en: Adding and subtracting fractions
+  fr: Additionner et soustraire des fractions
+topics:
+- ce1
+- numbers
+description:
+  en: 'Add or subtract parts of the same size: calculate with the number of parts, and the size of the parts does not change.'
+  fr: 'Additionner ou soustraire des parts de même taille : on calcule sur le nombre de parts, et la taille des parts ne change pas.'
+examples:
+- en: 2/6 + 3/6 = 5/6
+  fr: 2/6 + 3/6 = 5/6
+- en: The whole figure is 10/10. If 3/10 is blue, 10/10 − 3/10 = 7/10 is left.
+  fr: La figure entière est 10/10. Si 3/10 sont bleus, il reste 10/10 − 3/10 = 7/10.
+requires:
+- represent-fractions
+- start-subtracting
+notes:
+  en:
+  - The lesson mentions `compare-fractions` in its introduction, but does not use it.
+  fr:
+  - La leçon cite `compare-fractions` en introduction, mais ne s'en sert pas.

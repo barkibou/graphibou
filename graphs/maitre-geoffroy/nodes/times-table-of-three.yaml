@@ -1,0 +1,21 @@
+label:
+  en: Times table of 3
+  fr: La table de 3
+topics:
+- ce1
+- calculation
+description:
+  en: Know by heart the table of 3, whose answers go up by threes.
+  fr: Savoir par cœur la table de 3, dont les résultats vont de 3 en 3.
+examples:
+- en: '7 cards worth 3 points: 7 × 3 = 21 points.'
+  fr: '7 cartes à 3 points : 7 × 3 = 21 points.'
+- en: Recover 2 × 3, 4 × 3, 5 × 3 and 10 × 3 from the other tables.
+  fr: Retrouver 2 × 3, 4 × 3, 5 × 3 et 10 × 3 grâce aux autres tables.
+  requires:
+  - times-tables-of-two-and-four
+  - times-table-of-five
+  - times-table-of-ten
+requires:
+- multiplication-in-rows-and-columns
+- number-sequences

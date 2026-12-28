@@ -1,0 +1,23 @@
+label:
+  en: Division by sharing
+  fr: La division pour partager
+topics:
+- ce1
+- calculation
+description:
+  en: Share into equal parts and find the value of each part, by dealing out, trying numbers or with a missing-number multiplication.
+  fr: Partager en parts égales et trouver la valeur de chaque part, en distribuant, en essayant des nombres ou avec une multiplication à trous.
+examples:
+- en: '32 cubes in 4 boxes: 4 × ? = 32, so 8 cubes per box.'
+  fr: '32 cubes dans 4 boîtes : 4 × ? = 32, donc 8 cubes par boîte.'
+- en: '23 cubes in 3 boxes: 3 × 7 = 21, so 7 cubes per box and 2 are left.'
+  fr: '23 cubes dans 3 boîtes : 3 × 7 = 21, donc 7 cubes par boîte et il en reste 2.'
+requires:
+- times-tables-of-two-and-four
+- times-table-of-five
+- times-table-of-three
+notes:
+  en:
+  - Sharing can be understood without the tables, by dealing out one by one. But the exercises impose missing-number multiplications with the tables of 3, 4 and 5.
+  fr:
+  - On peut comprendre le partage sans les tables, en distribuant un par un. Mais les exercices imposent la multiplication à trous avec les tables de 3, 4 et 5.

@@ -1,0 +1,16 @@
+label:
+  en: Drawing a circle
+  fr: Tracer un cercle
+topics:
+- ce1
+- space-and-geometry
+description:
+  en: Draw a circle with a compass keeping the same opening, and know the centre, the radius and the diameter.
+  fr: Tracer un cercle au compas en gardant le même écartement, et connaître le centre, le rayon et le diamètre.
+examples:
+- en: Draw three circles with the same centre, from the largest to the smallest.
+  fr: Tracer trois cercles de même centre, du plus grand au plus petit.
+- en: The diameter goes through the centre, the radius goes from the centre to the circle.
+  fr: Le diamètre passe par le centre, le rayon va du centre au cercle.
+requires:
+- plane-shapes

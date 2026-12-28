@@ -1,0 +1,18 @@
+label:
+  en: Column subtraction without borrowing
+  fr: Soustractions posées sans retenue
+topics:
+- ce1
+- calculation
+description:
+  en: Write the larger number on top, line up ones, tens and hundreds, then subtract column by column.
+  fr: Poser le plus grand nombre au-dessus, aligner les unités, les dizaines et les centaines, puis soustraire colonne par colonne.
+examples:
+- en: '958 − 432: 8 − 2 = 6, 5 − 3 = 2, 9 − 4 = 5, so 526.'
+  fr: '958 − 432 : 8 − 2 = 6, 5 − 3 = 2, 9 − 4 = 5, donc 526.'
+- en: 675 − 541 = 134
+  fr: 675 − 541 = 134
+requires:
+- column-addition-without-carrying
+- start-subtracting
+- hundreds-tens-ones

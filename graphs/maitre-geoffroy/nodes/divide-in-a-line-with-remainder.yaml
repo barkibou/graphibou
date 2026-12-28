@@ -1,0 +1,17 @@
+label:
+  en: Dividing in a line with a remainder
+  fr: Diviser en ligne
+topics:
+- cm1
+- calculation
+description:
+  en: Look in the divisor's table for the closest multiple that does not go past the dividend, and name the dividend, divisor, quotient and remainder.
+  fr: Chercher dans la table du diviseur le multiple le plus proche du dividende sans le dépasser, et nommer le dividende, le diviseur, le quotient et le reste.
+examples:
+- en: '14 = (4 × 3) + 2: the quotient is 3 and the remainder 2.'
+  fr: '14 = (4 × 3) + 2 : le quotient est 3 et le reste 2.'
+- en: '63 : 7 = 9, with no remainder. 64 = (7 × 9) + 1.'
+  fr: '63 : 7 = 9, il n''y a pas de reste. 64 = (7 × 9) + 1.'
+requires:
+- start-dividing-in-a-line
+- times-table-of-nine

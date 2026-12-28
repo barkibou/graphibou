@@ -8,7 +8,7 @@ itself, every example, or one example alone.
 from collections import deque
 from typing import Any
 
-from graphibou.loader import load_nodes
+from graphibou.loader import Source, load_nodes
 from graphibou.check import CaseNames, ExampleRequires, Graph, case_names, example_requires, learning_graph
 
 # How an edge is written in an answer: required by the node, or by examples only.
@@ -83,8 +83,8 @@ def answer(graph: Graph, by_example: ExampleRequires, names: CaseNames, node_id:
     return f"no    {idea} is not available to {node_id}"
 
 
-def main(node_id: str, ideas: list[str]) -> int:
-    nodes = load_nodes()
+def main(source: Source, node_id: str, ideas: list[str]) -> int:
+    nodes = load_nodes(source)
     graph = graph_of(nodes)
     by_example = examples_of(nodes)
     unknown = [n for n in [node_id] + ideas if n not in graph]

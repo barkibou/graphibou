@@ -1,0 +1,24 @@
+label:
+  en: Space
+  fr: L'espace
+topics:
+- ce2
+- space-and-geometry
+description:
+  en: On a sheet, three lines never make right angles with each other two by two. In space, three lines can, as the three sides that meet at a corner of a cube do. This is why space is said to have three dimensions. A solid is a part of space in which a cube can be placed, even a very small one.
+  fr: Sur une feuille, trois droites ne font jamais des angles droits deux à deux. Dans l'espace, trois droites peuvent le faire, comme les trois bords qui partent d'un coin de cube. C'est pour cela qu'on dit que l'espace a trois dimensions. Un solide est une partie de l'espace dans laquelle on peut placer un cube, même très petit.
+examples:
+- en: 'Two lines that cross at a right angle are drawn on a sheet. A third line that makes a right angle with both cannot be drawn on the sheet. A pencil standing upright where they cross shows it: it leaves the sheet.'
+  fr: 'On trace sur une feuille deux droites qui se coupent à angle droit. On ne peut pas tracer sur la feuille une troisième droite qui fasse un angle droit avec les deux. Un crayon posé debout là où elles se coupent la montre : il sort de la feuille.'
+- en: In a corner of a room, the two lines along the floor and the line between the two walls make right angles two by two.
+  fr: Dans un coin de la pièce, les deux lignes au bas des murs et la ligne entre les deux murs font des angles droits deux à deux.
+- en: 'A ball is a solid: a small cube fits inside it. A square drawn on a sheet is not a solid: no cube fits inside it, however small.'
+  fr: 'Une boule est un solide : un petit cube tient dedans. Un carré tracé sur une feuille n''est pas un solide : aucun cube ne tient dedans, même très petit.'
+requires:
+- right-angles
+- solid-shapes
+notes:
+  en:
+  - 'The cube can be as small as needed: a needle is a solid too. A drawn figure has no thickness, which a real sheet of paper does have.'
+  fr:
+  - 'Le cube peut être aussi petit qu''il le faut : une aiguille est aussi un solide. Une figure tracée n''a pas d''épaisseur, alors qu''une vraie feuille de papier en a une.'

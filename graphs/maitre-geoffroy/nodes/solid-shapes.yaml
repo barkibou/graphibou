@@ -1,0 +1,16 @@
+label:
+  en: Discover solids
+  fr: Découvrir les solides
+topics:
+- cp
+- space-and-geometry
+description:
+  en: Recognise the cube, the cuboid, the ball, the cylinder, the cone and the pyramid by their faces and by whether they roll or slide.
+  fr: Reconnaître le cube, le pavé droit, la boule, le cylindre, le cône et la pyramide à leurs faces et à leur façon de rouler ou de glisser.
+examples:
+- en: 'A die is a cube: all its faces are squares.'
+  fr: 'Un dé est un cube : toutes ses faces sont des carrés.'
+- en: 'A marble is a ball: it has no flat face and no vertex.'
+  fr: 'Une bille est une boule : elle n''a ni face plane ni sommet.'
+requires:
+- plane-shapes

@@ -1,0 +1,18 @@
+label:
+  en: Column multiplication by one digit
+  fr: Les multiplications posées à un chiffre
+topics:
+- ce2
+- calculation
+description:
+  en: Multiply each digit of the top number, starting with the ones, and add the carry after each multiplication.
+  fr: Multiplier chaque chiffre du nombre du haut, en commençant par les unités, et ajouter la retenue après chaque multiplication.
+examples:
+- en: 571 × 5 = 2855
+  fr: 571 × 5 = 2855
+- en: '463 × 6: 6 × 3 = 18, write 8 and carry 1; 6 × 6 = 36, plus 1, makes 37. The answer is 2778.'
+  fr: '463 × 6 : 6 × 3 = 18, on écrit 8 et on retient 1 ; 6 × 6 = 36, plus 1, fait 37. Le résultat est 2778.'
+requires:
+- column-addition-with-carrying
+- times-table-of-nine
+- thousands

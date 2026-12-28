@@ -1,0 +1,16 @@
+label:
+  en: Number sequences
+  fr: La suite de nombres
+topics:
+- cp
+- numbers
+description:
+  en: 'Continue a sequence by always adding the same number: by twos, by fives or by tens.'
+  fr: 'Continuer une suite en ajoutant toujours le même nombre : de 2 en 2, de 5 en 5 ou de 10 en 10.'
+examples:
+- en: 'By fives: 20, 25, 30, 35.'
+  fr: 'De 5 en 5 : 20, 25, 30, 35.'
+- en: 'The kangaroo is on 30 and jumps 10: it lands on 40.'
+  fr: 'Le kangourou est sur 30 et saute de 10 : il arrive sur 40.'
+requires:
+- numbers-seventy-to-ninety-nine

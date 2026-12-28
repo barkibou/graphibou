@@ -1,0 +1,17 @@
+label:
+  en: Additions to 20
+  fr: Addition en ligne jusqu'à 20
+topics:
+- cp
+- calculation
+description:
+  en: 'Work out an addition that goes past 10: keep the larger number in the head and count on the smaller, on fingers or on the number track.'
+  fr: 'Calculer une addition qui dépasse 10 : garder le plus grand nombre dans sa tête et avancer du plus petit, sur ses doigts ou sur la frise.'
+examples:
+- en: '5 + 12: 12 in the head, 5 on the fingers, you reach 17.'
+  fr: '5 + 12 : 12 dans la tête, 5 sur les doigts, on arrive à 17.'
+- en: 8 + 4 = 12
+  fr: 8 + 4 = 12
+requires:
+- addition-houses
+- numbers-to-twenty

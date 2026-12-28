@@ -1,0 +1,17 @@
+label:
+  en: Move on a grid
+  fr: Se déplacer sur un quadrillage
+topics:
+- cp
+- space-and-geometry
+description:
+  en: 'Follow or write a path with arrows: each arrow moves one cell or one node.'
+  fr: 'Suivre ou écrire un trajet avec des flèches : chaque flèche fait avancer d''une case ou d''un nœud.'
+examples:
+- en: 'The rabbit follows → ↓ →: right, down, then right.'
+  fr: 'Le lapin suit → ↓ → : il va à droite, descend, puis va à droite.'
+- en: Three arrows up are written 3 ↑.
+  fr: Trois flèches vers le haut s'écrivent 3 ↑.
+requires:
+- grid-nodes
+- left-and-right

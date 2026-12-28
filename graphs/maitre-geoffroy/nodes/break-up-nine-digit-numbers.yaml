@@ -1,0 +1,17 @@
+label:
+  en: Breaking up nine-digit numbers
+  fr: Décomposer des nombres à 9 chiffres
+topics:
+- cm1
+- numbers
+description:
+  en: Write a large number as a sum, then as a sum of multiplications, from the value of each digit.
+  fr: Écrire un grand nombre comme une somme, puis comme une somme de multiplications, selon la valeur de chaque chiffre.
+examples:
+- en: 524 300 = 500 000 + 20 000 + 4000 + 300
+  fr: 524 300 = 500 000 + 20 000 + 4000 + 300
+- en: 84 409 = (8 × 10 000) + (4 × 1000) + (4 × 100) + (9 × 1)
+  fr: 84 409 = (8 × 10 000) + (4 × 1000) + (4 × 100) + (9 × 1)
+requires:
+- millions-class
+- multiply-by-ten-hundred-thousand

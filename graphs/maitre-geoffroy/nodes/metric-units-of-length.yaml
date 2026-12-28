@@ -1,0 +1,18 @@
+label:
+  en: Metric units of length
+  fr: Unités de mesure de longueur CM1 CM2
+topics:
+- cm1
+- measurement
+description:
+  en: Know all the units of length, from the kilometre to the millimetre, and read a length in several ways in a conversion table.
+  fr: Connaître toutes les unités de longueur, du kilomètre au millimètre, et lire une longueur de plusieurs façons dans un tableau de conversion.
+examples:
+- en: 1234 m = 1 km 2 hm 3 dam 4 m
+  fr: 1234 m = 1 km 2 hm 3 dam 4 m
+- en: 1 m 28 cm = 128 cm
+  fr: 1 m 28 cm = 128 cm
+requires:
+- convert-units-of-length
+- metres-and-kilometres
+- thousands

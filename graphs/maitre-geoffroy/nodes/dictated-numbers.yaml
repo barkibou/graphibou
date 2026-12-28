@@ -1,0 +1,29 @@
+label:
+  en: Dictated numbers
+  fr: Dictée de nombres
+topics:
+- cp
+- numbers
+description:
+  en: Write in digits a number that is heard.
+  fr: Écrire en chiffres un nombre que l'on entend.
+examples:
+- en: You hear “dix-sept”, you write 17.
+  fr: On entend « dix-sept », on écrit 17.
+- en: You hear “quatre-vingt-six”, you write 86.
+  fr: On entend « quatre-vingt-six », on écrit 86.
+- en: You hear “trois-mille-deux-cent-cinq”, you write 3205.
+  fr: On entend « trois-mille-deux-cent-cinq », on écrit 3205.
+  requires:
+  - thousands
+- en: You hear “deux milliards quatre millions”, you write 2 004 000 000.
+  fr: On entend « deux milliards quatre millions », on écrit 2 004 000 000.
+  requires:
+  - billions-class
+requires:
+- numbers-seventy-to-ninety-nine
+notes:
+  en:
+  - The lesson runs from first to fifth grade, up to billions. The node stays in first grade, so the large numbers are only required by examples.
+  fr:
+  - La leçon va du CP au CM2, jusqu'aux milliards. Le nœud reste au CP, donc les grands nombres ne sont demandés que par des exemples.

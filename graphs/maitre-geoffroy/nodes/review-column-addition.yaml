@@ -1,0 +1,22 @@
+label:
+  en: Column addition with larger numbers
+  fr: Revoir les additions posées
+topics:
+- cm1
+- calculation
+description:
+  en: Set out an addition of large numbers in columns, fill in missing digits and check that the answer is plausible.
+  fr: Poser une addition de grands nombres, compléter une addition à trous et vérifier que le résultat est vraisemblable.
+examples:
+- en: 6976 + 4230 = 11 206
+  fr: 6976 + 4230 = 11 206
+- en: 'The answer is plausible: 7000 + 4000 = 11 000.'
+  fr: 'Le résultat est vraisemblable : 7000 + 4000 = 11 000.'
+requires:
+- column-addition-with-carrying
+- thousands-class
+notes:
+  en:
+  - 'The lesson itself explains how to round in order to check: so `order-of-magnitude` is not a prerequisite.'
+  fr:
+  - 'La leçon explique elle-même comment arrondir pour vérifier : `order-of-magnitude` n''est donc pas un prérequis.'

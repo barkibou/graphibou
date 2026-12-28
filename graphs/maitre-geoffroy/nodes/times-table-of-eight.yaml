@@ -1,0 +1,16 @@
+label:
+  en: 8 times table
+  fr: La table de 8
+topics:
+- ce2
+- calculation
+description:
+  en: Know the 8 times table by heart. Multiplying by 8 is doubling three times, and only 8 × 8 and 8 × 9 are left to learn.
+  fr: Savoir par cœur la table de 8. Multiplier par 8, c'est doubler trois fois, et il ne reste que 8 × 8 et 8 × 9 à apprendre.
+examples:
+- en: '6 × 8: 6 × 2 = 12, 12 × 2 = 24, 24 × 2 = 48.'
+  fr: '6 × 8 : 6 × 2 = 12, 12 × 2 = 24, 24 × 2 = 48.'
+- en: 8 × 8 = 64
+  fr: 8 × 8 = 64
+requires:
+- times-table-of-seven

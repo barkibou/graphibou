@@ -1,0 +1,18 @@
+label:
+  en: Litres, decilitres and centilitres
+  fr: Le litre, le décilitre et le centilitre
+topics:
+- ce2
+- measurement
+description:
+  en: 'Know the decilitre and the centilitre, smaller than the litre, and choose the right unit: 1 L = 10 dL = 100 cL.'
+  fr: 'Connaître le décilitre et le centilitre, plus petits que le litre, et choisir l''unité qui convient : 1 L = 10 dL = 100 cL.'
+examples:
+- en: A glass of water holds about 20 cL, a bucket 10 L.
+  fr: Un verre d'eau contient environ 20 cL, un seau 10 L.
+- en: '4 glasses of 20 cL are poured from a 1 L bottle: 100 − 80 = 20, so 20 cL are left.'
+  fr: 'On verse 4 verres de 20 cL avec une bouteille de 1 L : 100 − 80 = 20, il reste 20 cL.'
+  requires:
+  - add-and-subtract-tens
+requires:
+- the-litre

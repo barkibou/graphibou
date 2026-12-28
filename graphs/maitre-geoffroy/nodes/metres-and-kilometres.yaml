@@ -1,0 +1,22 @@
+label:
+  en: Metres and kilometres
+  fr: Mètre et kilomètre (m et km)
+topics:
+- ce1
+- measurement
+description:
+  en: 1 km = 1000 m. Convert to the same unit before comparing two distances.
+  fr: 1 km = 1000 m. Convertir dans la même unité avant de comparer deux distances.
+examples:
+- en: 6 km = 6000 m
+  fr: 6 km = 6000 m
+- en: 6 km is longer than 5600 m, because 6 km = 6000 m.
+  fr: 6 km est plus long que 5600 m, car 6 km = 6000 m.
+requires:
+- units-of-length
+- number-one-thousand
+notes:
+  en:
+  - 'The exercises use numbers up to 6000. No first- or second-grade lesson introduces numbers beyond 1000: a link to complete with the next levels.'
+  fr:
+  - 'Les exercices emploient des nombres jusqu''à 6000. Aucune leçon de CP ou de CE1 ne présente les nombres après 1000 : lien à compléter avec les niveaux suivants.'

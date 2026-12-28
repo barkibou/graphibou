@@ -1,0 +1,21 @@
+label:
+  en: Parentheses in calculations
+  fr: Les parenthèses dans les calculs
+topics:
+- cm1
+- calculation
+description:
+  en: Do the calculation inside the parentheses first, and use them to group numbers that go well together.
+  fr: Faire d'abord le calcul entre parenthèses, et s'en servir pour regrouper des nombres qui vont bien ensemble.
+examples:
+- en: (3 + 4) × 2 = 14, but 3 + (4 × 2) = 11.
+  fr: (3 + 4) × 2 = 14, mais 3 + (4 × 2) = 11.
+- en: 46 + 17 + 4 = (46 + 4) + 17 = 67
+  fr: 46 + 17 + 4 = (46 + 4) + 17 = 67
+- en: (8 − 5) × (4 + 3) = 3 × 7 = 21
+  fr: (8 − 5) × (4 + 3) = 3 × 7 = 21
+  requires:
+  - times-table-of-three
+requires:
+- multiplication-as-equal-groups
+- add-and-subtract-tens

@@ -1,0 +1,17 @@
+label:
+  en: Read quarter to, ten to, etc.
+  fr: Lire les heures avec moins le quart, moins dix, etc.
+topics:
+- ce2
+- measurement
+description:
+  en: After the half hour, say the next hour minus the minutes left to reach it.
+  fr: Après la demie, dire l'heure suivante moins les minutes qui restent pour y arriver.
+examples:
+- en: '10:40: 60 − 40 = 20 minutes are left, so “20 to 11”.'
+  fr: '10 h 40 : il reste 60 − 40 = 20 minutes, donc « 11 heures moins 20 ».'
+- en: 3:45 is “quarter to 4”.
+  fr: 3 h 45, c'est « 4 heures moins le quart ».
+requires:
+- read-minutes
+- add-and-subtract-tens

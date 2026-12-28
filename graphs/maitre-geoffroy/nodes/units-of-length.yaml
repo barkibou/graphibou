@@ -1,0 +1,21 @@
+label:
+  en: Units of length (cm, m, km)
+  fr: Unités de longueur (cm, m, km)
+topics:
+- cp
+- measurement
+description:
+  en: Know the centimetre, the metre and the kilometre, and choose the unit that suits what is measured.
+  fr: Connaître le centimètre, le mètre et le kilomètre, et choisir l'unité qui convient à ce que l'on mesure.
+examples:
+- en: A key is measured in cm, a tree in m, the distance between two countries in km.
+  fr: Une clé se mesure en cm, un arbre en m, la distance entre deux pays en km.
+- en: 1 cm is the size of a drawing pin.
+  fr: 1 cm, c'est la taille d'une punaise.
+requires:
+- compare-lengths
+notes:
+  en:
+  - The lesson also says that 1 km is 1000 m. That number comes in second grade and the exercises do not need it.
+  fr:
+  - La leçon dit aussi que 1 km fait 1000 m. Ce nombre est vu au CE1 et les exercices n'en ont pas besoin.

@@ -1,0 +1,22 @@
+label:
+  en: Telling volume and mass apart
+  fr: Différencier le volume et la masse
+topics:
+- ce1
+- measurement
+description:
+  en: Volume is the space taken up, and mass is what the balance compares. Two objects can have the same volume and different masses, or the same mass and different volumes.
+  fr: Le volume, c'est la place occupée, et la masse, c'est ce que compare la balance. Deux objets peuvent avoir le même volume et des masses différentes, ou la même masse et des volumes différents.
+examples:
+- en: Two identical boxes are filled, one with sand and the other with cotton wool. The volume is the same, but the box of sand is heavier.
+  fr: On remplit deux boîtes identiques, l'une de sable, l'autre de coton. Le volume est le même, mais la boîte de sable est plus lourde.
+- en: 'On a balance, a small stone can balance a big bag of feathers: the same mass, but not the same volume.'
+  fr: 'Sur une balance, un petit caillou peut équilibrer un gros sac de plumes : même masse, mais pas le même volume.'
+requires:
+- volume
+- compare-masses
+notes:
+  en:
+  - 'Not a prerequisite of `the-litre`: this lesson clears up a confusion, but the litre can be understood without it.'
+  fr:
+  - 'N''est pas un prérequis de `the-litre` : cette leçon évite une confusion, mais on peut comprendre le litre sans elle.'

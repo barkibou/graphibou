@@ -1,0 +1,16 @@
+label:
+  en: Compare lengths
+  fr: Comparer des longueurs
+topics:
+- cp
+- measurement
+description:
+  en: Find the longer of two objects by lining them up, with a strip of paper, or by counting how many times the same unit fits.
+  fr: Trouver le plus long de deux objets en les alignant, avec une bande de papier, ou en comptant combien de fois on reporte un même étalon.
+examples:
+- en: A pencil case 6 paper clips long is longer than one 5 paper clips long.
+  fr: Une trousse de 6 trombones est plus longue qu'une trousse de 5 trombones.
+- en: Mark the length on a strip of paper to compare two objects that are apart.
+  fr: Reporter la longueur sur une bande de papier pour comparer deux objets éloignés.
+requires:
+- compare-numbers-to-ten

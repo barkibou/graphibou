@@ -1,0 +1,17 @@
+label:
+  en: Quadrilaterals
+  fr: Le quadrilatère
+topics:
+- cm1
+- space-and-geometry
+description:
+  en: Recognise the parallelogram, the rectangle, the rhombus and the square from their sides, angles and diagonals.
+  fr: Reconnaître le parallélogramme, le rectangle, le losange et le carré à leurs côtés, leurs angles et leurs diagonales.
+examples:
+- en: A rhombus has 4 equal sides and perpendicular diagonals.
+  fr: Un losange a 4 côtés égaux et des diagonales perpendiculaires.
+- en: The diagonals of a rectangle have the same length.
+  fr: Les diagonales d'un rectangle ont la même longueur.
+requires:
+- polygons
+- parallel-lines

@@ -1,0 +1,16 @@
+label:
+  en: Hundreds
+  fr: Les centaines
+topics:
+- cp
+- numbers
+description:
+  en: A hundred is 10 tens or 100 ones. Read a three-digit number starting with the hundreds.
+  fr: Une centaine, c'est 10 dizaines ou 100 unités. Lire un nombre à trois chiffres en commençant par les centaines.
+examples:
+- en: 654 is 600 + 50 + 4.
+  fr: 654, c'est 600 + 50 + 4.
+- en: 108 has one hundred, no single ten and 8 ones.
+  fr: 108 a une centaine, aucune dizaine seule et 8 unités.
+requires:
+- numbers-seventy-to-ninety-nine

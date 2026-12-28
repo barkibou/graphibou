@@ -1,0 +1,16 @@
+label:
+  en: Drawing parallel lines
+  fr: Les droites parallèles
+topics:
+- cm1
+- space-and-geometry
+description:
+  en: Know that two parallel lines always stay the same distance apart, and draw them with a ruler and a set square.
+  fr: Savoir que deux droites parallèles gardent toujours le même écart, et en tracer avec la règle et l'équerre.
+examples:
+- en: Two lines perpendicular to the same line are parallel to each other.
+  fr: Deux droites perpendiculaires à une même droite sont parallèles entre elles.
+- en: Draw the line parallel to a given line through a point A.
+  fr: Tracer la parallèle à une droite qui passe par un point A.
+requires:
+- perpendicular-lines

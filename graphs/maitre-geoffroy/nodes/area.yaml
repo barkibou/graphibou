@@ -1,0 +1,23 @@
+label:
+  en: Area
+  fr: Aire
+topics:
+- cm1
+- measurement
+description:
+  en: Measure a surface by counting squares, then with length × width for a rectangle and side × side for a square.
+  fr: Mesurer une surface en comptant des carrés, puis avec longueur × largeur pour un rectangle et côté × côté pour un carré.
+examples:
+- en: 'A bedroom 4 m by 3 m: 4 × 3 = 12 m².'
+  fr: 'Une chambre de 4 m sur 3 m : 4 × 3 = 12 m².'
+- en: A square metre is a square with 1 m sides.
+  fr: Un mètre carré est un carré de 1 m de côté.
+requires:
+- multiplication-in-rows-and-columns
+- draw-a-rectangle
+- draw-a-square
+notes:
+  en:
+  - The lesson recalls the perimeter to contrast it with area, but area can be understood without it.
+  fr:
+  - La leçon rappelle le périmètre pour l'opposer à l'aire, mais on peut comprendre l'aire sans lui.

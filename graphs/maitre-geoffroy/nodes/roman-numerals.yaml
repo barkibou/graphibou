@@ -1,0 +1,22 @@
+label:
+  en: Roman numerals
+  fr: Les chiffres romains
+topics:
+- ce2
+- numbers
+description:
+  en: 'Read and write a number with I, V, X, L, C, D and M: add the letters, except a smaller letter placed before a larger one, which is subtracted.'
+  fr: 'Lire et écrire un nombre avec I, V, X, L, C, D et M : on additionne les lettres, sauf une lettre plus petite placée avant une plus grande, que l''on soustrait.'
+examples:
+- en: XVI = 10 + 5 + 1 = 16
+  fr: XVI = 10 + 5 + 1 = 16
+- en: IX = 10 − 1 = 9
+  fr: IX = 10 − 1 = 9
+- en: MDCCLXXXIV = 1784
+  fr: MDCCLXXXIV = 1784
+  requires:
+  - thousands
+requires:
+- add-three-numbers
+- start-subtracting
+- hundreds-tens-ones

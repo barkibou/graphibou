@@ -1,0 +1,22 @@
+label:
+  en: Faces, edges and vertices of solids
+  fr: Les solides
+topics:
+- ce1
+- space-and-geometry
+description:
+  en: Count the faces, edges and vertices of the six solids, including those hidden in the drawing.
+  fr: Compter les faces, les arêtes et les sommets des six solides, y compris ceux que l'on ne voit pas sur le dessin.
+examples:
+- en: A cube has 6 faces, 12 edges and 8 vertices.
+  fr: Un cube a 6 faces, 12 arêtes et 8 sommets.
+- en: A square pyramid has 5 faces, 8 edges and 5 vertices.
+  fr: Une pyramide à base carrée a 5 faces, 8 arêtes et 5 sommets.
+requires:
+- solid-shapes
+- numbers-to-twenty
+notes:
+  en:
+  - The lesson introduces the six solids again. `solid-shapes` is kept as a prerequisite because this continues the first-grade lesson.
+  fr:
+  - La leçon présente à nouveau les six solides. `solid-shapes` est gardé comme prérequis parce que c'est la suite de la leçon de CP.

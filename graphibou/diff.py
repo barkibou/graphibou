@@ -29,7 +29,7 @@ import yaml
 
 from graphibou.check import Ancestors, Graph, ancestors_of, description_text, example_requires, find_cycle
 from graphibou.listing import depths
-from graphibou.loader import LANGUAGES, NODES_DIR, ROOT, load_nodes
+from graphibou.loader import LANGUAGES, ROOT, Source, load_nodes
 from graphibou.requires import graph_of, learning_graph_of
 
 # Two files this much alike, one removed and one added, are one node renamed.
@@ -38,9 +38,9 @@ SAME_NODE = 0.6
 TEXT_FIELDS = ("label", "aliases", "description", "examples", "non-examples", "notes", "sources")
 
 
-def nodes_at(ref: str) -> dict[str, Any]:
+def nodes_at(source: Source, ref: str) -> dict[str, Any]:
     """Node id -> content of its file as it is at the git revision `ref`, unchecked."""
-    folder = NODES_DIR.relative_to(ROOT).as_posix()
+    folder = source.nodes_dir.relative_to(ROOT).as_posix()
     listed = subprocess.run(
         ["git", "ls-tree", "-r", "--name-only", ref, folder],
         cwd=ROOT, capture_output=True, text=True, check=True,
@@ -279,13 +279,13 @@ def count_nodes_by_idea(lost_by_node: dict[str, set[str]]) -> list[str]:
     return [f"  {idea}: {n} node(s)" for idea, n in sorted(counts.items(), key=lambda item: (-item[1], item[0]))]
 
 
-def main(ref: str) -> int:
+def main(source: Source, ref: str) -> int:
     try:
-        before_nodes = nodes_at(ref)
+        before_nodes = nodes_at(source, ref)
     except subprocess.CalledProcessError as error:
         print(f"cannot read the graph at '{ref}': {error.stderr.strip()}")
         return 1
-    now_nodes = load_nodes()
+    now_nodes = load_nodes(source)
     renames = find_renames(before_nodes, now_nodes)
     print("\n".join(describe_structure(ref, before_nodes, now_nodes, renames)))
     # From here on a node renamed is one node, compared under its new id.

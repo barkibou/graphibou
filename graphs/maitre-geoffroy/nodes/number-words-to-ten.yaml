@@ -1,0 +1,16 @@
+label:
+  en: Number words to 10
+  fr: Les nombres en lettres jusqu'à 10
+topics:
+- cp
+- numbers
+description:
+  en: Read the words from zero to ten (in French) and match them with the digits.
+  fr: Lire les mots de zéro à dix et les relier au nombre en chiffres.
+examples:
+- en: '“neuf” is the only word starting with n: it is 9.'
+  fr: '« neuf » est le seul mot qui commence par n : c''est 9.'
+- en: Match “huit” with 8.
+  fr: Relier « huit » à 8.
+requires:
+- numbers-to-ten

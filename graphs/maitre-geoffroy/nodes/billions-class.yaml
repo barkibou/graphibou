@@ -1,0 +1,16 @@
+label:
+  en: The billions class
+  fr: La classe des milliards
+topics:
+- cm1
+- numbers
+description:
+  en: Read and write numbers up to billions, and tell the digit in a place from the total number of units of that place.
+  fr: Lire et écrire les nombres jusqu'aux milliards, et distinguer le chiffre d'un rang du nombre total d'unités de ce rang.
+examples:
+- en: 65 879 000 000 is read 65 billion 879 million.
+  fr: 65 879 000 000 se lit 65 milliards 879 millions.
+- en: In this number, the millions digit is 9, but there are 65 879 millions in all.
+  fr: Dans ce nombre, le chiffre des unités de millions est 9, mais il y a 65 879 millions en tout.
+requires:
+- millions-class
