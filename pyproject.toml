@@ -3,7 +3,7 @@ name = "graphibou"
 version = "0.1.0"
 description = "A prerequisite graph of mathematical concepts"
 readme = "README.md"
-license = "MIT"
+license = "MIT AND CC-BY-SA-4.0"
 license-files = ["LICENSE", "LICENSE-CODE", "LICENSE-DATA"]
 requires-python = ">=3.10"
 dependencies = ["pyyaml"]
@@ -15,7 +15,7 @@ graphibou = "graphibou.cli:main"
 dev = ["mypy", "types-PyYAML"]
 
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling>=1.27"]
 build-backend = "hatchling.build"
 
 [tool.mypy]

@@ -16,11 +16,14 @@ agent workflow and code conventions.
   question of scope, which the maintainers settle. Ask the person directing
   you before writing it; if they are not a maintainer, the question goes in a
   GitHub issue first.
-- **Original and openly licensed content only**: read *License* in `README.md`.
-  Code is MIT and graph data and docs are CC BY-SA 4.0. Never import, copy, or
-  mirror a privately licensed course, textbook, or curriculum — even with
-  rewritten descriptions and examples — without explicit written permission
-  from the rights holder.
+- **Original and compatibly licensed content only**: read *License* in
+  `README.md`. Code is MIT and graph data and docs are CC BY-SA 4.0. Never
+  import, copy, or mirror a privately licensed course, textbook, or curriculum
+  — even with rewritten descriptions and examples — unless the rights holder
+  has released it under an accepted compatible license (CC BY-SA 4.0,
+  CC BY 4.0, CC0 1.0, or public domain; private permission to Graphibou is not
+  enough) and that grant is recorded in the pull request (and, for a node, in
+  `notes`).
 - **Flags are maintainers' calls**: apply the README rules, then list in your
   report every flag you set *and* every flag you considered and left off (with
   the reason) so a maintainer can reverse either easily.
