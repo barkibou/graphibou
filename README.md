@@ -539,3 +539,24 @@ data/topics.yaml the list of topics
 graphibou/       the Python tools
 viewer/          the HTML, CSS and JavaScript of the viewer
 ```
+
+## License
+
+Graphibou is dual-licensed:
+
+- **Code** (`graphibou/`, `viewer/`, and configuration/workflow files):
+  [MIT License](LICENSE-CODE).
+- **Graph data and documentation** (`data/`, `README.md`, `AGENTS.md`):
+  [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE-DATA).
+
+### Contributions and third-party material
+
+By contributing to this repository, you agree to license your contributions
+under the licenses above (MIT for code, CC BY-SA 4.0 for graph data and
+documentation).
+
+All contributed nodes and texts must be original work, or adapted from sources
+under a compatible open license or in the public domain (with attribution). Do
+not import or mirror privately licensed courses, textbooks, or curricula — even
+with rewritten text — without explicit written permission from the rights
+holder.

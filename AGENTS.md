@@ -16,6 +16,11 @@ agent workflow and code conventions.
   question of scope, which the maintainers settle. Ask the person directing
   you before writing it; if they are not a maintainer, the question goes in a
   GitHub issue first.
+- **Original and openly licensed content only**: read *License* in `README.md`.
+  Code is MIT and graph data and docs are CC BY-SA 4.0. Never import, copy, or
+  mirror a privately licensed course, textbook, or curriculum — even with
+  rewritten descriptions and examples — without explicit written permission
+  from the rights holder.
 - **Flags are maintainers' calls**: apply the README rules, then list in your
   report every flag you set *and* every flag you considered and left off (with
   the reason) so a maintainer can reverse either easily.
