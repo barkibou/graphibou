@@ -280,6 +280,11 @@ itself, so the node says where they come from. The mathematics needs no source.
 A source has a `title` and an `https` address, and is the same for both
 languages.
 
+A source that a design decision leans on, or that several nodes share, also
+gets a file of reading notes in [references/](references/README.md): what it
+says, with the page, and what it does not say. A node never points to that
+folder in place of its own `sources`.
+
 ### Topics
 
 A node can be tagged with one or more topics, which group nodes for browsing
@@ -412,7 +417,8 @@ The tools are a small Python package, `graphibou`, run with
 run.
 
 Check the graph (schema and bilingual parity, typography, graph structure —
-cycles, redundant edges, connectivity — strategy rules, and note references):
+cycles, redundant edges, connectivity — strategy rules, note references, and the
+headers of the files in `references/`):
 
 ```
 uv run graphibou check
@@ -537,6 +543,7 @@ type-checked, and every push to `main` also publishes the viewer
 data/nodes/      one YAML file per node
 data/topics.yaml the list of topics
 graphibou/       the Python tools
+references/      reading notes on the sources that design decisions lean on
 viewer/          the HTML, CSS and JavaScript of the viewer
 ```
 
@@ -546,7 +553,8 @@ Graphibou is dual-licensed:
 
 - **Code** (`graphibou/`, `viewer/`, and configuration/workflow files):
   [MIT License](LICENSE-CODE).
-- **Graph data and documentation** (`data/`, `README.md`, `AGENTS.md`):
+- **Graph data and documentation** (`data/`, `references/`, `README.md`,
+  `AGENTS.md`):
   [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE-DATA).
 
 ### Contributions and third-party material

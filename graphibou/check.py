@@ -5,6 +5,7 @@ from typing import Any, TypeGuard
 import yaml
 
 from graphibou.loader import LANGUAGES, NODES_DIR, TOPICS_FILE, read_yaml
+from graphibou.references import check_references
 
 FIELDS = ("label", "description", "examples", "requires")
 # Optional fields written by language, and the other optional fields.
@@ -600,6 +601,7 @@ def main() -> int:
         + check_labels(nodes)
         + check_note_references(nodes)
         + check_notation_rules(graph)
+        + check_references()
     )
     if errors:
         print("\n".join(errors))
