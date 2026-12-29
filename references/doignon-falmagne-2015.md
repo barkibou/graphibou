@@ -12,31 +12,56 @@ which are also the printed ones.
 
 ## What it says that we use
 
-- **A prerequisite relation with one way to each item is a quasi order**
-  (Theorem 10, Birkhoff, p. 10). The sets of items a learner can know are
-  then closed under union and under intersection. This is the case of a
-  graph where each node has one list of `requires`.
-- **Several ways to an item are written as clauses** (Definition 17, p. 14).
-  A surmise function gives each item a collection of sets of items, its
-  clauses. Each clause holds the item, and no clause of an item is inside
-  another one.
-- **Example 16, pp. 13–14.** Item b has three clauses: "either item d, or
-  items a and c, or items c and e". This is the shape of an item that has
-  alternative sets of prerequisites.
-- **Clauses and knowledge spaces say the same thing** (Theorem 18, p. 14).
-  The surmise functions on a set are in one-to-one correspondence with the
-  granular knowledge spaces on it, and the clauses of an item are the atoms
-  at that item, which are the minimal states that hold it.
+- **The words of the theory** (p. 3, Definition 1). The items are what can
+  be known, here the nodes. A knowledge state, or state, is a set of items
+  that one learner can know at some moment. The items with the collection
+  of all their states are a knowledge structure.
+- **A knowledge space** (p. 8, Definition 5) is a collection of states
+  closed under union: when two sets of items are states, the items that are
+  in one or the other are a state too.
+- **One list of prerequisites per item gives states closed under union and
+  under intersection** (p. 10, Theorem 10, which the survey credits to
+  Birkhoff, 1937). A relation "q comes before r" that holds of each item
+  with itself and passes along chains is a quasi order: `requires`, followed
+  as far down as it goes, is one. The theorem says that such a relation and
+  a collection of states closed under union and under intersection, which
+  the survey calls a quasi ordinal space, are the same information. The
+  states are the sets that hold, with each item, all that comes before it.
+  This is the case of a graph where each node has one list of `requires`.
 - **Closure under intersection is the part that fails with alternatives**
-  (p. 10): it "does not make good pedagogical sense".
-- **A learning space** is the case where any clause is a clause for one item
-  only (Theorem 19, p. 15).
+  (p. 10): it "does not make good pedagogical sense". The survey gives no
+  reason there. Ours: when an item can be reached in two ways, two learners
+  may both know it, and what they have in common may lack both ways.
+- **Several ways to an item are written as clauses** (p. 14, Definition 17).
+  A clause for an item is a set of items that is enough to know it, the item
+  itself included. A surmise function gives each item its clauses, at least
+  one, under three conditions: a clause holds its item; a clause holds, for
+  each of its items, a clause for that item; and no clause of an item is
+  inside another clause of the same item.
+- **An item with three clauses** (pp. 13–14, Example 16). Among five items
+  a to e, item b has the clauses {b, d}, {a, b, c} and {b, c, e}: b is
+  mastered after "either item d, or items a and c, or items c and e". This
+  is the shape of an item that has alternative sets of prerequisites.
+- **Clauses and knowledge spaces say the same thing** (p. 14, Theorem 18,
+  which the survey credits to Doignon and Falmagne, 1985). The clauses of an
+  item are the smallest states that hold it, which the survey calls the
+  atoms at that item (p. 11, Definition 12). The theorem says that giving
+  the clauses of every item and giving the states are the same information,
+  for a knowledge space where every state that holds an item holds an atom
+  at it (a granular one). Every finite knowledge space is such (p. 11).
+- **A learning space** (p. 5, Definition 3) is a collection of states with
+  two properties: from a state inside a larger one, the larger is reached
+  one item at a time, and an item that can be learned from a state can be
+  learned from any larger state. A finite knowledge space is a learning
+  space exactly when no clause is a clause for two items (p. 15, Theorem 19).
 
 ## What it does not say
 
-- **No reduced diagram for clauses.** The Hasse diagram is given for partial
-  orders only. For surmise systems the paper says that attempts to extend it
-  "are reported" in two other works, and gives none (p. 15). Read: pp. 10–15.
+- **No reduced diagram for clauses.** The Hasse diagram, which draws an
+  order with only the edges that no chain of other edges gives, is named for
+  orders only. For items with clauses the survey says that attempts to
+  extend it "are reported" in two other works, Doignon and Falmagne (1999)
+  and Falmagne and Doignon (2011), and gives none (p. 15). Read: pp. 10–15.
   Sections 6 to 12 were searched for "Hasse", "diagram" and "clause" only.
 - **Nothing on mathematics curricula** as such, or on what makes a good item.
 

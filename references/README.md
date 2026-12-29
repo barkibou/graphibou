@@ -54,6 +54,17 @@ Then three parts:
 
 Say which pages are meant when the printed pages and those of the PDF differ.
 
+Two rules for a line of notes, so that it can be followed without opening
+the source:
+
+- **Say in words when the source credits a claim to someone else**: "p. 10,
+  Theorem 10, which the survey credits to Birkhoff (1937)", and not
+  "(Theorem 10, Birkhoff, p. 10)". The notes vouch for the source that was
+  read, and not for the work it cites.
+- **Explain a term of the source where it is first used**, in a few words
+  and in the line itself. Give the source's own word beside the plain one,
+  so that it can be searched for.
+
 ## The sources themselves
 
 They are not in the repository, and no command here downloads them. A file

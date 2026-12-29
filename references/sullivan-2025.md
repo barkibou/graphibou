@@ -16,12 +16,14 @@ English-speaking children aged 3 to 6. Pages are those of the PDF.
   English-speaking preschoolers make counting errors mostly in the irregular
   teens and at the turns of ten, "often stopping at 29, 39, or 49" and not
   in the middle of a ten. Children who stop there can often go on once told
-  the next ten word. The second finding is credited to Chu et al., 2020.
+  the next ten word. The article credits the first finding to five works,
+  from Siegler and Robinson (1982) to Chu et al. (2020), and the second to
+  Chu et al. (2020). None of them was read here.
 - **Why the turns of ten** (p. 2). A child who builds numbers by a rule,
   a ten word then a word from one to nine, still has to know the ten words
   by heart, since "fifty" does not show five or ten.
-- **Its own counting data** (p. 5). The mean highest count before a first
-  error was 29.95. More than half of the children, 45 of 86, did not count
+- **Its own counting data** (p. 5). Each child counted aloud as far as they
+  could. The mean highest count before a first error was 29.95. More than half of the children, 45 of 86, did not count
   to 20. Nine made errors at a turn of ten: five stopped at 29, three at 39
   and one at 49. Twenty-four made errors elsewhere, and eight counted to
   100 or more with no error. These four counts add up to 86, and the article

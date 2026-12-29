@@ -7,7 +7,7 @@ sha256: 87bb47e6d898d18fbc284e0982f3f6472dde1316afd6d90763b885ef05b96301
 license: not stated in the document
 ---
 
-Grand N, no. 25, printed pages 5 to 22. The year is not in the file. The
+The journal Grand N, no. 25, printed pages 5 to 22. The year is not in the file. The
 PDF is a scan with a text layer, 18 pages. Pages below are the printed
 ones, which are the page of the PDF plus 4. The text layer has reading
 mistakes ("Il enfants" for "11 enfants"), so the figures of pp. 6–8 were
