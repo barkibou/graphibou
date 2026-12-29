@@ -553,7 +553,8 @@ Graphibou is dual-licensed:
 
 - **Code** (`graphibou/`, `viewer/`, and configuration/workflow files):
   [MIT License](LICENSE-CODE).
-- **Graph data and documentation** (`data/`, `README.md`, `AGENTS.md`):
+- **Graph data and documentation** (`data/`, `references/`, `README.md`,
+  `AGENTS.md`):
   [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE-DATA).
 
 ### Contributions and third-party material
