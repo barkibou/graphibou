@@ -4,7 +4,7 @@ authors: Jess Sullivan, Joseph Alvarez, Sophie Cramer-Benjamin, Sadie Holcomb, M
 year: 2025
 url: https://jnc.psychopen.eu/index.php/jnc/article/download/14757/14757.pdf
 sha256: 0fbbef4ccddfc2e963797b18194aba6199c92bc0fa73c1b279edd308847ceb0b
-licence: CC BY 4.0, stated on page 1
+license: CC BY 4.0, stated on page 1
 ---
 
 Journal of Numerical Cognition, vol. 11, article e14757, 12 pages. 86
@@ -23,7 +23,10 @@ English-speaking children aged 3 to 6. Pages are those of the PDF.
 - **Its own counting data** (p. 5). The mean highest count before a first
   error was 29.95. More than half of the children, 45 of 86, did not count
   to 20. Nine made errors at a turn of ten: five stopped at 29, three at 39
-  and one at 49. Twenty-four made errors elsewhere.
+  and one at 49. Twenty-four made errors elsewhere, and eight counted to
+  100 or more with no error. These four counts add up to 86, and the article
+  does not say that the groups are separate: seven of the twenty-four "did
+  not count past 20".
 - **Its own finding** (pp. 8–9). Children gave the number after a made-up
   ten word, such as "blicky-seven", about as well as after an English one.
   They gave the right next number for 30.4% of English numbers beyond their

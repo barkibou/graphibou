@@ -4,7 +4,7 @@ authors: Jean-Paul Doignon, Jean-Claude Falmagne
 year: 2015
 url: https://arxiv.org/pdf/1511.06757
 sha256: 6a504095b40f3c612bf0ba19e86a55d10e5185e34b612fc4ec9bec609e1d4ae1
-licence: not stated in the document; the terms of arXiv were not checked
+license: not stated in the document; the terms of arXiv were not checked
 ---
 
 A survey of knowledge space theory, 51 pages. Pages are those of the PDF,

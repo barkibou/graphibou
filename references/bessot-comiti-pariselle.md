@@ -4,7 +4,7 @@ authors: Annie Bessot, Claude Comiti, Claude Pariselle
 year: not found
 url: https://irem.univ-grenoble-alpes.fr/medias/fichier/25n1_1563345783875-pdf
 sha256: 87bb47e6d898d18fbc284e0982f3f6472dde1316afd6d90763b885ef05b96301
-licence: not stated in the document
+license: not stated in the document
 ---
 
 Grand N, no. 25, printed pages 5 to 22. The year is not in the file. The

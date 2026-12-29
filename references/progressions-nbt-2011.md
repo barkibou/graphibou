@@ -4,7 +4,7 @@ authors: The Common Core Standards Writing Team
 year: 2011
 url: https://commoncoretools.wordpress.com/wp-content/uploads/2011/04/ccss_progression_nbt_2011_04_073.pdf
 sha256: 5630221b87b34418e97be6d23a94745e07c67d18270f118d2263fe65fa5d85b0
-licence: copyright of the writing team, no licence stated
+license: copyright of the writing team, no license stated
 ---
 
 The draft of 7 April 2011, 19 pages. Pages are those of the PDF, which are
