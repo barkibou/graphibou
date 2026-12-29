@@ -546,3 +546,37 @@ graphibou/       the Python tools
 references/      reading notes on the sources that design decisions lean on
 viewer/          the HTML, CSS and JavaScript of the viewer
 ```
+
+## License
+
+Graphibou is dual-licensed:
+
+- **Code** (`graphibou/`, `viewer/`, and configuration/workflow files):
+  [MIT License](LICENSE-CODE).
+- **Graph data and documentation** (`data/`, `README.md`, `AGENTS.md`):
+  [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE-DATA).
+
+### Contributions and third-party material
+
+By contributing to this repository, you agree to license your contributions
+under the licenses above (MIT for code, CC BY-SA 4.0 for graph data and
+documentation).
+
+All contributed nodes, texts, and code must be original work, or adapted from
+material whose rights holder has released it under a license compatible with
+redistribution under Graphibou's licenses:
+
+- **Graph data and documentation** (redistributed under CC BY-SA 4.0):
+  CC BY-SA 4.0, CC BY 4.0, CC0 1.0, or public domain (not CC BY-NC, CC BY-ND,
+  GFDL, or privately licensed work).
+- **Code** (redistributed under MIT): MIT, BSD-2-Clause, BSD-3-Clause, ISC,
+  0BSD, CC0 1.0, or public domain (not copyleft licenses such as GPL, LGPL, or
+  AGPL).
+
+Do not import or mirror privately licensed courses, textbooks, or curricula —
+even with rewritten text — unless the rights holder has released that material
+under one of the accepted licenses above. Private permission granted only to
+Graphibou is not enough, because everything in `data/` is redistributed to
+everyone under CC BY-SA 4.0. Whenever third-party material is used, record its
+source, attribution, and a link to the license grant in the pull request — and,
+for a node, in its `notes` field.
