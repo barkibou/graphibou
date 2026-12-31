@@ -6,3 +6,7 @@ Graphibou is dual-licensed:
   `AGENTS.md`) are licensed under the Creative Commons
   Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0). See
   LICENSE-DATA.
+
+An installed package holds the graph data in `graphibou/data/` and the viewer
+files in `graphibou/viewer_files/`. Each keeps the license it has in the
+repository: CC BY-SA 4.0 for the first and MIT for the second.
