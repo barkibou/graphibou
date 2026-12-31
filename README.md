@@ -534,8 +534,30 @@ uv run mypy
 ```
 
 On GitHub, every pull request and every push to `main` is validated and
-type-checked, and every push to `main` also publishes the viewer
+type-checked, the package is built and installed to check that it carries the
+graph, and every push to `main` also publishes the viewer
 (`.github/workflows/pages.yml`).
+
+### Using the graph from Python
+
+The package carries the graph, so installing it is enough to read the nodes
+from another project:
+
+```
+pip install git+https://github.com/barkibou/graphibou
+```
+
+```python
+from graphibou import load_nodes, load_topics
+
+nodes = load_nodes()    # node id -> the content of its YAML file
+topics = load_topics()  # topic id -> its labels by language
+```
+
+An installed package holds the graph as it was when it was built. `graphibou
+check`, `list`, `build` and the reports work on that graph, and `build`
+writes `build/index.html` in the current folder. `show diff` compares with a
+git revision and needs a checkout.
 
 ## Layout
 
@@ -556,6 +578,10 @@ Graphibou is dual-licensed:
 - **Graph data and documentation** (`data/`, `references/`, `README.md`,
   `AGENTS.md`):
   [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE-DATA).
+
+An installed package holds the graph data in `graphibou/data/` and the viewer
+files in `graphibou/viewer_files/`. Each keeps the license it has here: CC
+BY-SA 4.0 for the first and MIT for the second.
 
 ### Contributions and third-party material
 

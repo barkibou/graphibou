@@ -29,7 +29,7 @@ import yaml
 
 from graphibou.check import Ancestors, Graph, ancestors_of, description_text, example_requires, find_cycle
 from graphibou.listing import depths
-from graphibou.loader import LANGUAGES, NODES_DIR, ROOT, load_nodes
+from graphibou.loader import INSTALLED, LANGUAGES, NODES_DIR, ROOT, load_nodes
 from graphibou.requires import graph_of, learning_graph_of
 
 # Two files this much alike, one removed and one added, are one node renamed.
@@ -40,6 +40,8 @@ TEXT_FIELDS = ("label", "aliases", "description", "examples", "non-examples", "n
 
 def nodes_at(ref: str) -> dict[str, Any]:
     """Node id -> content of its file as it is at the git revision `ref`, unchecked."""
+    if INSTALLED:
+        raise SystemExit("show diff compares with a git revision: run it from a checkout of the repository")
     folder = NODES_DIR.relative_to(ROOT).as_posix()
     listed = subprocess.run(
         ["git", "ls-tree", "-r", "--name-only", ref, folder],

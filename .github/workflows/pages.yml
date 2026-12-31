@@ -25,6 +25,13 @@ jobs:
         run: uv run --locked graphibou check
       - name: Check the types
         run: uv run --locked mypy
+      # The wheel is installed alone, away from the checkout, so the check
+      # reads the graph that the wheel carries and fails if it carries none.
+      - name: Check that the installed package carries the graph
+        run: |
+          uv build --wheel
+          cd "$RUNNER_TEMP"
+          uv run --isolated --no-project --with "$GITHUB_WORKSPACE"/dist/graphibou-*.whl graphibou check
       - name: Build the viewer
         run: uv run --locked graphibou build
       - name: Keep the viewer for publication
