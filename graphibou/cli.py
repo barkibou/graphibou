@@ -2,7 +2,7 @@
 import argparse
 import sys
 
-from graphibou import check, diff, lang_drift, listing, notations, requires, viewer
+from graphibou import build, check, diff, lang_drift, listing, notations, requires
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -44,10 +44,10 @@ def build_parser() -> argparse.ArgumentParser:
     index = commands.add_parser("list", help="list the nodes, one per line, by depth")
     index.add_argument("--topic", help="keep to the nodes of one topic, such as fractions")
     index.add_argument("--aliases", action="store_true", help="also give the other names of each node")
-    build = commands.add_parser("build", help="build the HTML viewer in build/index.html")
-    build.add_argument(
-        "target", nargs="?", choices=["viewer"], default="viewer",
-        help="what to build (default: viewer, the only one)",
+    builds = commands.add_parser("build", help="build the HTML explorer in build/index.html")
+    builds.add_argument(
+        "target", nargs="?", choices=["explorer"], default="explorer",
+        help="what to build (default: explorer, the only one)",
     )
     return parser
 
@@ -59,7 +59,7 @@ def main() -> int:
     if args.command == "list":
         return listing.main(args.topic, args.aliases)
     if args.command == "build":
-        return viewer.main()
+        return build.main()
     if args.report == "requires":
         return requires.main(args.node, args.idea)
     if args.report == "diff":

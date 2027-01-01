@@ -5,7 +5,7 @@ from typing import Any
 import yaml
 
 PACKAGE = Path(__file__).resolve().parent
-# The wheel carries `data/` and `viewer/` inside the package (see pyproject.toml).
+# The wheel carries `data/` and `explorer/` inside the package (see pyproject.toml).
 # In a checkout they are at the root of the repository, beside the package.
 INSTALLED = (PACKAGE / "data").is_dir()
 # The root of the repository. It means nothing for an installed package.

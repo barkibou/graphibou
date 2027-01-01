@@ -4,7 +4,7 @@ from pathlib import Path
 
 from graphibou.loader import INSTALLED, PACKAGE, ROOT, load_nodes, load_topics
 
-VIEWER_DIR = PACKAGE / "viewer_files" if INSTALLED else ROOT / "viewer"
+EXPLORER_DIR = PACKAGE / "explorer" if INSTALLED else ROOT / "explorer"
 
 # Placeholders in the template and the script.
 STYLE = "/* __STYLE__ */"
@@ -14,7 +14,7 @@ DATA = '"__GRAPH_DATA__"'
 
 def fill(text: str, placeholder: str, content: str) -> str:
     if text.count(placeholder) != 1:
-        raise SystemExit(f"expected exactly one {placeholder} placeholder in the viewer files")
+        raise SystemExit(f"expected exactly one {placeholder} placeholder in the explorer files")
     return text.replace(placeholder, content)
 
 
@@ -23,9 +23,9 @@ def main() -> int:
     graph = {"nodes": nodes, "topics": load_topics()}
     # "</" is escaped so node text can never close the surrounding <script> tag.
     data = json.dumps(graph, ensure_ascii=False).replace("</", "<\\/")
-    script = fill((VIEWER_DIR / "viewer.js").read_text(encoding="utf-8"), DATA, data)
-    page = (VIEWER_DIR / "template.html").read_text(encoding="utf-8")
-    page = fill(page, STYLE, (VIEWER_DIR / "style.css").read_text(encoding="utf-8"))
+    script = fill((EXPLORER_DIR / "explorer.js").read_text(encoding="utf-8"), DATA, data)
+    page = (EXPLORER_DIR / "template.html").read_text(encoding="utf-8")
+    page = fill(page, STYLE, (EXPLORER_DIR / "style.css").read_text(encoding="utf-8"))
     page = fill(page, SCRIPT, script)
     # A checkout builds at its root, and an installed package where it is run.
     base = Path.cwd() if INSTALLED else ROOT

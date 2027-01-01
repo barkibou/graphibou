@@ -206,7 +206,7 @@ longer ids name what is built on it (`addition-notation`,
 
 Avoid renaming a node. Its id is what the rest of the world holds on to: the
 `requires` lists and notes of other nodes, the address of the node in the
-viewer, and anything built on the graph, such as a record of what a student
+explorer, and anything built on the graph, such as a record of what a student
 knows. The first can be fixed in the same change; the others break silently and
 cannot be found from here. So choose the id with care, and rename only for a
 reason that will not come back. A rename is one pull request with nothing else
@@ -402,7 +402,7 @@ whatever required it requires its prerequisites instead.
   - In a note, name another node by its exact `id` between backticks, in
     both languages: *"The line is in `` `lines` ``."* The validator checks
     that what stands between backticks is a node, and refuses an id of
-    several words written without them. The viewer turns the id into a link.
+    several words written without them. The explorer turns the id into a link.
     Backticks are for sentences only: `requires`, `topics`, `kind` and
     `flags` hold bare ids.
   - When a node could look like a `leap` and is left unflagged, explain why in
@@ -520,7 +520,7 @@ words often explains. An exponent counts as a number of its own, so that 2³
 against 2², or cm² against cm³, is listed. Nodes given in one language only
 are left out.
 
-Build the viewer, a single HTML page described in "Browsing the graph" above:
+Build the explorer, a single HTML page described in "Browsing the graph" above:
 
 ```
 uv run graphibou build
@@ -535,7 +535,7 @@ uv run mypy
 
 On GitHub, every pull request and every push to `main` is validated and
 type-checked, the package is built and installed to check that it carries the
-graph, and every push to `main` also publishes the viewer
+graph, and every push to `main` also publishes the explorer
 (`.github/workflows/pages.yml`).
 
 ### Using the graph from Python
@@ -564,24 +564,24 @@ git revision and needs a checkout.
 ```
 data/nodes/      one YAML file per node
 data/topics.yaml the list of topics
+explorer/        the HTML, CSS and JavaScript of the explorer
 graphibou/       the Python tools
 references/      reading notes on the sources that design decisions lean on
-viewer/          the HTML, CSS and JavaScript of the viewer
 ```
 
 ## License
 
 Graphibou is dual-licensed:
 
-- **Code** (`graphibou/`, `viewer/`, and configuration/workflow files):
+- **Code** (`graphibou/`, `explorer/`, and configuration/workflow files):
   [MIT License](LICENSE-CODE).
 - **Graph data and documentation** (`data/`, `references/`, `README.md`,
   `AGENTS.md`):
   [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE-DATA).
 
-An installed package holds the graph data in `graphibou/data/` and the viewer
-files in `graphibou/viewer_files/`. Each keeps the license it has here: CC
-BY-SA 4.0 for the first and MIT for the second.
+An installed package holds the graph data in `graphibou/data/` and the
+explorer files in `graphibou/explorer/`. Each keeps the license it has here:
+CC BY-SA 4.0 for the first and MIT for the second.
 
 ### Contributions and third-party material
 
