@@ -142,11 +142,11 @@ polite (and if everything is clean, say so briefly without inventing nits):
   where something is, what a node requires or is kept out of, or what a node
   says; it stays a word when it names the thing itself.
 
-## Code & viewer
+## Code & explorer
 
 - Python is strictly type-annotated and must pass `uv run mypy`.
 - Keep functions pure: build and return new values instead of mutating
   arguments (no `errors += ...` on a passed-in list).
-- The viewer (`viewer/`) is plain HTML, CSS, and JS with no build step. Check
-  changes with `node --check viewer/viewer.js`, rebuild via
+- The explorer (`explorer/`) is plain HTML, CSS, and JS with no build step.
+  Check changes with `node --check explorer/explorer.js`, rebuild via
   `uv run graphibou build`, and verify in a browser — not only by reading.

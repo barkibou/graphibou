@@ -1,5 +1,5 @@
 # Validates the graph on every pull request and every push to main. On pushes
-# to main, also publishes the viewer with GitHub Pages.
+# to main, also publishes the explorer with GitHub Pages.
 name: Validate and publish
 
 on:
@@ -27,8 +27,8 @@ jobs:
         run: uv run --locked mypy
       # The wheel is built from the sdist and installed alone, away from the
       # checkout, so each command reads what the wheel carries and fails if
-      # the graph or the viewer files are missing from it.
-      - name: Check that the installed package carries the graph and the viewer
+      # the graph or the explorer files are missing from it.
+      - name: Check that the installed package carries the graph and the explorer
         run: |
           uv build --out-dir "$RUNNER_TEMP/dist"
           cd "$RUNNER_TEMP"
@@ -37,9 +37,9 @@ jobs:
           installed graphibou build
           test -s build/index.html
           installed python -c "from graphibou import load_nodes, load_topics; assert load_nodes() and load_topics()"
-      - name: Build the viewer
+      - name: Build the explorer
         run: uv run --locked graphibou build
-      - name: Keep the viewer for publication
+      - name: Keep the explorer for publication
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v5
         with:
