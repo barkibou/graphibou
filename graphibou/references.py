@@ -9,7 +9,7 @@ from typing import Any
 
 import yaml
 
-from graphibou.loader import ROOT
+from graphibou.loader import INSTALLED, ROOT
 
 REFERENCES_DIR = ROOT / "references"
 INDEX_FILE = REFERENCES_DIR / "README.md"
@@ -68,7 +68,8 @@ def check_header(header: dict[str, Any] | str) -> list[str]:
 
 def check_references() -> list[str]:
     """Return what is wrong with the files of notes and with their index."""
-    if not REFERENCES_DIR.is_dir():
+    # The notes stay in the repository: an installed package has none to check.
+    if INSTALLED or not REFERENCES_DIR.is_dir():
         return []
     index = INDEX_FILE.read_text(encoding="utf-8") if INDEX_FILE.is_file() else ""
     files = notes_files()

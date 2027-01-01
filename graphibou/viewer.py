@@ -1,10 +1,10 @@
 """Build a self-contained HTML page to browse the graph (build/index.html)."""
 import json
+from pathlib import Path
 
-from graphibou.loader import ROOT, load_nodes, load_topics
+from graphibou.loader import INSTALLED, PACKAGE, ROOT, load_nodes, load_topics
 
-VIEWER_DIR = ROOT / "viewer"
-OUTPUT = ROOT / "build" / "index.html"
+VIEWER_DIR = PACKAGE / "viewer_files" if INSTALLED else ROOT / "viewer"
 
 # Placeholders in the template and the script.
 STYLE = "/* __STYLE__ */"
@@ -27,7 +27,10 @@ def main() -> int:
     page = (VIEWER_DIR / "template.html").read_text(encoding="utf-8")
     page = fill(page, STYLE, (VIEWER_DIR / "style.css").read_text(encoding="utf-8"))
     page = fill(page, SCRIPT, script)
-    OUTPUT.parent.mkdir(exist_ok=True)
-    OUTPUT.write_text(page, encoding="utf-8")
-    print(f"Wrote {OUTPUT.relative_to(ROOT)} ({len(nodes)} nodes)")
+    # A checkout builds at its root, and an installed package where it is run.
+    base = Path.cwd() if INSTALLED else ROOT
+    output = base / "build" / "index.html"
+    output.parent.mkdir(exist_ok=True)
+    output.write_text(page, encoding="utf-8")
+    print(f"Wrote {output.relative_to(base)} ({len(nodes)} nodes)")
     return 0

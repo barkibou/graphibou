@@ -18,6 +18,15 @@ dev = ["mypy", "types-PyYAML"]
 requires = ["hatchling>=1.27"]
 build-backend = "hatchling.build"
 
+# The graph and the viewer files stay at the root of the repository, and the
+# wheel carries them inside the package, where graphibou/loader.py finds them.
+[tool.hatch.build.targets.wheel.force-include]
+"data" = "graphibou/data"
+"viewer" = "graphibou/viewer_files"
+
+[tool.hatch.build.targets.sdist]
+only-include = ["graphibou", "data", "viewer"]
+
 [tool.mypy]
 strict = true
 files = ["graphibou"]

@@ -25,6 +25,18 @@ jobs:
         run: uv run --locked graphibou check
       - name: Check the types
         run: uv run --locked mypy
+      # The wheel is built from the sdist and installed alone, away from the
+      # checkout, so each command reads what the wheel carries and fails if
+      # the graph or the viewer files are missing from it.
+      - name: Check that the installed package carries the graph and the viewer
+        run: |
+          uv build --out-dir "$RUNNER_TEMP/dist"
+          cd "$RUNNER_TEMP"
+          installed() { uv run --isolated --no-project --with "$RUNNER_TEMP"/dist/graphibou-*.whl "$@"; }
+          installed graphibou check
+          installed graphibou build
+          test -s build/index.html
+          installed python -c "from graphibou import load_nodes, load_topics; assert load_nodes() and load_topics()"
       - name: Build the viewer
         run: uv run --locked graphibou build
       - name: Keep the viewer for publication

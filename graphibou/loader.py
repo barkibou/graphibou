@@ -4,8 +4,13 @@ from typing import Any
 
 import yaml
 
-ROOT = Path(__file__).resolve().parent.parent
-DATA_DIR = ROOT / "data"
+PACKAGE = Path(__file__).resolve().parent
+# The wheel carries `data/` and `viewer/` inside the package (see pyproject.toml).
+# In a checkout they are at the root of the repository, beside the package.
+INSTALLED = (PACKAGE / "data").is_dir()
+# The root of the repository. It means nothing for an installed package.
+ROOT = PACKAGE.parent
+DATA_DIR = PACKAGE / "data" if INSTALLED else ROOT / "data"
 NODES_DIR = DATA_DIR / "nodes"
 TOPICS_FILE = DATA_DIR / "topics.yaml"
 
